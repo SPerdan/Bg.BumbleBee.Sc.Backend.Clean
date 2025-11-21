@@ -1,0 +1,42 @@
+﻿---
+ID: "4a95c264-134c-4926-af04-e29098aa293b"
+Parent: "353b4413-442e-4eac-b448-6dfa8800a89e"
+Template: "5cf536b1-d446-4aa7-a2f7-4cf42ac9258d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Process Single Activity from Dynamics Pipeline/Resolve Interaction Model by Activity Identifier from xConnect
+DB: master
+SharedFields:
+- ID: "010e5d89-6409-4fbc-843b-ceb84c8ed3bb"
+  Hint: IdentifierObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "1a6810e6-b18b-4e38-825a-fc9988d3518a"
+  Hint: FinishPipelineIfObjectNotResolved
+  Type: Checkbox
+  Value: 1
+- ID: "33edb437-a1d7-4630-8f81-391d4fe05741"
+  Hint: IdentifierValueMatchExpression
+  Value: "{12090A32-0FE4-44E8-8DA6-BDC1E2CA4266}"
+- ID: "41f323e6-7840-4c16-8203-af8f415344c8"
+  Hint: FacetsToInitialize
+  Type: Treelist
+  Value: "{7E500937-8376-BAAF-38B2-C2479A77D530}"
+- ID: "471d5e31-4a12-4d34-a592-411f192b7d9a"
+  Hint: ContactLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "4ce9ed44-bc7f-44e5-886d-97d9a6890faa"
+  Hint: IdentifierValueAccessor
+  Value: "{C3759BEC-9067-4F60-B71B-45C3CBB54BFC}"
+- ID: "5c061c42-ff86-4f43-b5ad-831dc03dc77d"
+  Hint: ResolvedObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "fbbda69d-8259-47c2-b0b4-6d453e55532a"
+  Hint: FinishPipelineIfExistingObjectFound
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T143745Z

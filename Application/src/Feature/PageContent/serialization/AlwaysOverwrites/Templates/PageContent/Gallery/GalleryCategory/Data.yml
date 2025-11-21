@@ -1,0 +1,14 @@
+﻿---
+ID: "439db336-2d2a-4ea8-b728-2cd71b1c885c"
+Parent: "25ba63cd-3d8e-44b5-8e2c-c4b1b7fe5247"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/Gallery/GalleryCategory/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200525T202958Z

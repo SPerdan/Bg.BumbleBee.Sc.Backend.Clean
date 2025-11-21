@@ -1,0 +1,21 @@
+﻿---
+ID: "621143c9-8f44-4c99-bb22-234782d91ead"
+Parent: "48bb93aa-52f1-406e-ab0a-b9756c32ba85"
+Template: "48bb93aa-52f1-406e-ab0a-b9756c32ba85"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Steps/Use Value Writer Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.PipelineSteps.UseValueWriterStepConverter, Sitecore.DataExchange
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Processors.PipelineSteps.UseValueWriterStepProcessor, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170627T054653Z

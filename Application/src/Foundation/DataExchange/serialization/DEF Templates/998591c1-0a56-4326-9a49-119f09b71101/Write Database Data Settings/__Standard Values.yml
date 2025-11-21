@@ -1,0 +1,14 @@
+﻿---
+ID: "4d372ca6-0ba3-4166-82b7-3e510207c4cd"
+Parent: "0a0838de-e7ea-4462-ae5b-0f238771a08d"
+Template: "0a0838de-e7ea-4462-ae5b-0f238771a08d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Base Templates/Write Database Data Settings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170903T043550Z

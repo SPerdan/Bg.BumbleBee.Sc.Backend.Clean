@@ -1,0 +1,194 @@
+parameters:
+  - name: environmentServiceConnection
+    type: string
+  - name: pipelineTaskExecution
+    default: 'quick'
+    type: string
+  - name: envName
+    type: string
+  - name: licenseName
+    type: string
+  - name: xConnectAppIds
+    type: object
+  - name: identityServiceAppId
+  - name: sitecoreAppIds
+    type: object
+  - name: certificateThumbprint
+    type: string
+
+jobs:
+  - job: Checks
+    displayName: Checks
+    steps:
+      - template: checks.yaml
+        parameters:
+          certName: '${{ parameters.certificateThumbprint }}.pfx'
+          pipelineTaskExecution: ${{ parameters.pipelineTaskExecution }}
+
+  - job: EnableSQLAccess
+    dependsOn: Checks
+    condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'db'))
+    displayName: Enable SQL Access    
+    steps:      
+    - task: AzurePowerShell@5
+      displayName: Enable SQL Access (If disabled)
+      inputs:
+        azureSubscription: ${{ parameters.environmentServiceConnection }}
+        ScriptType: InlineScript
+        Inline: |
+          if ( Get-AzSqlServer -ServerName $(env-sql-name) )
+          {
+              Set-AzSqlServer -ServerName $(env-sql-name) -ResourceGroupName $(env-rg-name) -PublicNetworkAccess "Enabled"
+              Write-Host "Azure SQL Server with name $(env-sql-name) now has Public Access Enabled."
+              #!!!The ARM Template deployment gets stuck on SQL Server Deployment if this is not enabled.
+          }
+          else
+          {
+              Write-Host "Azure SQL Server with name $(env-sql-name) was not found."
+          }
+        azurePowerShellVersion: LatestVersion
+          
+  - job: Databases
+    dependsOn: EnableSQLAccess
+    condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'db'))
+    displayName: Update Database Users
+    strategy: 
+      matrix:
+        web:
+          item: web
+        master:
+          item: master
+        core:
+          item: core
+        pools:
+          item: pools
+        tasks:
+          item: tasks
+        reporting:
+          item: reporting
+        forms:
+          item: forms
+        exmmaster:
+          item: exmmaster
+        refdata:
+          item: refdata
+        smm:
+          item: smm
+        shard0:
+          item: shard0
+        shard1:
+          item: shard1
+        ma:
+          item: ma
+        processingenginestorage:
+          item: processingenginestorage
+        processingenginetasks:
+          item: processingenginetasks
+      maxParallel: 5
+    steps:
+    - template: databases.yaml
+      parameters: 
+        environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+        database: $(item)
+
+  - job: DisableSQLAccess
+    dependsOn: Databases
+    condition: in('${{ parameters.pipelineTaskExecution }}', 'all', 'db')
+    displayName: Disable SQL Access   
+    steps:
+    - task: AzurePowerShell@4
+      displayName: Remove SQL Azure Services Access
+      inputs:
+        azureSubscription: ${{ parameters.environmentServiceConnection }}
+        ScriptType: InlineScript
+        Inline: |
+          $error.clear()
+          try { Get-AzSqlServerFirewallRule -ResourceGroupName $(env-rg-name) -ServerName $(env-sql-name) -FirewallRuleName AllowAllAzureIPs }
+          catch { "Error occured" }
+          if (!$error) {
+          Remove-AzSqlServerFirewallRule -FirewallRuleName AllowAllAzureIPs -ServerName $(env-sql-name) -ResourceGroupName $(env-rg-name)
+          }
+
+          Set-AzSqlServer -ServerName $(env-sql-name) -ResourceGroupName $(env-rg-name) -PublicNetworkAccess "Disabled"
+        azurePowerShellVersion: LatestVersion
+
+  - deployment: IdentityService
+    condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'apps'))
+    displayName: Deploy Identity Service
+    environment: '${{ parameters.envName }} - Application'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+            - template: appService.yaml
+              parameters:
+                certName: '${{ parameters.certificateThumbprint }}.pfx'
+                licenseName: ${{ parameters.licenseName }}
+                environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+                appId: ${{ parameters.identityServiceAppId }}
+
+  - ${{ each appId in parameters.xConnectAppIds }}:
+    - deployment: xConnect_${{ appId }}
+      dependsOn: Checks
+      condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'apps'))
+      displayName: Deploy xConnect ${{ appId }}
+      environment: '${{ parameters.envName }} - Application'
+      strategy:
+        
+        runOnce:
+          deploy:
+            steps:
+              - template: appService.yaml
+                parameters:
+                  certName: '${{ parameters.certificateThumbprint }}.pfx'
+                  licenseName: ${{ parameters.licenseName }}
+                  environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+                  appId: ${{ appId }}
+
+
+  - ${{ each appId in parameters.sitecoreAppIds }}:
+    - deployment: Sitecore_${{ appId }}
+      dependsOn: Checks
+      condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'apps', 'quick'))
+      displayName: Deploy Sitecore ${{ appId }}
+      environment: '${{ parameters.envName }} - Application'
+      strategy:
+        runOnce:
+          deploy:
+            steps:
+              - template: appService.yaml
+                parameters:
+                  certName: '${{ parameters.certificateThumbprint }}.pfx'
+                  licenseName: ${{ parameters.licenseName }}
+                  environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+                  appId: ${{ appId }}
+
+  - job: DeploySQLProcedures
+    dependsOn: Checks
+    displayName: Deploy SQL Procedures
+    steps:   
+    - template: sqlProcedures.yaml
+      parameters: 
+        environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+
+  - ${{ if containsValue( parameters.sitecoreAppIds , 'single') }}:
+    - job: Unicorn
+      dependsOn: Sitecore_single
+      condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'quick', 'unicorn', 'apps'))
+      displayName: Deserialize Unicorn Items XP Single
+      steps:
+        - template: unicorn.yaml
+          parameters:
+            environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+            appId: 'single'
+
+  - ${{ if containsValue( parameters.sitecoreAppIds , 'cmt') }}:
+    - job: Unicorn
+      dependsOn: Sitecore_cmt
+      condition: and(succeeded(), in('${{ parameters.pipelineTaskExecution }}', 'all', 'quick', 'unicorn', 'apps'))
+      displayName: Deserialize Unicorn Items XP Scaled
+      steps:
+        - template: unicorn.yaml
+          parameters:
+            environmentServiceConnection: ${{ parameters.environmentServiceConnection }}
+            appId: 'cmt'

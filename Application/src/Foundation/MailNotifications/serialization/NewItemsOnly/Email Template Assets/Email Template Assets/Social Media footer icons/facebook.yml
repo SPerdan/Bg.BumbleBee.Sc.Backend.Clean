@@ -1,0 +1,50 @@
+﻿---
+ID: "287c5afc-0fdd-4bab-8798-68ce73cf3c89"
+Parent: "9db41fc3-43bf-404b-8997-878b401f0d9e"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: /sitecore/media library/Email Template Assets/Social Media footer icons/facebook
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/287c5afc0fdd4bab879868ce73cf3c89.ashx?h=16&thn=1&w=16&extension=webp"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 35
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "a384cd0a-8ba1-42b7-9520-7d57cbc7f3d9"
+  Value: /9j/7gAhQWRvYmUAZEAAAAABAwAQAwIDBgAAAAAAAAAAAAAAAP/bAIQAAgICAgICAgICAgMCAgIDBAMCAgMEBQQEBAQEBQYFBQUFBQUGBgcHCAcHBgkJCgoJCQwMDAwMDAwMDAwMDAwMDAEDAwMFBAUJBgYJDQoJCg0PDg4ODg8PDAwMDAwPDwwMDAwMDA8MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM/8IAEQgAIwAjAwERAAIRAQMRAf/EAIcAAAEFAQAAAAAAAAAAAAAAAAACBAYHCAUBAQAAAAAAAAAAAAAAAAAAAAAQAAICAgIDAQAAAAAAAAAAAAUGAgQDBwAQIEABFBEAAgEDAwEFBwUAAAAAAAAAAQIEEQMFACESMRBBUWETIHGBIjIUBpGhQmJyEgEAAAAAAAAAAAAAAAAAAABA/9oADAMBAQIRAxEAAADB46OwR0BRt4hZWBUQ5NvlID8zuBaIggRzgAAA/9oACAECAAEFAPZ//9oACAEDAAEFAPZ//9oACAEBAAEFAOU6N0jnvqTMLwdQhPJNOVKKmIBuzUzsm3FKqvleUrH5LhqBI2A1IOYcpXepHB9h0l7QJqtdW2NNUqlSt83f8v/aAAgBAgIGPwBP/9oACAEDAgY/AE//2gAIAQEBBj8A0sXHxL02S+62LCNccjxooJ0ZU/BTY0ZRV77WmKKP7EVC/HtS3bUs9xgqKOpJNANWIUe0hm3EVslMp8127TffrxB2Udw866lx8Vh4h/GIEv7afJuk+sLdSOQrcUEkLWgU079RcljbIjwMwHLxkFEtX7dC3EdwYMCB417uyJK48vtr1u7x8eDBqftrl+MZRIMuatm9CyJ3X02Ic9Fb6l8tT5NjLLZxcKaVzMP+Ui5wcKR8vTl5jWCxKsGkhrsu6o6qlAiV/wBHl+nauNkxxlcShJs2Gfhcs1NSEejDjXfiR7iNZ1YmNEqXlpXr2Ll16W7Q3+pVFW69AR79SMnkpDSZkpuVy4dhtsFUDYADYAe3/9k=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 770
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/jpeg
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: jpg
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 35 x 35
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 35
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230915T094600Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\StephenScott
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: facebook
+- Language: "zh-CN"
+  Versions:
+  - Version: 1

@@ -1,0 +1,14 @@
+﻿---
+ID: "6701e46e-95c2-4dd4-bfb1-33f7e7e3b29d"
+Parent: "96275b6e-ac65-4c4c-bf0e-5713be7f5c10"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/EventCalendar/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210322T102954Z

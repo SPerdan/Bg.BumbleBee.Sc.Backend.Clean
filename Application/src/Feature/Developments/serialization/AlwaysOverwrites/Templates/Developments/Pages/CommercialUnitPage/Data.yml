@@ -1,0 +1,14 @@
+﻿---
+ID: "89c1abec-9658-443f-a5f4-af71e6213b26"
+Parent: "79bac52c-ee0e-49f8-9563-527201e66d37"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/Pages/CommercialUnitPage/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200826T072813Z

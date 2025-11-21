@@ -1,0 +1,56 @@
+﻿---
+ID: "04c85f9a-795d-4e9d-9f87-e5f80c4ba0ea"
+Parent: "56daa0e1-19f9-4e1c-9445-ac2da5ab9e7b"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/Forms/Own Mortgage/Page/SectionGrid/SectionRight/TermsAndConditions
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{05CA0543-8E65-4964-98D4-FFC435B144EC}"
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: |
+    <p><strong>Terms &amp; Conditions</strong></p>
+    <p>By submitting this form, you acknowledge and agree that:</p>
+    <p><strong>1. Referral to an Independent Financial Advisor</strong><br />
+        <strong>The Own New Rate Reducer Scheme</strong> is available only through certain approved and accredited independent financial advisors. By providing your details you consent to <strong>Berkeley Group PLC</strong> sharing this information with the Independent Financial Advisor(s) that you have selected, who will contact you to discuss your mortgage affordability options. Berkeley Group PLC remains impartial and does not provide mortgage advice or make direct mortgage recommendations. For the avoidance of doubt, Berkeley Group PLC will not receive any fee or commission for providing your details to the independent financial advisor(s).
+    </p>
+    <p><strong>2. Purpose of Data Collection</strong><br /> Your details will be used solely to respond to your enquiry about the Own New Rate Reducer Scheme and potential mortgage availability. We will not use your data for any other purpose without obtaining your further consent.</p>
+    <p><strong>3. Data Protection (GDPR)</strong><br /> We are committed to protecting your personal data. Your information will be processed in accordance with applicable data protection laws (including UK GDPR) and our Privacy Policy. You have the right to request access to, correct, or delete your personal data at any time by contacting us.</p>
+    <p><strong>4. Your Choice</strong><br /> You are under no obligation to proceed with any mortgage product or service following your enquiry. You may withdraw your consent for us to share and process your data at any time by emailing <a href="mailto:dataprotection@berkeleygroup.co.uk" title="Email dataprotection@berkeleygroup.co.uk" class="link--default">dataprotection@berkeleygroup.co.uk</a>. </p>
+    <p>By clicking <strong>&#8220;Submit&#8221;</strong>, you confirm that you understand and accept the above terms.<br /> If you do not agree, please refrain from submitting your information.</p>
+    
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 80A54BD0FB95496382422FE73F3135AA
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250211T150037Z
+    - ID: "6c7242c3-ddf1-4635-aa80-65c069e5f34e"
+      Hint: ScriptText
+      Value: |
+        <script type="text/javascript">
+                                (function($) {
+                                    var $formEl = $("form[data-sc-fxb='0a12ec0c-7bd8-4965-b098-d5144ea44e64']");
+                                    if ($formEl.length && typeof $formEl.init_fxbConditions === 'function') {
+                                        var options = {};
+                                        $formEl.init_fxbConditions(options);
+                                    }
+                                })(jQuery)
+        </script>
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: Terms & Conditions

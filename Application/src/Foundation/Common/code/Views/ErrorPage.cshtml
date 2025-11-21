@@ -1,0 +1,72 @@
+﻿@using BG.Foundation.Common
+@using BG.Foundation.BaseTemplates
+@using BG.Foundation.BumbleBeeScSettings
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Analytics.Extensions
+@using Sitecore.Web.UI.XslControls
+
+@{
+    var settingsItem = Sitecore.Context.Database.GetItem(Sitecore.Context.Site.ContentStartPath);
+    var css = SiteExtensions.GetAsset(settingsItem, BG.Foundation.BaseTemplates.Templates.LayoutCss.Fields.Css);
+    var js = SiteExtensions.GetAsset(settingsItem, BG.Foundation.BaseTemplates.Templates.LayoutJs.Fields.Js);
+    var googleTagScript = settingsItem.Fields[BG.Foundation.Common.Templates.WebsiteMetadata.Fields.GoogleTagScript].Value;
+    var googleTagNoScript = settingsItem.Fields[BG.Foundation.Common.Templates.WebsiteMetadata.Fields.GoogleTagNoScript].Value;
+
+    if (Sitecore.Context.Item != null &&
+Sitecore.Context.Item.TemplateID.Equals(BG.Foundation.Common.Templates.ErrorPage.ID)
+&& (Sitecore.Context.Item.Name.Equals("404") || Sitecore.Context.Item.Name.Equals("404PropertyNotReleased")))
+    {
+        HttpContext.Current.Response.StatusCode = 404;
+        HttpContext.Current.Response.TrySkipIisCustomErrors = true;
+        HttpContext.Current.Response.StatusDescription = "Not Found";
+    }
+
+    var siteFavIcon = MediaItemHelper.GetImageData(settingsItem, BG.Foundation.BaseTemplates.Templates.LayoutFavicon.Fields.Favicon).Path;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <title>@Model.Item.Fields[BG.Foundation.BaseTemplates.Templates.Base.PageTitle]</title>
+    @Html.Sitecore().VisitorIdentification()
+    @Html.Raw(@css)
+    @if (!string.IsNullOrWhiteSpace(googleTagScript))
+    {
+        @Html.Raw(googleTagScript)
+    }
+    <link id="faviconIcon" rel="icon" href="@siteFavIcon">
+    <link id="faviconShortcut" rel="shortcut icon" href="@siteFavIcon">
+</head>
+<body sc-test="@Model.Item.Fields[BG.Foundation.BaseTemplates.Templates.Base.PageTitle]">
+    @if (!string.IsNullOrWhiteSpace(googleTagNoScript))
+    {
+        @Html.Raw(googleTagNoScript)
+    }
+    <header class="header-component">
+        <nav class="navigation" aria-label="Main">
+            <div class="skip-container" id="skiptocontent">
+                <a class="skip-link" href="#main-content">Skip to content</a>
+            </div>
+            <div class="logo-wrapper">
+                @Html.Sitecore().BeginField(BG.Foundation.BaseTemplates.Templates.Base.Link.ToString(), Model.Item, new { haschildren = true })
+                @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.SingleImage.ToString(), Model.Item)
+                @Html.Sitecore().EndField()
+            </div>
+        </nav>
+    </header>
+    <div class="main-container">
+        <div class="error-component">
+            <div class="page-wrapper">
+                <h1>@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.SingleText.ToString(), Model.Item)</h1>
+                @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.RichText.ToString(), Model.Item)
+            </div>
+        </div>
+    </div>
+
+    @Html.Raw(@js)
+</body>
+</html>

@@ -1,0 +1,18 @@
+﻿---
+ID: "6e226012-9e56-4d21-8850-fe66333b93bc"
+Parent: "f96ecf4b-a0e5-4af2-9120-b3146a63ad08"
+Template: "9748075a-268b-4bd4-8444-c6898b12d502"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Sitecore to SQL Mappings/Sitecore Developments to SQL Developments Mappings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200515T105429Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

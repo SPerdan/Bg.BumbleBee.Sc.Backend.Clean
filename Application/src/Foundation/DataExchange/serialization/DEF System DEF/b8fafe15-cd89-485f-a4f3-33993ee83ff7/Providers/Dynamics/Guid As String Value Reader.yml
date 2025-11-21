@@ -1,0 +1,18 @@
+﻿---
+ID: "04f8f869-98ce-4d3c-a4d4-7e92cdb57bd7"
+Parent: "58b48b36-cd71-446d-8d6f-584135bcac80"
+Template: "17615bca-84f5-4461-a515-30be4e9a912d"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Readers/Providers/Dynamics/Guid As String Value Reader
+DB: master
+SharedFields:
+- ID: "d4f25c61-b41a-4a06-ba9f-c5537e2a2bea"
+  Hint: Format
+  Value: "{D2B6C36D-FFD5-4069-89DD-FDBB94E37915}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201214T151109Z

@@ -1,0 +1,22 @@
+﻿---
+ID: "806f4a6c-fda3-4213-a4c5-3add03430852"
+Parent: "027ef0b8-4f30-47be-9d82-9ae8de1856e4"
+Template: "027ef0b8-4f30-47be-9d82-9ae8de1856e4"
+Path: /sitecore/templates/Feature/Brand/Brand/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211020T110021Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

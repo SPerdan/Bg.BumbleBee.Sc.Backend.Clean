@@ -1,0 +1,21 @@
+﻿---
+ID: "7d41b848-44b4-4b27-9a95-82c404a4980c"
+Parent: "83ea89dc-b459-4126-a52a-6c4d189f8b4d"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/CommonTemplates/Metadata/Metadata/SEO Settings/Canonical Url
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: General Link
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 600
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200422T113256Z

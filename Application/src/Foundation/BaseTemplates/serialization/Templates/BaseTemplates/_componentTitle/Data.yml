@@ -1,0 +1,18 @@
+﻿---
+ID: "dfa6b7bb-a7e0-44a4-a407-32f700d9f0c3"
+Parent: "4dfe10c5-b2db-4afc-83d9-1e3b52f53afd"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_componentTitle/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200224T110707Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

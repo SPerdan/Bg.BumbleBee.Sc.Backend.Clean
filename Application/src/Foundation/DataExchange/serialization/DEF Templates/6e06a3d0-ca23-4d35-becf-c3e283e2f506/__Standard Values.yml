@@ -1,0 +1,18 @@
+﻿---
+ID: "90446ddf-611b-4679-ae2b-77d804f17ddd"
+Parent: "6e06a3d0-ca23-4d35-becf-c3e283e2f506"
+Template: "6e06a3d0-ca23-4d35-becf-c3e283e2f506"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/Parameter Position Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.ParameterPositionValueAccessorConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170711T150542Z

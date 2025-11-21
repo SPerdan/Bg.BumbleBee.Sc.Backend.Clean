@@ -1,0 +1,21 @@
+﻿---
+ID: "0a357dd0-0285-42d4-b36a-a9214b0665d9"
+Parent: "a0e1a923-4cfe-4413-b651-084c1e42041e"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/ItemsToBeDisplayedOrSlideby/4
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200508T104858Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: 4

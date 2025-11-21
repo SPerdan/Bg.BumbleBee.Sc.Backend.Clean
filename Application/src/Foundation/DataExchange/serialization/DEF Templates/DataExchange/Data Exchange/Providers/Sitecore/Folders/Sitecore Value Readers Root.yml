@@ -1,0 +1,29 @@
+﻿---
+ID: "3a052f0d-203d-4b53-9c06-21ea5677dc30"
+Parent: "8880d363-6c8f-45be-ad2f-ea8169e18e66"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Value Readers Root
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/folder_open.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{D8699F09-CAE7-45F3-A148-F342FD87EB91}"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{6CD1C32B-2894-49D5-A2BE-3AB11DA40481}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T072431Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,29 @@
+﻿---
+ID: "87f0f8ba-9eab-4dbb-b474-4fc9c2cddd0b"
+Parent: "9630e9a1-f460-4e8d-85ad-3f0c027e7d88"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Navigation/FooterSettings
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: applications/16x16/gears.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {EC3F533D-E1C7-4CFF-BCF6-CA876CE99988}
+    {76517660-E46B-456A-846B-9D71BE10EAB7}
+    {DEE24F38-C6B7-4BA9-A79E-BC9376BA00C7}
+    {DE1B964E-A7EE-4108-979B-19C5667D5BBA}
+    {1DC6A445-B73D-42A9-9215-1FD478C97676}
+    {8E360ED5-E9A1-405D-A9E8-9CB8FA8E1DF7}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200217T091021Z

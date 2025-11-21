@@ -1,0 +1,26 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Shell
+
+@model BG.Feature.Developments.Models.RegisterInterest
+
+@{
+    var anchorValue = RenderingParametersHelper.GetAnchorValue();
+}
+
+@if (Model.ContainerDataSource != null)
+{
+    <div class="register-interest--form themeable" sc-test="register-interest-container-component" id="register-interest-form">
+        @if (!string.IsNullOrWhiteSpace(anchorValue))
+        {
+            <a id="@anchorValue"></a>
+        }
+        <h2>
+            @Html.Sitecore().Field(Templates.RegisterInterestContainer.Fields.ComponentTitle.ToString(), Model.ContainerDataSource)
+        </h2>
+        <div class="custom--forms">
+            @Html.Sitecore().Rendering(Model.FormRenderingId, new { DataSource = Model.FormDataSourceId })
+        </div>
+    </div>
+}

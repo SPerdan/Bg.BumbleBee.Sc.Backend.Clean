@@ -1,0 +1,42 @@
+﻿---
+ID: "648bc4dc-4d4f-4e31-9498-5f19925326dd"
+Parent: "9a63c0cf-d23f-4e64-aa25-8c9d223a4a68"
+Template: "48f9d03d-8305-43b2-bd90-64a91a00c5ab"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/PropertyPurchaseStatus/Exchanged
+DB: master
+SharedFields:
+- ID: "7168ad57-445b-4757-bce8-acd0a7eb647f"
+  Hint: Value
+  Value: 614020005
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 75
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210426T110916Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: Exchanged
+- Language: "zh-CN"
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: 已交换
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210519T102833Z
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: 已交换

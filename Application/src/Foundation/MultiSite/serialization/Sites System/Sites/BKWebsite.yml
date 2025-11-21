@@ -1,0 +1,26 @@
+﻿---
+ID: "ebe90e1a-0107-41f1-ad61-29984e55a848"
+Parent: "67e6af74-8a3f-4e69-b325-32887b63a25f"
+Template: "b431bca0-62ba-40fe-926b-d21fc0d548c7"
+Path: /sitecore/system/Sites/BKWebsite
+DB: master
+BranchID: "288fd8a3-f445-47e2-97b7-c95423c615ff"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 107100
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{C478E461-DA5B-4D27-BF7C-55278AAA2DFD}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210323T113046Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

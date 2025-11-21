@@ -1,0 +1,14 @@
+﻿---
+ID: "81fe94ac-5aed-45dc-b326-c2ca8c9dbadd"
+Parent: "bf1e390b-56ca-45af-aca0-58627a659c9d"
+Template: "7413953f-763f-44de-ac9b-2a29c6b5a0c5"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Create Item Without Prompting for Name Branch/$name/New Item Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160526T193154Z

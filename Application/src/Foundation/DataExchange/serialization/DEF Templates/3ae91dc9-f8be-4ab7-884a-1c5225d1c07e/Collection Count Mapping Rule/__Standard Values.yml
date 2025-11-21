@@ -1,0 +1,24 @@
+﻿---
+ID: "76a0d606-3793-4482-ba76-7694c6fcbb6a"
+Parent: "a7421425-bf69-4d06-9e67-552c7706253e"
+Template: "a7421425-bf69-4d06-9e67-552c7706253e"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Apply Mapping Rules/Collection Count Mapping Rule/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.ApplyMappingRules.CollectionCountMappingRuleConverter, Sitecore.DataExchange
+- ID: "a8803e0c-3663-4ca2-b60d-c0ebe55a1549"
+  Hint: MaxCount
+  Value: "-1"
+- ID: "ef2ad8b0-503b-4676-ac50-6f65f6380856"
+  Hint: MinCount
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160507T034555Z

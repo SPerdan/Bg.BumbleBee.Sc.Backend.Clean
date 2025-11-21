@@ -1,0 +1,14 @@
+﻿---
+ID: "b800ffb4-555a-4aa9-8b89-60fdfe4f5a08"
+Parent: "171cf9ff-2c95-416a-8339-8fb6fe2aceed"
+Template: "70ed1d4d-3796-400d-a64e-e538d933e12c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xDB Reference Data Sync Pipelines
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171226T160549Z

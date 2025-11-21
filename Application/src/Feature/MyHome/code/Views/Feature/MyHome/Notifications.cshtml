@@ -1,0 +1,37 @@
+﻿@using BG.Feature.MyHome
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+
+@model Sitecore.Data.Items.Item
+
+<div class="wrapper-page-notifications" id="notifications-page">
+    <dialog id="notificationsModal" class="modal modal-lg modal-dialog-centered modal-container">
+        <div class="modal-header">
+            <h2 class="modal-title">@Model[BG.Foundation.BumbleBeeScSettings.Templates.PageTemplatesIds.Fields.PageTitle]</h2>
+        </div>
+        <div class="modal-body">
+            <div class="loading">@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")</div>
+            <div class="rest-fail">
+                @DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")
+            </div>
+            <input type="hidden" id="notify-no-data-all" value="@DictionaryHelper.Dictionary("/Notifications/NoNewNotifications", "You have no new notifications")">
+            <input type="hidden" id="notify-no-data-archived" value="@DictionaryHelper.Dictionary("/Notifications/NoArchivedNotifications", "You have no archived notifications")">
+            <input type="hidden" id="notify-tab-archive" value="@DictionaryHelper.Dictionary("/Notifications/Tabs/Archive", "Archive")">
+            <input type="hidden" id="notify-tab-all" value="@DictionaryHelper.Dictionary("/Notifications/Tabs/All", "All")">
+            <input type="hidden" id="notify-tooltip-remove" value="@DictionaryHelper.Dictionary("/Notifications/RemoveNotification", "Remove Notification")">
+            <input type="hidden" id="notify-tooltip-go" value="@DictionaryHelper.Dictionary("/Notifications/ReadNotification", "Read Notification")">
+            <div class="wrapper-developments"></div>
+        </div>
+        <div class="modal-footer">
+            <form method="dialog">
+                <button type="submit"
+                        class="button button--secondary"
+                        title="@DictionaryHelper.Dictionary("/Notifications/Close", "Close")"
+                        aria-label="@DictionaryHelper.Dictionary("/Notifications/Close", "Close")">
+                    <span aria-hidden="true">@DictionaryHelper.Dictionary("/Notifications/Close", "Close")</span>
+                </button>
+            </form>
+        </div>
+    </dialog>
+</div>

@@ -1,0 +1,18 @@
+﻿---
+ID: "73249d95-aea2-cfea-c450-1161c17f125a"
+Parent: "a485d400-7606-4445-831c-a1d57b7af675"
+Template: "d30bc1aa-abfe-4e8f-b16b-c5dbc6fdf91c"
+Path: /sitecore/system/Settings/Data Exchange/Providers/xConnect/Collection Models/Default/Default Collection Model/Facets
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20190823T061533Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        default\Anonymous

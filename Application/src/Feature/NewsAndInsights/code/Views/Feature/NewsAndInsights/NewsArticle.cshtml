@@ -1,0 +1,63 @@
+﻿@using BG.Feature.NewsAndInsights
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+
+@{
+    var itemDate = Sitecore.Context.Item.GetItemDate(Templates.NewsArticle.Fields.Date, BG.Foundation.BumbleBeeScSettings.Templates.SitecoreStatistics.Fields.Updated);
+    var hideRelatedArticles = SiteExtensions.GetValue(BG.Foundation.BumbleBeeScSettings.Templates.RelatedArticlesParameterSettings.Fields.HideRelatedArticles);
+}
+
+<div sc-test="news-article" class="main-container @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")">
+    <div class="news-article-item-page">
+        <div class="container-alignment container-alignment--spread">
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+            @Html.Sitecore().Placeholder("phPageTitle")
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+            @Html.Sitecore().Placeholder("phRssFeed")
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+        </div>
+        <div class="news-article-item-header">
+            <div class="header-info @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper")">
+                <p>@itemDate.ToString(DatetimeHelper.GetLongSuffixedDateFormat(itemDate))</p>
+
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                @Html.Sitecore().Placeholder("phShare")
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+            </div>
+            <div class="media-content-wrapper @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper")">
+                @Html.Sitecore().Placeholder("phMediaContent")
+            </div>
+        </div>
+        <div class="article-content-wrapper">
+            <div class="article-info">
+
+                <div class="article-paragraphs">
+                    @Html.Sitecore().Field(Templates.NewsArticle.Fields.TextContent.ToString(), Model.PageItem)
+                </div>
+
+                <div class="media-content-wrapper @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper")">
+                    @Html.Sitecore().Placeholder("phNewsCentered")
+                </div>
+
+                <div class="article-paragraphs">
+                    @Html.Sitecore().Field(Templates.NewsArticle.Fields.AfterTextContent.ToString(), Model.PageItem)
+                </div>
+
+                @if (hideRelatedArticles != null && hideRelatedArticles != "1")
+                {
+                    @Html.Sitecore().Controller("News", "GetRelatedLatestNews")
+                }
+                else if (hideRelatedArticles == null &&
+                    RenderingParametersHelper.GetValue(BG.Foundation.BumbleBeeScSettings.Templates.RelatedArticlesParameterSettings.Fields.HideRelatedArticles_FieldName, false) != "1")
+                {
+                    @Html.Sitecore().Controller("News", "GetRelatedLatestNews")
+                }
+            </div>
+        </div>
+        @Html.Sitecore().Field(Templates.NewsArticle.Fields.Link.ToString(), Model.PageItem, new { @class = "button button--primary" })
+    </div>
+</div>

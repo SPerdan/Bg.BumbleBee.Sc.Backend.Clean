@@ -1,0 +1,25 @@
+﻿---
+ID: "834c40ab-f527-43cf-9472-68ac938de233"
+Parent: "b34725c9-2fea-47cf-a1bd-def988aa862f"
+Template: "b34725c9-2fea-47cf-a1bd-def988aa862f"
+Path: /sitecore/templates/Feature/MyHomePlus/RenderingParamsFilingCabinet/__Standard Values
+DB: master
+SharedFields:
+- ID: "3094d236-5985-4c4f-ae6a-e30740885532"
+  Hint: Caching
+  Value: 0|0|0|0|0|0|0|0
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "11eb7f56-9112-48bd-92ca-d7673ed54c58"
+      Hint: Anchor Id
+      Value: "{BB0F7959-7FA8-4564-80AA-3BC31F442A23}"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210721T112235Z

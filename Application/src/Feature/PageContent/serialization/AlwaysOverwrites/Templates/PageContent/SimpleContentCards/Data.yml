@@ -1,0 +1,14 @@
+﻿---
+ID: "76061849-0a5c-4003-8e1a-53c9f1a61d44"
+Parent: "fa9409fd-b06f-406f-91a8-efb1c8e37992"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/SimpleContentCards/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200408T115900Z

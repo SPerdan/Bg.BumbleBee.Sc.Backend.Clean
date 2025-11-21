@@ -1,0 +1,19 @@
+﻿---
+ID: "c26db8ac-d471-4db6-891f-c4c4e8d67d5b"
+Parent: "55830f24-9256-4699-8340-4f209bd6fa1b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/Video
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{C8D9B9C6-796D-4473-983D-39730D6399B2}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200327T142427Z

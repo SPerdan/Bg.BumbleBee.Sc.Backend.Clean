@@ -1,0 +1,47 @@
+﻿---
+ID: "deba228f-be00-4647-b355-5475ac7ba31c"
+Parent: "5236a8fb-a2be-4e23-b65c-a5928671ac89"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: /sitecore/media library/Feature/Developments/FindCallShare/share
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/DEBA228FBE004647B3555475AC7BA31C.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 50
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "73c08c40-e07d-44d4-9126-16bee52e5184"
+  Value: iVBORw0KGgoAAAANSUhEUgAAADIAAABLCAMAAAAFzCSKAAAAA3NCSVQICAjb4U/gAAABPlBMVEXRACD76ezne4zZL0nyucLUEzHgUWftnan41tv////SBybjYnbdQFjXIDzrjpzxsbv1ydD64+f98/XvqLPph5blboDbOVLTDSvYJ0LWHDj0wsr53+PfTGLOBCT88PLhWG3slaL30Nbmc4Xroq7ogpLeSF/SCCfkan365ejVGDXcPVX++frqipnXNU3xtL3hW3DZLEbXJD/wrbf42d7UEC71xs3smKX76+7zvsbTDCrvpK/SBCPrkqDfTWXjZXjlcYP30df78/PdRVz++vvhVmv2zdPmd4jbNU7eSWDxs73xr7n42t/fYXH87vDzxsrZLkjSEDH99vfnhpLXJD3nipbnjprofo7bQVXwqrXvp7Lsk6HfUGbXIDnvtsL76OvYKUTgVWrXMU31ytHtmabkbH7uo6/jZXXmdofjaXnfYXX+9IuSAAAACXBIWXMAAArrAAAK6wGCiw1aAAAAHHRFWHRTb2Z0d2FyZQBBZG9iZSBGaXJld29ya3MgQ1M26LyyjAAAAxtJREFUSIntlltv2jAYhkNJloSWQiinEETpRlmhEeeUQ6qBSCGsrKpyg3pSYV2n7f//gvmz40AnEWfaLnaBb/Bn+/Hpe/NiTv7jwu2QHfKvEae2inBcf8VbQZFJniPFXEnBkPs+55VOKwjCl/HgiEl+emyk24SRlcfpcCxALfvMREowe7gH1etbYA5ZyDks0pRIcBJFQTXBQIwOx5V1GiXRkuURA/mGrqsSotHkCS1zxEBEhKhedLZEiM5AamhjFYVGcRUh332RAn+FlBJJ0riEInPig7SL+QzOX7NNGiS4PruwFakNv3o6SfPQEsMNxS15US4eBTK6WsHZryeTddzS9LLfFkuvKf3awUFvahNF9a9aSmxDlSgrvKux7rABHaZQFWVnsFJJ97KUu0Gdgw0mQ5VsrHedyac7pLa6dw8t86e0N5+TCfLyxP1eontGd32ys+vXtKpWh7VnmSDdMB6lvhubLjAT5+dvryOhzOeK4wacfIk/t6LWDbVT+IQXXdm3cKEGLEGcILGA9O75EzJXMzck4cBJlyxkCl+nRsMHELvmByBkH1LshScoxUIuAJL2LqiHsiLEGYgOp/fmHaKTqSE/ACFxdElc3b1zJYuCU39C5hywT3MBM1vaGOr7XtK2IDKPkz4ejHK6q8fmIv42m+fayDBGikUR6xMZGNnQWGTVmq+Jk0WjbJplOzlyEbkw2xgsHDRJpVEyCnhE4qFCOyvFBEFka+g1ho+seCpMFux/uUNJtVKbEk9Z1Mb5n+mmICwPSjjxWnHszpFOvujuAm7L5dr5Q0YrNkrQ3Vv8x1sy5ClCUL6WtPE3KG23celwlqHbOcbmp62g/sPP+ROx1ywmbHIP8k0VdN71N9jJe6Ts/gcagkObBsOTefDkAo3mkACRgVy8cX4liPMP0BUIEo16cNMxBiKhjZlTGqWQHDsS6+8VklHhSf0zuPKpw0JE0HlUR057tocFcMf8E3eqWG7L/CyLdTAusF8Xkropy/A8yBtmYq8JG6w9wEvpphQlQFTHRhLoCaeJx0u7LrrO8/88FHfIDvkb5BfoFrZQl2AA+wAAAABJRU5ErkJggg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 1258
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/png
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: png
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 50 x 75
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 75
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200930T144350Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: share

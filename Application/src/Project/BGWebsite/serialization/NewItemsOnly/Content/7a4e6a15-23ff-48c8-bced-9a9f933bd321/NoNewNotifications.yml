@@ -1,0 +1,22 @@
+﻿---
+ID: "8406ac92-6759-41aa-802d-45d481464c09"
+Parent: "7a4e6a15-23ff-48c8-bced-9a9f933bd321"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/Notifications/NoNewNotifications
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: NoNewNotifications
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: You have no new notifications
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210716T083530Z

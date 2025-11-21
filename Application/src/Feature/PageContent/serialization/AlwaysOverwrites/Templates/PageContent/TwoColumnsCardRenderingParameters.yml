@@ -1,0 +1,29 @@
+﻿---
+ID: "a0980711-63d3-49a7-ac07-e1f3165c378f"
+Parent: "83901f28-123b-47e1-881d-ee0ce6ead8e1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/TwoColumnsCardRenderingParameters
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/16x16/gears.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {FAD375F8-97A5-4496-93B9-A2921F6E40BA}
+    {493CF02D-31F0-46C7-B88B-A3EF3698AF98}
+    {B9597702-F11E-4FC3-8298-1A1272EFB257}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{1714471A-9273-4815-A0F7-700382FC4BC7}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200306T092851Z

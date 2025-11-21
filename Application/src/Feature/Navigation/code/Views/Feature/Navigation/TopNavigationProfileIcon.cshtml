@@ -1,0 +1,29 @@
+﻿@model BG.Feature.Navigation.Models.TopNavigationProfileIconModel
+@{
+    var iconLabel = Model.ProfileLabel;
+    var iconId = string.Empty;
+
+    if (!string.IsNullOrEmpty(Model.UserFirstName) && Model.UserFirstName.Length < 20)
+    {
+        iconLabel = Model.UserFirstName;
+    }
+
+    if (!Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        iconId = Model.IconId;
+    }
+
+}
+
+@if (Model.UserProfileExist)
+{
+    <a href="@Model.SecondaryUrl" class="button button-icon--combo @Model.IconName" title="@Model.ProfileLabel" id="@iconId" data-desc="@iconLabel">
+        <span class="font--default">
+            @iconLabel
+        </span>
+    </a>
+}
+else
+{
+    <a href="@Model.DefaultUrl" class="button button-icon--combo @Model.IconName" title="@Model.Title" id="@iconId" data-desc="@Model.Title"></a>
+}

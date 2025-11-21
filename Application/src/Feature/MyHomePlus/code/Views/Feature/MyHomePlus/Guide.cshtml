@@ -1,0 +1,108 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.MyHomePlus
+@using BG.Feature.MyHomePlus.Models
+@using BG.Feature.MyHomePlus.Models.Guide
+@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.BaseTemplates
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Kernel
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Extensions
+@using Sitecore.Mvc.Presentation
+@using Constants = BG.Foundation.ExternalWebAPI.Constants
+@using Templates = BG.Feature.MyHomePlus.Templates
+
+@model BG.Feature.MyHomePlus.Models.Guide.GuideModel
+
+@{
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+}
+
+
+@if (Model == null)
+{
+    if (isExperienceEditor)
+    {
+        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+    }
+}
+else
+{
+    if (Model.Success.Equals(false) && !isExperienceEditor)
+    {
+        <div class="main-container">
+            @Model.Message
+        </div>
+
+    }
+    else
+    {
+        <div class="@SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper") guide-navigation-component">
+            <div class="background-image-container">
+                @Html.Sitecore().Field(Templates.Guide.Fields.Image.ToString(), Model.Item)
+            </div>
+            <div class="overlay-image-container">
+                <h1 class="guide-title">@Html.Sitecore().Field(Templates.Guide.Fields.Title.ToString(), Model.Item)</h1>
+                <div id="guideNavigationSection" data-sectionApi="@Model.SectionEndpoint">
+                    @if (Model.GuideSections != null && Model.GuideSections.Any())
+                    {
+                        <ul>
+                            @foreach (var guideSection in Model.GuideSections)
+                            {
+                                var activeClass = guideSection.IsActive ? "active" : string.Empty;
+                                <li>
+                                    <a class="@activeClass" data-name="@guideSection.Title" data-sectionid="@guideSection.Id" data-sitecode="@Model.SiteCode" data-plotcode="@Model.PlotCode" title="@guideSection.Title">
+                                        <div class="guide-nav-img-wrapper">
+                                            <img src="@guideSection.Image" alt="@guideSection.Title">
+                                        </div>
+                                        <div class="img-overlay">
+                                            <img src="@guideSection.Icon" alt="@guideSection.Title">
+                                        </div>
+                                        <div class="guide-nav-text">
+                                            @guideSection.Title
+                                        </div>
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    }
+                </div>
+            </div>
+            <div class="guide-navigation-backgound"></div>
+        </div>
+        <div class="main-container">
+            <div class="guide-content-component">
+                <div class="grid " sc-test="2-Column-8-4">
+                    <div class="col col-8 col-lg">
+                        <div class="guide-content">
+
+                        </div>
+                    </div>
+                    <div class="col col-4 col-lg">
+                        <div id="guideNavigationSubsection" class="custom--forms @Model.SubSectionNavigationCss" data-subSectionApi="@Model.SubSectionEndpoint">
+                            <ul id="navigationSubsectionList">
+                            </ul>
+                        </div>
+
+                        <div class="details-files-item">
+                            <h4>@Html.Sitecore().Field(Templates.Guide.Fields.DownloadSectionHeadingLabel.ToString(), Model.Item)</h4>
+                            @if (Model.DownloadAvailable)
+                            {
+                                <a href="@Model.DownloadLink" target="_blank" title="@Model.DownloadTooltip">
+                                    <img src="@Model.DownloadImage" class="img-fluid" alt="@Model.DownloadTooltip">
+                                </a>
+                                <div class="fileSize ng-binding">@Model.DownloadSize</div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        if (!isExperienceEditor)
+        {
+            <div class="main-container rest-message—fail" id="error-msg"></div>
+            <input type="hidden" data-id="detailsAbout" value="@Html.Sitecore().Field(Templates.Guide.Fields.SubSectionsHeadingLabel.ToString(), Model.Item)">
+        }
+    }
+}

@@ -1,0 +1,26 @@
+﻿---
+ID: "b581ecc0-ca70-436d-a46e-4b4163891f09"
+Parent: "1f1bec65-6892-4fee-ad9e-8b8a3470787c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ItemsPerPageSettingsTables
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{B9597702-F11E-4FC3-8298-1A1272EFB257}"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{59988CDA-E504-443A-B204-31FA8AB772CC}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200609T061145Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

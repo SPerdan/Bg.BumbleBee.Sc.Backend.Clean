@@ -1,0 +1,28 @@
+﻿---
+ID: "027ef0b8-4f30-47be-9d82-9ae8de1856e4"
+Parent: "3761256e-6dae-4d38-a802-da133875717c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Brand/Brand
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: business/32x32/businessman.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {FC9E9A2C-32E6-44E9-815F-DF1E4575F262}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{806F4A6C-FDA3-4213-A4C5-3ADD03430852}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200320T063232Z

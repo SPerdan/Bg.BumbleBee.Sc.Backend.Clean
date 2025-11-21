@@ -1,0 +1,33 @@
+﻿---
+ID: "3476d471-2f70-4fea-a15e-a8a66339c0d7"
+Parent: "67a9bdd5-5e8c-480a-a0ff-1e573c789fac"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MyHomePlusProperty/Property
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: Property
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: Property
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210723T110243Z
+- Language: "zh-CN"
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: 房产
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210723T131625Z

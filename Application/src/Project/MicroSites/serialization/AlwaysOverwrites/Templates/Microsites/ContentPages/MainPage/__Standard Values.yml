@@ -1,0 +1,143 @@
+﻿---
+ID: "6fa41036-61ef-4f87-ac90-6fbb5746e5fa"
+Parent: "516c2f64-2c29-4e5f-adf1-37b757fe2034"
+Template: "516c2f64-2c29-4e5f-adf1-37b757fe2034"
+Path: /sitecore/templates/Project/Microsites/ContentPages/MainPage/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A6B4A99A-1F6A-4EBF-85FC-67A55EA263D3}
+    {9642AF58-42BF-4E6D-95D8-B6AADC8D419E}
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B1205047-BC42-474A-BDF6-D34C4828B163}">
+        <p
+          uid="{21694131-D481-4874-AE1A-2B580EC4BB4F}"
+          key="phHeader"
+          md="{766AA515-5012-4C93-9472-029CE4193F60}" />
+        <p
+          uid="{F2AD42D7-3A33-45AD-BAB9-BC6FF4642B0A}"
+          key="phFooter"
+          md="{07F59A91-1C3D-436A-A7CB-750D5F437BA4}" />
+        <p
+          uid="{39D94519-56CA-4A07-A3B9-29034EF1650A}"
+          key="phMain"
+          md="{6D6F3824-91E3-44BC-A0D7-3C354BDD92BA}" />
+        <p
+          uid="{2B5649D1-18F4-41BA-B13A-D559BFAADC7B}"
+          key="/phHeader/phDevelopmentsSearchBar"
+          md="{009C33CF-1C70-4876-91FE-CFD252FCC345}" />
+        <p
+          uid="{1C4D9E49-13A0-4FF0-8FC9-F028DEB9CA37}"
+          key="/phHeader/phMyHome"
+          md="{19AE992B-3079-400D-A04B-04C25A101FC1}" />
+        <p
+          uid="{793ABAB3-4E98-4C7E-B555-A70F896FFF7B}"
+          key="/phMain/phImageCarouselOverlay"
+          md="{CAEB0FDE-3C5F-4FCE-A6D4-18749CBD1AB4}" />
+        <p
+          uid="{B41E945A-C426-4901-B14C-9AFA0042D29C}"
+          key="/phFooter/phFooterSocialLinks"
+          md="{A4A80BEB-4B32-4BC5-8FB3-4D3841F9D30C}" />
+        <p
+          uid="{E5FD63EB-1D65-4A05-AF00-7BF6430868BB}"
+          key="/phMain/phAccordionTab"
+          md="{1E18746D-8576-44E8-8F71-609D6A800E57}" />
+        <p
+          uid="{E43DBB0C-5FF5-4A64-B023-AB9B0917A220}"
+          key="phSimpleCarousel"
+          md="{4F486A35-A323-40DA-9D90-C63F011EF93C}" />
+        <p
+          uid="{43B74EA2-993B-4F62-A0B1-8B7F9317CF2A}"
+          key="phTabbedContent"
+          md="{48F783B3-FA79-4151-9588-5A1CCC3215F2}" />
+        <p
+          uid="{81BE4B1B-B8DC-43C4-9724-A4FE6DC9CD81}"
+          key="phVerticalAccordionTab"
+          md="{9E8A0BAF-393E-4F95-97F9-262C2C30971E}" />
+        <p
+          uid="{F51BC92B-B3EC-453F-9F32-0943FBC5E303}"
+          key="phColumn1"
+          md="{36F39FAB-3728-46AF-B5B9-A2A2ADD8EB48}" />
+        <p
+          uid="{CC29F551-D4D6-44F9-8FFF-F0B41BE03AD2}"
+          key="phColumn2"
+          md="{D711B166-D7D3-4264-9BCD-4C46357DBBCF}" />
+        <p
+          uid="{99B5DCFE-4DC9-480A-A3E1-7B6192CEC292}"
+          key="phColumn3"
+          md="{A3D9A37F-D47D-4B4D-90A2-E0B745A316DC}" />
+        <p
+          uid="{6F6D5712-F629-4B46-AF42-4CF9E659058F}"
+          key="phColumn4"
+          md="{27552608-A5C8-45F2-B47B-9EA6FD2B8D44}" />
+        <r
+          ds=""
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="phHeader"
+          uid="{AD56C587-255C-4706-B0DF-9FA950AF1E46}" />
+        <r
+          ds=""
+          id="{5A6C1D49-962E-4BD6-AE5C-324933D3FE73}"
+          par=""
+          ph="phMain"
+          uid="{81BE507C-F9C7-4D64-B979-6B732B62D5F8}" />
+        <r
+          ds=""
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          par=""
+          ph="/phHeader/phLogo"
+          uid="{ED317B1D-45E3-4657-87D4-429BF1109373}" />
+        <r
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          ph="/phFooter/phFooterNavigation"
+          uid="{2C4DF001-301E-4121-BB20-F163499CF1FC}" />
+        <r
+          id="{D8137A6A-4028-46B9-AE91-6F9438BBFA51}"
+          ph="/phFooter/phFooterSocialLinks"
+          uid="{07486B83-CF91-4EA9-84ED-F4924AA9EB42}" />
+        <r
+          id="{BFC9F072-AB5D-45A7-98C1-D2E4C913FC5E}"
+          ph="phFooter"
+          uid="{C223D931-A39B-4C6E-ADCC-6165EE1C3A20}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <p
+              uid="{6FD823BF-7E4D-406D-87DE-7C1491015790}">
+              <p:d />
+            </p>
+            <p
+              uid="{D7502030-BFC8-4871-85EB-AC825763245B}"
+              p:after="p[@uid='{39D94519-56CA-4A07-A3B9-29034EF1650A}']"
+              s:key="/phMain/phCentered"
+              s:md="{14A6B7C3-3AAF-467A-8DF0-9B1EA218F4F6}" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200423T102816Z

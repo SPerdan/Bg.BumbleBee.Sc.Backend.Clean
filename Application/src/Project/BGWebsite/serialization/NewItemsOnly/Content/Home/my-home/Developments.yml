@@ -1,0 +1,51 @@
+﻿---
+ID: "0cfed133-7b4c-4289-aafc-3d3059b9843c"
+Parent: "f97ef05a-4ebb-47d7-a381-88ba4a1072f6"
+Template: "50cd7064-fe54-4162-bce5-e2041436a140"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/Developments"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/office_building.png
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {6D72B95D-7F42-464C-90E8-D4FDAD34E643}
+    {97BFB9FB-A880-4F64-B104-3BF8DCD32771}
+    {D0F2912B-31A9-40B8-BDC7-4E3BF09CB493}
+    {F52C08F8-B31E-4760-99DD-11FA90F80CAC}
+    {E154785F-8D22-4B98-B000-9F9B7B6D0138}
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 650
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{2384D87A-6A75-402D-A606-0BC6417C282F}"
+              p:after="p[@uid='{5015ABE2-E920-41C0-89B7-ECAE39C238FD}']"
+              s:id="{CF2A0361-516D-43D9-9E66-5C57F56F9E79}"
+              s:ph="/mhpMain/phCentered-{89CFFC94-981C-49A9-BCD6-CD9B58A3F8DE}-0" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210223T142206Z
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Developments

@@ -1,0 +1,14 @@
+﻿---
+ID: "56853144-af05-4de0-bc8c-547a2a94d976"
+Parent: "1a64042d-6fd3-4b72-b044-4add72c9d021"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/Has Facet Settings/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170302T132055Z

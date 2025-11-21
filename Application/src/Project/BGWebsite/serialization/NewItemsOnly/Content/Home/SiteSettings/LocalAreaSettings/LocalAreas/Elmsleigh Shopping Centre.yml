@@ -1,0 +1,39 @@
+﻿---
+ID: "8c1e96f7-a46d-455d-a025-aeea2e45e42b"
+Parent: "d584fb75-186c-4ad6-82ff-e8fa5c422630"
+Template: "9fed4feb-79c7-46fd-9580-6e33ebe7dc75"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/LocalAreaSettings/LocalAreas/Elmsleigh Shopping Centre
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "10b93413-cccb-4e03-8278-4a6250257c4c"
+      Hint: Latitude
+      Value: 51.43237
+    - ID: "17f80c10-252a-4bdf-97fd-dcbc79002b2d"
+      Hint: Name
+      Value: Elmsleigh Shopping Centre
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200521T160835Z
+    - ID: "363fd4f6-aaef-41b7-88d6-ed8d14037017"
+      Hint: SubCategory
+      Value: "{67F44BC0-76C0-4A28-AB21-5E2798C224E8}"
+    - ID: "37a7d26b-a910-4af5-a421-6be6e2e0d861"
+      Hint: PostCode
+      Value: TW18 4QB
+    - ID: "5c887a84-9f79-49cd-83f5-37173a7319c2"
+      Hint: Category
+      Value: "{574D8C06-EBF4-47CF-AEA2-92895B7191A8}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "64eaf993-8fa0-4e3e-80a1-e7177db54348"
+      Hint: Longitude
+      Value: "-0.50899"
+    - ID: "737aeda3-9771-41b1-a31d-26693c1abf8c"
+      Hint: Addres
+      Value: "62 South Street, Staines-Upon-Thames "

@@ -1,0 +1,27 @@
+﻿---
+ID: "f74831da-7053-4196-a40f-156f0f1a3a64"
+Parent: "1809d05d-7d5b-4f15-9614-9d91b010534a"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Submit Contact to xConnect Pipeline Step
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/element.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {A4D0F526-6261-4DFA-AB84-C4863904D085}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{F8B1C737-2ED4-4499-8160-48931E823614}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170328T131931Z

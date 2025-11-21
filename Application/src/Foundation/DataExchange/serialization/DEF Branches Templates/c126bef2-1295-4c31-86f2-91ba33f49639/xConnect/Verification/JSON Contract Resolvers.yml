@@ -1,0 +1,14 @@
+﻿---
+ID: "e9c0000e-cabb-4163-a6ba-9abde6510e7d"
+Parent: "7b12ef9d-3552-4304-9f9b-fc2f91fbde02"
+Template: "cb28c1b7-e640-4fd9-a644-b1952ad7f915"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/Verification/JSON Contract Resolvers
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T174135Z

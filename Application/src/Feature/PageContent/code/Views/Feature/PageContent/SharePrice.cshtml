@@ -1,0 +1,61 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Links
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    LinkField linkField = Model.Item != null ? Model.Item.Fields[Templates.SharePrice.Fields.Link] : null;
+    var iframeSrc = Model.Item != null ? linkField.Url : string.Empty;
+    var iframeTitle = Model.Item != null ? linkField.Title : string.Empty;
+
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+
+    var defaultWidth = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemByPath(Settings.GetSetting(BG.Feature.PageContent.Constants.DisplaySizeSettings.SharePrice.DefaultWidth));
+
+    var width = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Width_FieldName, false, defaultWidth[BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value]);
+    var height = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Height_FieldName, false);
+}
+
+@if (Model.Item != null)
+{
+    if (!isExperienceEditor)
+    {
+        if (!string.IsNullOrWhiteSpace(iframeSrc))
+        {
+            <div sc-test="share-price" class="share-price">
+                <div class="wrapper-align wrapper-align--right">
+                    @Html.Sitecore().BeginField(Templates.SharePrice.Fields.Link.ToString(), Model.Item, new { onclick = "printIframe()", href = "javascript:void(0);" })
+                    @Html.Sitecore().EndField()
+                </div>
+
+                <iframe class="iframe iframe-noscroll" id="ExternalWebContentExternalIFrame"
+                        loading="lazy" src="@iframeSrc" title="@linkField.Title" data-gtm-yt-inspected-1894914_141="true" width="@width" height="@height" sandbox="allow-scripts allow-downloads allow-forms allow-popups allow-same-origin allow-presentation allow-popups-to-escape-sandbox"></iframe>
+            </div>
+        }
+    }
+    else
+    {
+
+        <div class="wrapper-align wrapper-align--right">
+            @Html.Sitecore().BeginField(Templates.SharePrice.Fields.Link.ToString(), Model.Item)
+            @Html.Sitecore().EndField()
+        </div>
+
+        if (string.IsNullOrWhiteSpace(iframeSrc))
+        {
+            <div>
+                @DictionaryHelper.Dictionary("/EmptyComponentWithoutList", "Oops! This component seems to be empty.")
+            </div>
+        }
+        else
+        {
+            <iframe class="iframe iframe-noscroll" id="ExternalWebContentExternalIFrame"
+                    loading="lazy" src="@iframeSrc" title="@iframeTitle" data-gtm-yt-inspected-1894914_141="true" width="@width" height="@height" sandbox="allow-scripts allow-downloads allow-forms allow-popups allow-same-origin allow-presentation allow-popups-to-escape-sandbox"></iframe>
+        }
+    }
+}

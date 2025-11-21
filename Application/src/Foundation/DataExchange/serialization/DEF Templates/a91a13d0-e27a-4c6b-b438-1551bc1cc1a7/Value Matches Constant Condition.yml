@@ -1,0 +1,29 @@
+﻿---
+ID: "aa9a6acd-28c4-45b0-bc60-347b582d2ea5"
+Parent: "a91a13d0-e27a-4c6b-b438-1551bc1cc1a7"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/XObject Mapping Conditions/Value Matches Constant Condition
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/map_location2.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{5DA21E3C-09B4-49B1-A5C2-3C0ED9C050F9}"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{8477D976-C5C4-456E-AE12-5A727DE69007}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170624T151933Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

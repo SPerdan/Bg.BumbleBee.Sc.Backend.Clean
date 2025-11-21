@@ -1,0 +1,25 @@
+﻿---
+ID: "8591c392-197b-4371-b8d3-b2601e803a01"
+Parent: "fb3b983c-5568-4a60-8e6b-5dfd55aca05f"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Dynamics to Sitecore Mappings/Dynamics Plot to Sitecore Property/Property TS Tenure
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{63297978-19B9-4304-A249-2633EBDD0CC5}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 3600
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{BB78A5DD-B876-46FE-BF39-643AE5344092}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230224T100357Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "e41dd0f8-0ece-4bd7-8c98-4c4f8b4e9af1"
+Parent: "7af0c187-d9f0-4310-b3e6-1691d0503797"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Retrying/Retryers On Exception
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170913T142137Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

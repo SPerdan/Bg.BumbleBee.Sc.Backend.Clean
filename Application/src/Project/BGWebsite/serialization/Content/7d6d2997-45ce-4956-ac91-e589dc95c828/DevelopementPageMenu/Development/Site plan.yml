@@ -1,0 +1,17 @@
+﻿---
+ID: "798c86dd-bd51-47e3-a69d-59658084694f"
+Parent: "a817f555-5eba-44d6-969b-59176b30691a"
+Template: "4b7c123d-0d43-4b25-a51e-2ec4c38ab11b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus/DevelopementPageMenu/Development/Site plan
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: Site plan
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T065210Z

@@ -1,0 +1,25 @@
+﻿---
+ID: "b2d7fbbe-b11c-450a-afb5-0b79e625924c"
+Parent: "9c6fe1c6-12a5-4c17-84fa-eefa0e7da6d7"
+Template: "9c6fe1c6-12a5-4c17-84fa-eefa0e7da6d7"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/Compiled Collection Model/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.CollectionModels.CompiledCollectionModelConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "43f24fd8-d362-43e2-ab95-99a8b7e8e573"
+  Hint: CollectionModelType
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170506T193508Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

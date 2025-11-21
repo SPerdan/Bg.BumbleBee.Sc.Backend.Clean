@@ -1,0 +1,29 @@
+﻿---
+ID: "093afd15-87d4-430a-9bcc-216de55c45ed"
+Parent: "a82432a2-091e-4a0a-988b-a97d95ac1bcd"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Dynamics to Sitecore Mappings/Dynamics CollectionPropertyMapping to Sitecore CollectionPropertyMapping/Collection Id
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{FD9C874F-C463-4D7E-A848-C16D35FB4A32}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{AED3211B-AC45-4594-9E96-047A737092BB}"
+- ID: "fd738fc4-54b9-4aa3-bb8c-5749ba0907c4"
+  Hint: SourceValueTransformer
+  Value: "{04F8F869-98CE-4D3C-A4D4-7E92CDB57BD7}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125441Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

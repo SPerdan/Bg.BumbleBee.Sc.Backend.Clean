@@ -1,0 +1,14 @@
+﻿---
+ID: "a69220d2-5970-4d07-b933-813d5e8cb75b"
+Parent: "087e1ea5-6280-4575-9e70-85b588db91b2"
+Template: "983b7159-2bef-4e32-b712-c3c78f8e3b53"
+Path: /sitecore/system/Settings/RedirectType
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20181009T072541Z

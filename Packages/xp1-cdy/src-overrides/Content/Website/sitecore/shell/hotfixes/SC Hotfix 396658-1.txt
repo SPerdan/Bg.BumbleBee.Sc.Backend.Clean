@@ -1,0 +1,2 @@
+364166 In the kickuser.aspx page the user are identified as " sitecore\Anonymous"
+365898 Sitecore does not refresh the number of users after boosting

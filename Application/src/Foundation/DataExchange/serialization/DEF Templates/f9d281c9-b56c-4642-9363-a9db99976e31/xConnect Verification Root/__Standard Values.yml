@@ -1,0 +1,14 @@
+﻿---
+ID: "7ba3766b-fe3f-4cac-8eae-9f753dc2561a"
+Parent: "144c2b3d-66bf-4f91-a3e8-053ed21748af"
+Template: "144c2b3d-66bf-4f91-a3e8-053ed21748af"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Folders/Folders for Verification/xConnect Verification Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T175448Z

@@ -1,0 +1,40 @@
+﻿---
+ID: "d21a8fd9-f7cc-465e-81ae-3c65ebc29838"
+Parent: "3310befe-1431-4cca-966f-c16a734426a1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/Properties/PlotcodeFeatureArticle
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: applications/32x32/form_yellow.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {6AE11416-9144-4D8A-B732-6DD6492D6DD6}
+    {58D6F4AF-7CF4-4341-83E2-2E8882684730}
+    {6B41D46A-B5B0-4022-87BF-28E782A0F388}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{80F3AECE-BD59-41FD-9AD5-BC615099B907}"
+Languages:
+- Language: en
+  Fields:
+  - ID: "577f1689-7de4-4ad2-a15f-7fdc1759285f"
+    Hint: __Long description
+    Value: "NB: This Items name should be the Property Code being targeted"
+  - ID: "9541e67d-ce8c-4225-803d-33f7f29f09ef"
+    Hint: __Short description
+    Value: "NB: This Items name should be the Property Code being targeted"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240903T101322Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

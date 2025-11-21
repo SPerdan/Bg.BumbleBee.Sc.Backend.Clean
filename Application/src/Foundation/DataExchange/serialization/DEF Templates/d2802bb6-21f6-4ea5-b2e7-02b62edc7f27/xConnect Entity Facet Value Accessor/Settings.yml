@@ -1,0 +1,14 @@
+﻿---
+ID: "6f103f4f-328f-4f98-861a-e91f52341649"
+Parent: "40c62e1a-4985-49bc-bbe6-aef11228151a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect Entity Facet Value Accessor/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170614T113910Z

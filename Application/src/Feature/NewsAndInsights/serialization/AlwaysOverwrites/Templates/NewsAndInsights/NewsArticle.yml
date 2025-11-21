@@ -1,0 +1,30 @@
+﻿---
+ID: "346b0b29-2fa5-4b2f-8963-7ea1279fa2fd"
+Parent: "383de5bd-3a9f-454c-9c6a-7229ea401754"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/NewsAndInsights/NewsArticle
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: applications/16x16/form_yellow.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {D993D357-C27B-454E-B946-BEC61E32CDD2}
+    {FC9E9A2C-32E6-44E9-815F-DF1E4575F262}
+    {CF1AD49A-FA0B-4700-A3DF-0E06A026B9D7}
+    {76FA0D8E-5E4B-4E77-B2FB-E134D6D09751}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{52E59760-F725-4D79-80BC-42928664DB82}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200325T115216Z

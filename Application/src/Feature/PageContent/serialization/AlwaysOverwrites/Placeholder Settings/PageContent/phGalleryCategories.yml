@@ -1,0 +1,22 @@
+﻿---
+ID: "2169dc62-6707-4343-9dcc-72a3902eb539"
+Parent: "c0904a96-9e84-4a4a-9d84-544d5ac581ba"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/PageContent/phGalleryCategories
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phGalleryCategories
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: "{091C45D1-004C-474D-8080-AE25A3E6854B}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200219T144108Z

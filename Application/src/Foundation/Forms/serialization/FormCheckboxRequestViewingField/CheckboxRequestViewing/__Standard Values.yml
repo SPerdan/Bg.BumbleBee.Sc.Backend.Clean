@@ -1,0 +1,21 @@
+﻿---
+ID: "3b0723d6-edf5-43cd-8e5a-9e147c3f238e"
+Parent: "514101a9-ffb5-4141-9484-edee6df5f826"
+Template: "514101a9-ffb5-4141-9484-edee6df5f826"
+Path: /sitecore/templates/System/Forms/Fields/Custom Fields/CheckboxRequestViewing/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201006T113650Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: Label

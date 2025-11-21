@@ -1,0 +1,43 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+
+@model BG.Feature.Developments.Models.FindCallShare
+
+<div sc-test="find-call-share-component" class="main-container">
+    <div class="call-to-action-component">
+        @if (Model.DataSourceItem != null)
+        {
+            if (!string.IsNullOrWhiteSpace(Model.FindAddress))
+            {
+                <div class="call-to-action-item themeable">
+                    @Html.Sitecore().Field(Templates.FindCallShare.Find.Fields.Image.ToString(), Model.DataSourceItem)
+                    <h2>@Html.Sitecore().Field(Templates.FindCallShare.Find.Fields.Name.ToString(), Model.DataSourceItem)</h2>
+                    <p>@Html.Raw(Model.FindAddress)</p>
+                </div>
+            }
+            if (Model.CallTracking != null && (!string.IsNullOrWhiteSpace(Model.CallTracking.PhoneNumber)
+                 || !string.IsNullOrWhiteSpace(Model.CallDescription)))
+            {
+                <div class="call-to-action-item themeable">
+                    @Html.Sitecore().Field(Templates.FindCallShare.Call.Fields.Image.ToString(), Model.DataSourceItem)
+                    <h2> @Html.Sitecore().Field(Templates.FindCallShare.Call.Fields.Name.ToString(), Model.DataSourceItem)</h2>
+                    <span class="call-tracking-number-rich-text">
+                        <a href="tel:@Model.CallTracking.PhoneNumber.CollapseSpaces()">@Model.CallTracking.PhoneNumber</a>
+                    </span>
+                    <p>@Html.Raw(Model.CallDescription)</p>
+                </div>
+            }
+            <div class="call-to-action-item themeable" id="findSocialShare">
+                @Html.Sitecore().Field(Templates.FindCallShare.Share.Fields.Image.ToString(), Model.DataSourceItem)
+                <h2>@Html.Sitecore().Field(Templates.FindCallShare.Share.Fields.Name.ToString(), Model.DataSourceItem)</h2>
+
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                @Html.Sitecore().Placeholder("phShare")
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+            </div>
+        }
+    </div>
+</div>

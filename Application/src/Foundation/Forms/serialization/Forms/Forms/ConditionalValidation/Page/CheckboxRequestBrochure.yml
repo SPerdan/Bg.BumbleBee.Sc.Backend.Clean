@@ -1,0 +1,22 @@
+﻿---
+ID: "9493f9f0-6354-4fa1-b9b5-1a7b9890e814"
+Parent: "e2137534-d559-4cac-836b-10895e9f94e4"
+Template: "1c455a36-7662-440a-9b6d-58dc2cda007a"
+Path: /sitecore/Forms/ConditionalValidation/Page/CheckboxRequestBrochure
+DB: master
+SharedFields:
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: CF73168EA57542858BF49EF7A697445F
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201006T081357Z

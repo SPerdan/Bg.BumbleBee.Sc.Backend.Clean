@@ -1,0 +1,38 @@
+﻿---
+ID: "d478aff9-a7d8-44b5-a43d-7bc1adde4626"
+Parent: "b4f46720-5827-4f28-9a34-4712430754c8"
+Template: "a3aa8f89-9dd1-4643-bb18-62771102f747"
+Path: /sitecore/system/Tasks/Commands/Data Exchange/Run DEF Import Pipeline Batches Command
+DB: master
+SharedFields:
+- ID: "2e2bb6ce-6dfd-484a-b559-bce54902d38e"
+  Hint: PipelineBatchRunnerType
+  Value: Sitecore.DataExchange.Local.Runners.InProcessPipelineBatchRunner, Sitecore.DataExchange.Local
+- ID: "747797e0-1988-4b59-a93f-42ca5aa165ae"
+  Hint: PipelineBatches
+  Type: Treelist
+  Value: |
+    {4AE8AA49-8ADB-4B9E-99B8-019A6A5FF721}
+    {A4D1DF06-305C-47C6-8C29-41D6F7193D07}
+    {8BF88652-6F5B-4201-A584-7B1BA74E2E3E}
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: BG.Foundation.DataExchange.Tasks.RunSelectedPipelineBatchesEx, BG.Foundation.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201002T103858Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "96d27092-3e84-4fa7-84b5-487f33a10d63"
+      Hint: TimeframeStart
+      Value: "00:01"
+    - ID: "d69517eb-1fc7-4ad4-bf8d-8d12469fb436"
+      Hint: TimeframeEnd
+      Value: "04:00"

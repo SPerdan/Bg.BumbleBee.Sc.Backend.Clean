@@ -1,0 +1,18 @@
+﻿---
+ID: "543c7bdb-29b0-4176-9c9a-9220e79b08a2"
+Parent: "74fa162b-7695-4de6-a6e7-f8394609b569"
+Template: "4845cad2-bf20-4805-9cb5-29fe779c60ce"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Databases/Staging/Stored Procedures/removedRelations
+DB: master
+SharedFields:
+- ID: "e36d33d7-208e-461d-a228-e96c6e8a10ac"
+  Hint: StoredProcedureName
+  Value: removedRelations
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T154813Z

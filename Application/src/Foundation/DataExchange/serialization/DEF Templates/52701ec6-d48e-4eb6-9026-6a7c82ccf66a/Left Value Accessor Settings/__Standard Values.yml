@@ -1,0 +1,18 @@
+﻿---
+ID: "02466ca1-8ecc-495c-949e-dfce0c500812"
+Parent: "5e430d01-9dda-451d-b139-bc82be549e67"
+Template: "5e430d01-9dda-451d-b139-bc82be549e67"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Base Templates/Left Value Accessor Settings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171123T131608Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

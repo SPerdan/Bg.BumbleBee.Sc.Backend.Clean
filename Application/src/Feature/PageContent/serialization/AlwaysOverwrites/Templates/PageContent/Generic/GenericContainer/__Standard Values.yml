@@ -1,0 +1,25 @@
+﻿---
+ID: "cdc5f445-39eb-4402-89cb-605925261d3b"
+Parent: "adf33925-17f9-45bc-a2bf-962a7f7a8684"
+Template: "adf33925-17f9-45bc-a2bf-962a7f7a8684"
+Path: /sitecore/templates/Feature/PageContent/Generic/GenericContainer/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200917T081548Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: Generic Container

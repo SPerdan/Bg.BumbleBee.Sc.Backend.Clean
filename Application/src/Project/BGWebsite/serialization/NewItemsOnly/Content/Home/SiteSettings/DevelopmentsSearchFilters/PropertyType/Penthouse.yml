@@ -1,0 +1,24 @@
+﻿---
+ID: "78e61099-d680-473f-8c6f-95dd1dca4fb9"
+Parent: "af69d1ae-1baf-487f-9dae-074a6a037159"
+Template: "48f9d03d-8305-43b2-bd90-64a91a00c5ab"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/DevelopmentsSearchFilters/PropertyType/Penthouse
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200922T155029Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "7168ad57-445b-4757-bce8-acd0a7eb647f"
+      Hint: Value
+      Value: Penthouse
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: Penthouse

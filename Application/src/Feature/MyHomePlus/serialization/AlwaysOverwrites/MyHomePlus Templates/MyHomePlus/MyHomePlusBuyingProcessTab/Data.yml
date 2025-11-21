@@ -1,0 +1,14 @@
+﻿---
+ID: "6515aafe-afd8-4fc0-9e36-c2c040a89482"
+Parent: "27f42b8b-ba2e-423a-adfe-937afb52c0d3"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusBuyingProcessTab/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T125726Z

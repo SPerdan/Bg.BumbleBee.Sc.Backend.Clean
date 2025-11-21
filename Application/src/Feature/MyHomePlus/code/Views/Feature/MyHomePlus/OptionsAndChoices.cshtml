@@ -1,0 +1,318 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model BG.Feature.MyHomePlus.Models.OptionsAndChoices.OptionsAndChoicesInfo
+
+@if (!Sitecore.Context.PageMode.IsNormal)
+{
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.ChoicesToBeMade.ToString(), Model)
+            <br>
+            @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.Notification.ToString(), Model)
+
+        </div>
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.ChoicesSubmitted.ToString(), Model)
+        </div>
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.PopupMessage.ToString(), Model)
+        </div>
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.InfoSelected.ToString(), Model)
+        </div>
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @if (Model.IsPurchaser)
+            {
+                @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.InfoSelectedWithOptionsActiveHeader.ToString(), Model)
+            }
+            else
+            {
+                @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.InfoSelectedWithOptionsActiveHeaderNonInteractive.ToString(), Model)
+            }
+        </div>
+        <div>
+            @if (Model.IsPurchaser)
+            {
+                @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.InfoSelectedWithOptionsActive.ToString(), Model)
+            }
+            else
+            {
+                @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.InfoSelectedWithOptionsActiveNonInteractive.ToString(), Model)
+            }
+        </div>
+    </div>
+
+    <div class="col col-6 col-lg">
+        @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.ThankYouMessage.ToString(), Model)
+    </div>
+    <div class="col col-6 col-lg">
+        @Html.Sitecore().Field(Templates.OptionAndChoices.Fields.ThankYouPageImage.ToString(), Model)
+    </div>
+}
+else
+{
+    <div id="pageoptionsandchoices" class="themeable main-container">
+        <div class="simple-callout-component themeable">
+            <h2>@Model.PageTitle</h2>
+        </div>
+
+        <div class="page-wrapper-options">
+            <div class="show-notification">
+                @Html.Raw(Model.ChoicesToBeMadeText)
+            </div>
+
+            <div id="show-choices-submitted">
+                @Html.Raw(Model.ChoicesSubmittedText)
+            </div>
+
+            @if (Model.IsPurchaser)
+            {
+                <div class="show-notification">
+                    <div class="row-buttons">
+                        <button type="button" title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/ConfirmSelections","Confirm selections")"
+                            data-modal="schemePopUp" 
+                            class="schemePopUp button button--theme">
+                            @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/ConfirmSelections", "Confirm selections")
+                        </button>
+                    </div>
+                </div>
+            }
+
+            <div id="set-style">
+                <div class="row no-margin">
+                    <div class="col">@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Selections/SelectStyle", "Please select a style")</div>
+                </div>
+                <div class="row no-margin">
+                    <div class="col optionsStyleSelect styles custom--forms">
+                        <div class="row"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wrapper-options">
+            </div>
+
+            @if (Model.IsPurchaser)
+            {
+                <div class="show-notification">
+                    <div class="row-buttons">
+                        <button type="button" title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/ConfirmSelections","Confirm selections")"
+                            data-modal="schemePopUp" 
+                            class="schemePopUp button button--theme">
+                            @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/ConfirmSelections", "Confirm selections")
+                        </button>
+                    </div>
+                </div>
+            }
+
+            @*modal*@
+            <dialog id="schemePopUp" class="modal modal-lg modal-dialog-centered modal-container">
+                <form method="dialog">
+                    <div class="modal-header">
+                        <button type="submit" class="close bgmodalclose">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        @Html.Raw(Model.PopupMessage)
+
+                        @if (!string.IsNullOrEmpty(Model.PageMode) && Model.PageMode.ToLower() == Constants.PageMode.PreviewPageMode)
+                        {
+                            <br><p>
+                                <div name="sendConfirmationEmail" class="send-confirmation-email">
+                                    <input id="sendConfirmationEmail" type="checkbox" data-id="sendConfirmationEmail" value="">
+                                    <label for="sendConfirmationEmail">
+                                        @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/SendConfirmationEmailCheckbox",
+                                            "Do not send a confirmation email to customer")
+                                    </label>
+                                </div>
+                            </p>
+                        }
+                    </div>
+
+                    <div class="modal-footer">
+                        @if (Model.IsPurchaser)
+                        {
+                            <a class="button button--secondary text-nowrap draft_btn"
+                                title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/SaveDraft",
+                                            "Save as draft")">
+                                @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/SaveAsDraft", "Save as draft")
+                            </a>
+                            <a id="confirm_btn" class="button button--primary text-nowrap confirm_btn"
+                                title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/ConfirmSelections",
+                                            "Confirm selections")">
+                                @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/ConfirmSelections", "Confirm selections")
+                            </a>
+                        }
+                    </div>
+                </form>
+            </dialog>
+        </div>
+    </div>
+
+    <div class="wrapper-page-hotspots themeable" id="pageoptionsandchoices-select">
+        <div class="main-container">
+            <div class="row header-page">
+                <div class="themeable option-title col-md-7 col-sm-7 col-xs-8 no-padding">
+                    <h2></h2>
+                </div>
+                <div class="col-md-5 col-sm-5 col-xs-4 no-padding">
+                    <a href="" tabindex="0" title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/BackToOptions", "Back to options and choices")"
+                       class=" button button--theme action table_toggle_btn pull-right backActionUrl">
+                        @Html.Raw(DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/BackToOptionsAndChoices", "Back to Options & choices"))
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <section class="main-container">
+            <div class="wrapper-content loader-init">
+                <p></p>
+            </div>
+        </section>
+
+        <section class="viewRoomStylesWrapper">
+            <div class="viewRoomStyles themeable">
+                <div class="main-container viewSection mhpOptions rounded-sm bg-white">
+
+                    <div class="wrapper-content showInfoWithOptionsActive mobile-only" id="options-button-accordion-mobile">
+                        <br>
+                        @if (Model.IsPurchaser)
+                        {
+                            <button id="save_selection_mobile" class="button button--theme" tabindex="0" title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/SaveSelection", "Save selection")">
+                                <span class="text-btn">
+                                    @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/SaveSelection", "Save selection")
+                                </span>
+                            </button>
+                        }
+                        <br>
+                    </div>
+
+                    <div id="set-options" class="wrapper-content showInfoWithOptionsActive mobile-only">
+                        <div class="row no-margin">
+                            <div class="col">
+                                @Html.Raw(Model.InfoWithOptionsActiveHeader)
+                            </div>
+                        </div>
+                        <div class="row optionsStyleSelect custom--forms d-flex d-lg-none no-margin">
+                            <div class="col-12">
+                                <ul class="row list-unstyled mb-0">
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- modal -->
+                    <div class="schemeSelectorPanel col-4 col-xl-3 px-0 d-none d-lg-block rounded-sm position-absolute">
+                        <div class="accordion" id="accordion2">
+                            <div class="card">
+                                <div class="card-header-accordion d-flex align-items-center text-white" data-toggle="collapse" data-target="#infoContent" aria-controls="infoContent" id="schemeSelectorPanelAccordionHeading">
+                                    @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Informative/Information", "Information")
+                                    <span class="icon dropdownicon minus ml-auto">
+                                        <svg role="img" aria-hidden="false" class="svg-panel svg-minus-light">
+                                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/assets/images/svg/bg-icons.svg#svg-minus-light"></use>
+                                        </svg>
+                                    </span>
+                                    <span class="icon dropdownicon plus ml-auto">
+                                        <svg role="img" aria-hidden="false" class="svg-panel svg-plus-light">
+                                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/assets/images/svg/bg-icons.svg#svg-plus-light"></use>
+                                        </svg>
+                                    </span>
+                                </div>
+
+                                <div id="infoContent" class="collapse show in" aria-labelledby="schemeSelectorPanelAccordionHeading" data-parent="#accordion2">
+                                    <div class="card-body p-2">
+                                        <div class="showInfoWithOptionsActive" id="options-button-accordion">
+                                            @Html.Raw(Model.InfoWithOptionsActiveHeader)
+                                            <div class="showInfoWithOptionsActive optionsStyleSelect custom--forms" id="hotspot-options">
+                                                <ul class="list-unstyled d-flex flex-column mb-0">
+                                                </ul>
+                                            </div>
+                                            @if (Model.IsPurchaser)
+                                            {
+                                                @Html.Raw(Model.InfoWithOptionsActive)
+                                                <p>
+                                                    <button id="save_selection_desktop" class="button button--theme" title="@DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/Tooltips/SaveSelection", "Save selection")">
+                                                        <span class="text-btn">
+                                                            @DictionaryHelper.Dictionary("/MhpOptionsAndChoices/Buttons/SaveSelection", "Save selection")
+                                                        </span>
+                                                    </button>
+                                                </p>
+                                            }
+                                            else
+                                            {
+                                                @Html.Raw(Model.InfoWithOptionsActiveNonInteractive)
+                                            }
+                                        </div>
+
+                                        <div class="showInfoSelected">
+                                            @Html.Raw(Model.InfoSelected)
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- /end modal -->
+
+                    <div class="features-wrapper">
+
+                    </div>
+
+                    <div class="wrapper-content showInfoWithOptionsActive mobile-only">
+                        <div>
+                            @Html.Raw(Model.InfoWithOptionsActive)
+                        </div>
+                    </div>
+
+                    <div class="wrapper-content showInfoSelected mobile-only">
+                        <div>
+                            @Html.Raw(Model.InfoSelected)
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="main-container" id="thank-you-page">
+        <div class="grid">
+            <div class="col col-6 col-lg">
+                @Html.Raw(Model.ThankYouMessage)
+            </div>
+            <div class="col col-6 col-lg">
+                @{
+                    ImageField thankYouImage = Sitecore.Context.Item.Fields[Templates.OptionAndChoices.Fields.ThankYouPageImage];
+                }
+                <img src="@MediaItemHelper.GetMediaUrl(thankYouImage.MediaItem)" alt="@thankYouImage.Alt" class="img--responsive">
+
+            </div>
+        </div>
+    </div>
+
+    <div class="main-container" id="error-msg">
+    </div>
+}
+
+<input type="hidden" id="lang" data-id="optionsAndChoicesLang" value="@Model.Language">
+<input type="hidden" id="scode" data-id="optionsAndChoicesSiteCode" value="@Model.SiteCode">
+<input type="hidden" id="pcode" data-id="optionsAndChoicesPlotCode" value="@Model.PlotCode">

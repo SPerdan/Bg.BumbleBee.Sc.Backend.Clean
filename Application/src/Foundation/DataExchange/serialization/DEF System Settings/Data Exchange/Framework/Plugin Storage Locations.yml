@@ -1,0 +1,14 @@
+﻿---
+ID: "a8113105-acd3-4e85-821f-d86517df1b64"
+Parent: "95e41c71-c17d-4013-85b3-66441ac6bc35"
+Template: "5cf66b1f-da83-49ac-a6b2-e3445606ad16"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Plugin Storage Locations
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170716T173414Z

@@ -1,0 +1,39 @@
+﻿---
+ID: "d66e9be6-b659-43ac-834e-adb89f243310"
+Parent: "fa4322c6-1be3-4deb-90fc-0fe9c2f9788d"
+Template: "97b61451-9a75-4f59-93a5-dbd8d4f44421"
+Path: /sitecore/content/Applications/Content Editor/Ribbons/Contextual Ribbons/Data Exchange/Data Exchange/Pipelines/Run Pipeline Batch
+DB: core
+SharedFields:
+- ID: "3f5bd18e-8cee-4cd5-9ee3-77863947b312"
+  Hint: Menu
+  Value: /sitecore/content/Applications/Content Editor/Menues/Data Exchange/Run Pipeline Batch
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|sitecore\Sitecore Client Configuring|pe|+item:read|
+- ID: "f5a07916-7bca-4fba-857c-a5d166c332d4"
+  Hint: Icon
+  Value: Office/32x32/elements_selection.png
+- ID: "fc6b80f1-406d-47f0-a2b3-fcd7a8ea9d74"
+  Hint: Click
+  Value: "dataExchange:runPipelineBatchCommand(refreshTimer=2,jobCategory=Data Exchange)"
+Languages:
+- Language: en
+  Fields:
+  - ID: "b11f9f5f-88fc-48c5-9501-2e827ef40ead"
+    Hint: Header
+    Value: Run Pipeline Batch
+  - ID: "db8c4e34-586c-4ded-bc95-b993fc3a01a8"
+    Hint: Tooltip
+    Value: Run the selected pipeline batch
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160202T201121Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

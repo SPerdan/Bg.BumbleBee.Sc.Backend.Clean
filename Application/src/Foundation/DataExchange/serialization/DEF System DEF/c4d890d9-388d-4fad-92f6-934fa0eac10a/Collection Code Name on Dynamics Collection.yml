@@ -1,0 +1,22 @@
+﻿---
+ID: "bbf0db6d-625d-4bb9-ad12-2f9b7d6ba270"
+Parent: "c4d890d9-388d-4fad-92f6-934fa0eac10a"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics/Collection/Collection Code Name on Dynamics Collection
+DB: master
+SharedFields:
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: bg_collection_id
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T133147Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

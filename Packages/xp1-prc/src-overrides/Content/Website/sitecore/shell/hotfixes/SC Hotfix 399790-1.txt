@@ -1,0 +1,2 @@
+96576 The first uploaded image and folders are always in EN language
+224602 Sitecore does not unpack archives to file system

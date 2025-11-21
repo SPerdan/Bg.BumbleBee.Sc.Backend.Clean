@@ -1,0 +1,27 @@
+﻿---
+ID: "cf74231b-2a02-4792-95c5-6fd723a612fb"
+Parent: "cbf3398a-8f12-4509-bf39-e6728c816f0c"
+Template: "cbf3398a-8f12-4509-bf39-e6728c816f0c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessor Sets/xConnect Interaction Value Accessor Set/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {5C8862A6-7B47-4354-92F6-11EB080E6D0C}
+    {729AEFFB-B5BD-4CD4-958F-E25B50948AC8}
+    {40C62E1A-4985-49BC-BBE6-AEF11228151A}
+    {CD0BD3FC-9A38-4EC4-A2D8-5A97FABA5F41}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170612T152330Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

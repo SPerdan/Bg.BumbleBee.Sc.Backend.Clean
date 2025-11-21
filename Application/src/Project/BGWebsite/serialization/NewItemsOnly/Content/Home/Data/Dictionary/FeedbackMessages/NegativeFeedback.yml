@@ -1,0 +1,26 @@
+﻿---
+ID: "01ffc4bb-e041-41b7-a7d9-8b24ba983233"
+Parent: "d3c908e5-2959-4f71-9560-6d0cd2ea8797"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/FeedbackMessages/NegativeFeedback
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: NegativeFeedback
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: Your operation was not successful
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201119T134105Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,14 @@
+﻿---
+ID: "cad59e76-289c-42b7-b381-8f9d7d9486e9"
+Parent: "b972abb5-4401-46b4-a005-ac20a9bca686"
+Template: "65eb4665-d55e-476f-8356-50a4426cbd2b"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Providers/xConnect
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T132010Z

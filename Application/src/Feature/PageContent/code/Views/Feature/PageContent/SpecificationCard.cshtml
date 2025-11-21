@@ -1,0 +1,68 @@
+﻿@using BG.Feature.PageContent;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using Sitecore.Resources.Media
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var zoomable = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Zoomable.Fields.ImageToBeZoomable_FieldName, false);
+    var thumbnailWidth = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Width_FieldName, false);
+    var thumbnailHeight = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Height_FieldName, false);
+}
+<div sc-test="specification-card-component" class="title-image-component themeable">
+    @if (zoomable == "1")
+    {
+        int Width;
+        int Height;
+
+        int.TryParse(thumbnailWidth, out Width);
+        int.TryParse(thumbnailHeight, out Height);
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            <h3 class="font--heading-4">@Html.Sitecore().Field(Templates.SpecificationCard.Fields.Title.ToString(), Model)</h3>
+            <a class="floor-plan-item">
+                @Html.Sitecore().Field(Templates.SpecificationCard.Fields.Image.ToString(), Model.Item, new {width = Width,height = Height })
+                @Html.Sitecore().Field(Templates.SpecificationCard.Fields.ImageDescription.ToString(), Model)
+                @Html.Sitecore().Field(Templates.SpecificationCard.Fields.IconZoom.ToString(), Model)
+            </a>
+        }
+        else
+        {
+            ImageField iconZoom = Model.Item.Fields[Templates.SpecificationCard.Fields.IconZoom];
+
+            string iconZoomUrl = String.Empty;
+            string iconZoomTitle = String.Empty;
+
+            if (iconZoom.MediaItem != null)
+            {
+                iconZoomUrl = MediaItemHelper.GetMediaUrl(iconZoom.MediaItem);
+                iconZoomTitle = iconZoom.Alt;
+            }
+
+            ImageField imageZoomable = Model.Item.Fields[Templates.SpecificationCard.Fields.Image];
+            string imageZoomableUrl = String.Empty;
+            if (imageZoomable.MediaItem != null)
+            {
+                imageZoomableUrl = MediaItemHelper.GetMediaUrl(imageZoomable.MediaItem, new MediaUrlOptions { Width = Width, Height = Height });
+            }
+            <h3 class="font--heading-4">@Html.Sitecore().Field(Templates.SpecificationCard.Fields.Title.ToString(), Model)</h3>
+            <a class="floor-plan-item"
+                 data-src="@imageZoomableUrl"
+                 data-sub-html="<span>@Html.Sitecore().Field(Templates.SpecificationCard.Fields.ImageDescription.ToString(), Model)</span>">
+                <img src="@imageZoomableUrl" width="@thumbnailWidth" height="@thumbnailHeight" alt="@imageZoomable.Alt">
+                <img src="@iconZoomUrl" alt="@iconZoomTitle" class="overlay-icon">
+            </a>
+        }
+    }
+    else
+    {
+        <h3 class="font--heading-4">@Html.Sitecore().Field(Templates.SpecificationCard.Fields.Title.ToString(), Model)</h3>
+        <a class="title-image-item">
+            @Html.Sitecore().Field(Templates.SpecificationCard.Fields.Image.ToString(), Model.Item)
+            <div class="rte-content">
+                @Html.Sitecore().Field(Templates.SpecificationCard.Fields.Text.ToString(), Model)
+            </div>
+        </a>
+    }
+</div>

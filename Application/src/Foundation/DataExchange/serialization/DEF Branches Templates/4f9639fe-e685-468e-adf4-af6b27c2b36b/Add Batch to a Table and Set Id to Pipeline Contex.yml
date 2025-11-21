@@ -1,0 +1,24 @@
+﻿---
+ID: "1daa007b-58e9-46af-aa4b-dbcee03bc7c7"
+Parent: "4f9639fe-e685-468e-adf4-af6b27c2b36b"
+Template: "ebfbb152-4880-4ef4-a04d-eae567455313"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Add Batch to a Table and Set Id to Pipeline Context
+DB: master
+SharedFields:
+- ID: "2e2e1432-ddef-445a-8fa0-83125a2f50fd"
+  Hint: EndpointTo
+  Value: "{46446607-ED44-44F9-B281-F633527E5B18}"
+- ID: "3f3c8c05-87a3-42fe-8877-1d199843bab4"
+  Hint: Table
+  Value: "{9E925C90-465D-4F3C-B338-61E07C4DE313}"
+- ID: "854abc33-45b9-4e30-9776-7a52716009f0"
+  Hint: TargetObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T130149Z

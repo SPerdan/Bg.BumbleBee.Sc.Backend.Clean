@@ -1,0 +1,25 @@
+﻿---
+ID: "9a5d9650-872d-4c9a-b250-8d41f4c40b9d"
+Parent: "4792c00f-501a-46d9-b49d-0798e57f6393"
+Template: "4792c00f-501a-46d9-b49d-0798e57f6393"
+Path: /sitecore/templates/Foundation/Forms/Emails/OwnNew/OwnNewIfaEmailTemplate/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250204T141435Z
+    - ID: "3a4f9aa1-be3d-4479-a90f-d01ae51c9f0b"
+      Hint: PhoneNumber
+      Value: "{{phoneNumber}}"
+    - ID: "6b73ee9a-e244-41a7-83cc-4770fbc20c8b"
+      Hint: InstituteofCustomerServiceLogo
+      Value: |
+        <image mediaid="{BFB22834-7625-4F3F-B514-B8E74783D63E}" />
+    - ID: "b1c8e71c-2843-4cee-958d-ed38d8bb0935"
+      Hint: OurVisionLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{E97877B0-4E09-43B8-B221-38010DFF0C61}" />

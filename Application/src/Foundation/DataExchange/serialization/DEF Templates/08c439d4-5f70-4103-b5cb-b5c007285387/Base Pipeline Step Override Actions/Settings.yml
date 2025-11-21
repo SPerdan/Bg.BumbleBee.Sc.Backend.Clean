@@ -1,0 +1,18 @@
+﻿---
+ID: "58cd67b2-6b0d-41d4-8ff2-724468c429b3"
+Parent: "a04c4e2b-7230-4548-9c34-bad454cc0c78"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Step Override Actions/Base Templates/Base Pipeline Step Override Actions/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170825T170017Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

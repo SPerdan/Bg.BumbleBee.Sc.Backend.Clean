@@ -1,0 +1,14 @@
+﻿---
+ID: "53d7d77e-2e6e-4eb5-b4c8-c3bd6087e021"
+Parent: "ed6bac31-7f3a-493e-af26-c515c78b19fb"
+Template: "9748075a-268b-4bd4-8444-c6898b12d502"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to Staging Database Mappings/Pipeline Batch Details to Staging Database
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T161826Z

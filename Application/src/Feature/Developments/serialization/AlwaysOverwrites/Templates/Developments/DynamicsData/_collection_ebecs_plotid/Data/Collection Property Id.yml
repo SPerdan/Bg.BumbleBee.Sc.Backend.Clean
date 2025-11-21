@@ -1,0 +1,21 @@
+﻿---
+ID: "e75cb36c-5dde-4e78-a573-5c75179776a0"
+Parent: "901ad71d-62e7-4f9e-8528-16e81f1f974e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/_collection_ebecs_plotid/Data/Collection Property Id
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200626T112519Z

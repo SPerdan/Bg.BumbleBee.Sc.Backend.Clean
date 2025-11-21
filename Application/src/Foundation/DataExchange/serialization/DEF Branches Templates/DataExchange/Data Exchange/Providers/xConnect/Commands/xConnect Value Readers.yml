@@ -1,0 +1,25 @@
+﻿---
+ID: "714dc80d-30de-43a9-8a4e-3b368d4c48c3"
+Parent: "6386209f-682a-4df9-b34e-c390b843d714"
+Template: "b2613cc1-a748-46a3-a0db-3774574bd339"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Commands/xConnect Value Readers
+DB: master
+SharedFields:
+- ID: "854cc8f6-94ad-4521-a4b6-44ed8f794c98"
+  Hint: Command
+  Value: "dataExchange:createItemWithoutPromptingForNameCommand(settingsItem={714DC80D-30DE-43A9-8A4E-3B368D4C48C3})"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170208T172200Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

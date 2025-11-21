@@ -1,0 +1,21 @@
+﻿---
+ID: "c51fea9b-9029-42b7-974f-402c21825bd6"
+Parent: "ae8d24e1-eef9-4ad4-8b17-0d423afdf031"
+Template: "90690296-82ec-4d65-9695-48971d87f5a8"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/TabbedContentComponent/MHPTabbedContentComponent
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "11561824-782b-4493-96fa-8adfec139f3d"
+      Hint: Select Items
+      Type: Multilist
+      Value: |
+        {B8DDCC7C-D0B6-441B-BC46-D61F3F199A01}
+        {9A4E759B-81D2-43EF-8503-FE7AFFB7E9D8}
+        {5578DD53-D2C3-4084-B3DE-EBDFD054DF05}
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210401T133441Z

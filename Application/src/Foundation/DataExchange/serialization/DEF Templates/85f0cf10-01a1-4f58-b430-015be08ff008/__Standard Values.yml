@@ -1,0 +1,18 @@
+﻿---
+ID: "961975a1-ec26-446f-8a9b-a6dc37949398"
+Parent: "85f0cf10-01a1-4f58-b430-015be08ff008"
+Template: "85f0cf10-01a1-4f58-b430-015be08ff008"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Apply Mapping Rules/Guid Value Matches Mapping Rule/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.ApplyMappingRules.GuidValueMatchesMappingRuleConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170722T030123Z

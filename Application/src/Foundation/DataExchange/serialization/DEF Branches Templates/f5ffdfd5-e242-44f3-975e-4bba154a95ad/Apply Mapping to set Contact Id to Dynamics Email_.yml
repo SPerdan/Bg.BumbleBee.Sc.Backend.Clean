@@ -1,0 +1,24 @@
+﻿---
+ID: "3620af6d-1bf9-40ca-8dec-612d47ea6355"
+Parent: "f5ffdfd5-e242-44f3-975e-4bba154a95ad"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Email Sent Event from xConnect Pipeline/Apply Mapping to set Contact Id to Dynamics Email Id
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 350
+- ID: "cb970e4d-aa7c-4ad1-8984-59bf01163d08"
+  Hint: MappingSet
+  Value: "{0BBD8A02-CE50-44AB-9C96-CE62DF74EFE0}"
+- ID: "dc6ccab3-a90f-4f91-82a9-7d358b0039ff"
+  Hint: SourceObjectLocation
+  Value: "{2CDD6132-1E20-4311-ACCA-ADA5259F90A8}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171121T115247Z

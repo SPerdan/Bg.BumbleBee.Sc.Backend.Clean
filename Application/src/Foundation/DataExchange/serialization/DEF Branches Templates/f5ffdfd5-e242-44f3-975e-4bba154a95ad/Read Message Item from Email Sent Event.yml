@@ -1,0 +1,30 @@
+﻿---
+ID: "c14033b9-dea0-41a0-9483-8ed13ece9e80"
+Parent: "f5ffdfd5-e242-44f3-975e-4bba154a95ad"
+Template: "96cdea81-9ce3-4da0-9350-a0279cad068c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Email Sent Event from xConnect Pipeline/Read Message Item from Email Sent Event
+DB: master
+SharedFields:
+- ID: "443b4e0a-bab3-4f0f-8bdb-61f93760b274"
+  Hint: TargetObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "88fbde6e-abaa-430e-bcc2-98b51421bb3f"
+  Hint: SourceObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "95affffa-c4e8-4270-83af-350261a28802"
+  Hint: SourceObjectValueAccessor
+  Value: "{47FE9A45-3498-4204-9786-877A72D66A47}"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.Processors.PipelineSteps.ReadMessageItemFromEmailSentEventProcessor, Sitecore.DataExchange.Providers.XConnect
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 450
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T082300Z

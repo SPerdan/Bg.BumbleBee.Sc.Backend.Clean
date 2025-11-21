@@ -1,0 +1,14 @@
+﻿---
+ID: "17be60ce-5fed-4ac2-99c6-cf3db2493909"
+Parent: "d925cbb2-72fb-460a-a5d9-ef121e65a7cc"
+Template: "d925cbb2-72fb-460a-a5d9-ef121e65a7cc"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Value Accessors Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T073111Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "c788fc67-728d-40d1-9087-e4bce2709b28"
+Parent: "f8f14543-b5f5-4527-af5e-4d30acf8c133"
+Template: "eee451be-ed47-424d-9f68-87b658cd3b3e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Common/Code Definition Sets/Dynamics Gender Code
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T180827Z

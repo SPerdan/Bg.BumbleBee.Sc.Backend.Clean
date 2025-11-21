@@ -1,0 +1,46 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Items
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@if (Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <div sc-test="announcement-component" class="highlights-banner-component themeable">
+        @Html.Sitecore().Field(Templates.Announcement.Fields.BackgroundImage.ToString(), Model.Item)
+        <div class="highlights-banner-content">
+            <h3>@Html.Sitecore().Field(Templates.Announcement.Fields.Title.ToString(), Model.Item)</h3>
+            @Html.Sitecore().Field(Templates.Announcement.Fields.Text.ToString(), Model.Item)
+        </div>
+    </div>
+}
+else
+{
+    ImageField backgroundImage = Model.Item != null ? Model.Item.Fields[Templates.Announcement.Fields.BackgroundImage] : null;
+
+    if (backgroundImage != null && backgroundImage.MediaItem != null)
+    {
+        var imageUrl = @MediaItemHelper.GetMediaUrl(backgroundImage.MediaItem);
+
+        <div sc-test="announcement-component" class="highlights-banner-component themeable" data-background-image="@imageUrl">
+            <div class="highlights-banner-content">
+                <h3>@Html.Sitecore().Field(Templates.Announcement.Fields.Title.ToString(), Model.Item)</h3>
+                @Html.Sitecore().Field(Templates.Announcement.Fields.Text.ToString(), Model.Item)
+            </div>
+        </div>
+    }
+    else
+    {
+        if (Model.Item != null)
+        {
+            <div sc-test="announcement-component" class="highlights-banner-component no-background themeable">
+                <div class="highlights-banner-content">
+                    <h3>@Html.Sitecore().Field(Templates.Announcement.Fields.Title.ToString(), Model.Item)</h3>
+                    @Html.Sitecore().Field(Templates.Announcement.Fields.Text.ToString(), Model.Item)
+                </div>
+            </div>
+        }
+    }
+}

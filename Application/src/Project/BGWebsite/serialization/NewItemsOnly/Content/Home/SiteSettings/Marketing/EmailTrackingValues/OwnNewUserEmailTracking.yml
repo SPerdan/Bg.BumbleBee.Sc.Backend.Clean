@@ -1,0 +1,21 @@
+﻿---
+ID: "4f0b7678-ff2d-4c2c-98c6-ebfbb639299b"
+Parent: "355b6015-4f19-40fc-a63a-08565e3ccabc"
+Template: "00fff372-038f-4a2a-ba25-6c4dbe3e0dfd"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Marketing/EmailTrackingValues/OwnNewUserEmailTracking
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250221T084437Z
+    - ID: "3df5b128-dd7b-4503-90d1-89d33a430309"
+      Hint: Value
+      Value: utm_medium=email|utm_source=emailsignature|utm_campaign=020432_ownnewthankyouemail
+    - ID: "99b10559-5d9b-4432-bd33-9a7438acf5e5"
+      Hint: SelectedRelatedItems
+      Type: Multilist with Search
+      Value: "{0A12EC0C-7BD8-4965-B098-D5144EA44E64}"

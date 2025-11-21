@@ -1,0 +1,14 @@
+﻿---
+ID: "d8cd63b5-0ff7-4a1e-80c9-04b9cf2f7bd9"
+Parent: "34b0484a-f0c3-4e23-99b1-aad90a83a6be"
+Template: "4b31d4e7-8d7e-4191-9a5b-66ed7fd318f7"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Common/Raw Value Reader
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T171501Z

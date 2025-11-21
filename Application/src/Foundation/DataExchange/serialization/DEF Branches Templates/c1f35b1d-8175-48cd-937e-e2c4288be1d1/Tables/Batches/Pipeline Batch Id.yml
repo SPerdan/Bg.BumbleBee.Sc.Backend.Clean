@@ -1,0 +1,21 @@
+﻿---
+ID: "aa27222c-0b83-48ea-bc01-0cf863d3238c"
+Parent: "9e925c90-465d-4f3c-b338-61e07c4de313"
+Template: "e72e52ed-fcc2-4e1d-8562-6165021f0d92"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Databases/Staging/Tables/Batches/Pipeline Batch Id
+DB: master
+SharedFields:
+- ID: "0af2b297-01cd-4a28-9e05-fe56bdad3177"
+  Hint: ColumnName
+  Value: PipelineBatchId
+- ID: "dad080a5-782d-4c77-b8ba-a10568697564"
+  Hint: DataType
+  Value: "{1670C225-EA3E-4718-B97D-877E04A037AF}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T154844Z

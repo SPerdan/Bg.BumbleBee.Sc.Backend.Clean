@@ -1,0 +1,14 @@
+﻿---
+Role: |
+  sitecore\Sales Manager Latest News
+MemberOf:
+  Role: |
+    sitecore\Analytics Personalization
+  Role: |
+    sitecore\Sitecore Limited Content Editor
+  Role: |
+    sitecore\Sitecore Client Users
+  Role: |
+    sitecore\Sitecore Client Authoring
+  Role: |
+    sitecore\Sitecore Client Designing

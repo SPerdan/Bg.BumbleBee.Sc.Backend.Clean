@@ -1,0 +1,14 @@
+﻿---
+ID: "28397b3b-520a-4b6e-84df-fec36d65b39f"
+Parent: "2e83fec6-4e19-41f7-b375-81c67ac7a03a"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Tools
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170506T203128Z

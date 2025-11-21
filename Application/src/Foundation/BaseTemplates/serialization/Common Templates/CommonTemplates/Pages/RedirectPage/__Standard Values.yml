@@ -1,0 +1,23 @@
+﻿---
+ID: "92057e2b-6e7f-4064-8bf6-4cd744f1e97a"
+Parent: "9642af58-42bf-4e6d-95d8-b6aadc8d419e"
+Template: "9642af58-42bf-4e6d-95d8-b6aadc8d419e"
+Path: /sitecore/templates/Foundation/CommonTemplates/Pages/RedirectPage/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210426T093417Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,2 @@
+﻿211477 The General Link field ignores the value of the Content tree - Item names setting.	
+290268 ​​​​In the Rich Text Editor, the Insert Sitecore Link dialog box ignores Content tree - Item names setting.

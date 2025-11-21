@@ -1,0 +1,22 @@
+﻿---
+ID: "60d6901e-1eda-4132-9366-bc8665312c45"
+Parent: "ef1b876d-a683-461d-bdc7-fbbb0affc9d3"
+Template: "ef1b876d-a683-461d-bdc7-fbbb0affc9d3"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Commands/Create Item Without Prompting for Name Command/__Standard Values
+DB: master
+SharedFields:
+- ID: "854cc8f6-94ad-4521-a4b6-44ed8f794c98"
+  Hint: Command
+  Value: "dataExchange:createItemWithoutPromptingForNameCommand"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160526T185016Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

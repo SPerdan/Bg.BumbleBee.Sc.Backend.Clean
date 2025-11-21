@@ -1,0 +1,24 @@
+﻿---
+ID: "0759db6c-8470-4c9e-b885-1707193081fe"
+Parent: "82ed538e-8f91-4881-a07f-7075f5339126"
+Template: "96cdea81-9ce3-4da0-9350-a0279cad068c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Interaction from xConnect Pipeline/Read Email Sent Events from Interaction
+DB: master
+SharedFields:
+- ID: "443b4e0a-bab3-4f0f-8bdb-61f93760b274"
+  Hint: TargetObjectLocation
+  Value: "{84F3ABCC-1E40-489C-9DA4-16BABC820091}"
+- ID: "88fbde6e-abaa-430e-bcc2-98b51421bb3f"
+  Hint: SourceObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "95affffa-c4e8-4270-83af-350261a28802"
+  Hint: SourceObjectValueAccessor
+  Value: "{0A742156-B8DE-4835-B281-22DB0FD22D9D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171116T210113Z

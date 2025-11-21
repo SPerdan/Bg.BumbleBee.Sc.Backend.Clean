@@ -1,0 +1,18 @@
+﻿---
+ID: "afe31cce-6641-4977-9500-82461d9c7c29"
+Parent: "e81a32f3-a8a2-4c0d-87d8-7e9bb7e55094"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_globalSearchText/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210401T134104Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

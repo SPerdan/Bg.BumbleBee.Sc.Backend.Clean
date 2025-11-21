@@ -1,0 +1,29 @@
+﻿---
+ID: "657ce15c-f428-4cae-ac53-875457a8490c"
+Parent: "dfd739a3-46b8-49d9-94a3-52de36d6a1ad"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/Gallery/Items/OneVideoRow
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Multimedia/32x32/new_video.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {6AE11416-9144-4D8A-B732-6DD6492D6DD6}
+    {8E360ED5-E9A1-405D-A9E8-9CB8FA8E1DF7}
+    {58D6F4AF-7CF4-4341-83E2-2E8882684730}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{30EEFE31-B999-4628-BE2B-AD08E2D5513D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200526T085217Z

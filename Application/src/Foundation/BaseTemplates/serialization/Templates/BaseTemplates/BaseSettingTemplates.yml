@@ -1,0 +1,18 @@
+﻿---
+ID: "93bb61d5-c9e2-48c3-90ff-f5a0c40c39a2"
+Parent: "736899f6-29bd-46c3-9c5f-f6caee5052c4"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/BaseTemplates/BaseSettingTemplates
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200227T091107Z

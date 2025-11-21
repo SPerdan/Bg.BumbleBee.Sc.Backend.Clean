@@ -1,0 +1,132 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using BG.Project.MicroSites
+@using Sitecore.Mvc;
+@using Sitecore.ExperienceForms.Mvc.Html;
+@using Sitecore.Mvc.Analytics.Extensions;
+@using BG.Foundation.BumbleBeeScSettings.Models;
+@using Sitecore.Data.Fields;
+
+@{
+    Layout = null;
+
+    var settingsItem = Sitecore.Context.Database.GetItem(Sitecore.Context.Site.ContentStartPath);
+    var css = SiteExtensions.GetAsset(settingsItem, BG.Foundation.BaseTemplates.Templates.LayoutCss.Fields.Css);
+    var js = SiteExtensions.GetAsset(settingsItem, BG.Foundation.BaseTemplates.Templates.LayoutJs.Fields.Js);
+
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+    var contextItem = Sitecore.Context.Item;
+
+    var title = !string.IsNullOrWhiteSpace(contextItem.Fields[BG.Feature.Metadata.Templates.Metadata.Fields.BrowserTitle].Value) ? contextItem.Fields[BG.Feature.Metadata.Templates.Metadata.Fields.BrowserTitle].Value : "Berkeley Group";
+    var description = contextItem.Fields[BG.Feature.Metadata.Templates.Metadata.Fields.Description].Value;
+
+    var googleTagScript = settingsItem.Fields[BG.Feature.Metadata.Templates.WebsiteMetadata.Fields.GoogleTagScript].Value;
+    var googleTagNoScript = settingsItem.Fields[BG.Feature.Metadata.Templates.WebsiteMetadata.Fields.GoogleTagNoScript].Value;
+    var abTestScript = settingsItem.Fields[BG.Feature.Metadata.Templates.WebsiteMetadata.Fields.ABTestScript].Value;
+
+    var fontCdnPath = settingsItem.Fields[Templates.MicroSites.Fields.FontCdnPath].Value;
+    var cssRules = settingsItem.Fields[Templates.MicroSites.Fields.CssRules].Value;
+
+    var primaryTheme = settingsItem.Fields[BG.Foundation.BaseTemplates.Templates.BaseTheme.Fields.Primary].Value.Trim();
+    var secondaryTheme = settingsItem.Fields[BG.Foundation.BaseTemplates.Templates.BaseTheme.Fields.Secondary].Value.Trim();
+
+    var customBusinessSchema = contextItem.Fields[BG.Foundation.BaseTemplates.Templates.SearchEngineOptimizationData.Fields.CustomBusinessSchema] != null ? contextItem.Fields[BG.Foundation.BaseTemplates.Templates.SearchEngineOptimizationData.Fields.CustomBusinessSchema].Value : string.Empty;
+    var siteFavIcon = MediaItemHelper.GetImageData(settingsItem, BG.Foundation.BaseTemplates.Templates.LayoutFavicon.Fields.Favicon).Path;
+
+    var componentAssets = new List<ComponentAssetItem>();
+    CheckboxField enableComponentAssets = settingsItem.Fields[BG.Foundation.BumbleBeeScSettings.Templates.ComponentAssetControl.Fields.EnableComponentAssets];
+    if (enableComponentAssets != null && enableComponentAssets.Checked)
+    {
+        componentAssets = ItemExtensions.GetComponentAssets(settingsItem, contextItem);
+    }
+
+}
+
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>@title</title>
+    @Html.Sitecore().VisitorIdentification()
+    @{
+        if (!string.IsNullOrWhiteSpace(description))
+        {
+            <meta name="description" content="@description">
+        }
+    }
+
+    @Html.Sitecore().Controller("Metadata", "GetMetaData")
+
+    @if (!string.IsNullOrWhiteSpace(abTestScript))
+    {
+        @Html.Raw(abTestScript)
+    }
+
+    @if (!string.IsNullOrWhiteSpace(googleTagScript))
+    {
+        @Html.Raw(googleTagScript)
+    }
+
+    @if (!string.IsNullOrEmpty(customBusinessSchema))
+    {
+        @Html.Raw(customBusinessSchema)
+    }
+
+    <script>
+        document.documentElement.classList.remove('no-js');
+    </script>
+
+    <!-- fonts will be loaded here -->
+    @if (!string.IsNullOrWhiteSpace(fontCdnPath))
+    {
+        @Html.Raw(fontCdnPath)
+    }
+
+    @Html.Raw(@css)
+
+    @Html.RenderFormStyles()
+
+    @Html.RenderFormScripts()
+
+    <link rel="icon" id="faviconIcon" href="@siteFavIcon">
+    <link rel="shortcut icon" id="faviconShortcut" href="@siteFavIcon">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+    <link rel="manifest" href="/site.webmanifest?v=2">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg?v=2" color="#333333">
+    <link rel="shortcut icon" href="/favicon.ico?v=2">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+    @if (componentAssets.Count() > 0)
+    {
+        @Html.Raw(ComponentAssetHelper.GetComponentAssets(componentAssets, false));
+    }
+
+</head>
+<body @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "class=sc-editor-mode")>
+
+    @if (!string.IsNullOrWhiteSpace(googleTagNoScript))
+    {
+        @Html.Raw(googleTagNoScript)
+    }
+
+    <input type="hidden" class="primary-theme" data-primary-theme="@primaryTheme">
+    <input type="hidden" class="secondary-theme" data-secondary-theme="@secondaryTheme">
+    <input type="hidden" class="font-theme" data-font-theme="@Html.Raw(cssRules)">
+
+    @RenderBody()
+
+    @Html.Raw(@js)
+
+    @if (componentAssets.Count() > 0)
+    {
+        @Html.Raw(ComponentAssetHelper.GetComponentAssets(componentAssets, true));
+    }
+
+</body>
+</html>

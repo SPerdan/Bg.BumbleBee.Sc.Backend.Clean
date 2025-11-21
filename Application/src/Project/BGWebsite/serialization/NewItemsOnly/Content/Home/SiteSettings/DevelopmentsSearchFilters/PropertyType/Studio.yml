@@ -1,0 +1,24 @@
+﻿---
+ID: "0e4fa495-157b-4be5-91c3-b3b4e7153432"
+Parent: "af69d1ae-1baf-487f-9dae-074a6a037159"
+Template: "48f9d03d-8305-43b2-bd90-64a91a00c5ab"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/DevelopmentsSearchFilters/PropertyType/Studio
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200922T155050Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "7168ad57-445b-4757-bce8-acd0a7eb647f"
+      Hint: Value
+      Value: Studio
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: Studio

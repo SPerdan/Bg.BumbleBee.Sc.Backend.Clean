@@ -1,0 +1,50 @@
+﻿---
+ID: "06ab4cec-f7fc-4c81-a41e-c8c8f530d70d"
+Parent: "8b7c6107-4098-4cd1-99b9-35c789d0f15e"
+Template: "a5937e5b-34eb-469c-9206-15f6b5901bc7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/PropertyOptionUpgradesBuyingLiving/GenericPicture
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a21d45b-5cd4-4581-b279-849aa6aeaf2f"
+      Hint: UpgradesCardImage
+      Value: |
+        <image mediaid="{7A502423-48A6-44A6-B508-DCD647AFAD40}" />
+    - ID: "18adf3ba-5328-4c15-8c5e-6c17d46b2369"
+      Hint: LivingGuideCardImage
+      Value: |
+        <image mediaid="{8E305898-7AC4-4469-B8FB-E5F3535C5AA5}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210506T135353Z
+    - ID: "38318af3-eb41-44e3-b521-a30a7be6b16c"
+      Hint: BuyingGuidePageLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{4EE9374A-DF6C-47D0-A2EB-B25AF4A3A535}" />
+    - ID: "4cb83f1a-b54f-4555-8c10-0d7639f9ff50"
+      Hint: OptionAndChoicesCardImage
+      Value: |
+        <image mediaid="{77338CBE-92E8-476F-AF91-EC637CEF2EDD}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "628bfa81-73db-4b73-8ef5-83259754ec49"
+      Hint: BuyingGuideCardImage
+      Value: |
+        <image mediaid="{DC8E111C-7456-4C09-84B0-E4085BEA03FE}" />
+    - ID: "9dc7b07d-2982-4b3a-a524-cb6d0d35b96c"
+      Hint: LivingGuidePageLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{1809250C-0B27-406C-B54F-28C683B9F124}" />
+    - ID: "e2dae676-ecea-427e-bf78-b217e926358a"
+      Hint: UpgradesPageLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{15F6C88E-F93A-4AA3-86D6-AFACF24735B3}" />
+    - ID: "f48b778d-6f63-4232-be94-4688ac009d78"
+      Hint: OptionAndChoicesPageLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{4066F03E-4E78-4D7F-8E19-2CBE4BE7205B}" />

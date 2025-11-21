@@ -1,0 +1,26 @@
+﻿---
+ID: "a8357c1f-e305-4a1e-a539-794d025e568c"
+Parent: "9d277b52-f94d-467d-bce0-6f4b0cc22d9a"
+Template: "9d277b52-f94d-467d-bce0-6f4b0cc22d9a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Tasks/Base Run Multiple Pipeline Batches Command/__Standard Values
+DB: master
+SharedFields:
+- ID: "2e2bb6ce-6dfd-484a-b559-bce54902d38e"
+  Hint: PipelineBatchRunnerType
+  Value: Sitecore.DataExchange.Local.Runners.InProcessPipelineBatchRunner, Sitecore.DataExchange.Local
+- ID: "fbad99a7-e2c2-4015-9cc1-568074649df9"
+  Hint: AbortIfPipelineBatchAlreadyRunning
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160428T131042Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

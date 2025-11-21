@@ -1,0 +1,14 @@
+﻿---
+ID: "c4f5d61b-a571-441b-a448-0c2767e1e667"
+Parent: "71febc53-213e-454a-b5cc-48eaf5c8303e"
+Template: "71febc53-213e-454a-b5cc-48eaf5c8303e"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Pipeline Steps/Base Templates/Base Resolve Object From Sitecore Pipeline Step/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160516T221416Z

@@ -1,0 +1,26 @@
+﻿---
+ID: "b9511d2f-0469-4ee0-836e-17e889d6f355"
+Parent: "d0c2e8ed-7a70-4ca1-8dc0-4b0c8c4b1fdd"
+Template: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics CollectionPropertyMapping to Sitecore Sync Pipeline/Read Collection Properties from Dynamics Pipeline/Iterate Collection Properties and Add to Sitecore Pipeline Step
+DB: master
+SharedFields:
+- ID: "585fe5a4-68d8-4c1e-8056-635f3d73d723"
+  Hint: Pipelines
+  Type: Treelist
+  Value: "{0721B590-27C7-488F-BC4A-63B643EE403D}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 650
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125943Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,23 @@
+﻿---
+ID: "547a4fc2-442b-4b6f-912b-410ffa9d378c"
+Parent: "aea78a69-88e2-4ec1-aebb-77a8d14b0baa"
+Template: "aea78a69-88e2-4ec1-aebb-77a8d14b0baa"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Filter Expressions/Base Filter Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160324T161904Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

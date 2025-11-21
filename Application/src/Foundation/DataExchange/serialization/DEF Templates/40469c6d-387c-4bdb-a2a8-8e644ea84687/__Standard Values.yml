@@ -1,0 +1,14 @@
+﻿---
+ID: "7f8c6fb5-6c9d-40c0-af34-6538d2374466"
+Parent: "40469c6d-387c-4bdb-a2a8-8e644ea84687"
+Template: "40469c6d-387c-4bdb-a2a8-8e644ea84687"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Pipeline Steps/Add Organization Service To Context/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171020T125856Z

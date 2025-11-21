@@ -1,0 +1,14 @@
+﻿---
+ID: "84a30d80-5396-48fe-a7ab-47e28387500b"
+Parent: "0de319d9-125c-42f3-b330-05c30d1b42d3"
+Template: "0de319d9-125c-42f3-b330-05c30d1b42d3"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Folders/Dynamics Tenant Settings Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160515T215432Z

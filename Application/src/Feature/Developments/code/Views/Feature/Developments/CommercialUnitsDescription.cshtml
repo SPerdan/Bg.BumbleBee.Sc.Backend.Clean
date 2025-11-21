@@ -1,0 +1,33 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+    var pageTitleSuffix = DictionaryHelper.Dictionary("/CommercialUnitsPageTitleSuffix", "Commercial Units");
+}
+
+<div class="development-description-wrapper themeable" sc-test="commercial-units-description-component">
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+    <div class="grid">
+        <div class="col col-6 col-lg">
+            <div class="rich-text">
+                <h1>@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.PageTitle.ToString(), Model) @pageTitleSuffix</h1>
+                <h2 class="address">@Html.Sitecore().Field(Templates.Pages.DevelopmentPage.Fields.Address.ToString(), Model)</h2>
+                @Html.Sitecore().Field(Templates.DevelopmentDescriptionItem.Fields.DevelopmentDescriptionLeftSideContent.ToString(), Model)
+            </div>
+        </div>
+        <div class="col col-6 col-lg">
+            <div class="rich-text">
+                @Html.Sitecore().Field(Templates.DevelopmentDescriptionItem.Fields.DevelopmentDescriptionRightSideContent.ToString(), Model)
+            </div>
+        </div>
+    </div>
+</div>

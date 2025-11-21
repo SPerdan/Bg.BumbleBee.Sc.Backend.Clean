@@ -1,0 +1,22 @@
+﻿---
+ID: "a669494d-51bb-41c2-954e-af75f2428cde"
+Parent: "03dd0682-2d75-43f7-9bbe-a844cd4923ef"
+Template: "99f8905d-4a87-4eb8-9f8b-a9bebfb3add6"
+Path: /sitecore/layout/Renderings/Feature/GlobalSearch/GlobalSearch
+DB: master
+SharedFields:
+- ID: "51b435bc-f7b9-478a-9c51-52916af96ff5"
+  Hint: Path
+  Value: /Views/Feature/GlobalSearch/GlobalSearch.cshtml
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{6A6822F3-9106-4348-B1BD-1DA2C39DBE13}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200507T113703Z

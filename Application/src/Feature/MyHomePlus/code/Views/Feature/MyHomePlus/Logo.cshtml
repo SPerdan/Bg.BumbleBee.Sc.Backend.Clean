@@ -1,0 +1,14 @@
+﻿@using BG.Foundation.BaseTemplates
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@model BG.Feature.MyHomePlus.Models.Developments.DevelopmentLogo
+
+@if (Model.IsVisible || Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <div class="logo-overlay container" sc-test="mhp-developments-logo">
+        @Html.Sitecore().Field(Templates.DevelopmentLogo.Fields.DevelopmentLogo.ToString(), Model.CurrentItem)
+    </div>
+}
+
+

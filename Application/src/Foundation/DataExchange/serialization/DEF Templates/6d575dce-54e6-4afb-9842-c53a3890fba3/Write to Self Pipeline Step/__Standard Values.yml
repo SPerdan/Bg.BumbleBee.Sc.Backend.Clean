@@ -1,0 +1,24 @@
+﻿---
+ID: "a17c053d-2931-47fa-9054-00aca2cf16c1"
+Parent: "b4b7d23d-1994-4b4f-b512-53305afaae07"
+Template: "b4b7d23d-1994-4b4f-b512-53305afaae07"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Pipeline Steps/Write to Self Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sc.Converters.PipelineSteps.WriteSelfPipelineStepConverter, Sitecore.DataExchange.Providers.Sc
+- ID: "3f895959-186f-44f0-842f-a75fdb7e6251"
+  Hint: ObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sc.Processors.PipelineSteps.WriteSelfPipelineStepProcessor, Sitecore.DataExchange.Providers.Sc
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170621T141911Z

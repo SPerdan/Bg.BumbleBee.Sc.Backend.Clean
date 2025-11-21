@@ -1,0 +1,25 @@
+﻿---
+ID: "88085805-ece4-41b2-80d2-a6e6527f3f6c"
+Parent: "5164c899-893f-42bb-8786-df6499a096a7"
+Template: "5164c899-893f-42bb-8786-df6499a096a7"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Endpoints/MongoDB Database Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.Converters.Endpoints.MongoDatabaseEndpointConverter, Sitecore.DataExchange.Providers.MongoDB
+- ID: "98191705-4b79-4a31-a412-12e2effa358c"
+  Hint: TroubleshooterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.Troubleshooters.TestMongoDBEndpointConnection, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170224T104439Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

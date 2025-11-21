@@ -1,0 +1,26 @@
+﻿---
+ID: "1bf9d840-d7ab-4676-950a-f0a4a9dacda1"
+Parent: "6d1fde7a-e411-4540-883f-8f9e732eb0cd"
+Template: "6d1fde7a-e411-4540-883f-8f9e732eb0cd"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Verification/JSON Contract Resolvers/xConnect Entity Model Contract Resolver/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: 
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Serialization.EntityModelContractResolverConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "61f9cbfc-bfad-462b-bb96-6ec59bdb35a5"
+  Hint: SerializationRules
+  Type: Treelist
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T121020Z

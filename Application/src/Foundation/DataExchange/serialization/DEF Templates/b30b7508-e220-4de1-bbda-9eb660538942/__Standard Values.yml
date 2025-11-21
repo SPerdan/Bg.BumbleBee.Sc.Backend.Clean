@@ -1,0 +1,23 @@
+﻿---
+ID: "c149c194-1756-4a64-9216-367f3b4c20b4"
+Parent: "b30b7508-e220-4de1-bbda-9eb660538942"
+Template: "b30b7508-e220-4de1-bbda-9eb660538942"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Folders/MongoDB Filter Expression Root/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{6DA1C45B-7CA4-4C90-A555-8970F4E3809F}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170811T102120Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,21 @@
+﻿---
+ID: "def4614d-726d-40f3-8ac6-1ae6c31a11b9"
+Parent: "833f240f-18fb-4806-992c-eb436408f137"
+Template: "833f240f-18fb-4806-992c-eb436408f137"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Add Data Table to Context Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.AddDataTableToContextStepConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.AddDataTableToContextStepProcessor, Sitecore.DataExchange.Providers.Sql
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170907T144313Z

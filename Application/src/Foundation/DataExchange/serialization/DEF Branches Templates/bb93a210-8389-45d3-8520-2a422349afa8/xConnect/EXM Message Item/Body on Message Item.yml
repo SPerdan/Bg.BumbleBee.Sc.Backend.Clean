@@ -1,0 +1,18 @@
+﻿---
+ID: "ba370ee2-9ef8-42d7-ad61-5e091e73f5a6"
+Parent: "cf05c436-e58e-4d58-a4ab-3faa69bd0112"
+Template: "5c8862a6-7b47-4354-92f6-11eb080e6d0c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/EXM Message Item/Body on Message Item
+DB: master
+SharedFields:
+- ID: "e08e3c9c-a3c1-447b-ae78-0aea3a691e6e"
+  Hint: ValueReader
+  Value: "{9B0A269B-8FA5-44B2-8EEA-323D318426CF}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T105846Z

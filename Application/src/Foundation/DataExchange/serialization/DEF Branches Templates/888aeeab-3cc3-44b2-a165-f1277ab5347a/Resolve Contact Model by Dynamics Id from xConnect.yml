@@ -1,0 +1,57 @@
+﻿---
+ID: "01958e62-0bdf-44f8-b321-53cf602d7898"
+Parent: "888aeeab-3cc3-44b2-a165-f1277ab5347a"
+Template: "0c843d1d-145b-4f22-8a50-a4baa1477b05"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Process Single Contact from Dynamics Pipeline/Resolve Contact Model by Dynamics Id from xConnect
+DB: master
+SharedFields:
+- ID: "010e5d89-6409-4fbc-843b-ceb84c8ed3bb"
+  Hint: IdentifierObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "0843f8d5-8165-4b7d-91e4-bc36c4bfa66f"
+  Hint: FacetsToRead
+  Type: Treelist
+  Value: 
+- ID: "1a6810e6-b18b-4e38-825a-fc9988d3518a"
+  Hint: FinishPipelineIfObjectNotResolved
+  Type: Checkbox
+  Value: 0
+- ID: "2d566ef3-300c-4b9a-afdc-be5c59576aa9"
+  Hint: ValueReaderToConvertIdentifierValueForComparison
+  Value: "{105EA5FF-AF51-426D-8856-02BB25E1DA56}"
+- ID: "4ce9ed44-bc7f-44e5-886d-97d9a6890faa"
+  Hint: IdentifierValueAccessor
+  Value: "{FCF5037C-7617-4FDF-A0B7-67D7D7069080}"
+- ID: "5c061c42-ff86-4f43-b5ad-831dc03dc77d"
+  Hint: ResolvedObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "6248ce5e-be8d-4e36-a0f4-9d20050ff580"
+  Hint: UseConnectionSettingsFromContext
+  Type: Checkbox
+  Value: 1
+- ID: "821bec7f-b5fb-4e7d-bd02-407f6d76b165"
+  Hint: LoadInteractions
+  Type: Checkbox
+  Value: 1
+- ID: "d4f2f278-178d-4e0f-9465-d4a1221ca99f"
+  Hint: EndpointFrom
+  Value: "{81FF75A0-D8A1-4279-A64B-BFE34ED50A86}"
+- ID: "e4cb375d-2b06-443f-aa69-905da00c8928"
+  Hint: InteractionFacetsToLoad
+  Type: Treelist
+  Value: "{7E500937-8376-BAAF-38B2-C2479A77D530}"
+- ID: "fbbda69d-8259-47c2-b0b4-6d453e55532a"
+  Hint: FinishPipelineIfExistingObjectFound
+  Type: Checkbox
+  Value: 1
+- ID: "fd64ab8d-85e1-4321-a12a-4edc19ff78e9"
+  Hint: ContactIdentifierSourceValueAccessor
+  Value: "{97AE5054-5A9F-4EA6-A463-ED31413DB46F}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T141008Z

@@ -1,0 +1,25 @@
+﻿---
+ID: "cf2a0361-516d-43d9-9e66-5c57f56f9e79"
+Parent: "9e24f67a-e12f-4fb8-ab5f-ed48039bbc24"
+Template: "99f8905d-4a87-4eb8-9f8b-a9bebfb3add6"
+Path: /sitecore/layout/Renderings/Feature/MyHomePlus/DevelopmentsList
+DB: master
+SharedFields:
+- ID: "51b435bc-f7b9-478a-9c51-52916af96ff5"
+  Hint: Path
+  Value: /Views/Feature/MyHomePlus/DevelopmentsList.cshtml
+- ID: "7d24e54f-5c16-4314-90c9-6051aa1a7da1"
+  Hint: Parameters Template
+  Value: "{B581ECC0-CA70-436D-A46E-4B4163891F09}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{649D50E3-D082-44B0-9C29-FBFBCD5C8315}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210312T111351Z

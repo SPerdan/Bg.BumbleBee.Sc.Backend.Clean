@@ -1,0 +1,21 @@
+﻿---
+ID: "d2f4dc43-b596-45a8-99e2-a473ccea4e3c"
+Parent: "9648da19-cb35-4c3b-8a5f-48a7e9b533e3"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/Anchors/Your Buying Journey - Set Your Budget"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211102T114829Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: Set Your Budget

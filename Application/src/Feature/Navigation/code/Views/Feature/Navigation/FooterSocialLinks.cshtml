@@ -1,0 +1,25 @@
+﻿@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+@using Sitecore.Links;
+@using BG.Feature.Navigation;
+@using BG.Foundation.Dictionary.Helpers
+
+@model Sitecore.Data.Items.Item
+
+<p>@DictionaryHelper.Dictionary("/ConnectWithUs", "Connect with us:")</p>
+<ol>
+    @foreach (var logo in ((MultilistField)Model.Fields[Templates.FooterSettings.Fields.SocialItems]).GetItems())
+    {
+        <text>
+            <li>
+                @Html.Sitecore().BeginField(Templates.LogoItem.Fields.Link.ToString(), logo, new { haschildren = true })
+                @if (!string.IsNullOrWhiteSpace(logo[Templates.LogoItem.Fields.Image]))
+                {
+                    @Html.Sitecore().Field(Templates.LogoItem.Fields.Image.ToString(), logo, new { @class = "img--responsive " + (Sitecore.Context.PageMode.IsExperienceEditor ? "" : "img--greyscale") })
+                }
+                @Html.Sitecore().Field(Templates.LogoItem.Fields.HoverImage.ToString(), logo, new { @class = "img-responsive " + (Sitecore.Context.PageMode.IsExperienceEditor ? "" : "img--colored") })
+                @Html.Sitecore().EndField()
+            </li>
+        </text>
+    }
+</ol>

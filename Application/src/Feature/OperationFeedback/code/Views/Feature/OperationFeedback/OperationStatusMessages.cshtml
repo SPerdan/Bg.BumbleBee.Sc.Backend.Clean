@@ -1,0 +1,9 @@
+﻿@using Sitecore.Mvc
+
+@model BG.Foundation.SessionManager.Models.OperationStatus
+
+@if (Model != null)
+{
+    <input type="hidden" class="feedback-message--container" data-status="@Model.Status" value="@Model.Message">
+}
+<div class="feedback-message--wrap"></div>

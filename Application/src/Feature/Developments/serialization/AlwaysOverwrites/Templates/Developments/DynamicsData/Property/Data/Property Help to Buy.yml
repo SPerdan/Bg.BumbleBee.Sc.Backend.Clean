@@ -1,0 +1,21 @@
+﻿---
+ID: "46eb2bec-271d-48b5-a7c8-1b4f216932a4"
+Parent: "49fa8fc1-2870-46ef-901b-7d8a32fd4164"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/Property/Data/Property Help to Buy
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200630T081534Z

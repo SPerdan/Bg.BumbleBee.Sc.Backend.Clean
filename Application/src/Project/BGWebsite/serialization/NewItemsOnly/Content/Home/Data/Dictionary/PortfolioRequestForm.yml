@@ -1,0 +1,18 @@
+﻿---
+ID: "7d39498a-c607-426e-8fd3-e1a903597b11"
+Parent: "f6e7e085-378b-433d-b955-ce4acdbe6bba"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/PortfolioRequestForm
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240116T111244Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

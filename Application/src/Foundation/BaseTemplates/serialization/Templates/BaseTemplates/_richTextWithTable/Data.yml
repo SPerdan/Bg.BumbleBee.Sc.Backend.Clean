@@ -1,0 +1,14 @@
+﻿---
+ID: "26acc754-7487-4cdf-aab0-15cfa58a0fd2"
+Parent: "7cc0a401-3332-41e7-a2e2-eaf1af21c20c"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_richTextWithTable/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200325T131612Z

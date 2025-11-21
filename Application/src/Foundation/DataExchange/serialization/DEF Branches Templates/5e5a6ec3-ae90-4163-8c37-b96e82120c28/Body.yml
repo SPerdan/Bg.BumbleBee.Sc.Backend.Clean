@@ -1,0 +1,22 @@
+﻿---
+ID: "156e3341-b0ed-4e23-96cb-33a4e0d2d075"
+Parent: "5e5a6ec3-ae90-4163-8c37-b96e82120c28"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/xConnect Event to Dynamics Activity Mappings/xConnect EXM Message Item to Dynamics Email Activity/Body
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{BA370EE2-9EF8-42D7-AD61-5E091E73F5A6}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{62A6A94F-FBC2-4AB4-962C-3900F18E0378}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T092119Z

@@ -1,0 +1,39 @@
+﻿---
+ID: "690d922f-58f2-4cf2-82b0-07841b6feb96"
+Parent: "9a63c0cf-d23f-4e64-aa25-8c9d223a4a68"
+Template: "48f9d03d-8305-43b2-bd90-64a91a00c5ab"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/PropertyPurchaseStatus/Completed
+DB: master
+SharedFields:
+- ID: "7168ad57-445b-4757-bce8-acd0a7eb647f"
+  Hint: Value
+  Value: 614020006
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210426T110934Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: Completed
+- Language: "zh-CN"
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: 房屋交付
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210519T102949Z
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: 房屋交付

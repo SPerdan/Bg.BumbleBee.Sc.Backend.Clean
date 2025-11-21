@@ -1,0 +1,27 @@
+﻿---
+ID: "8f75815a-4880-4b0d-a7f1-e8dea82348f1"
+Parent: "f7f5c8ac-808c-4911-ba91-ca0529829e1f"
+Template: "50c00e45-6994-41de-9ea4-78948b7af33d"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Developments/PropertyEnergyEfficiencyBands/BandA
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "05bc4154-52ac-479e-86a6-a8252f04250d"
+      Hint: InferiorLimit
+      Value: 92
+    - ID: "07d1d4db-5a97-4c26-ac96-5ea7f0d5468e"
+      Hint: Color
+      Value: #008000
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200916T090510Z
+    - ID: "3abf71a3-092d-4a4a-94f2-275112846af5"
+      Hint: Band
+      Value: A
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

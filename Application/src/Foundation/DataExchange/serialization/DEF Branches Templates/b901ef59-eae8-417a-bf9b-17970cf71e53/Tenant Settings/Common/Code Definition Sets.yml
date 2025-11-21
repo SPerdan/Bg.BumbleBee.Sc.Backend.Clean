@@ -1,0 +1,18 @@
+﻿---
+ID: "f8f14543-b5f5-4527-af5e-4d30acf8c133"
+Parent: "9be8bf96-2f30-48ad-baa3-93b2557a754a"
+Template: "88a5fb53-e56b-404f-ba17-8f55013a03cc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Common/Code Definition Sets
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{270881DB-5377-44A8-9051-6E2C6C13169E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T180738Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "d29f519e-5c3e-4f58-9b2a-0ece06d1261f"
+Parent: "acb9390f-8efd-41d9-a6b1-f0fceb28512c"
+Template: "acb9390f-8efd-41d9-a6b1-f0fceb28512c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Filter Expressions/Base Guid Condition Expression/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170906T180816Z

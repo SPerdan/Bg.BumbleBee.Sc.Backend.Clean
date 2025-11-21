@@ -1,0 +1,14 @@
+﻿---
+ID: "1cde23cf-a940-4306-ab4e-7d573259cbd9"
+Parent: "3f314742-da94-4e32-8a16-3954f927c00c"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/WebEdit/Custom Experience Buttons/Feature/NewsAndInsights/News
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200315T104216Z

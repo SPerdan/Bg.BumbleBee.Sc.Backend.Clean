@@ -1,0 +1,18 @@
+﻿---
+ID: "32083049-3728-423d-90b2-1615b761c7af"
+Parent: "ecd03793-e58f-407e-8110-2eb06dc998e7"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/Dynamics/Dynamics List Member/List Member Id on Dynamics List Member
+DB: master
+SharedFields:
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: listmemberid
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T150215Z

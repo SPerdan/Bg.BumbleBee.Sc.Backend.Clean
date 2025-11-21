@@ -1,0 +1,36 @@
+﻿---
+ID: "9cf396bb-0c31-4346-9c93-31fd327b2603"
+Parent: "53e23959-390e-4aaf-a7d6-f97c5a7eca89"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusDevelopmentPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/office_building2.png
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {E269FBB5-3750-427A-9149-7AA950B49301}
+    {0B57C43D-E008-42CC-A5BE-09A7117CFC32}
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {6831F504-B87D-45DC-95B4-E8BE0A3BE787}
+    {E154785F-8D22-4B98-B000-9F9B7B6D0138}
+    {CCE44482-2583-450B-BFC6-7CFDC3F637B8}
+    {4E8794EA-CC47-4B9F-B173-B4CFA1C1E5A0}
+    {0AFCF919-6ACB-4AE5-BFD7-2BE39E87645D}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{16BD0680-5831-44D0-9919-EDCD3A0AF0F4}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T105521Z

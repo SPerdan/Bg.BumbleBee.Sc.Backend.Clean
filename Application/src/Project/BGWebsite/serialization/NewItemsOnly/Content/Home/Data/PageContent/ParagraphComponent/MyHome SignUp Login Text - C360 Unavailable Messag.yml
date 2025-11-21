@@ -1,0 +1,68 @@
+﻿---
+ID: "d5d8eada-78d5-4076-8c15-121f8ae9fcc1"
+Parent: "11d22bc8-c3ff-4385-a497-8bb5ba535270"
+Template: "9d6e9372-40da-46fe-ac00-8bf783c0d093"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/ParagraphComponent/MyHome SignUp Login Text - C360 Unavailable Messaging"
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220531T152840Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{422C5AA3-C30F-4FF9-B0CE-AD6F46B79C30}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220531T152840Z
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p><img src="-/media/50fa33fad2d343c29a565e0e6b46f9d9.ashx?h=64&amp;w=150" style="height:64px; width:150px;" alt="myHome" /></p>
+        <h1>Sign In to Your Account</h1>
+        <p>Sign in if you have a MyHome or MyHome Plus account or click 'Create My Account' and fill in your details to access your exclusive area.</p>
+        <p><a href="https://www.berkeleygroup.co.uk/api/signin" title="Sign In to Your Account" class="primary-button">Sign In</a></p>
+        <h2>Need an Account?</h2>
+        <p>Gain access to a personalised and exclusive area that provides you with a number of features.&nbsp;</p>
+        <ul>
+            <li>Save Searches</li>
+            <li>Save Items to Favourites</li>
+            <li>Set-up Alerts</li>
+            <li>Use our Mortgage Calculator</li>
+            <li>Access to&nbsp;<a href="~/link.aspx?_id=49EDDA6EB3424C64862238BDE119EB2F&amp;_z=z" title="View MyHome Plus" class="link--default">MyHome Plus</a>&nbsp;once you have reserved a new home</li>
+        </ul>
+        <p><a href="https://www.berkeleygroup.co.uk/api/signup" title="Create Your Account" class="secondary-button">Create My Account</a></p>
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220608T105642Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220608T105642Z
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p><img src="-/media/50fa33fad2d343c29a565e0e6b46f9d9.ashx?h=64&amp;w=150" style="height:64px; width:150px;" alt="myHome" /></p>
+        <h2>Necessary Maintenance</h2>
+        <p>The MyHome and MyHome Plus areas of our website are currently unavailable.<br />
+        We apologise for the inconvenience whilst the site undergoes necessary maintenance.</p>
+        <p>In the meantime, if you would like to speak to us about any of our developments you can find contact details on each&nbsp;<a href="/developments" title="Our developments">development</a>&nbsp;page.</p>

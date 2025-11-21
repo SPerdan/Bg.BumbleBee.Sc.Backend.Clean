@@ -1,0 +1,21 @@
+﻿---
+ID: "c0de862d-826e-41fd-ad45-5c794dd52cdb"
+Parent: "0c843d1d-145b-4f22-8a50-a4baa1477b05"
+Template: "0c843d1d-145b-4f22-8a50-a4baa1477b05"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Resolve Contact by Identifier from xConnect Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.PipelineSteps.ResolveXConnectContactByIdentifierStepConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.Processors.PipelineSteps.ResolveXConnectContactByIdentifierStepProcessor, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170601T230326Z

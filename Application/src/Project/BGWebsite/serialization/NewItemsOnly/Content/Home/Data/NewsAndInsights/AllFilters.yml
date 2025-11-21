@@ -1,0 +1,19 @@
+﻿---
+ID: "cf98e10f-64ef-43bc-abee-7187cd22ac34"
+Parent: "c08f336f-ee41-4f3d-9d87-e680363e6af6"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/NewsAndInsights/AllFilters
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{5EAE8660-5AD7-412D-B9A9-891F074E04CA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200604T112411Z

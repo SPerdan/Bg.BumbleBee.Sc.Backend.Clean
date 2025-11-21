@@ -1,0 +1,14 @@
+﻿---
+ID: "91dd3736-94b6-496d-ac9a-ee3128e8729f"
+Parent: "a4d0f526-6261-4dfa-ab84-c4863904d085"
+Template: "a4d0f526-6261-4dfa-ab84-c4863904d085"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Base Templates/Base Pipeline Step with xConnect Provider Endpoint/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170530T234009Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "2a79fab4-d529-4e55-aef3-4aece903d4dc"
+Parent: "34b0484a-f0c3-4e23-99b1-aad90a83a6be"
+Template: "cdc38c25-f927-4cc8-a279-45ca0f25db20"
+Path: "/sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Common/Constant Value Reader - Tenant Name"
+DB: master
+SharedFields:
+- ID: "8aea46af-f0a9-41d7-a765-4fe09881c1a9"
+  Hint: Value
+  Value: "Constant Value Reader - Tenant Name"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T214249Z

@@ -1,0 +1,10 @@
+﻿# Format of file is <FileSpec>[\*]
+#   <FileSpec>   file specification from base folder of .zip file
+#
+# e.g. Content\Website\sitecore\admin   
+#      - deletes the folder and all its contents
+# e.g. Content\Website\sitecore\admin\* 
+#      - deletes the files inside the folder but not the subsequent folders and their files
+#
+# The following files exist in the package and need to be removed
+#

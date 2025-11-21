@@ -1,0 +1,14 @@
+﻿---
+ID: "19f671c4-6e48-4cc6-9c58-fac7cc8b58e6"
+Parent: "667e5a93-1fb8-4859-af96-f552bcdb74b7"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/Pagination/Tooltips
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220926T122137Z

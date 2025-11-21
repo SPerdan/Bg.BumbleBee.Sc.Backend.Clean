@@ -1,0 +1,23 @@
+﻿---
+ID: "a1ba313a-aa2e-42df-99b5-1220d118be7a"
+Parent: "55ba870a-fcd3-46d3-866c-1ba9610900af"
+Template: "55ba870a-fcd3-46d3-866c-1ba9610900af"
+Path: /sitecore/templates/Foundation/CommonTemplates/LogoItem/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210423T142322Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,31 @@
+﻿---
+ID: "69f3d2a8-8a43-4253-9d4f-1766d1854ff7"
+Parent: "9cab6246-c617-454f-8810-1708f0c77c80"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Tasks/Run All Pipeline Batches Command
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: people/32x32/clock_stop.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {58119A3E-560E-4DA6-97C6-1ACE8A5B1219}
+    {9D277B52-F94D-467D-BCE0-6F4B0CC22D9A}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{84761654-C617-4A2F-A32F-515B6A48AED0}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160421T143611Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

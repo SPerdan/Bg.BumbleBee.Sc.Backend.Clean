@@ -1,0 +1,14 @@
+﻿---
+ID: "310b8f8d-d5bd-4a61-98a9-4b8ac1d3a984"
+Parent: "2b8535eb-3bfd-4754-9a17-8fb085482a53"
+Template: "3059235f-8c0c-46c7-830e-59e7027a6ba8"
+Path: /sitecore/templates/Branches/Project/MyHomePlus/MyHomePlusDevelopmentPage/$name/Phases
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T091451Z

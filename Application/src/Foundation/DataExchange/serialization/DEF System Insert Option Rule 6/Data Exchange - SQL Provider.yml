@@ -1,0 +1,484 @@
+﻿---
+ID: "5c3f6407-f156-4291-880b-498bd7a34877"
+Parent: "ff0bc016-2d01-4f55-a020-ef6fc2fe7559"
+Template: "664e5035-eb8c-4ba1-9731-a098fcc9127a"
+Path: "/sitecore/system/Settings/Rules/Insert Options/Rules/Data Exchange - SQL Provider"
+DB: master
+SharedFields:
+- ID: "fa307b86-da2a-44bd-887d-e2057cdb4948"
+  Hint: Rule
+  Type: Rules
+  Value: |
+    <ruleset>
+      <rule
+        uid="{B9438596-1620-4F57-BE57-079120B8DC62}"
+        name="Endpoints Providers Root">
+        <conditions>
+          <and
+            uid="EDA14A7A0B184950BE3F7CAC68A0DBEF">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="7376D22CF9D1446BA5F09C9CC6CF906B"
+              templateid="{6F05FFD0-4C1B-44AE-87E5-B015E1DAC352}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="DEFF03ECA3DE4AEF955DB0D769B262CE"
+              query="./*[@@templateid='{4846C13E-A563-41D5-A65E-B328A7EB4B4D}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="BEDCE158E43E4D1F89FC3BAEDCCDE046"
+            insertoptionid="{F8CD0C66-EDF2-444A-85C8-F4764FD14317}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{46457977-B3C2-4E94-8847-87A5AC877196}"
+        name="Tenant Settings Root">
+        <conditions>
+          <and
+            uid="60B7F36DA2F34384BB28A1F1BC01E2C5">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="A2E84DDE9420486791CADFD6E4A07924"
+              templateid="{D6126448-E751-4A7E-AD40-7A56E20C1369}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="E14B4235EFFB4C7BBF8E8521BC929564"
+              query="./*[@@templateid='{E068ECCD-84C3-4B7B-8389-7FE22AD36219}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="D5FCB1F8688741699EA0A4C579C74927"
+            insertoptionid="{6C52EE32-1AED-4E43-BAEE-32614217394C}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{08CE72FE-D14D-43F8-94BE-714538C914AB}"
+        name="Apply Mapping Rules Provider Root">
+        <conditions>
+          <and
+            uid="962E82A08FFD4D5691D94E222B92A8A8">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="81A45A0407BA4AED959174F3F0F3EFFF"
+              templateid="{BB9CC1EB-DBA2-49C7-A6D1-EC83B3D2E1E3}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="A96AEA1831F247FAB34D02C4D53EACEF"
+              query="./*[@@templateid='{B087B7BA-5152-4349-807B-A530A0B432B3}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="4F153E9C9C784E7E9E51D155457BCC3B"
+            insertoptionid="{A7804090-1F91-46A7-9075-3D677B1AE15E}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{1E3BB396-10AB-40C8-AC41-16013B93FDE4}"
+        name="Mappings Applied Action Rules Provider Root">
+        <conditions>
+          <and
+            uid="E303956287434C51A153D2CDD8DD70E4">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="9CF25BB3E43B40F3A1B272BD0B5DC2B2"
+              templateid="{F277DB33-A198-4AD3-8AB9-92DDD8E7ADB9}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="DB9E0AE13CA44F7E8FD1133613773572"
+              query="./*[@@templateid='{50B86BB4-3337-42A6-92E9-0883D7A121BB}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="8504A9B9A996419088FE4BE2A9FA4D4B"
+            insertoptionid="{599F69F6-E08F-492E-A172-D3EB4657216C}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{E417E8C8-C7E8-4174-A975-7BC19182975D}"
+        name="Mappings Applied Actions Provider Root">
+        <conditions>
+          <and
+            uid="8C24D338CCD144C5BD7E3B2C3D8B342B">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="61E45E6E25D54E9EAED113C8F15D2D3D"
+              templateid="{4BB18DA0-9911-4607-8A8E-32EAAC56FF80}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="6404C4915C7E478EB95ABC2902D6EAF5"
+              query="./*[@@templateid='{0CE750B5-DA3F-418C-AB21-C7B638C6579D}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="303ED98E37A94AB0B1689A95C526760C"
+            insertoptionid="{B68E4421-0373-42AE-A029-E805F4FCD981}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{8B45F32F-ED13-476D-AEDE-7A68AE95A4C5}"
+        name="Value Accessor Sets Providers Root">
+        <conditions>
+          <and
+            uid="27016211CCD140ABBB6ACA177C2ACF61">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="C080720EDCED4732A55536DBC7795B71"
+              templateid="{BB7B0FCD-8619-4C50-A012-6BE3BB21A749}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="DB32AE7FF93944D183398E1D5C012850"
+              query="./*[@@templateid='{95C05710-ED6E-49C0-8A56-FC571D2E93BB}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="35E21E9D50594B48BA1C045EB919D434"
+            insertoptionid="{26E060FF-E9A4-4925-9E89-0385B474856D}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{13D86F1F-F6F1-4266-9023-1A3063C5BC02}"
+        name="Value Accessors Providers Root">
+        <conditions>
+          <and
+            uid="416F02A3C1884DF986764CF120CB7E41">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="7DD8610D37AE4EA8BC9FAA8B75C70E63"
+              templateid="{F94CE7E1-271C-4AE9-A6BA-07C0087959D8}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="E9A509A59724456F92B2DEA4F0893D20"
+              query="./*[@@templateid='{DDA88B55-EFBE-455D-9370-24B74189C8AE}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="11F2BAEEB83241CEB479465D591D4BDA"
+            insertoptionid="{2F3CC043-8403-4293-B381-507585C0842A}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{7BFE4EBE-2D70-4854-BB05-6F0B13513FAA}"
+        name="Value Readers Providers Root">
+        <conditions>
+          <and
+            uid="ADB69BE017E841F2B7A3519880A55F7C">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="77375A2D1E1E423697F878E4BE8FA983"
+              templateid="{65F5EC7C-69FA-418F-9679-FC5FDB94B01A}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="E43B30ADCFA044B3B7121BEBD343D173"
+              query="./*[@@templateid='{63778782-73FF-4019-A575-6D1334890717}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="9332A1A77C414D24BF4DA6B3F98FA94E"
+            insertoptionid="{7F862DDB-FCE3-4CFA-B2F8-69DB754B17CD}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{C90A878C-76BD-47E3-88B2-C44E539AF2FB}"
+        name="Value Writers Providers Root">
+        <conditions>
+          <and
+            uid="77EE19D5AC87410CAC1AD91E92C617D1">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="957DB37128484415B54F64C190D145DA"
+              templateid="{8D195BA6-F598-44DC-915A-A0BCB2DAAFFD}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="82007B84333B440597E49BD9EC527A68"
+              query="./*[@@templateid='{CF62FCA3-35E9-45DF-8377-9F61BA7877D0}']"
+              except="true" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="C98A6CA08C844F9DA56D692157F936D9"
+            insertoptionid="{8FD8D7B0-8776-43E1-A9B3-7CC1FC6EB7A1}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{74FAB95C-82E7-401D-A45D-38C0566E1D2F}"
+        name="Endpoints">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="C2F584CB6E524B14826FE1D1E43754DD"
+            templateid="{4846C13E-A563-41D5-A65E-B328A7EB4B4D}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="208EF703D763497FB12820A1E489E851"
+            insertoptionid="{7F784FD7-9505-4907-8D3F-F5533E2E2CCC}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{153CA1FC-0502-4C3F-9EA9-38E86E07BA08}"
+        name="Pipeline">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="6F2A77E17DE4441E9239C3050D5B6E7B"
+            templateid="{2DC9C843-B841-483C-BB9B-AE0C9386404C}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="385A943423544E81A3782649022F1C54"
+            insertoptionid="{12F36DD2-D39C-4551-88FB-C2D10C0AF574}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{A7B5B4A5-093E-45CD-A803-2C0CA96E91C9}"
+        name="Pipeline Step Override Actions">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="23BA073F846D48D2BB5903DBDCD74611"
+            templateid="{7A95E094-7828-4161-950D-802A3A160ED4}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="D4EEA9FCA46F4F6BA08043D725795009"
+            insertoptionid="{3E9E6510-2188-4BBB-B8C1-16D1245CF8E4}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{78C070C9-D813-49A7-9B52-EC6AAC4FDA9C}"
+        name="Tenants">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="FB88C59497CB462480AAD2BC18A5CB46"
+            templateid="{E86D4A17-A00E-480E-AC36-D63C0465A3EC}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="7533CB13170E4819ACC913E496A8E8A5"
+            insertoptionid="{53A0AE60-CF4A-4E8A-8921-4BC6ADEF7572}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{7BFAB9B9-5C2F-46C7-B738-1DD898101EED}"
+        name="Apply Mapping Rules">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="17247AFE24E0470995F717FAE73029D5"
+            templateid="{B087B7BA-5152-4349-807B-A530A0B432B3}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="58D04167C35A495D9278747B78DEB62F"
+            insertoptionid="{2F2FECF8-81B1-4767-AE7D-3FF1FAFB1E4E}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{6578356F-0F15-49BB-9318-0A39C10DE40D}"
+        name="Mappings Applied Action Rules">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="0D9306FB18BE4D24902716ACE842F1A4"
+            templateid="{50B86BB4-3337-42A6-92E9-0883D7A121BB}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="1F0B729125174B1CBDACE9008094C10E"
+            insertoptionid="{6C194569-0956-4E50-A1D6-F905518257BC}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{765E12A0-C6ED-4B62-B613-B5B49B2E9FCF}"
+        name="Mappings Applied Actions">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="6E9D2AB7759D4E01BCF36C2613621763"
+            templateid="{0CE750B5-DA3F-418C-AB21-C7B638C6579D}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="FABBEF1E3D3B49E3A5C7DBF6F7526A10"
+            insertoptionid="{3000670E-AF8B-4C62-8DDD-712122A70C86}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{AF9B4DE7-5968-4AF2-934B-12C6F31F724D}"
+        name="Value Accessor Sets">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="D94CDD5391A441BB9D75B9648397F37F"
+            templateid="{95C05710-ED6E-49C0-8A56-FC571D2E93BB}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="7F85EC8E72854C9B8B4FAD92D88A552D"
+            insertoptionid="{69263FF3-870D-4236-B272-49BE025DE350}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{D33D37A7-C8DF-49BD-9E7C-845133F0A68F}"
+        name="Value Accessors">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="0976A16DCBAA4F35833DC505FAA74EB3"
+            templateid="{DDA88B55-EFBE-455D-9370-24B74189C8AE}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="96184533C6E94B749CF871B02FE3F20C"
+            insertoptionid="{4DEA4F3C-EAC7-4331-BCC9-433A9ECF42F0}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{174F8E60-11EA-423A-8844-0C3DF612E00F}"
+        name="Value Readers">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="9B2E1F801484452BA9D46B28B105035B"
+            templateid="{63778782-73FF-4019-A575-6D1334890717}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="7E2D72C6C7674B579879E40CE3D99C9B"
+            insertoptionid="{8037493A-92AA-4EA5-8400-175791677243}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{315088BD-93FA-4041-8B0B-EED6748CE41D}"
+        name="Value Writers">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="DD16B93AB56A41C5AE6C0F4E49582E7C"
+            templateid="{CF62FCA3-35E9-45DF-8377-9F61BA7877D0}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="BD8866D4037C499296E67608A85BD0B6"
+            insertoptionid="{AB249EF4-4CBC-4B3F-BF12-11B31AB1DB52}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{089AAB15-838B-4CDF-BA89-B4FC2900B065}"
+        name="SQL Tenant Settings">
+        <conditions>
+          <and
+            uid="DA05824B5501441FAAB1756F7B17EF80">
+            <condition
+              id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+              uid="10E73158B9974B2CAF5C341D7A10B1BC"
+              templateid="{E068ECCD-84C3-4B7B-8389-7FE22AD36219}" />
+            <condition
+              id="{5CD2292C-32AC-4976-AA4F-A741555D22F8}"
+              uid="DFE1388A769C413BBE22A5C7175A349B"
+              except="true"
+              query="./*[@@templateid='{904C9DEA-2D74-4C0D-A2E7-48E2194B9CE8}']" />
+          </and>
+        </conditions>
+        <actions>
+          <action
+            id="{918FFCF0-F9E1-4DB6-A191-3EFA5A91C583}"
+            uid="7F764F2F6ED64BA9854D92F772CD2615"
+            insertoptionid="{791D65B5-744F-409C-B548-1B8E697B126B}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{C156578B-1BF4-4703-91B8-22CB782E6A28}"
+        name="Add Object to Batch Rules">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="39F8C827724C41B085B98F3F84344465"
+            templateid="{AA489AA3-76DB-4115-B015-B34C7D74A4AE}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="B10290808D054756B5594E8E54DE907A"
+            insertoptionid="{BEAFCB31-BCD5-41DF-94BF-EB511287242F}" />
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="F595605CAEC642E1B76E44E08486DC3F"
+            insertoptionid="{715E712F-8347-4DD6-BBFE-345222323202}" />
+        </actions>
+      </rule>
+      <rule
+        uid="{7F3E3288-A9CA-4428-8587-8AB1F24C53F5}"
+        name="Filter Expressions">
+        <conditions>
+          <condition
+            id="{5DE6D53E-EA62-4D17-8BDD-FEBCD80AC07B}"
+            uid="329ECB6AD57847A7A250BFD3CFBCB4F2"
+            templateid="{B93F459B-9DDB-4B08-9C5E-B278A8394BDA}" />
+        </conditions>
+        <actions>
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="920DB566788E442A9A4DE42198E4E3D9"
+            insertoptionid="{BD5AA35A-055A-4273-B8B1-4B202A4C65C1}" />
+          <action
+            id="{C00680C2-6BEF-4AE8-9F34-5D142308E6F5}"
+            uid="1CCCD09937834900B62CF1AD031637AB"
+            insertoptionid="{604D4174-990F-49C9-9123-C4CBA9997650}" />
+        </actions>
+      </rule>
+    </ruleset>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170826T211530Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Anonymous
+    - ID: "9e0287d9-af90-41ad-8d36-332375e194d6"
+      Hint: Name
+      Value: "Add insert options for the Data Exchange - SQL Provider provider for the Data Exchange Framework"

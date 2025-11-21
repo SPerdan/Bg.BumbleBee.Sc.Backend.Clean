@@ -1,0 +1,1 @@
+359479 Incorrect data source when adding some renderings on the Experience Editor

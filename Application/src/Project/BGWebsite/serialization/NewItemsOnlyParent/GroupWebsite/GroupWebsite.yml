@@ -1,0 +1,170 @@
+﻿---
+ID: "9441a0b5-58ac-484f-9781-b9c385f26080"
+Parent: "66a1aed3-af69-4bca-b421-71c1e6331a98"
+Template: "60615f8d-2c83-44a0-9705-676911530d9f"
+Path: /sitecore/content/BGTenant/GroupWebsite
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1639c8ab-e174-4607-b546-ab22fc8761de"
+      Hint: Disclaimers
+      Value: 
+    - ID: "22f196b4-cd77-4440-81b7-23624cb89be1"
+      Hint: Banner Css
+      Value: 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200207T132023Z
+    - ID: "284a24df-07ac-47c3-9b62-7642bc458fcd"
+      Hint: Enable Control
+      Type: Checkbox
+      Value: 1
+    - ID: "363d9094-0035-409b-a6c4-98a74d393e22"
+      Hint: Google Tag No Script
+      Value: |
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3MFK7" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "61844663-0940-4cdd-b15d-51202a1e9d1c"
+      Hint: Google Tag Script
+      Value: |
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-K3MFK7');</script>
+        <!-- End Google Tag Manager -->
+    - ID: "64a5d4a7-8a07-42c3-a807-c4c809671664"
+      Hint: List of Component JS Pairs
+      Type: Treelist
+      Value: |
+        {8278E10D-6024-4225-9AEF-7F53D209F6A6}
+        {0CE4833C-231C-41F2-BE72-247836D783EE}
+    - ID: "745a364a-89d8-4952-948b-a7af0d803eae"
+      Hint: Show Disclaimers
+      Type: Checkbox
+      Value: 0
+    - ID: "7e55af21-d8aa-432b-8be3-56125d57825a"
+      Hint: OG Site Name
+      Value: Berkeley Group
+    - ID: "98e311c0-2036-4335-b3d9-d3126078df20"
+      Hint: Banner Html
+      Value: 
+    - ID: "9ad9f113-f8c7-4873-a4b7-8cbd41601949"
+      Hint: Twitter Site Name
+      Value: @BerkeleyGroupUK
+    - ID: "b2166dc5-80b1-490e-96dc-69bfcecbe593"
+      Hint: CSS
+      Value: |
+        <!-- bundle custom css -->
+        <link rel="preload" as="style" href="/assets/css/styles.min.css?v={assetVersion}">
+        <!-- end main css --> 
+        <!-- bundle css for vendors-->
+        <link rel="preload" as="style" href="/assets/css/bundle-vendors.min.css?v={assetVersion}">
+        <link rel="stylesheet" href="/assets/css/styles.min.css?v={assetVersion}">
+        <link rel="stylesheet" href="/assets/css/bundle-vendors.min.css?v={assetVersion}">
+    - ID: "c020e73c-0ef6-4e3a-8e7c-10394abfd854"
+      Hint: Domain URL
+      Value: 
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script src="/Assets/scripts/bundle-vendors-min.js?v={assetVersion}"></script>
+        <script src="/Assets/scripts/bundle-min.js?v={assetVersion}"></script>
+        <script>
+        if(document.getElementById('mp-menu')){
+        new mlPushMenu(document.getElementById('mp-menu'), document.getElementById('trigger'), {
+        type: 'cover'
+        });
+        }
+        </script>
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20220630T084052:637921752529313537Z"
+    - ID: "284a24df-07ac-47c3-9b62-7642bc458fcd"
+      Hint: Enable JS Component Controls
+      Type: Checkbox
+      Value: 0
+    - ID: "64a5d4a7-8a07-42c3-a807-c4c809671664"
+      Hint: List of Component JS Pairs
+      Type: Treelist
+      Value: "{8278E10D-6024-4225-9AEF-7F53D209F6A6}"
+    - ID: "655bba42-43ed-488c-b15b-5f51a5f93181"
+      Hint: mhpJS
+      Value: |
+        <script src="/assets/scripts/bundle-vendors-min.js?v={assetVersion}"></script>
+        <script src="/assets/scripts/bundle-min.js?v={assetVersion}"></script>
+        <script>
+        if(document.getElementById('mp-menu')){
+        new mlPushMenu(document.getElementById('mp-menu'), document.getElementById('trigger'), {
+        type: 'cover'
+        });
+        }
+        </script>
+    - ID: "701ec2aa-86a4-408a-b25d-491ef0194464"
+      Hint: MHPCSS
+      Value: |
+        <!-- bundle custom css -->
+        <link rel="preload" as="style" href="/assets/css/styles.min.css?v={assetVersion}">
+        <!-- end main css --> 
+        <!-- bundle css for vendors-->
+        <link rel="preload" as="style" href="/assets/css/bundle-vendors.min.css?v={assetVersion}">
+        <link rel="stylesheet" href="/assets/css/styles.min.css?v={assetVersion}">
+        <link rel="stylesheet" href="/assets/css/bundle-vendors.min.css?v={assetVersion}">
+    - ID: "72e0d4e9-88b4-4c1f-b3dd-e502553d84a6"
+      Hint: FooterMarkup
+      Value: |
+        <div class="be-ix-link-block"><!--Link Block Targeting Div --></div>
+    - ID: "98e311c0-2036-4335-b3d9-d3126078df20"
+      Hint: Banner Html
+      Value: 
+    - ID: "9e1e01f9-fa20-4376-8db1-a07cbc1e338d"
+      Hint: Enable
+      Type: Checkbox
+      Value: 0
+    - ID: "a5ae711e-8579-4903-b9a5-c96d98fad2ef"
+      Hint: Show Banner
+      Type: Checkbox
+      Value: 0
+    - ID: "b2166dc5-80b1-490e-96dc-69bfcecbe593"
+      Hint: CSS
+      Value: |
+        <!-- bundle custom css -->
+        <link rel="preload" as="style" href="/assets/css/bgstyles.min.css?v={assetVersion}">
+        <!-- end main css --> 
+        <!-- bundle css for vendors-->
+        <link rel="preload" as="style" href="/assets/css/bundle-vendors.min.css?v={assetVersion}">
+        <link rel="stylesheet" href="/assets/css/bgstyles.min.css?v={assetVersion}">
+        <link rel="stylesheet" href="/assets/css/bundle-vendors.min.css?v={assetVersion}">
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script src="/assets/scripts/bundle-vendors-min.js?v={assetVersion}"></script>
+        <script src="/assets/scripts/bundle-bg-min.js?v={assetVersion}"></script>
+        <script>
+        if(document.getElementById('mp-menu')){
+        new mlPushMenu(document.getElementById('mp-menu'), document.getElementById('trigger'), {
+        type: 'cover'
+        });
+        }
+        </script>
+    - ID: "f53d98b2-70b4-4f3b-8cb1-ff248b1011dd"
+      Hint: Script
+      Value: |
+        <script src="//cdn.bc0a.com/autopilot/f00000000319846/autopilot_sdk.js"></script>

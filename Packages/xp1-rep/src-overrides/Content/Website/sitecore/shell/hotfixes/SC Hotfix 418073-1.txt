@@ -1,0 +1,1 @@
+67861 Some fields are not updated immediately when using the Field Editor Button

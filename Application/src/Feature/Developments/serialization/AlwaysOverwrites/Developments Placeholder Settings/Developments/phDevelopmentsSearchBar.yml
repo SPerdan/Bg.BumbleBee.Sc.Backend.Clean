@@ -1,0 +1,22 @@
+﻿---
+ID: "4da473c0-6a4e-4ea9-a11c-7f1e9122fe71"
+Parent: "20ca30c7-4f66-40b6-a81a-895dd9418c76"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/Developments/phDevelopmentsSearchBar
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phDevelopmentsSearchBar
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: "{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200603T142759Z

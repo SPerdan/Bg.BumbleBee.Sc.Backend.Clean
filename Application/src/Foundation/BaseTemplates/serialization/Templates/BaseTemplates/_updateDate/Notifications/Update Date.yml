@@ -1,0 +1,21 @@
+﻿---
+ID: "aef7f17c-9daf-4ef8-af1c-d1e85aaf81cd"
+Parent: "1d859e42-fe55-48bd-afd9-b7247ff30cbf"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/BaseTemplates/_updateDate/Notifications/Update Date
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Datetime
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201119T112602Z

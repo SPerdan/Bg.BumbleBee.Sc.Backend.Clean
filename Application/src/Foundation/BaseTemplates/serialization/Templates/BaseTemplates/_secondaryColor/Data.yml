@@ -1,0 +1,14 @@
+﻿---
+ID: "f70f3154-fd03-48c7-80a5-af20d827649e"
+Parent: "d7958fc8-2bd5-4660-bb16-6a60b3008897"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_secondaryColor/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T155542Z

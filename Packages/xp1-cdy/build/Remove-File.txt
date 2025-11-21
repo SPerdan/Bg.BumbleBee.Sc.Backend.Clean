@@ -1,0 +1,26 @@
+﻿# Format of file is <FileSpec>[\*]
+#   <FileSpec>   file specification from base folder of .zip file
+#
+# e.g. Content\Website\sitecore\admin   
+#      - deletes the folder and all its contents
+# e.g. Content\Website\sitecore\admin\* 
+#      - deletes the files inside the folder but not the subsequent folders and their files
+#
+# The following files exist in the package and need to be removed
+#
+
+#Security hardening: PhantomJS and security hardening (Increase security on content delivery servers) [https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/security_hardening/configuring/phantomjs_and_security_hardening]
+#Content\Website\App_Data\tools\phantomjs
+
+#Security hardening: Improve the security of the website folder [https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/security_hardening/configuring/improve_the_security_of_the_website_folder]
+Content\Website\App_Data\debug
+Content\Website\App_Data\logs
+Content\Website\App_Data\packages
+Content\Website\App_Data\tools
+Content\Website\App_Data\viewstate
+
+# Sitecore Security Patch - KB1002925
+Content\Website\bin\Sitecore.Mvc.DeviceSimulator.dll
+
+# Sitecore Security Patch - KB1003018
+Content\Website\sitecore modules\Web\ExperienceExplorer\Dialogs\SelectUser.xaml.xml

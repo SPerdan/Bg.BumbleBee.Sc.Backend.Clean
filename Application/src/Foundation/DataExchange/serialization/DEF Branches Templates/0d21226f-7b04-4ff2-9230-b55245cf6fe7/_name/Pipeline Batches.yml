@@ -1,0 +1,14 @@
+﻿---
+ID: "25313451-393c-4f1d-b8a8-fa383ca8aa77"
+Parent: "3921635f-ae3f-445c-a7de-5ae5f80590c3"
+Template: "cd055acb-8a99-48e0-9e7d-449405c44d4b"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Empty Data Exchange Tenant Branch/$name/Pipeline Batches
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160508T001348Z

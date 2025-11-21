@@ -1,0 +1,25 @@
+﻿---
+ID: "3a3d3c42-a47a-457e-8846-ad59ce9d80c9"
+Parent: "33c2d715-ca92-45e9-96f8-af420535ce12"
+Template: "2a3e91a0-7987-44b5-ab34-35c2d9de83b9"
+Path: /sitecore/layout/Renderings/Feature/OperationFeedback/DisplayMessagesStatus
+DB: master
+SharedFields:
+- ID: "ded9e431-3604-4921-a4b3-a6ec7636a5b6"
+  Hint: Controller Action
+  Value: GetOperationStatus
+- ID: "e64ad073-dfcc-4d20-8c0b-fe5aa6226cd7"
+  Hint: Controller
+  Value: BG.Feature.OperationFeedback.Controllers.OperationStatusMessagesController, BG.Feature.OperationFeedback
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201119T133803Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

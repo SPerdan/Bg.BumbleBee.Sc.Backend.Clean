@@ -1,0 +1,21 @@
+﻿---
+ID: "a9298827-6d29-4fa3-97a2-440e600ec7bd"
+Parent: "a4d3f3d1-c5ba-4544-836b-9fbf89d6d63b"
+Template: "a4d3f3d1-c5ba-4544-836b-9fbf89d6d63b"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Conditions/Has Facet Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Expressions.HasFacetExpressionConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "94baef4f-14bb-41db-999b-c98309536305"
+  Hint: ConditionOperator
+  Value: "{F28ADAEE-33DD-4AB3-A5CD-B27FCE775301}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171122T163443Z

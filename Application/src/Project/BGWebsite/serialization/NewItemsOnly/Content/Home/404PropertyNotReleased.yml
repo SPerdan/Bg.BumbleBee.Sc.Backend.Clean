@@ -1,0 +1,28 @@
+﻿---
+ID: "a72a36d2-9950-4077-b5cc-2e42e6c4e2cb"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "2f82e494-a50d-4104-a762-e131247babc5"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/404PropertyNotReleased
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20210210T125659:637485586191177309Z"
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p><strong>The property cannot be found</strong></p>
+        <p>
+        The property you are looking for might have been removed, had its name changed, or is temporarily unavailable.
+        </p>
+        <p>
+        Please try the following:
+        </p>
+        <ul class="user-action-list">
+            <li><a href="#" class="link--default return-link">Click here</a> to return to the previous page</li>
+            <li><a href="/" class="link--default">Click here</a> to go to the Home page</li>
+        </ul>
+        <p>-404</p>

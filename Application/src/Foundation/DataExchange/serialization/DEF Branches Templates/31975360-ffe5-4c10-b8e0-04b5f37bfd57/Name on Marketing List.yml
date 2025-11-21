@@ -1,0 +1,18 @@
+﻿---
+ID: "37fbb033-0e52-49cd-b045-b1874f9cdc86"
+Parent: "31975360-ffe5-4c10-b8e0-04b5f37bfd57"
+Template: "0687ca5b-1d0a-4f44-8fbf-90cffc2a5620"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/Marketing List Common Data/Name on Marketing List
+DB: master
+SharedFields:
+- ID: "d96ba14c-06b8-4660-a697-5cfccaf0edc9"
+  Hint: PropertyName
+  Value: Name
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171227T115540Z

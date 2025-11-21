@@ -1,0 +1,14 @@
+﻿---
+ID: "34ab76e9-d3e5-46e5-9100-c52c76181ab2"
+Parent: "31c1c9f0-25b7-49c5-afcb-7f44fca5737b"
+Template: "31c1c9f0-25b7-49c5-afcb-7f44fca5737b"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Folders/xConnect Mappings Applied Action Rules Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170613T154819Z

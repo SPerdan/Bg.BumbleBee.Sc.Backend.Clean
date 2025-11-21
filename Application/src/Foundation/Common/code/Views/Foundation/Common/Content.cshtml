@@ -1,0 +1,85 @@
+﻿@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.QueryStringsManager.Utils
+@using BG.Foundation.Dictionary.Helpers
+@using System.Web.Mvc.Html
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using BG.Foundation.BaseTemplates
+
+@model string
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+@Html.Sitecore().Placeholder(Model)
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+@Html.Sitecore().ControllerRendering("OperationStatusMessages", "GetOperationStatus")
+
+@{
+    var currentItemTemplate = Sitecore.Context.Item.TemplateID;
+    var itemName = Sitecore.Context.Item.Name;
+
+    var showDisclaimer = false;
+    var showPageDisclaimer = false;
+    var disclaimerHeader = "";
+    var disclaimerHtml = "";
+
+    if (currentItemTemplate == Templates.DevelopmentsPages.DevelopmentPage.ID
+        || currentItemTemplate == BG.Feature.Developments.Templates.Pages.PhasePage.ID
+        || currentItemTemplate == BG.Feature.Developments.Templates.Pages.PropertyPage.ID
+        || currentItemTemplate == BG.Feature.Developments.Templates.Pages.CommercialUnitPage.ID
+        || currentItemTemplate == BG.Feature.Developments.Templates.Pages.DevelopmentLandingPage.ID
+        || currentItemTemplate == Templates.MyHomePlusPages.MyHomePlusDevelopmentPage
+        || currentItemTemplate == Templates.MyHomePlusPages.MyHomePlusPropertyPage
+        || (currentItemTemplate == Templates.MyHomePlusPages.MyHomePlusGenericPage
+        && itemName == BG.Foundation.Common.Constants.MHPPageItemNames.MHPAboutMyDevelopmentPageName))
+    {
+
+        var settingsItem = Sitecore.Context.Database.GetItem(Sitecore.Context.Site.ContentStartPath);
+        var disclaimerControl = settingsItem.Fields[Templates.Disclaimer.Fields.Visible];
+        if (disclaimerControl != null)
+        {
+            showDisclaimer = ((CheckboxField)disclaimerControl).Checked;
+            if (showDisclaimer)
+            {
+                disclaimerHeader = settingsItem.Fields[Templates.Disclaimer.Fields.DisclaimerHeader].Value.Trim();
+                var genericDisclaimerHtml = settingsItem.Fields[Templates.Disclaimer.Fields.GenericHTML].Value.Trim();
+                var bespokeDisclaimerHtml = Sitecore.Context.Item.Fields[Templates.Disclaimer.Fields.BespokeHTML].Value.Trim();
+
+                if (bespokeDisclaimerHtml != null && genericDisclaimerHtml != null)
+                {
+                    disclaimerHtml = bespokeDisclaimerHtml + genericDisclaimerHtml;
+                }
+                else if (genericDisclaimerHtml != null)
+                {
+                    disclaimerHtml = genericDisclaimerHtml;
+                }
+            }
+        }
+    }
+
+    if (currentItemTemplate == BG.Foundation.BaseTemplates.Templates.BgWebsite.Page.ID)
+    {
+        var settingsItem = Sitecore.Context.Item;
+        var disclaimerControl = settingsItem.Fields[BG.Foundation.BaseTemplates.Templates.BgWebsite.Page.Fields.ShowPageDisclaimer];
+        showPageDisclaimer = ((CheckboxField)disclaimerControl).Checked;
+        if (showPageDisclaimer)
+        {
+            if (settingsItem != null)
+            {
+                disclaimerHeader = settingsItem[BG.Foundation.BaseTemplates.Templates.BgWebsite.Page.Fields.PageDisclaimerHeader].Trim();
+                disclaimerHtml = settingsItem[BG.Foundation.BaseTemplates.Templates.BgWebsite.Page.Fields.PageDisclaimer].Trim();
+            }
+        }
+    }
+
+    if ((showDisclaimer || showPageDisclaimer) && !string.IsNullOrWhiteSpace(disclaimerHeader) && !string.IsNullOrWhiteSpace(disclaimerHtml))
+    {
+        <div class="main-container">
+            <div sc-test="paragraph-component" class="simple-callout-component disclaimer-component">
+                <h3>@Html.Raw(disclaimerHeader)</h3>
+                @Html.Raw(disclaimerHtml)
+            </div>
+        </div>
+    }
+}

@@ -1,0 +1,23 @@
+﻿---
+ID: "413541f9-46aa-4241-ace0-d2e535de97ee"
+Parent: "a04c4e2b-7230-4548-9c34-bad454cc0c78"
+Template: "a04c4e2b-7230-4548-9c34-bad454cc0c78"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Step Override Actions/Base Templates/Base Pipeline Step Override Actions/__Standard Values
+DB: master
+SharedFields:
+- ID: "506bad49-3da6-474c-acb5-7bcb509bfbd7"
+  Hint: Enabled
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170707T134557Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,23 @@
+﻿---
+ID: "66478e54-b8fa-471d-841c-68b7ad026934"
+Parent: "65f5ec7c-69fa-418f-9679-fc5fdb94b01a"
+Template: "65f5ec7c-69fa-418f-9679-fc5fdb94b01a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Folders/Folders for Data Access/Value Readers Providers Root/__Standard Values
+DB: master
+SharedFields:
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160504T222010Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

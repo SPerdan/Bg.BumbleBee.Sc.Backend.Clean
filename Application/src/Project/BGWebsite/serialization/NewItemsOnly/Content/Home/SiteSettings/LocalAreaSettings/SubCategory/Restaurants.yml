@@ -1,0 +1,25 @@
+﻿---
+ID: "6ef55b92-5d59-427a-81a2-be931ffa30a5"
+Parent: "bb92d6cf-be7b-4cb2-9b5b-e89225446feb"
+Template: "d8e11f94-a14f-44e1-9fd8-eabcd6f29279"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/LocalAreaSettings/SubCategory/Restaurants
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200521T155745Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Restaurants
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{C663C494-D16B-43FF-B9CD-A9B00A83617C}" />

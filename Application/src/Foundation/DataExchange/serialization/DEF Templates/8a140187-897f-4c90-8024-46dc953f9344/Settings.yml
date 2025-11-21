@@ -1,0 +1,14 @@
+﻿---
+ID: "ea8c2d78-feaa-48e4-864a-a55d17403795"
+Parent: "8a140187-897f-4c90-8024-46dc953f9344"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect Entity Facet Property Value Accessor/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170303T120844Z

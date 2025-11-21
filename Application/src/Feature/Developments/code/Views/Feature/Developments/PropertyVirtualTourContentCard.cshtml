@@ -1,0 +1,61 @@
+﻿@using BG.Feature.Developments;
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using Sitecore.Shell
+@using Sitecore.Data.Items
+@using Sitecore.Configuration;
+
+@{
+    LinkField linkField = Model != null ? Model.Fields[Templates.PropertyVirtualTourContentCard.Fields.Link] : null;
+
+    var defaultWidth = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemByPath(Settings.GetSetting(BG.Feature.PageContent.Constants.DisplaySizeSettings.VirtualTour.DefaultWidth));
+    var defaultHeight = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemByPath(Settings.GetSetting(BG.Feature.PageContent.Constants.DisplaySizeSettings.VirtualTour.DefaultHeight));
+
+    var width = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Width_FieldName, false, defaultWidth[BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value]);
+    var height = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Height_FieldName, false, defaultHeight[BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value]);
+
+    var sandbox = "allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation";
+}
+
+@{
+    if (Model != null)
+    {
+        <div class="main-container">
+            <div sc-test="paragraph-component" class="simple-callout-component themeable ">
+                <h2>@DictionaryHelper.Dictionary("/PropertyVirtualTourHeader", "Virtual Tour")</h2>
+            </div>
+            <div class="grid" sc-test="1-Column">
+                <div class="col col-12 col-lg">
+                    <div sc-test="virtual-tour-content-card" class="virtual-tour-content-card">
+                        <div class="iframe-wrap">
+                            @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                            {
+                                if (string.IsNullOrWhiteSpace(linkField.Url))
+                                {
+                                    @DictionaryHelper.Dictionary("/EmptyComponentWithoutList", "Oops! This component seems to be empty.")
+                                }
+                                else
+                                {
+                                    <iframe class="iframe iframe-noscroll"
+                                            src="@linkField.Url" title="@linkField.Title" width="@width" height="@height"
+                                            loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation">
+                                    </iframe>
+                                }
+                            }
+                            else if (!string.IsNullOrWhiteSpace(linkField.Url))
+                            {
+                                <iframe class="iframe iframe-noscroll"
+                                        src="@linkField.Url" title="@linkField.Title" width="@width" height="@height" allow="fullscreen"
+                                        loading="lazy" sandbox="@sandbox">
+                                </iframe>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    }
+}

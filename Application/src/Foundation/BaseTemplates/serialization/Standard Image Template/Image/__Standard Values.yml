@@ -1,0 +1,22 @@
+﻿---
+ID: "482c3a4c-b1df-4816-9c04-1711af2f58d2"
+Parent: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: /sitecore/templates/System/Media/Unversioned/Image/__Standard Values
+DB: master
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: 
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20121130T031800Z

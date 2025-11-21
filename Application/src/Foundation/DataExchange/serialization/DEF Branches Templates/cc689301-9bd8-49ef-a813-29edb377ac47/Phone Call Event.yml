@@ -1,0 +1,29 @@
+﻿---
+ID: "b4797fea-38ae-44d8-a224-a46ce3cd511d"
+Parent: "cc689301-9bd8-49ef-a813-29edb377ac47"
+Template: "af19dedc-424e-4f0a-b63a-f019f7028173"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/XObject Mapping Settings/XObject Mapping Definitions/Event Mappings for Dynamics Activities/Phone Call Event
+DB: master
+SharedFields:
+- ID: "4898316b-1f30-4bfb-9dd1-30c4f73b68aa"
+  Hint: MappingExcludeConditions
+  Type: Treelist
+  Value: 
+- ID: "5b201868-7720-4a15-8337-4cbc3f1af606"
+  Hint: ClrType
+  Value: Sitecore.DataExchange.Tools.DynamicsConnect.Events.PhoneCallEvent, Sitecore.DataExchange.Tools.DynamicsConnect
+- ID: "5be4c643-d7f9-4640-bdec-02c5cbd9c23e"
+  Hint: MappingIncludeConditions
+  Type: Treelist
+  Value: "{D2589529-5D3F-4B62-A7FC-C7C52375E3B2}"
+- ID: "8ca65b77-1164-4364-ba31-43428a762d4c"
+  Hint: MappingSetForProperties
+  Value: "{34BCD3B2-FA59-429E-BC22-B97FC9BF376B}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T130508Z

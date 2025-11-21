@@ -1,0 +1,14 @@
+﻿---
+ID: "655a79e5-c976-47fe-94b8-699187ea8502"
+Parent: "95e41c71-c17d-4013-85b3-66441ac6bc35"
+Template: "623f92cb-a8be-460f-b308-0d823432a6e4"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Guid Formats
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170919T171603Z

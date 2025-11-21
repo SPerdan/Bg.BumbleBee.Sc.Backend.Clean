@@ -1,0 +1,26 @@
+﻿---
+ID: "70cbf3c3-ed73-4eb7-a05f-471306c0208d"
+Parent: "e7b08739-de54-4267-8e95-fede9974dea1"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MhpUpgrades/StatusTooltips/Pending
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: Pending
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: Pending Confirmation
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210720T134704Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

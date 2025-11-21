@@ -1,0 +1,38 @@
+parameters:
+  - name: certName
+    type: string
+  - name: pipelineTaskExecution
+    default: "quick"
+    type: string
+
+steps:
+  - checkout: none
+
+  - task: DownloadSecureFile@1
+    name: PfxFile
+    displayName: Download secure file
+    inputs:
+      secureFile: ${{ parameters.certName }}
+      retryCount: 5
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: deploy
+      targetPath: $(Pipeline.Workspace)/deploy
+
+  - task: PowerShell@1
+    displayName: Check Task Execution
+    inputs:
+      scriptType: inlineScript
+      arguments: -Variable 'pipelineTaskExecution' -ValidValues ('all', 'db', 'apps', 'quick', 'unicorn') -Value '${{ parameters.pipelineTaskExecution }}' -Message '{0} value "{1}" is not valid.'
+      inlineScript: |
+        param ($Variable, $ValidValues, $Value, $Message)
+        if ($ValidValues -notcontains $Value) {
+            Write-Error ($Message -F $Variable, $Value) -EA Stop
+        }
+
+  - task: PowerShell@2
+    displayName: Check if Cert Validity
+    inputs:
+      filePath: $(Pipeline.Workspace)/deploy/scripts/Test-CertificateIsValid.ps1
+      arguments: -CertificateFile '$(PfxFile.secureFilePath)' -CertificatePassword '$(env-cert-password)'

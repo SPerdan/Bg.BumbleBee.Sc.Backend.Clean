@@ -1,0 +1,60 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using BG.Feature.Developments.Models
+@using Sitecore.Mvc
+
+@model PropertyImageCarousel
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+<div class="overlap-container">
+    @{
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            if (Model == null)
+            {
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            }
+            else
+            {
+                <div>
+                    @Html.Partial("~/Views/Feature/Developments/Video.cshtml", Model)
+                </div>
+
+                <div class="experience-editor-placeholder-wrapper themeable">
+                    @if (ItemExtensions.IsMyHomePlusItem(Sitecore.Context.Item))
+                    {
+                        @Html.Sitecore().Placeholder("mhpVideoHeaderOverlay")
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Placeholder("phVideoHeaderOverlay")
+                    }
+                </div>
+            }
+        }
+        else
+        {
+            if (Model != null)
+            {
+                <div>
+                    @Html.Partial("~/Views/Feature/Developments/Video.cshtml", Model)
+                </div>
+
+                <div class="themeable">
+                    @if (ItemExtensions.IsMyHomePlusItem(Sitecore.Context.Item))
+                    {
+                        @Html.Sitecore().Placeholder("mhpVideoHeaderOverlay")
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Placeholder("phVideoHeaderOverlay")
+                    }
+                </div>
+            }
+        }
+    }
+
+    @Html.Sitecore().Placeholder("phDevelopmentsSearchBar")
+</div>
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

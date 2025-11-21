@@ -1,0 +1,14 @@
+﻿---
+ID: "9b932ccb-86b1-4b13-afd2-68d3df703936"
+Parent: "39d1e98e-6e8a-44c5-9598-c1fe49298f43"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/Image Carousel
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230814T092656Z

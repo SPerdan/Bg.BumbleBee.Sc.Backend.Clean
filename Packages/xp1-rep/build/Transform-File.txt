@@ -1,0 +1,20 @@
+﻿# Format of file is <FileSpec> | <XDT>
+#   <FileSpec>   file specification from base folder of .zip file of XML configuration file
+#   <XDT>        file specification of XDT transformation file
+#
+# e.g. Content\Website\App_Config\Include\someconfig.config | transforms\someconfig.transforms.config
+#      - takes someconfig.config and applt XDT transformations as specified within someconfig.transforms.config.
+#
+# The following files exist in the package and need to be transformed
+#
+
+parameters.xml | transforms\#webdeploy\parameters.transform.xml
+
+Content\Website\Web.config | transforms\Web.transform.config
+
+Content\Website\App_Config\ConnectionStrings.config | transforms\App_Config\ConnectionStrings.transform.config
+Content\Website\App_Config\Sitecore.config | transforms\App_Config\Sitecore.transform.config
+Content\Website\App_Config\Sitecore\Marketing.Tracking\Sitecore.Analytics.Tracking.config | transforms\App_Config\Sitecore\Marketing.Tracking\Sitecore.Analytics.Tracking.transform.config
+Content\Website\App_Config\Sitecore\Marketing.xDB\Sitecore.Analytics.config | transforms\App_Config\Sitecore\Marketing.xDB\Sitecore.Analytics.transform.config
+#Content\Website\App_Config\Sitecore\DeviceDetection.Client\Sitecore.CES.DeviceDetection.config | transforms\App_Config\Sitecore\DeviceDetection.Client\Sitecore.CES.DeviceDetection.transform.config
+Content\Website\App_Config\Sitecore\CMS.Core\Sitecore.Commands.config | transforms\App_Config\Sitecore\CMS.Core\Sitecore.Commands.transform.config

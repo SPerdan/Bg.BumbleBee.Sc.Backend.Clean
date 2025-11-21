@@ -1,0 +1,23 @@
+﻿---
+ID: "70cc57ad-da1f-4143-85f6-cc5adc3c5bf5"
+Parent: "71af4c9c-9201-43f2-a0c0-fa96bbcd9e18"
+Template: "71af4c9c-9201-43f2-a0c0-fa96bbcd9e18"
+Path: /sitecore/templates/Foundation/CommonTemplates/PropertyTableIcon/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210426T093744Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

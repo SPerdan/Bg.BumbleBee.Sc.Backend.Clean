@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <!-- remove unwanted parameters -->
+  <!-- amend scope for existing parameters -->
+  <parameter>
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Security Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Web Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Reference Data Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Experience Forms Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='EXM Master Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Cloud Search Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='SOLR Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Messaging Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Application Insights Instrumentation Key']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Redis Sessions']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Collection']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XDB Reference Data Client']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XDB MA Ops Client']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Collection Certificate']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XDB Reference Data Client Certificate']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XDB MA Ops Client Certificate']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='EXM Cryptographic Key']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='EXM Authentication Key']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\Azure\\Sitecore\.Cloud\.ApplicationInsights\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Application Insights Role']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\Web\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Allow Invalid Client Certificates']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\Web\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Search Provider']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\Web\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Store Sitecore Counters In Application Insights']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\Web\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Use Application Insights']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\Owin\.Authentication\.IdentityServer\\Sitecore\.Owin\.Authentication\.IdentityServer\.config$" xdt:Transform="SetAttributes(kind,scope)" xdt:Locator="XPath(//parameter[@name='Sitecore Identity Authority']/parameterEntry[1])" />
+    <parameterEntry type="TextFile" scope="^Website\\App_Data\\license\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='License Xml']/parameterEntry[1])" />
+  </parameter>
+  <!-- add new parameters -->
+  <!-- Security hardening: Protect media requests [https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/security_hardening/configuring/protect_media_request] -->
+  <parameter name="Media Request Protection SharedSecret" description="Media Request Protection SharedSecret" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\CMS.Core\\Sitecore\.Media\.RequestProtection\.config$" match="/configuration/sitecore/settings/setting[@name='Media.RequestProtection.SharedSecret']/@value" />
+  </parameter>
+  <!-- Security hardening: Improve the security of the website folder [https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/security_hardening/configuring/improve_the_security_of_the_website_folder] -->
+  <parameter name="Data Folder Path" description="Data Folder Path" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\.config$" match="/sitecore/sc.variable[@name='dataFolder']/@value" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\Azure\\Sitecore\.Common\.DataFolder\.config$" match="/configuration/sitecore/sc.variable[@name='dataFolder']/*[local-name()='attribute' and namespace-uri()='http://www.sitecore.net/xmlconfig/']/text()" />
+  </parameter>
+  <!-- Project: Application Warm Up -->
+  <parameter name="Application Default HostName" description="Application Default HostName" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.webServer/applicationInitialization/add[@initializationPage='/sitecore/service/heartbeat.aspx' and @hostName='localhost']/@hostName" />
+  </parameter>
+  <!-- Specify Environment and PackageVersion/Release Name -->
+  <parameter name="Environment Name" description="Environment Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/appSettings/add[@key='Environment']/@value" />
+  </parameter>
+  <parameter name="PackageVersion Name" description="PackageVersion Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/appSettings/add[@key='PackageVersion']/@value" />
+  </parameter>
+  <!-- CDN configuration -->
+  <parameter name="CDN Media MediaLinkServerUrl" description="CDN Media MediaLinkServerUrl" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\App_Config\\Include\\CDN\\CDN\.config$" match="/configuration/sitecore/settings/setting[@name='Media.MediaLinkServerUrl']/patch:attribute/text()" />
+  </parameter>
+  <!-- Add User profile context database Connection String-->
+  <parameter name="User Profile Context Connection String" description="User Profile Context Connection String" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" match="//connectionStrings/add[@name='UserProfileContext']/@connectionString" />
+  </parameter>
+  <!-- Add User profile Dynamics Connection String-->
+  <parameter name="Add User profile Dynamics Connection String" description="Add User profile Dynamics Connection String" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" match="//connectionStrings/add[@name='ConnectDynamicsOData']/@connectionString" />
+  </parameter>
+  <parameter name="Custom Cache Web Data Size" description="Custom Cache Web Data Size" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\App_Config\\Include\\custom\.caching\.config" match="/configuration/sitecore/databases/database[@id='web']/cacheSizes[@role:require='ContentDelivery']/data/text()" />
+  </parameter>
+  <parameter name="Custom Cache Web Items Size" description="Custom Cache Web Items Size" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\App_Config\\Include\\custom\.caching\.config" match="/configuration/sitecore/databases/database[@id='web']/cacheSizes[@role:require='ContentDelivery']/items/text()" />
+  </parameter>
+  <parameter name="Custom Cache Web Prefetch Size" description="Custom Cache Web Prefetch Size" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\App_Config\\Prefetch\\Webdb\.config" match="/configuration/cacheSize/text()" />
+  </parameter>
+  <parameter name="Custom Session Pooling Interval" description="Custom Session Pooling Interval in Seconds" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.web/sessionState/providers/add[@name='redis']/@pollingInterval" />
+  </parameter>
+  <parameter name="Custom Session Pooling Expiration Timeout" description="Custom Session Pooling Expiration Timeout In Seconds" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.web/sessionState/providers/add[@name='redis']/@pollingExpirationTimeout" />
+  </parameter>
+  <parameter name="Custom Session Max Concurrency Level" description="Custom Session Maximum Concurrency Level" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.web/sessionState/providers/add[@name='redis']/@maxConcurrencyLevel" />
+  </parameter>
+  <parameter name="Custom Tracker Reference Data Client API Timeout" description="Custom Tracker Reference Data Client API Timeout" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\App_Config\\Sitecore\\Marketing.Xdb.ReferenceData.Client\\Sitecore\.Xdb\.ReferenceData\.Client\.config$" match="/configuration/sitecore/xdb.referenceData.client/timeoutHttpClientModifier/param[@name='timeout']/text()" />
+  </parameter>
+  <!-- Add api token for securing Sitecore exposed API-->
+  <parameter name="Api Token" description="Api Token" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.BumbleBeeScSettingsExposedAPI\.config$" match="//sitecore//settings/setting[@name='apiToken']/@value" />
+  </parameter>
+  <!-- Set performance counters settings-->
+  <parameter name="Enabled Performance Counters" description="Enabled Performance Counters" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\.config$" match="//sitecore//settings/setting[@name='Counters.Enabled']/@value" />
+  </parameter>
+  <parameter name="Scheduled task performance counter interval" description="Scheduled task performance counter interval" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\.config$" match="//sitecore//scheduling/agent[@type='Sitecore.Tasks.CounterDumpAgent']/@interval" />
+  </parameter>
+  <!-- Set Log Level-->
+  <parameter name="Sitecore Log Level" description="Sitecore Log Level" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\.config$" match="//sitecore//log4net//root//priority//@value" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\.config$" match="//sitecore//log4net//logger//level//@value" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\ContentSearch\\Sitecore\.ContentSearch\.config$" match="//configuration/sitecore/log4net/logger[@name='Sitecore.Diagnostics.Crawling']/level/@value" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\ContentSearch\\Sitecore\.ContentSearch\.config$" match="//configuration/sitecore/log4net/logger[@name='Sitecore.Diagnostics.Search']/level/@value" />
+  </parameter>
+  <!-- Storage Account Connection Strings -->
+  <parameter name="Cloud Storage Connection String" description="Cloud Storage Connection String" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" match="//connectionStrings/add[@name='azure.storage']/@connectionString" />
+  </parameter>
+</parameters>

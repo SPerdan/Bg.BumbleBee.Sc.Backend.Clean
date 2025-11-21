@@ -1,0 +1,27 @@
+﻿---
+ID: "a4f0f70b-5bb9-4e6a-ad1f-ed4146e1a42f"
+Parent: "31a756ba-13ef-40b8-a374-2228417bbf07"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Accessors/MongoDB Document Field Value Accessor
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/radio_button_selected.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {5C8862A6-7B47-4354-92F6-11EB080E6D0C}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{B46A5214-BDD5-4E17-89D9-E5645CD893EF}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170427T081833Z

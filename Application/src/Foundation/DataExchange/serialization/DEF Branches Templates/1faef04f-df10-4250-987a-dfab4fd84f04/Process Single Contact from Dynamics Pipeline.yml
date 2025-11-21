@@ -1,0 +1,18 @@
+﻿---
+ID: "888aeeab-3cc3-44b2-a165-f1277ab5347a"
+Parent: "1faef04f-df10-4250-987a-dfab4fd84f04"
+Template: "2dc9c843-b841-483c-bb9b-ae0c9386404c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Process Single Contact from Dynamics Pipeline
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T135846Z

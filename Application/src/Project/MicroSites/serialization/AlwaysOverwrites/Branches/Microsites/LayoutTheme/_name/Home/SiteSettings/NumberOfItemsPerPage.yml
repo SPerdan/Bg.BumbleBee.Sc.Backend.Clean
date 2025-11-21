@@ -1,0 +1,19 @@
+﻿---
+ID: "b521cb3a-e621-4823-a03c-069e4ba8ec6e"
+Parent: "ae3be3b4-b4b7-426d-930b-55510074f3ef"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/SiteSettings/NumberOfItemsPerPage
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{E4BEE86C-465E-455B-8825-58CA58B1CEF7}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200326T155610Z

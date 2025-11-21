@@ -1,0 +1,25 @@
+﻿---
+ID: "bede817b-2eb6-42f8-a706-ba5ae1ee61a1"
+Parent: "a3aa8f89-9dd1-4643-bb18-62771102f747"
+Template: "a3aa8f89-9dd1-4643-bb18-62771102f747"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Tasks/Run Selected Pipeline Batches Command/__Standard Values
+DB: master
+SharedFields:
+- ID: "4bc75539-d5c4-487b-af35-ff13d62bd286"
+  Hint: Method
+  Value: Process
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: Sitecore.DataExchange.Local.Tasks.RunSelectedPipelineBatches, Sitecore.DataExchange.Local
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160421T141338Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

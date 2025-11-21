@@ -1,0 +1,1 @@
+411647 Login to Sitecore Client does not work if one of the databases is not accessible

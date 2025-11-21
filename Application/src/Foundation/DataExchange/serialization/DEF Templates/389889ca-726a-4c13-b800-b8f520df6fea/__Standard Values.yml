@@ -1,0 +1,18 @@
+﻿---
+ID: "a470f6d9-2a7b-4020-97a8-8c259042c5d6"
+Parent: "389889ca-726a-4c13-b800-b8f520df6fea"
+Template: "389889ca-726a-4c13-b800-b8f520df6fea"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Readers/BSON Array To Dictionary Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.Converters.DataAccess.Readers.BsonArrayToDictionaryValueReaderConverter, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171217T015449Z

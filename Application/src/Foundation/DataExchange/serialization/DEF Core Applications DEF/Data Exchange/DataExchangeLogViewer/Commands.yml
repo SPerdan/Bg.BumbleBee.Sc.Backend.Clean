@@ -1,0 +1,26 @@
+﻿---
+ID: "0b4e9ea3-a001-456f-afad-ba2f64f0fc3f"
+Parent: "e682b438-27ec-401e-a9b1-49c40df46dd7"
+Template: "9288fcad-5ab8-48d5-965d-3094f793241d"
+Path: /sitecore/content/Applications/Data Exchange/DataExchangeLogViewer/Commands
+DB: core
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: tree list
+  Value: |
+    {7CEE4FF5-D91F-495E-901E-9C2762B1215C}
+    {593DCA58-5A88-4464-B2C9-A63DD5CE39A4}
+    {C342589C-C065-4133-ADC9-F44CA803CD85}
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 10
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

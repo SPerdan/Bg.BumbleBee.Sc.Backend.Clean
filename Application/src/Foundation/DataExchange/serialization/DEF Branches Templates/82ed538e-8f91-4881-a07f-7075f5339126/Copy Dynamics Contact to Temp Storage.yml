@@ -1,0 +1,21 @@
+﻿---
+ID: "dabf4193-bd3e-4967-aeb0-3ffaf37b824b"
+Parent: "82ed538e-8f91-4881-a07f-7075f5339126"
+Template: "96cdea81-9ce3-4da0-9350-a0279cad068c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Interaction from xConnect Pipeline/Copy Dynamics Contact to Temp Storage
+DB: master
+SharedFields:
+- ID: "443b4e0a-bab3-4f0f-8bdb-61f93760b274"
+  Hint: TargetObjectLocation
+  Value: "{252FC7D6-BF86-445F-A952-7B9268A47FDA}"
+- ID: "88fbde6e-abaa-430e-bcc2-98b51421bb3f"
+  Hint: SourceObjectLocation
+  Value: "{2CDD6132-1E20-4311-ACCA-ADA5259F90A8}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T081628Z

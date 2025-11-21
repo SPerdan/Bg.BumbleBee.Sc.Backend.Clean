@@ -1,0 +1,22 @@
+﻿---
+ID: "1b6ccbe5-688a-454a-90ef-055307084f96"
+Parent: "a2947e5a-cb19-41ae-8f4e-874c0868d691"
+Template: "645bcebc-bee5-4db5-9c68-8dff8d298513"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Interaction/Event on xConnect Interaction
+DB: master
+SharedFields:
+- ID: "14af3755-a87d-48ca-912a-a1ab94f61a07"
+  Hint: ObjectMappingDefinitionGroups
+  Type: Treelist
+  Value: "{CC689301-9BD8-49EF-A813-29EDB377AC47}"
+- ID: "85c6137b-dfc7-49ce-b864-29d8cea4364e"
+  Hint: CollectionModel
+  Value: "{C1FE8B18-B762-4B3E-823B-9EE987D16DD6}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T132822Z

@@ -1,0 +1,49 @@
+﻿@using BG.Feature.Accounts
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model Sitecore.Data.Items.Item
+
+@if (Model != null)
+{
+    <div class="authenticate--wrap" sc-test="signUp-signIn">
+        <div class="grid">
+            <div class="col col-6">
+                <h2>@Html.Sitecore().Field(Templates.Account.Fields.CreateAccountTitle.ToString(), Model)</h2>
+                <div class="rich-text">
+                    @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                    {
+                        @Html.Sitecore().Field(Templates.Account.Fields.CreateAccountDescription.ToString(), Model)
+                    }
+                    else
+                    {
+                        @Html.Raw(Model.Fields[Templates.Account.Fields.CreateAccountDescription.ToString()])
+                    }
+                </div>
+
+                <a href="@Url.Action("SignUp","Account")" class="button button--secondary">
+                    @DictionaryHelper.Dictionary("/SignUp", "Create account")
+                </a>
+            </div>
+            <div class="col col-6">
+                <h2>@Html.Sitecore().Field(Templates.Account.Fields.SignInTitle.ToString(), Model)</h2>
+
+                <div class="rich-text">
+                    @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                    {
+                        @Html.Sitecore().Field(Templates.Account.Fields.SignInDescription.ToString(), Model)
+                    }
+                    else
+                    {
+                        @Html.Raw(Model.Fields[Templates.Account.Fields.SignInDescription.ToString()])
+                    }
+                </div>
+
+                <a href="@Url.Action("SignIn","Account")" class="button button--primary">
+                    @DictionaryHelper.Dictionary("/SignIn", "Sign in")
+                </a>
+            </div>
+        </div>
+    </div>
+}

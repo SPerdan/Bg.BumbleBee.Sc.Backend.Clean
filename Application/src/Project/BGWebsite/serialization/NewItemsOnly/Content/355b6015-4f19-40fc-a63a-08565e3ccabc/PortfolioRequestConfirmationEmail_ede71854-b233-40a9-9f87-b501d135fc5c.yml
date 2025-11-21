@@ -1,0 +1,21 @@
+﻿---
+ID: "ede71854-b233-40a9-9f87-b501d135fc5c"
+Parent: "355b6015-4f19-40fc-a63a-08565e3ccabc"
+Template: "00fff372-038f-4a2a-ba25-6c4dbe3e0dfd"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Marketing/EmailTrackingValues/PortfolioRequestConfirmationEmail
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241104T144647Z
+    - ID: "3df5b128-dd7b-4503-90d1-89d33a430309"
+      Hint: Value
+      Value: utm_source=internaldatabase|utm_medium=email|utm_campaign=019065_portfoliothankyounotiifcation
+    - ID: "99b10559-5d9b-4432-bd33-9a7438acf5e5"
+      Hint: SelectedRelatedItems
+      Type: Multilist with Search
+      Value: "{600D5698-8BD2-4FEB-A3B5-3ABCCE1C5F8F}"

@@ -1,0 +1,40 @@
+@using Sitecore.ExperienceForms.Mvc.Html
+@using BG.Feature.Developments.Utils
+@using Sitecore.Mvc
+@using BG.Foundation.Forms
+
+@model Sitecore.ExperienceForms.Mvc.Models.Fields.CheckBoxListViewModel
+
+<fieldset>
+
+    <input type="hidden"
+           name="@Html.NameFor(m => Model.Value)">
+
+    @foreach (var item in Model.Items)
+    {
+        var ifaContactItem = @Helper.GetIfaContactItem(item.Value);
+        <div class="checkbox-list-div">
+            <div class="checkbox-list">
+                <label class="form--checkbox">
+                    <input type="checkbox"
+                           name="@Html.NameFor(m => Model.Value)"
+                           value="@item.Value"
+                           data-sc-tracking="@Model.IsTrackingEnabled"
+                           data-sc-field-name="@Model.Name"
+                           data-sc-field-key="@Model.ConditionSettings.FieldKey"
+                           @Html.GenerateUnobtrusiveValidationAttributes(m => Model.Value)>
+                    <span class="checkmark"></span>@item.Text
+                </label>
+
+                @if (ifaContactItem != null)
+                {
+                    <p class="checkbox-custom-link">
+                        <a rel="noopener noreferrer" href="@ifaContactItem[Templates.IfaContact.Fields.Url]" target="_blank">@ifaContactItem[Templates.IfaContact.Fields.CaptionText]</a>
+                    </p>
+                }
+            </div>
+        </div>
+    }
+
+    @Html.ValidationMessageFor(m => Model.Value)
+</fieldset>

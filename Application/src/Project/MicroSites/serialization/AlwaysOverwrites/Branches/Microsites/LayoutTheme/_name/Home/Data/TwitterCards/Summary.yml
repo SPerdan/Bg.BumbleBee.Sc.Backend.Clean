@@ -1,0 +1,21 @@
+﻿---
+ID: "5ba74ce7-2d1f-441e-9d1a-300f24480f11"
+Parent: "15496426-6e31-4a8b-9126-8e7552cbcbf9"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/Data/TwitterCards/Summary
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200422T113613Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: summary

@@ -1,0 +1,2 @@
+344806 Partial Retrieval of Media File Fails When Range Value is Larger than File Size
+444486 Inconsistent language resolving behavior between LanguageResolver, StripLanguage processors and Sitecore.Context.Language property

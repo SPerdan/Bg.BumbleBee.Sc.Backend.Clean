@@ -1,0 +1,14 @@
+﻿---
+ID: "365c617e-37d3-4651-9324-cb3e5f7ed5af"
+Parent: "6bf618f9-ded1-433f-bc09-334d78550017"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_sitemapPageSettings/Sitemap Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200520T153421Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "6ff93d84-c464-45f2-adb2-027726537f2d"
+Parent: "2322a046-c175-4782-8dfa-7afca73a4796"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect Unique Source Contact Identifier Value Accessor/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170306T115319Z

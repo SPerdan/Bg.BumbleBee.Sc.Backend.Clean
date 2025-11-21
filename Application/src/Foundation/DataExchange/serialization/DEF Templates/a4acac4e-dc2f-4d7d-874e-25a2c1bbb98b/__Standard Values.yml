@@ -1,0 +1,21 @@
+﻿---
+ID: "8b588a14-fb40-4dd6-ba45-fc944827f422"
+Parent: "a4acac4e-dc2f-4d7d-874e-25a2c1bbb98b"
+Template: "a4acac4e-dc2f-4d7d-874e-25a2c1bbb98b"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Endpoints/Dynamics Organization Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.Endpoints.OrganizationEndpointConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "98191705-4b79-4a31-a412-12e2effa358c"
+  Hint: TroubleshooterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.Endpoints.OrganizationEndpointTroubleshooter, Sitecore.DataExchange.Providers.DynamicsCrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170827T224125Z

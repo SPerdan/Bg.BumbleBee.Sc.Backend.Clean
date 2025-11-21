@@ -1,0 +1,14 @@
+﻿---
+ID: "2c111ab3-68ed-43ce-b753-4eb32b246a21"
+Parent: "a65656e9-d415-4085-81e7-df793c6aec67"
+Template: "a65656e9-d415-4085-81e7-df793c6aec67"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Tenant Settings Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160515T222924Z

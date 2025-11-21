@@ -1,0 +1,18 @@
+﻿---
+ID: "ff814127-b40b-4e29-a978-4d958ddfcc94"
+Parent: "a7421425-bf69-4d06-9e67-552c7706253e"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Apply Mapping Rules/Collection Count Mapping Rule/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160507T034549Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

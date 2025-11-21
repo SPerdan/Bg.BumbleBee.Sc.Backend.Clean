@@ -1,0 +1,1 @@
+426977 media cache header MaxAge causes error when publishing restriction is set

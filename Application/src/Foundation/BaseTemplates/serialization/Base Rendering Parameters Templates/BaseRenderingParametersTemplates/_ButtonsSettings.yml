@@ -1,0 +1,22 @@
+﻿---
+ID: "5fd43a19-8110-441c-8f0f-d24f105b3044"
+Parent: "1f1bec65-6892-4fee-ad9e-8b8a3470787c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ButtonsSettings
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{8CA06D6A-B353-44E8-BC31-B528C7306971}"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{738320BD-865C-4C96-B579-6D7DECE6C94B}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200408T085835Z

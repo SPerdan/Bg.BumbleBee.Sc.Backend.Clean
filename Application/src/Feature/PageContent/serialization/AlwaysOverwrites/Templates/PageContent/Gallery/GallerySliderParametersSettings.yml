@@ -1,0 +1,25 @@
+﻿---
+ID: "7c613f60-e6d6-4b42-8d66-84d9e2af44e6"
+Parent: "54105d8c-7712-4b38-a1e2-a74f19f84ecf"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/Gallery/GallerySliderParametersSettings
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {8CA06D6A-B353-44E8-BC31-B528C7306971}
+    {2AA74161-4E9C-4C8D-9EA3-32C18E79809A}
+    {FAD375F8-97A5-4496-93B9-A2921F6E40BA}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{CFE25878-5586-4FE4-A191-55EB0F8A003B}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T135916Z

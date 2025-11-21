@@ -1,0 +1,22 @@
+﻿---
+ID: "05146ffc-b541-42fb-816d-cac06b946c04"
+Parent: "0274f7b8-47fb-4bc5-8dde-1766f92ddac5"
+Template: "0274f7b8-47fb-4bc5-8dde-1766f92ddac5"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Filter Expressions/Base Null Value Condition Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "29f9563a-ed58-4206-8138-9818ae152b43"
+  Hint: Operator
+  Value: "{FF12D7C5-3CC0-434C-8CD4-9DA68ED8AC34}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160623T144402Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

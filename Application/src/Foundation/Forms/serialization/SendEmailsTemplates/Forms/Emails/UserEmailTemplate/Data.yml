@@ -1,0 +1,14 @@
+﻿---
+ID: "7b70d8b4-5fc3-4fc1-9642-fa3c2d3db2fe"
+Parent: "4c5b20ea-d6ab-41d0-8c95-59652f5672ee"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/Forms/Emails/UserEmailTemplate/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230421T093521Z

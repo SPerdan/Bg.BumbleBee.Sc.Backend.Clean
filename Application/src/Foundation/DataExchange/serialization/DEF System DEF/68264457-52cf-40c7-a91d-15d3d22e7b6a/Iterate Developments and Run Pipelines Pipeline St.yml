@@ -1,0 +1,26 @@
+﻿---
+ID: "9e9a4943-bf69-4b09-bb3d-62f7bd01be93"
+Parent: "68264457-52cf-40c7-a91d-15d3d22e7b6a"
+Template: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Sitecore Developments to Dynamics Sync Pipeline/Read Developments from Sitecore Pipeline/Iterate Developments and Run Pipelines Pipeline Step
+DB: master
+SharedFields:
+- ID: "585fe5a4-68d8-4c1e-8056-635f3d73d723"
+  Hint: Pipelines
+  Type: Treelist
+  Value: "{D73BCAAE-2502-43C7-8C74-A7051FCF9A54}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200514T213622Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

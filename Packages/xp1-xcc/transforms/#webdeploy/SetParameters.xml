@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="Collection Shard Map Manager Database Application Connection String" value="#{config-connectionstrings-collection}#" />
+  <setParameter name="Processing Pool Database Application Connection String" value="#{config-connectionstrings-xdb-processing-pools}#" />
+  <setParameter name="Marketing Automation Database Application Connection String" value="#{config-connectionstrings-xdb-marketingautomation}#" />
+  <setParameter name="Messaging Connection String" value="#{config-connectionstrings-messaging}#" />
+  <setParameter name="XConnect Server Configuration Environment App Setting" value="#{config-appsettings-xconnect-configuration-environment}#" />
+  <setParameter name="XConnect Server Certificate Validation Thumbprint App Setting" value="#{config-appsettings-validatecertificatethumbprint}#" />
+  <setParameter name="XConnect Server Log Level App Setting" value="#{config-settings-xconnect-log-level}#" />
+  <setParameter name="XConnect Server Application Insights Key App Setting" value="#{config-appsettings-appinsightskey}#" />
+  <setParameter name="Allow Invalid Client Certificates App Setting" value="#{config-appsettings-allow-invalid-client-certificates}#" />
+  <setParameter name="License Xml" value="LicenseContent" />
+  <setParameter name="Application Default HostName" value="#{config-sitecore-default-hostname}#" />
+</parameters>

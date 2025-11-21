@@ -1,0 +1,26 @@
+﻿---
+ID: "28a8440f-358a-4ab0-9d57-cc77a7038456"
+Parent: "bed9b619-2a37-4d7d-b2f3-db0e31d5a815"
+Template: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics Phases to Sitecore Sync Pipeline/Read Phases from Dynamics Pipeline/Iterate Phases and Add to Sitecore Pipeline Step
+DB: master
+SharedFields:
+- ID: "585fe5a4-68d8-4c1e-8056-635f3d73d723"
+  Hint: Pipelines
+  Type: Treelist
+  Value: "{02A990B4-BC4F-4138-B242-55FAFA30C224}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 650
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125943Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

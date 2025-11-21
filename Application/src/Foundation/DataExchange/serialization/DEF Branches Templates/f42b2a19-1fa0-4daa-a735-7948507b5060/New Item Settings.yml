@@ -1,0 +1,21 @@
+﻿---
+ID: "1792ca31-a97d-49d2-9e6c-ecf30ab7f74d"
+Parent: "f42b2a19-1fa0-4daa-a735-7948507b5060"
+Template: "7413953f-763f-44de-ac9b-2a29c6b5a0c5"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Commands/MongoDB Mappings Applied Actions/New Item Settings
+DB: master
+SharedFields:
+- ID: "8e3ba4db-4577-4a5c-a54a-7a1775596e19"
+  Hint: NewItemTemplate
+  Value: "{31167E84-DAD0-4960-9CB2-7EC7E2898A1A}"
+- ID: "a46a30eb-0a43-4742-8f5d-a6ab94a7ad58"
+  Hint: NewItemName
+  Value: MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170208T172000Z

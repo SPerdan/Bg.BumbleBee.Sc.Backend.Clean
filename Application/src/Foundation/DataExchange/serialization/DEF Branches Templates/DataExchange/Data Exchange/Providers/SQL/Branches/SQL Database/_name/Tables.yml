@@ -1,0 +1,14 @@
+﻿---
+ID: "ecfd249f-eec9-41bb-91d1-c09e8d616ee1"
+Parent: "9287eadb-a480-4d5b-b705-dfcffa9f841e"
+Template: "8c26261b-377b-4dcf-a2c3-a6a1bfc15934"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/SQL/Branches/SQL Database/$name/Tables
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170906T220027Z

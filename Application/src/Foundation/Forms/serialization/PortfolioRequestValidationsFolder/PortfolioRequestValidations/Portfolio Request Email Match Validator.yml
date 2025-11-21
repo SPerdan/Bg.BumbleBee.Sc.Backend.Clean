@@ -1,0 +1,32 @@
+﻿---
+ID: "5f49d5ce-20da-4173-a03b-f7bfc6514453"
+Parent: "2d5061bd-decf-49ec-b3bf-5c14326b6786"
+Template: "0a1a6dce-078a-4ece-9fce-71cade57c7b8"
+Path: /sitecore/system/Settings/Forms/Validations/PortfolioRequestValidations/Portfolio Request Email Match Validator
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Other/16x16/at.png
+- ID: "0c58c584-7d0c-42e8-a6b9-17d9cfa74299"
+  Hint: Parameters
+  Value: |
+    {"otherFieldId":"{860F7126-D71B-4580-AFB2-03E00E2884A9}","operator":"==","casesensitive":"false"}
+- ID: "0cfa025b-c124-41de-9dc5-2cd5841553fe"
+  Hint: Type
+  Value: BG.Foundation.Forms.Validations.StringConditionalValidator, BG.Foundation.Forms
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20231110T084930Z
+    - ID: "2ce7436e-2b14-47e8-9103-7d2ea2f31159"
+      Hint: Message
+      Value: "{0} must be the same as {1}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

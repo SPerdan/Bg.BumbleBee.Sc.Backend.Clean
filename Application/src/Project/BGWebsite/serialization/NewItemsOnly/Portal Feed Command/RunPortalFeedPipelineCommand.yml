@@ -1,0 +1,31 @@
+﻿---
+ID: "81cc2cb5-5f44-4226-9228-a2221c033137"
+Parent: "9ddea7b1-d71b-49ee-8416-4d88eda0edf3"
+Template: "dcff76b2-7fd3-43b5-ad27-94550fd77e65"
+Path: /sitecore/system/Tasks/Commands/PortalFeed/RunPortalFeedPipelineCommand
+DB: master
+SharedFields:
+- ID: "4bc75539-d5c4-487b-af35-ff13d62bd286"
+  Hint: Method
+  Value: Execute
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: BG.Project.BGWebsite.PortalFeed.Commands.RunPortalFeedCommand, BG.Project.BGWebsite
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210924T133351Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "96d27092-3e84-4fa7-84b5-487f33a10d63"
+      Hint: TimeframeStart
+      Value: "00:10"
+    - ID: "d69517eb-1fc7-4ad4-bf8d-8d12469fb436"
+      Hint: TimeframeEnd
+      Value: "00:50"

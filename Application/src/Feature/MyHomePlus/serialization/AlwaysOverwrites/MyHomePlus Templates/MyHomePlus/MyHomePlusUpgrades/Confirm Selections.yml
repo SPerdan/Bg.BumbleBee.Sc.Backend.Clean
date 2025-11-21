@@ -1,0 +1,18 @@
+﻿---
+ID: "88f62768-4cd1-441c-8b86-f013b953cb33"
+Parent: "0abc1687-c34a-4588-b2fa-42e2f623dba7"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusUpgrades/Confirm Selections
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210701T124331Z

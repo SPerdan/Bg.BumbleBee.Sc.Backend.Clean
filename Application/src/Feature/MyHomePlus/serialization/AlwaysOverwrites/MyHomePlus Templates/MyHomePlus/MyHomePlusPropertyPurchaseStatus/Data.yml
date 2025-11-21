@@ -1,0 +1,14 @@
+﻿---
+ID: "a0d3918b-19d6-4e32-aadf-43a893e130f3"
+Parent: "f2c5c8cb-1cb1-44a4-8402-f60b27cdda06"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusPropertyPurchaseStatus/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T123408Z

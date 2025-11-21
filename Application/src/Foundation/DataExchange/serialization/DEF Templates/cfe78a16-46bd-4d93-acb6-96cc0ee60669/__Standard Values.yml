@@ -1,0 +1,14 @@
+﻿---
+ID: "927903de-e82d-4575-a077-2405cac52e13"
+Parent: "cfe78a16-46bd-4d93-acb6-96cc0ee60669"
+Template: "cfe78a16-46bd-4d93-acb6-96cc0ee60669"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Folders/MongoDB Value Accessors Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170207T103300Z

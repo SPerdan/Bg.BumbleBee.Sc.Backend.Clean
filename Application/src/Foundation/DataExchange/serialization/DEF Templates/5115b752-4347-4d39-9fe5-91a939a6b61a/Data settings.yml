@@ -1,0 +1,18 @@
+﻿---
+ID: "b954a791-a907-40d8-94de-e78bd42c17f8"
+Parent: "5115b752-4347-4d39-9fe5-91a939a6b61a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Cleanup Staging Data/Data settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20190318T093417Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

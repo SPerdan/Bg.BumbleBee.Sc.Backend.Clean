@@ -1,0 +1,14 @@
+﻿---
+ID: "cc23362b-15c0-48aa-9944-ed8503c43ef5"
+Parent: "488bece8-ef6d-41d9-8310-6661702f2789"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/ImageCarousel/CaptionButton
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230821T100609Z

@@ -1,0 +1,21 @@
+﻿---
+ID: "7988b1ec-92a0-4406-8274-a971fe9552d5"
+Parent: "4f66e11c-2402-4a4f-a6ee-a2ea53897130"
+Template: "4f66e11c-2402-4a4f-a6ee-a2ea53897130"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Pipeline Steps/Resolve Dynamics Entity By Identifier Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ResolveEntities.ResolveEntityStepConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ResolveEntities.ResolveEntityStepProcessor, Sitecore.DataExchange.Providers.DynamicsCrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171019T110223Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "d424e8e0-5296-471d-ab9e-5757acacae24"
+Parent: "71af4c9c-9201-43f2-a0c0-fa96bbcd9e18"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/PropertyTableIcon/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210330T090307Z

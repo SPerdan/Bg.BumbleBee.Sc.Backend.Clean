@@ -1,0 +1,14 @@
+﻿---
+ID: "7d6d2997-45ce-4956-ac91-e589dc95c828"
+Parent: "1e7c1dcd-411e-4df1-9503-95dea69097b0"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T063208Z

@@ -1,0 +1,25 @@
+﻿---
+ID: "62f4bdce-001b-4e12-91fa-04167cb850e5"
+Parent: "e3450dd4-0e6b-4fd5-a29e-c7a62bdc995c"
+Template: "58119a3e-560e-4da6-97c6-1ace8a5b1219"
+Path: /sitecore/system/Tasks/Commands/Cleanup Database/Run Cleanup Dev and Phases
+DB: master
+SharedFields:
+- ID: "4bc75539-d5c4-487b-af35-ff13d62bd286"
+  Hint: Method
+  Value: Execute
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: BG.Feature.Developments.Infrastructure.SchedulerJobs.RunCleanupDevAndPhases, BG.Feature.Developments
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210219T130740Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,112 @@
+﻿---
+ID: "c9605de3-bb5d-4cee-99c5-feb286df5c03"
+Parent: "50cd7064-fe54-4162-bce5-e2041436a140"
+Template: "50cd7064-fe54-4162-bce5-e2041436a140"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusDevelopmentsPage/__Standard Values
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/office_building.png
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {E154785F-8D22-4B98-B000-9F9B7B6D0138}
+    {97BFB9FB-A880-4F64-B104-3BF8DCD32771}
+    {6D72B95D-7F42-464C-90E8-D4FDAD34E643}
+    {D0F2912B-31A9-40B8-BDC7-4E3BF09CB493}
+    {F52C08F8-B31E-4760-99DD-11FA90F80CAC}
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|extranet\MyHome User|pe|-item:read|pd|-item:read|ar|extranet\MyHomePlus User|pe|+item:read|pd|+item:read|
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B20890F7-1808-454C-B3F4-C8475814FE9F}">
+        <p
+          uid="{F8C18752-2E63-43F3-AC62-347D7E4FEE08}"
+          key="mhpHeader"
+          md="{57A3B47B-0DE4-4887-A207-2781A62ED0B8}" />
+        <p
+          uid="{F565C220-F88A-44EB-B12A-E2D9A2C22388}"
+          key="mhpFooter"
+          md="{E50CF832-4D20-4722-ACA5-F18DCA3E30ED}" />
+        <p
+          uid="{C37719EB-3B48-4254-A611-67DB9EAB5BC2}"
+          key="mhpMain"
+          md="{FB39C68E-7B2E-4CAB-855E-022B19ADA75F}" />
+        <p
+          uid="{5015ABE2-E920-41C0-89B7-ECAE39C238FD}"
+          key="phCentered"
+          md="{584B6492-CC4F-4466-89B9-3D26208A8333}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="mhpHeader"
+          uid="{AD56C587-255C-4706-B0DF-9FA950AF1E46}" />
+        <r
+          ds="{00F51FEB-233C-4909-9F12-6739E3895CFE}"
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          par=""
+          ph="/mhpHeader/phLogo"
+          uid="{647F34BB-1566-4C2D-8248-B3A50A6B5AB9}" />
+        <r
+          ds="{157B39D7-CF88-4BB5-A3BA-E1CC4B0B1160}"
+          id="{F8D39080-FBDB-4E2D-B5C9-83618F6F3136}"
+          par=""
+          ph="/mhpHeader/phMyHome"
+          uid="{E9E16A4C-45D4-4A28-8F40-F233A30DFCB6}" />
+        <r
+          ds="{471B80E6-9387-4D30-A3A7-A6A65359ACBC}"
+          id="{BE63AB9B-1AB4-4269-8172-33FAF4084725}"
+          par=""
+          ph="/mhpHeader/phMyHome"
+          uid="{C2242245-4FA4-49C8-9303-C713F83896F5}" />
+        <r
+          ds="{37C0C374-8EA8-4650-9664-9C7235A6E4E6}"
+          id="{4E9E3125-D4FF-4F66-BBDD-003543E9BFCD}"
+          par="Display On Desktop=1"
+          ph="mhpMain"
+          uid="{D6066929-D8CD-4995-9739-29A71818E562}" />
+        <r
+          ds=""
+          id="{06833951-9DA1-4633-9879-600E028FB220}"
+          par=""
+          ph="mhpMain"
+          uid="{89CFFC94-981C-49A9-BCD6-CD9B58A3F8DE}" />
+        <r
+          ds="{A3A0264F-5396-4881-A0AD-ABF5ADB883DE}"
+          id="{4D51552D-E9FC-4D3A-8DF3-BCCB5C1E3EBE}"
+          par=""
+          ph="mhpFooter"
+          uid="{654873E4-2125-4150-AABC-5560545B0D9D}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          par=""
+          ph="/mhpFooter/phFooterNavigation"
+          uid="{5546B3E3-2C0E-4D51-87A0-B05A870870DD}" />
+      </d>
+    </r>
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210302T080608Z

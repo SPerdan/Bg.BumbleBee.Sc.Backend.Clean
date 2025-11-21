@@ -1,0 +1,18 @@
+﻿---
+ID: "d15b44c0-142b-4ef8-89ac-2ae9385ac25b"
+Parent: "42baf394-022f-4d42-b712-bb997a29fe93"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: "/sitecore/Forms/Apply form Upload CV/Page/Section grid/Second section - Application details/Dropdown List - question 3/Settings"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200609T143329Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\laura

@@ -1,0 +1,18 @@
+﻿---
+ID: "e71267ec-07c1-4a21-9732-b273ce2abd2b"
+Parent: "213282f7-79c7-4ce2-b2d6-bd83f81e600d"
+Template: "213282f7-79c7-4ce2-b2d6-bd83f81e600d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Base Templates/Base Exist Condition Operators Expression/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171122T220608Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

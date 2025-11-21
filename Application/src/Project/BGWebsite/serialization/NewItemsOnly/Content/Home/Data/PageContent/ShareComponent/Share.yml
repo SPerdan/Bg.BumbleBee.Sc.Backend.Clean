@@ -1,0 +1,49 @@
+﻿---
+ID: "f77c20ca-f946-43a3-8583-234d865fc788"
+Parent: "821d21df-79ed-4f05-b483-146a5686f6c8"
+Template: "54800eab-be7c-4dcc-84ae-af5bc2329d62"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/ShareComponent/Share
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200511T174854Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "956414b4-9e12-4023-ae00-e346fd595fe0"
+      Hint: Share Items
+      Type: Multilist
+      Value: |
+        {3DE69C7F-C531-4945-A475-F6386B867F9D}
+        {C24631CF-C323-43D7-99A9-390FE829AE20}
+        {FE5D988B-0459-40E0-BBCB-D1BF214966CC}
+        {684FB4C5-BEEF-4AC1-B980-9DD872614557}
+        {850381C0-17AE-4762-AEDF-D936F6F64E92}
+        {165E585C-9433-47CD-A7EA-49F45353F2B4}
+        {C6A8CCEC-ACA6-4F8A-BEB6-32354D10C665}
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200511T174854Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "956414b4-9e12-4023-ae00-e346fd595fe0"
+      Hint: Share Items
+      Type: Multilist
+      Value: |
+        {3DE69C7F-C531-4945-A475-F6386B867F9D}
+        {C24631CF-C323-43D7-99A9-390FE829AE20}
+        {FE5D988B-0459-40E0-BBCB-D1BF214966CC}
+        {684FB4C5-BEEF-4AC1-B980-9DD872614557}
+        {850381C0-17AE-4762-AEDF-D936F6F64E92}
+        {165E585C-9433-47CD-A7EA-49F45353F2B4}
+        {C6A8CCEC-ACA6-4F8A-BEB6-32354D10C665}

@@ -1,0 +1,14 @@
+﻿---
+ID: "73feef67-06dc-47c1-8765-3cd7feac0cda"
+Parent: "ce4bfbac-508b-4d31-9e06-a4b5d35f603a"
+Template: "3c0eac7a-ced9-487b-8ad3-d1e7157c196f"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/Robots
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210412T095308Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "ae4db4b1-17db-41d8-86d6-3e1720c61236"
+Parent: "34b0484a-f0c3-4e23-99b1-aad90a83a6be"
+Template: "c3ca8b02-e8a5-432c-9af6-c5aaf7dcb82e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Common/Pipeline Batch Last Started Reader
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170829T161436Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "f897c269-f2b4-4f21-a9b6-66a143ac7a3a"
+Parent: "f74831da-7053-4196-a40f-156f0f1a3a64"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Submit Contact to xConnect Pipeline Step/xConnect Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170328T132940Z

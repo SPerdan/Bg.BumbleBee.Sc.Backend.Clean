@@ -1,0 +1,14 @@
+﻿---
+ID: "31975360-ffe5-4c10-b8e0-04b5f37bfd57"
+Parent: "7d409ac7-2358-4d8d-a70b-a81cef866c67"
+Template: "16ec9954-24f5-4c01-ab59-7ea75eaab797"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/Marketing List Common Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171227T115444Z

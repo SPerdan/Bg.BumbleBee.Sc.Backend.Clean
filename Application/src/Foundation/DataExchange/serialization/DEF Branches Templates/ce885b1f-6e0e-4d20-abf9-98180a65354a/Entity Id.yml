@@ -1,0 +1,22 @@
+﻿---
+ID: "6e3b458f-5a33-4467-875d-113698ff5254"
+Parent: "ce885b1f-6e0e-4d20-abf9-98180a65354a"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to Staging Database Mappings/Dynamics Marketing List Membership to Staging Database/Entity Id
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{24791DC7-7C8F-4114-9521-FBEC2F00D3F3}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{C3E6FAB5-A113-48A5-B2AF-10B2367FB8EE}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T161427Z

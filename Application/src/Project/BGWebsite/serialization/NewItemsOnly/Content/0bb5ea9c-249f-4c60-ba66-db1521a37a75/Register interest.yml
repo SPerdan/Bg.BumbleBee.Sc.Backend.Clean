@@ -1,0 +1,28 @@
+﻿---
+ID: "cd8aa161-d8fc-4486-932b-c2fcc9a1cfad"
+Parent: "0bb5ea9c-249f-4c60-ba66-db1521a37a75"
+Template: "4b7c123d-0d43-4b25-a51e-2ec4c38ab11b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus/PropertyPageMenu/Register interest
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: Register Interest
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200721T053335Z
+    - ID: "55dd626f-e037-4196-a309-b4c5abba588b"
+      Hint: Link menu item
+      Value: "{E1F6BD82-4289-4555-B234-553276D90644}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

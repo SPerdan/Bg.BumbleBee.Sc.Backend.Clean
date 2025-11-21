@@ -1,0 +1,29 @@
+﻿---
+ID: "2e21789c-dc25-4757-8376-f0f6b386a2ee"
+Parent: "fb3b983c-5568-4a60-8e6b-5dfd55aca05f"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Dynamics to Sitecore Mappings/Dynamics Plot to Sitecore Property/Property Bedrooms
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{2EFD8BCF-E3EB-4A1E-A349-A128E22DC16F}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{1E392304-5D11-4201-917E-B58B2FD384A5}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200624T133226Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,47 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using System.Web.Mvc.Html
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var field = Model.Item != null ? (MultilistField)Model.Item.Fields[Templates.ContactCardsContainer.Fields.ContactCards] : null;
+    var cards = field != null ? field.GetItems() : new Item[0];
+}
+
+@if (Model.Item != null)
+{
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    {
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            if (cards == null || cards.Length <= 0)
+            {
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            }
+            else
+            {
+                foreach (var card in cards)
+                {
+                    @Html.Partial("~/Views/Feature/MyHomePlus/ContactCard.cshtml", card);
+                }
+            }
+        }
+        else
+        {
+            if (cards != null && cards.Length > 0)
+            {
+                foreach (var card in cards)
+                {
+                    @Html.Partial("~/Views/Feature/MyHomePlus/ContactCard.cshtml", card);
+                }
+            }
+        }
+    }
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+}

@@ -1,0 +1,31 @@
+﻿---
+ID: "6f7feabd-a3af-4321-8255-fe5f49206a70"
+Parent: "e56ab8be-31fa-4c90-8e6c-e0cd106bc5d9"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/Navigation/Footer/Socials/twitter-color"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/6F7FEABDA3AF43218255FE5F49206A70.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "71a954e0-b222-422f-a931-6b3a93a4a8c8"
+  Value: PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAxOS41MSI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiMxZGExZjI7fTwvc3R5bGU+PC9kZWZzPjx0aXRsZT50d2l0dGVyLWNvbG9yPC90aXRsZT48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik0yNCw0LjU3YTkuODksOS44OSwwLDAsMS0yLjgyLjc3LDUsNSwwLDAsMCwyLjE2LTIuNzJBOS44NCw5Ljg0LDAsMCwxLDIwLjE2LDMuOGE0LjkyLDQuOTIsMCwwLDAtOC41MSwzLjM2LDUuMjIsNS4yMiwwLDAsMCwuMTMsMS4xM0ExNCwxNCwwLDAsMSwxLjY0LDMuMTYsNC43OSw0Ljc5LDAsMCwwLDEsNS42NCw0LjksNC45LDAsMCwwLDMuMTYsOS43Myw1LDUsMCwwLDEsLjkzLDkuMTJ2LjA2YTQuOTIsNC45MiwwLDAsMCw0LDQuODIsNSw1LDAsMCwxLTEuMy4xNyw1LjUsNS41LDAsMCwxLS45MS0uMDgsNC45NCw0Ljk0LDAsMCwwLDQuNiwzLjQyLDkuOTIsOS45MiwwLDAsMS02LjEsMi4xQTkuMTgsOS4xOCwwLDAsMSwwLDE5LjU0YTE0LDE0LDAsMCwwLDcuNTYsMi4yMSwxMy45LDEzLjksMCwwLDAsMTQtMTRjMC0uMjEsMC0uNDIsMC0uNjNBOS45NCw5Ljk0LDAsMCwwLDI0LDQuNTlaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0yLjI1KSIvPjwvc3ZnPg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 679
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200218T125828Z

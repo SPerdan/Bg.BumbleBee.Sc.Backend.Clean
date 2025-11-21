@@ -1,0 +1,1 @@
+431714 [HF: 434121] Image on a rendering disappears after editing the Rendering Parameters

@@ -1,0 +1,24 @@
+﻿---
+ID: "8abc02ff-6d29-4840-9f89-3e487c1c4804"
+Parent: "2f77579e-23da-4f99-b038-9e8e296abbff"
+Template: "2f77579e-23da-4f99-b038-9e8e296abbff"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Retrying/Retryers On Exception/Retryer On Exception/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Retryers.RetryerOnExceptionConverter, Sitecore.DataExchange
+- ID: "52905e4e-6686-461d-9aa7-a56d4e35ce10"
+  Hint: MaxRetries
+  Value: 3
+- ID: "59fed2ca-83ea-4ce7-807d-764058f179cf"
+  Hint: RetryInterval
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170914T082319Z

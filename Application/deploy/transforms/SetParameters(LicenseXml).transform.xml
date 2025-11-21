@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <setParameter name="License Xml" value="LicenseContent" xdt:Transform="SetAttributes(value)" xdt:Locator="Match(name)" />
+</parameters>

@@ -1,0 +1,69 @@
+﻿---
+ID: "456a8245-e4ef-4aaa-a935-0806345a6ebd"
+Parent: "c20adaff-7045-4efc-b621-7955cc1a530c"
+Template: "9288e6ff-5868-4344-a9af-cb9f741becb7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHome/SavedSearchesAndSearchHistory/SavedSearchesAndSearchHistory
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210325T135040Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AdelaT
+    - ID: "68104348-d45f-41a2-b5fe-0fd3ffa8c507"
+      Hint: Second Tab Title
+      Value: List of History Searches
+    - ID: "7b656b83-b744-4ccd-a4b4-87a48b806e84"
+      Hint: Second Tab Name
+      Value: History
+    - ID: "84bec623-b41d-4279-943d-9cdf02ae40e2"
+      Hint: First Tab Name
+      Value: Saved Searches
+    - ID: "cbb20b16-0d73-4a8e-b00d-871dfb0e7211"
+      Hint: Search Results Page Url
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{4BD785DD-AC64-47B0-8DD4-327CEE6192E0}" />
+    - ID: "d17d8ebe-75c7-4bcc-8018-b03ad129955f"
+      Hint: First Tab Title
+      Value: List of Saved Searches
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220613T143700Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "68104348-d45f-41a2-b5fe-0fd3ffa8c507"
+      Hint: Second Tab Title
+      Value: List of Historic Searches
+    - ID: "7b656b83-b744-4ccd-a4b4-87a48b806e84"
+      Hint: Second Tab Name
+      Value: History
+    - ID: "84bec623-b41d-4279-943d-9cdf02ae40e2"
+      Hint: First Tab Name
+      Value: Saved Searches
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220613T143700Z
+    - ID: "cbb20b16-0d73-4a8e-b00d-871dfb0e7211"
+      Hint: Search Results Page Url
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{4BD785DD-AC64-47B0-8DD4-327CEE6192E0}" />
+    - ID: "d17d8ebe-75c7-4bcc-8018-b03ad129955f"
+      Hint: First Tab Title
+      Value: List of Saved Searches

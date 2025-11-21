@@ -1,0 +1,39 @@
+﻿---
+ID: "64d7327f-5bf3-403d-b131-722a116d3150"
+Parent: "b3bdf96b-68ce-4a8b-90e7-8dc9e57eef03"
+Template: "bf0ca34f-752a-4bfa-8042-fb35482eaf0b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/CustomBusinessSchemaPackets/Developments
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220701T104323Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "6a516cf5-4802-4b98-a502-e458127ad610"
+      Hint: Custom Business Schema
+      Value: |
+        <script type="application/ld+json">
+        {
+        	"@context":"http://schema.org",
+        	"priceRange":"{{priceRange}}",
+        	"telephone":"{{telephoneNumber}}",
+        	"image":"{{developmentImage}}",
+        	"description":"{{shortDescription}}",
+        	"@type":"LocalBusiness",
+        	"address":{
+        		"postalCode":"{{postCode}}",
+        		"addressRegion":"{{developmentCountyName}}",
+        		"@type":"PostalAddress",
+        		"streetAddress":"{{address}}",
+        		"addressLocality":"{{developmentTownName}}"
+        	},
+        	"name":"{{developmentName}}"
+        }
+        </script>

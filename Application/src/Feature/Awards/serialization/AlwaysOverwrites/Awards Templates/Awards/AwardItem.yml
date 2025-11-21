@@ -1,0 +1,30 @@
+﻿---
+ID: "be939125-c967-4628-a4cb-62600b819cc8"
+Parent: "6cc94387-b519-45b2-b0a5-c33e1fc0b6cc"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Awards/AwardItem
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Apps/32x32/Cups.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {6985F1A2-A757-43A9-A540-4CC13E207A9B}
+    {CF1AD49A-FA0B-4700-A3DF-0E06A026B9D7}
+    {7CC0A401-3332-41E7-A2E2-EAF1AF21C20C}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{A627C650-04B5-4C5F-A29C-5CAAC9FAA361}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200325T121845Z

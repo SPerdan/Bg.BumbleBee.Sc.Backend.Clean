@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="Reporting Service Api Key" value="#{config-connectionstrings-reporting-apikey}#" />
+  <setParameter name="Master Connection String" value="#{config-connectionstrings-master}#" />
+  <setParameter name="Core Connection String" value="#{config-connectionstrings-core}#" />
+  <setParameter name="Security Connection String" value="#{config-connectionstrings-security}#" />
+  <setParameter name="Web Connection String" value="#{config-connectionstrings-web}#" />
+  <setParameter name="XDB Reference Data Connection String" value="#{config-connectionstrings-xdb-referencedata}#" />
+  <setParameter name="Experience Forms Connection String" value="#{config-connectionstrings-experienceforms}#" />
+  <setParameter name="EXM Master Connection String" value="#{config-connectionstrings-exm-master}#" />
+  <setParameter name="Cloud Search Connection String" value="#{config-connectionstrings-cloud-search}#" />
+  <setParameter name="Cloud Storage Connection String" value="#{config-connectionstrings-cloud-storage}#"/>
+  <setParameter name="SOLR Connection String" value="" />
+  <setParameter name="Messaging Connection String" value="#{config-connectionstrings-messaging}#" />
+  <setParameter name="Application Insights Instrumentation Key" value="#{config-connectionstrings-appinsights-instrumentationkey}#" />
+  <setParameter name="XConnect Collection" value="#{config-connectionstrings-xconnect-collection}#" />
+  <setParameter name="XConnect Collection Certificate" value="#{config-connectionstrings-xconnect-collection-certificate}#" />
+  <setParameter name="XConnect Collection Search" value="#{config-connectionstrings-xconnect-search}#" />
+  <setParameter name="XConnect Collection Search Certificate" value="#{config-connectionstrings-xconnect-search-certificate}#" />
+  <setParameter name="XDB Reference Data Client" value="#{config-connectionstrings-xdb-referencedata-client}#" />
+  <setParameter name="XDB Reference Data Client Certificate" value="#{config-connectionstrings-xdb-referencedata-client-certificate}#" />
+  <setParameter name="XDB MA Reporting Client" value="#{config-connectionstrings-xdb-marketingautomation-reporting-client}#" />
+  <setParameter name="XDB MA Reporting Client Certificate" value="#{config-connectionstrings-xdb-marketingautomation-reporting-client-certificate}#" />
+  <setParameter name="XDB MA Ops Client" value="#{config-connectionstrings-xdb-marketingautomation-operations-client}#" />
+  <setParameter name="XDB MA Ops Client Certificate" value="#{config-connectionstrings-xdb-marketingautomation-operations-client-certificate}#" />
+  <setParameter name="Cortex Reporting Client" value="#{config-connectionstrings-cortex-reporting-client}#" />
+  <setParameter name="Cortex Reporting Client Certificate" value="#{config-connectionstrings-cortex-reporting-client-certificate}#" />
+  <setParameter name="EXM Cryptographic Key" value="#{config-connectionstrings-exm-cryptographic-key}#" />
+  <setParameter name="EXM Authentication Key" value="#{config-connectionstrings-exm-authentication-key}#" />
+  <setParameter name="Sitecore Identity Secret" value="#{config-connectionstrings-identity-secret}#" />
+  <setParameter name="Sitecore Identity Authority" value="#{config-sitecore-identity-server-authority}#" />
+  <setParameter name="Telerik Encryption Key" value="#{config-appsettings-telerik-encryption-key}#" />
+  <setParameter name="EXM EDS Provider" value="#{config-appsettings-eds-provider}#" />
+  <setParameter name="Allow Invalid Client Certificates" value="#{config-appsettings-allow-invalid-client-certificates}#" />
+  <setParameter name="Application Insights Role" value="CM" />
+  <setParameter name="Search Provider" value="#{config-appsettings-search}#" />
+  <setParameter name="Store Sitecore Counters In Application Insights" value="#{config-appsettings-store-counters-application-insights}#" />
+  <setParameter name="Use Application Insights" value="#{config-appsettings-use-application-insights}#" />
+  <setParameter name="Reporting Service Url" value="#{config-sitecore-reporting-service-url}#" />
+  <setParameter name="Processing Service Url" value="#{config-sitecore-processing-service-url}#" />
+  <setParameter name="License Xml" value="LicenseContent" />
+  <setParameter name="Media Request Protection SharedSecret" value="#{config-settings-media-requestprotection-sharedsecret}#" />
+  <setParameter name="Data Folder Path" value="#{config-sitecore-datafolder-path}#" />
+  <setParameter name="Application Default HostName" value="#{config-sitecore-default-hostname}#" />
+  <setParameter name="Environment Name" value="#{config-appsettings-environment-name}#" />
+  <setParameter name="PackageVersion Name" value="#{config-appsettings-release-name}#" />
+  <setParameter name="AD B2C Instance" value="#{config-settings-adb2c-instance}#" />
+  <setParameter name="Dynamics Connection String" value="#{config-connectionstrings-dynamicscrm}#" />
+  <setParameter name="User Profile Context Connection String" value="#{config-connectionstrings-userprofilecontext}#" />
+  <setParameter name="Add User profile Dynamics Connection String" value="#{config-connectionstrings-userprofiledynamics}#" />
+  <setParameter name="Api Token" value="#{config-sitecore-exposed-api-token}#"/>
+  <setParameter name="Scheduled task performance counter interval" value="#{config-sitecore-performance-counter-interval}#"/>
+  <setParameter name="Enabled Performance Counters" value="#{config-sitecore-performance-counter-enable}#"/>
+</parameters>

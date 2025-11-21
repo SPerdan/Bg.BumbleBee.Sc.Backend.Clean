@@ -1,0 +1,1 @@
+305756 [HF: 404546] field value change into [No text in field] when click inside and outside of the component

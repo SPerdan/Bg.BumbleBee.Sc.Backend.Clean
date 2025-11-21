@@ -1,0 +1,22 @@
+﻿---
+ID: "4daedf6c-05ee-4887-9e79-f43d58d061ef"
+Parent: "b549082d-758a-4ad3-8168-d62afc2fb3b9"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/DevelopmentsStatuses/Available
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: status_available
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: Available
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210212T112408Z

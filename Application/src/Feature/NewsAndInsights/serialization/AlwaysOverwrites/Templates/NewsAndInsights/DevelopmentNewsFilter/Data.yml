@@ -1,0 +1,14 @@
+﻿---
+ID: "70cd419b-0c91-4a2d-ac95-96c0e86b7e1f"
+Parent: "541ecc67-2bff-425e-97d4-56df2f921370"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/NewsAndInsights/DevelopmentNewsFilter/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210901T094658Z

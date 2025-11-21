@@ -1,0 +1,17 @@
+﻿---
+ID: "f2677def-5756-4c36-8e71-5b881529661b"
+Parent: "5da82693-64f1-46f3-9b74-ab420d335308"
+Template: "8c4104ab-a326-40ab-9c24-7057929a267b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Forms/OwnNew/OwnNewForm
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250130T084224Z
+    - ID: "56d48bc0-3935-4971-95b5-707227070870"
+      Hint: Description
+      Value: <p>See if you could benefit from lower, fixed interest rates when buying a new Berkeley Group home.<br />Click below to learn how the Own New Rate Reducer works and whether you qualify.</p>

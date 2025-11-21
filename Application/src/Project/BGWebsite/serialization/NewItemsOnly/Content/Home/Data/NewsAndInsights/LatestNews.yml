@@ -1,0 +1,32 @@
+﻿---
+ID: "237f2856-8402-433f-9273-616fe22f8c6a"
+Parent: "c08f336f-ee41-4f3d-9d87-e680363e6af6"
+Template: "47837c05-10af-472d-8c2f-0d83e33f88b7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/NewsAndInsights/LatestNews
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200328T225834Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link linktype="internal" text="Latest News" title="Latest News" querystring="" target="" id="{0FD97B19-6F24-412C-B62D-F7446783A0F3}" />
+    - ID: "4c63a76a-a4b7-4bfb-8e12-cbfca6c6efd8"
+      Hint: Latest News
+      Type: Treelist
+      Value: 
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: Latest News
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Find out what's happening across the Berkeley Group.

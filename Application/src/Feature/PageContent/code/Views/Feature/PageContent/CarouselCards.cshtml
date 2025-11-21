@@ -1,0 +1,87 @@
+﻿@using Sitecore.Links
+@using Sitecore.Mvc
+@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+
+@model BG.Feature.PageContent.Models.CarouselCards
+
+<!-- thumbnail card with slider if cards > then 4 -->
+<div class="main-container @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")">
+    <div sc-test="carousel-card-component" class="card-component @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Theme.Fields.Theme_FieldName)">
+        <ul class="controls" aria-label="thumbnail Navigation">
+            <li class="prev icon-chevron-right" data-controls="prev" title="@DictionaryHelper.Dictionary("/Previous", "Previous")">
+            </li>
+            <li class="next icon-chevron-left" data-controls="next" title="@DictionaryHelper.Dictionary("/Next", "Next")">
+            </li>
+        </ul>
+        <div class="card-component-wrapper">
+            @{
+                if (Sitecore.Context.PageMode.IsExperienceEditor)
+                {
+                    if (!Model.SelectedCards.Any())
+                    {
+                        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+                    }
+                    else
+                    {
+                        foreach (var card in Model.SelectedCards)
+                        {
+                            <div class="card-wrapper">
+                                @Html.Sitecore().BeginField(Templates.CarouselCard.Fields.Link.ToString(), card, new { haschildren = true, @class = "card-info-wrapper", title = card.Fields[Templates.CarouselCard.Fields.Title].Value })
+                                @Html.Sitecore().Field(Templates.CarouselCard.Fields.Image.ToString(), card)
+                                <div class="card-info-content">
+                                    <span class="title">@Html.Sitecore().Field(Templates.CarouselCard.Fields.Title.ToString(), card)</span>
+                                    <span class="address">@Html.Sitecore().Field(Templates.CarouselCard.Fields.Address.ToString(), card)</span>
+                                    <span class="tag">@Html.Sitecore().Field(Templates.CarouselCard.Fields.PriceRange.ToString(), card)</span>
+                                </div>
+                                @Html.Sitecore().EndField()
+                            </div>
+                        }
+                    }
+                }
+                else
+                {
+                    foreach (var card in Model.SelectedCards)
+                    {
+                        if (!string.IsNullOrWhiteSpace(card.Fields[Templates.CarouselCard.Fields.Image].Value) ||
+                            !string.IsNullOrWhiteSpace(card.Fields[Templates.CarouselCard.Fields.Title].Value) ||
+                            !string.IsNullOrWhiteSpace(card.Fields[Templates.CarouselCard.Fields.Address].Value) ||
+                            !string.IsNullOrWhiteSpace(card.Fields[Templates.CarouselCard.Fields.PriceRange].Value))
+                        {
+                            <div class="card-wrapper">
+                                @{
+                                    if (!string.IsNullOrWhiteSpace(card.Fields[Templates.CarouselCard.Fields.Link].Value))
+                                    {
+                                        @Html.Sitecore().BeginField(Templates.CarouselCard.Fields.Link.ToString(), card, new { haschildren = true, @class = "card-info-wrapper", title = card.Fields[Templates.CarouselCard.Fields.Title].Value })
+                                        @Html.Sitecore().Field(Templates.CarouselCard.Fields.Image.ToString(), card)
+                                        <div class="card-info-content">
+                                            <span class="title">@Html.Sitecore().Field(Templates.CarouselCard.Fields.Title.ToString(), card)</span>
+                                            <span class="address">@Html.Sitecore().Field(Templates.CarouselCard.Fields.Address.ToString(), card)</span>
+                                            <span class="tag">@Html.Sitecore().Field(Templates.CarouselCard.Fields.PriceRange.ToString(), card)</span>
+                                        </div>
+                                        @Html.Sitecore().EndField()
+                                    }
+                                    else
+                                    {
+                                        <div class="card-info-wrapper">
+                                            @Html.Sitecore().Field(Templates.CarouselCard.Fields.Image.ToString(), card)
+                                            <div class="card-info-content">
+                                                <span class="title">@Html.Sitecore().Field(Templates.CarouselCard.Fields.Title.ToString(), card)</span>
+                                                <span class="address">@Html.Sitecore().Field(Templates.CarouselCard.Fields.Address.ToString(), card)</span>
+                                                <span class="tag">@Html.Sitecore().Field(Templates.CarouselCard.Fields.PriceRange.ToString(), card)</span>
+                                            </div>
+                                        </div>
+                                    }
+                                }
+                            </div>
+                        }
+                    }
+                }
+            }
+        </div>
+    </div>
+</div>
+<!-- end of thumbnail card -->

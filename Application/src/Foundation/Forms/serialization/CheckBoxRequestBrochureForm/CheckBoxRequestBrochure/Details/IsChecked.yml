@@ -1,0 +1,28 @@
+﻿---
+ID: "e985ebec-9856-484d-b709-ed12de2fee91"
+Parent: "e8099ca1-a7ae-4c30-86cc-69b0971d1ddd"
+Template: "bdb3a7bb-75ef-45e0-8fe1-52055dc8c4d1"
+Path: /sitecore/client/Applications/FormsBuilder/Components/Layouts/PropertyGridForm/PageSettings/Settings/CheckBoxRequestBrochure/Details/IsChecked
+DB: core
+SharedFields:
+- ID: "0cc7f24b-2013-46c6-8ae3-5233d094ff7c"
+  Hint: StaticData
+  Value: "{0E813B46-C40D-4239-AC53-0C87F79CEA58}"
+- ID: "3e079fc3-6b2d-41c9-9204-374a786fc761"
+  Hint: BindingConfiguration
+  Value: value=SelectedValue
+- ID: "a176e7b0-1c0b-4f2e-a494-2df342a75c0e"
+  Hint: IsLabelOnTop
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20161014T143154Z
+    - ID: "3885a716-2eed-47ae-9132-32225f0458ff"
+      Hint: FormLabel
+      Value: Checked

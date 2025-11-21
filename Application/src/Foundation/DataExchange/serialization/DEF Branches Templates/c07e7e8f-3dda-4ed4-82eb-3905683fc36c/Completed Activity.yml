@@ -1,0 +1,14 @@
+﻿---
+ID: "87d39b64-9029-45df-9161-f2777d08dd27"
+Parent: "c07e7e8f-3dda-4ed4-82eb-3905683fc36c"
+Template: "814bc96c-4d45-430d-bae6-64a0e52aba49"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/Dynamics/Filter Expressions/Activities/Completed Activity
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171013T090832Z

@@ -1,0 +1,22 @@
+﻿---
+ID: "2d0ab35d-7f0f-43db-8402-c1a8ae9502ed"
+Parent: "ce17d4f3-9f53-495d-b11c-7fd3bdbd2df4"
+Template: "7bc71c7a-6199-4b8f-97fe-d11c11b9e5c7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Sitecore/CollectionPropertyMapping
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 275
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230626T121941Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

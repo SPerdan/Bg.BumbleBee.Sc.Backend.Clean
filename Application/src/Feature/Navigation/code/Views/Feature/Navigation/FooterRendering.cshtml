@@ -1,0 +1,55 @@
+﻿@using BG.Feature.Navigation;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+@using Sitecore.Links;
+@using Sitecore.Shell
+
+@model Sitecore.Data.Items.Item
+
+@{
+    var searchResultsUrl = ItemExtensions.LinkFieldUrl(Model, Templates.FooterSettings.Fields.SearchResults);
+    var searchAriaLabel = Model.Fields[Templates.FooterSettings.Fields.AriaLabel] != null ? Model.Fields[Templates.FooterSettings.Fields.AriaLabel].Value : String.Empty;
+}
+
+@if (Model != null)
+{
+    <div sc-test="footer">
+        @Html.Partial("~/Views/Feature/Navigation/FooterStrapline.cshtml", Model)
+        <section class="footer-main">
+            <div class="container">
+                <div class="footer-component--inner top-aligned">
+                    <aside>
+                        <div class="footer-logo--wrap">
+                            @Html.Partial("~/Views/Feature/Navigation/FooterLogos.cshtml", Model)
+                        </div>
+                    </aside>
+                    <section class="footer-grid">
+                        <article class="footer-pill">
+                            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                            @Html.Sitecore().Placeholder("phFooterNavigation")
+                            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+                            <section class="footer-pill--search">
+                                <form action="@searchResultsUrl" method="get" role="search">
+                                    <div class="input--search">
+                                        <label for="searchSiteKeywords"></label>
+                                        <input type="text" accesskey="s" name="keyword" id="searchSiteKeywords" aria-label="@searchAriaLabel">
+                                    </div>
+                                </form>
+                            </section>
+                        </article>
+                        <article class="footer-social-links">
+                            @Html.Partial("~/Views/Feature/Navigation/FooterSocialLinks.cshtml", Model)
+                            @Html.Partial("~/Views/Feature/Navigation/FooterHomeviewLogos.cshtml", Model)
+                        </article>
+                        <div class="footer-links-container">
+                            @Html.Partial("~/Views/Feature/Navigation/FooterLinksAndCopyright.cshtml", Model)
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </div>
+}

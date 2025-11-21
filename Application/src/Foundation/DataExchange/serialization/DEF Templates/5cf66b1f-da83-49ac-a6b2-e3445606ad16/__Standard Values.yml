@@ -1,0 +1,27 @@
+﻿---
+ID: "9720002b-d552-46da-b711-9eaf106d4be4"
+Parent: "5cf66b1f-da83-49ac-a6b2-e3445606ad16"
+Template: "5cf66b1f-da83-49ac-a6b2-e3445606ad16"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Settings/Plugin Storage Locations Root/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{E3D5765B-3966-44F3-8D71-71E809981759}"
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170716T173133Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

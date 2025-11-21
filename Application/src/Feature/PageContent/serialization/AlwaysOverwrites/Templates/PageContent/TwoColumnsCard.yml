@@ -1,0 +1,33 @@
+﻿---
+ID: "d8b998b1-e4b1-4933-a1ff-15a020ce68c2"
+Parent: "83901f28-123b-47e1-881d-ee0ce6ead8e1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/TwoColumnsCard
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/32x32/window_split_hor.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {6985F1A2-A757-43A9-A540-4CC13E207A9B}
+    {FC9E9A2C-32E6-44E9-815F-DF1E4575F262}
+    {6AE11416-9144-4D8A-B732-6DD6492D6DD6}
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {58D6F4AF-7CF4-4341-83E2-2E8882684730}
+    {D993D357-C27B-454E-B946-BEC61E32CDD2}
+    {6B41D46A-B5B0-4022-87BF-28E782A0F388}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{BDBA4CAA-7561-4BD9-85D7-3D6D6664D161}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200302T081758Z

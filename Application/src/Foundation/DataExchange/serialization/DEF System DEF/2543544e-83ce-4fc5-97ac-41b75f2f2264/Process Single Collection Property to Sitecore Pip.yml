@@ -1,0 +1,22 @@
+﻿---
+ID: "0721b590-27c7-488f-bc4a-63b643ee403d"
+Parent: "2543544e-83ce-4fc5-97ac-41b75f2f2264"
+Template: "2dc9c843-b841-483c-bb9b-ae0c9386404c"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics CollectionPropertyMapping to Sitecore Sync Pipeline/Process Single Collection Property to Sitecore Pipeline
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T130047Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

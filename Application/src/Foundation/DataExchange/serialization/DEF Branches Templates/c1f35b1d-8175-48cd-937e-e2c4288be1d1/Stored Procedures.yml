@@ -1,0 +1,18 @@
+﻿---
+ID: "74fa162b-7695-4de6-a6e7-f8394609b569"
+Parent: "c1f35b1d-8175-48cd-937e-e2c4288be1d1"
+Template: "c510e30e-116c-441a-9f11-d6d50e09b957"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Databases/Staging/Stored Procedures
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{B69AA64F-0B03-4C56-A9C4-F5CFD9E65E61}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T154517Z

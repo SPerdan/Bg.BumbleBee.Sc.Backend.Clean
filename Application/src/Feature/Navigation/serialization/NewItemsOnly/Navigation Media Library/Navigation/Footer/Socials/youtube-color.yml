@@ -1,0 +1,31 @@
+﻿---
+ID: "3a77fc0f-ad78-4a8c-b90f-d9c7f7381163"
+Parent: "e56ab8be-31fa-4c90-8e6c-e0cd106bc5d9"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/Navigation/Footer/Socials/youtube-color"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/3A77FC0FAD784A8CB90FD9C7F7381163.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "88bb486f-56b4-4b7a-a107-7180bf9d24b1"
+  Value: PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMy45OSAxNi43NyI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiNmZmY7fS5jbHMtMntmaWxsOnJlZDt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPnlvdXR1YmUtY29sb3I8L3RpdGxlPjxyZWN0IGNsYXNzPSJjbHMtMSIgeD0iOC4zMSIgeT0iNC4zMyIgd2lkdGg9IjguNDYiIGhlaWdodD0iOC4xOSIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTIzLjUsNi4yYTMsMywwLDAsMC0yLjA5LTIuMDhjLTEuODctLjUtOS40LS41LTkuNC0uNXMtNy41MSwwLTkuMzkuNUEzLDMsMCwwLDAsLjUzLDYuMiwzMS40OCwzMS40OCwwLDAsMCwwLDEyYTMxLjA4LDMxLjA4LDAsMCwwLC41Myw1Ljc4LDMsMywwLDAsMCwyLjA5LDIuMDljMS44Ni41LDkuMzkuNSw5LjM5LjVzNy41MSwwLDkuNC0uNWEzLDMsMCwwLDAsMi4wOC0yLjA5QTMwLjIyLDMwLjIyLDAsMCwwLDI0LDEyLDMxLjQ0LDMxLjQ0LDAsMCwwLDIzLjUsNi4yWk05LjYxLDE1LjZWOC40MUwxNS44NywxMloiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTMuNjIpIi8+PC9zdmc+
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 606
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200218T125843Z

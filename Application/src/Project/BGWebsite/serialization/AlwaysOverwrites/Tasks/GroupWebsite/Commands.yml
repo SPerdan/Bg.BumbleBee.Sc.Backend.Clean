@@ -1,0 +1,19 @@
+﻿---
+ID: "9a97349b-3496-4403-b66a-d55a586851ed"
+Parent: "36aef38b-a74c-40ca-8f2c-6e631a6dd02e"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Tasks/Project/GroupWebsite/Commands
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{58119A3E-560E-4DA6-97C6-1ACE8A5B1219}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210820T082448Z

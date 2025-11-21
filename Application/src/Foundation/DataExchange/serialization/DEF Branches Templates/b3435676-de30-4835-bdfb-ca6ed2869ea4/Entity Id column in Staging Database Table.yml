@@ -1,0 +1,18 @@
+﻿---
+ID: "c3e6fab5-a113-48a5-b2af-10b2367fb8ee"
+Parent: "b3435676-de30-4835-bdfb-ca6ed2869ea4"
+Template: "13303c94-a0c4-453d-9bb0-695be0ad65b4"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/SQL/Staging Database Table/Entity Id column in Staging Database Table
+DB: master
+SharedFields:
+- ID: "82e0bc14-7c91-4486-903a-74c6b449650c"
+  Hint: Column
+  Value: "{A816E74A-693B-4AD4-B341-C9CD6008CB52}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T095552Z

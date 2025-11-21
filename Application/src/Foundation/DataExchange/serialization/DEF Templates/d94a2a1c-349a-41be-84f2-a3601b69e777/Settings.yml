@@ -1,0 +1,18 @@
+﻿---
+ID: "142c1278-d3a9-43bb-9dff-c018b2521556"
+Parent: "d94a2a1c-349a-41be-84f2-a3601b69e777"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Now Value Reader/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160329T120547Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

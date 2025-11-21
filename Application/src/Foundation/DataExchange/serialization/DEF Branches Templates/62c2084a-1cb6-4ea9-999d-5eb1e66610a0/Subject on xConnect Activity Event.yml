@@ -1,0 +1,18 @@
+﻿---
+ID: "4d313325-8226-46c5-843c-1d621d3a2bcd"
+Parent: "62c2084a-1cb6-4ea9-999d-5eb1e66610a0"
+Template: "41558098-804d-42d6-831c-7308c93eb69d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Activity Event/Subject on xConnect Activity Event
+DB: master
+SharedFields:
+- ID: "f4b2d427-d9e0-4066-86f1-5edc9435a26e"
+  Hint: PropertyName
+  Value: Subject
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T122702Z

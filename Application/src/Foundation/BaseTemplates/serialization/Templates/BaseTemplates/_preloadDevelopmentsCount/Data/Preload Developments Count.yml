@@ -1,0 +1,25 @@
+﻿---
+ID: "66edd00b-b1eb-4daa-b288-5e0ca1643018"
+Parent: "5dd8c51b-1648-4735-a795-3aaa8c4b858e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/BaseTemplates/_preloadDevelopmentsCount/Data/Preload Developments Count
+DB: master
+SharedFields:
+- ID: "9c903e29-650d-4af2-b9bd-526d5c14a1a5"
+  Hint: Validator Bar
+  Type: tree list
+  Value: "{3AB798B3-D83D-4B96-A941-17F062593B6A}"
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Integer
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230809T082348Z

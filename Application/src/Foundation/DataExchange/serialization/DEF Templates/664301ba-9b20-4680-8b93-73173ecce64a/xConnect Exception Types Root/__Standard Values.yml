@@ -1,0 +1,18 @@
+﻿---
+ID: "3f1d9f45-26b6-45a6-800c-514d0d8ce3cc"
+Parent: "9df9b449-c78f-4b2b-8257-768088f155c4"
+Template: "9df9b449-c78f-4b2b-8257-768088f155c4"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Folders/Folders for Retrying/xConnect Exception Types Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170915T085121Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

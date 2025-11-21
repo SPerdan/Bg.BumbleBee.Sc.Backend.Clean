@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Settings>
+  <Sitecore>
+    <XConnect>
+      <PerformanceCounters>
+        <AppInsights>
+          <IPerformanceCounters>
+            <Options>
+              <ConnectionString>AppInsightsConnectionString</ConnectionString>
+              <CounterFilePattern>*.json</CounterFilePattern>
+              </Options>
+          </IPerformanceCounters>
+          <IPerformanceCountersGeneric>
+            <Options>
+              <ConnectionString>AppInsightsConnectionString</ConnectionString>
+              <CounterFilePattern>*.json</CounterFilePattern>
+              </Options>
+          </IPerformanceCountersGeneric>
+        </AppInsights>
+      </PerformanceCounters>
+    </XConnect>
+  </Sitecore>
+</Settings>

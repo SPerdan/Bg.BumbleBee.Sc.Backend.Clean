@@ -1,0 +1,21 @@
+﻿---
+ID: "ec98b5f3-44e7-4720-aa92-5be9e2b3ce11"
+Parent: "4ef57f01-19d0-4d17-b408-23973e6a8d5b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/SpamControls/AllowDomains
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A87A00B1-E6DB-45AB-8B54-636FEC3B5523}
+    {924F07E8-077B-4687-8B42-E60CC2C9B2AC}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230314T121407Z

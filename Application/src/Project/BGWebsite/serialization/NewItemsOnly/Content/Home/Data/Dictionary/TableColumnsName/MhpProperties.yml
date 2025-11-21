@@ -1,0 +1,14 @@
+﻿---
+ID: "60aec0ee-e217-4a9e-aa03-7aa2fa0da76d"
+Parent: "a4ea92f4-14ff-4c9c-8615-1877799a19d2"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/TableColumnsName/MhpProperties
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210326T134428Z

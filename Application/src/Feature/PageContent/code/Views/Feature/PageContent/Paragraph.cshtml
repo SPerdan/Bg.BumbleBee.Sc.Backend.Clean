@@ -1,0 +1,40 @@
+﻿@using BG.Feature.PageContent;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using BG.Feature.PageContent.Helpers
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+}
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Alignment.Fields.Alignment_FieldName)">
+        @if (!string.IsNullOrWhiteSpace(anchorValue))
+        {
+            <a id="@anchorValue"></a>
+        }
+
+        @if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            <h2>@Html.Sitecore().Field(Templates.Paragraph.Fields.Title.ToString(), Model)</h2>
+        }
+        else
+        {
+            if (Model != null && Model.Item != null)
+            {
+                var title = Model.Item[Templates.Paragraph.Fields.Title];
+
+                if (!string.IsNullOrWhiteSpace(title))
+                {
+                    <h2>@PageContentHelper.AppendDevelopmentPhaseName(title, Model)</h2>
+                }
+            }
+        }
+        <div>
+            @Html.Sitecore().Field(Templates.Paragraph.Fields.Text.ToString(), Model)
+        </div>
+    </div>

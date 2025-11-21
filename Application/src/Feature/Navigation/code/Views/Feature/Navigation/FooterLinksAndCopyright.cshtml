@@ -1,0 +1,21 @@
+﻿@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+@using Sitecore.Links;
+@using BG.Feature.Navigation;
+
+@model Sitecore.Data.Items.Item
+
+<ul class="footer-links">
+    @foreach (var link in ((MultilistField)Model.Fields[Templates.FooterSettings.Fields.LinkItems]).GetItems())
+    {
+        <text>
+            <li>
+                <a href="@LinkManager.GetItemUrl(link)" title="@link.Fields[Templates.BaseTemplates.Title]">@link.Fields[Templates.BaseTemplates.Title]</a>
+            </li>
+        </text>
+    }
+</ul>
+@Html.Sitecore().Controller("BrightEdge", "GetFooterMarkup")
+<p class="footer-small-print">
+    @Html.Sitecore().Field(Templates.FooterSettings.Fields.Text.ToString(), Model)
+</p>

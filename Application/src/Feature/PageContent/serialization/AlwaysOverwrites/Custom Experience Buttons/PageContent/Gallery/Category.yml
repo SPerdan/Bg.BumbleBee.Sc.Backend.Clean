@@ -1,0 +1,14 @@
+﻿---
+ID: "68af0277-a957-4e88-9fda-334b3d600f4c"
+Parent: "550d1ca7-0b9c-4f90-aed5-8ecdd13b2bbe"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/WebEdit/Custom Experience Buttons/Feature/PageContent/Gallery/Category
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T122958Z

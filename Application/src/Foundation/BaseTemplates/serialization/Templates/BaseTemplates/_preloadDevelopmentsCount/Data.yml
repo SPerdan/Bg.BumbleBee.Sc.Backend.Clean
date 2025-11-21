@@ -1,0 +1,14 @@
+﻿---
+ID: "5dd8c51b-1648-4735-a795-3aaa8c4b858e"
+Parent: "b340a7be-db4a-40b2-b34e-9fa55623a604"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_preloadDevelopmentsCount/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230809T082348Z

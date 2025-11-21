@@ -1,0 +1,14 @@
+﻿---
+ID: "e8d28335-2421-4c5c-ab9c-ccc3c9a46a6e"
+Parent: "85c91d91-83ab-404a-b97e-aa7d6ca71481"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusConstructionProgress/Data Filtering
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T082411Z

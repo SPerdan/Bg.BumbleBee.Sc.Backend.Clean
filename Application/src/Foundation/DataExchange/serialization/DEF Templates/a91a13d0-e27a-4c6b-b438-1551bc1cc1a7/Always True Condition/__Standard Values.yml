@@ -1,0 +1,18 @@
+﻿---
+ID: "b9273f95-69fe-41df-95d8-0ca4b9503a7c"
+Parent: "69e64e24-b86e-478f-b8af-7e8bf2cbd47a"
+Template: "69e64e24-b86e-478f-b8af-7e8bf2cbd47a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/XObject Mapping Conditions/Always True Condition/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.XObjectMapping.AlwaysTrueConditionConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170624T214020Z

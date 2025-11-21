@@ -1,0 +1,26 @@
+﻿---
+ID: "52969ba6-bd0e-4262-bd49-aa3d3d6e7065"
+Parent: "d1d92c00-94b3-48d6-b2da-d1d10a983251"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Dynamics to Sitecore Mappings/Dynamics Phase to Sitecore Phase/Phase Code Name
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{80080D3E-5C22-47E6-A874-04D41EB3671D}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{F31ECC1B-DED0-450E-BCB5-284832A8E8B9}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125441Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

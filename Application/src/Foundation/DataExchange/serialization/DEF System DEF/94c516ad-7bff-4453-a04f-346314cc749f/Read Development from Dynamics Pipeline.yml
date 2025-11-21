@@ -1,0 +1,18 @@
+﻿---
+ID: "ee384e46-2d42-4476-805b-32db935bcd08"
+Parent: "94c516ad-7bff-4453-a04f-346314cc749f"
+Template: "2dc9c843-b841-483c-bb9b-ae0c9386404c"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics Development to Sitecore Sync Pipeline/Read Development from Dynamics Pipeline
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125710Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,14 @@
+﻿---
+ID: "a37b7f2a-e685-43ae-bf43-994df909ef53"
+Parent: "8b4fb28c-2e46-4569-b3a0-920584239df3"
+Template: "8b4fb28c-2e46-4569-b3a0-920584239df3"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessor Sets/Base Templates/Base xConnect Entity Value Accessor Set/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170624T010135Z

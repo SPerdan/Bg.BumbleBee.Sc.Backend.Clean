@@ -1,0 +1,32 @@
+﻿---
+ID: "224d50e0-5805-4036-b49c-2748d1b47d3a"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "9635f877-1d09-4c97-9f33-5f81a3c5a511"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/rssnews
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210317T161020Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{0FD97B19-6F24-412C-B62D-F7446783A0F3}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\jamesp
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: rssnews
+    - ID: "a61728cb-4045-43ec-8141-e2475ed82a9a"
+      Hint: Source
+      Value: "/sitecore/content/BGTenant/GroupWebsite/Home/news-and-insights/news-and-features"

@@ -1,0 +1,14 @@
+﻿---
+ID: "06cc2fe5-ee24-4174-b039-af3523d5a2cd"
+Parent: "987dc092-51c9-4c35-9d3f-b53e1174884d"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/DynamicsData/Developments
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200624T120939Z

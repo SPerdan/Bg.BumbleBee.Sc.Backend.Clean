@@ -1,0 +1,19 @@
+﻿---
+ID: "23f429ba-9bbf-4fdd-9bcd-1e7e46a0d029"
+Parent: "08477468-d438-43d4-9d6a-6d84a611971c"
+Template: "57c61bb1-9b1e-4fcc-8ca0-cc580af337f1"
+Path: /sitecore/system/Modules/Redirects
+DB: master
+SharedFields:
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|sitecore\CMS prd ContentEditors|pe|+item:rename|+item:create|+item:delete|+item:read|+item:write|pd|+item:rename|+item:delete|+item:write|+item:create|+item:read|ar|sitecore\CMS uat ContentEditors|pe|+item:rename|+item:delete|+item:write|+item:create|+item:read|pd|+item:rename|+item:write|+item:read|+item:delete|+item:create|
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20181009T071355Z

@@ -1,0 +1,61 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Feature.MyHomePlus.Models.ConstructionProgress
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+
+@model ConstructionProgressFilters
+
+@{
+    var defaultNoOfItemPerPage = Settings.GetSetting(Constants.SettingsItems.DefaultNoOfItemsPerPage);
+    var noOfItems = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName, true, defaultNoOfItemPerPage);
+}
+
+<div sc-test="construction-progress" class="construction-progress-component themeable">
+    <input type="hidden" class="page-number" value="@noOfItems">
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="filterType" value="@Model.FilterType">
+    <input type="hidden" class="cp-id" value="@Model.PageId">
+
+        @{
+            if (Sitecore.Context.Item.TemplateID == Templates.ConstructionProgressPage.ID)
+            {
+                if (Model != null && Model.FilterValues != null && Model.FilterValues.Any())
+                {
+                    //the classes will be changed, this is only temporary for testing purposes
+                    <div class="construction-progress--filter">
+                        <div class="form-group">
+                            <select class="form-field" id="constructionProgress">
+                                @{
+                                    foreach (var filter in Model.FilterValues)
+                                    {
+                                        <option value="@filter.Value">@filter.Text</option>
+                                    }
+                                }
+                            </select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                    if (Model.FilterValues.Count() <= 1 && !Sitecore.Context.PageMode.IsNormal)
+                    {
+                        <div>
+                            @DictionaryHelper.Dictionary("/MyHomePlus/ConstructionProgressNoFilters", "Oops! There are no filters available and the component will not be rendered!")
+                        </div>
+                    }
+                }
+                else if (Sitecore.Context.PageMode.IsExperienceEditor)
+                {
+                    <div>
+                        @DictionaryHelper.Dictionary("/MyHomePlus/ConstructionProgressNoFilters", "Oops! There are no filters available and the component will not be rendered!")
+                    </div>
+                }
+            }
+            else if (Sitecore.Context.PageMode.IsExperienceEditor)
+            {
+                <div>
+                    @DictionaryHelper.Dictionary("/MyHomePlus/NotConstructionProgressPage", "Oops! Seems that the current page is not a Construction Progress page. ")
+                </div>
+            }
+
+        }
+    </div>

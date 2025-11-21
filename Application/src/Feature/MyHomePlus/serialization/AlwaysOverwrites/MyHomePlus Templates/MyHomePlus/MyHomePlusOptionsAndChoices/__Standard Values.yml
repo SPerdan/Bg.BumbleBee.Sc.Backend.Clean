@@ -1,0 +1,126 @@
+﻿---
+ID: "a693f253-5aba-4845-8309-781d37fbc852"
+Parent: "b8fb3a48-8fe4-4a8c-9467-7491717452fe"
+Template: "b8fb3a48-8fe4-4a8c-9467-7491717452fe"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusOptionsAndChoices/__Standard Values
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: People/32x32/cube_blue_preferences.png
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "101085e9-6141-47f3-8371-6c3b528ffc03"
+      Hint: Info with options active
+      Value: |
+        <p>Your attention is drawn to the fact that it may not be possible to provide the products as referred to in the specification. In such cases, similar alternatives will be provided. The Berkeley Group plc reserve the right to make these changes if required.<br />
+        <br />
+        If you are happy with your choices then click on the 'Save selection' button. This can be amended at any time up to the point you confirm your selections.<br />
+        <br />
+        Please note that images are indicative only and may not represent the specific layout of your property. The colours on screen may vary slightly.</p>
+        <p>&nbsp;</p>
+    - ID: "102ff636-6d05-403c-b82a-3c19e553c34b"
+      Hint: Choices submitted
+      Value: |
+        <p>For further changes after confirmation, please contact your <a href="{{MeetTheTeam}}" title="Customer Relations Team">Customer Relations Team</a>.<br />
+        <br />
+        Thank you for submitting your 'Options &amp; Choices'. A summary of your selection has been sent to you by email to your designated email address or you can view your selections below. A copy is also saved for reference in your filing cabinet.</p>
+        <p>&nbsp;</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210528T072423Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "5f2fe8e4-c722-428b-b4d2-0aefb775a7f5"
+      Hint: "Pop-up message"
+      Value: |
+        <h2>Thank you for making your selections</h2>
+        <strong><br />
+        By selecting 'Confirm selections', you are submitting your desired selections for your new home.</strong><br />
+        <br />
+        <p>If you would like consider your selections further, please use the 'Save as draft' option, which will retain your preferences until you make the final confirmation.<br />
+        <br />
+        If you have any questions or require any assistance with the selection process please do not hesitate to&nbsp;<a href="{{MeetTheTeam}}" title="Customer Relations Team">contact us</a>.</p>
+    - ID: "6fcdec0b-9501-4a2c-9d81-13997cf76cfb"
+      Hint: Choices to be made
+      Value: |
+        <p>For further changes after confirmation, please contact the <a href="{{MeetTheTeam}}" title="Customer Relations Team">Customer Relations Team</a><br />
+        <br />
+        To make your selections please click on the 'Edit' buttons below. Once you are happy with your selections please click 'Confirm selections' to make your final submission.<br />
+        <br />
+        You can save your selections and make amendments at any time prior to making your final submission. Please note once you have confirmed you will be unable to change your selection. if you have any questions, or to request changes after you have confirmed please contact the Customer Relations Team.
+        <br />
+        Please note that the images are indicative only and may not represent the specific layout of your property. The colours on screen may vary slightly.<br />
+        <br />
+        Your attention is drawn to the fact that it may not be possible to provide the products as referred to in the specification. In such cases, similar alternatives will be provided. The Berkeley Group plc reserve the right to make these changes if required.</p>
+        <p>&nbsp;</p>
+    - ID: "8212f015-0ef7-44db-8184-2904fc4baceb"
+      Hint: Options and choices per room
+      Value: |
+        <h1>Options &amp; Choices - {{roomType}}</h1>
+        <br />
+        Your new home has been designed with a range of exclusive interior design finishes. Please make your choices from the options available.
+    - ID: "916c47ce-4a6a-4673-89ed-368180e2ff5d"
+      Hint: Info with options active header
+      Value: |
+        <p><span style="font-size: 18px;"><strong>Please make your selection.
+        </strong></span></p>
+        <p><strong>Hover over specific areas of interest for further details.</strong>
+        </p>
+    - ID: "92215f37-46d9-458b-8b47-cd501f54f0ca"
+      Hint: Notification
+      Value: |
+        Please note that the images are indicative only and may not represent the specific layout of your property. The colours on screen may vary slightly.<br />
+        <br />
+        Your attention is drawn to the fact that it may not be possible to provide the products as referred to in the specification. In such cases, similar alternatives will be provided. The Berkeley Group plc reserve the right to make these changes if required.
+    - ID: "9b9dbc30-2e3b-4778-a622-73ca6c625622"
+      Hint: Thank you message
+      Value: |
+        <h1>Thank you</h1>
+        <p>Thank you for submitting your 'Options &amp; Choices'. A summary of your selection has been sent to you by email to your designated email address. A copy is also saved for reference in your <a href="{{MhpPropertyLink}}" title="Property">Filling cabinet</a>.</p>
+        <p>Useful links:</p>
+        <ul>
+            <li>
+            <a href="/my-home/Developments" title="Developments">Developments</a>
+            </li>
+            <li>
+            <a href="{{MhpDevelopmentLink}}" title="My development">My Development</a>
+            </li>
+            <li>
+            <a href="{{MhpPropertyLink}}" title="Property">My Filing Cabinet</a>
+            </li>
+        </ul>
+    - ID: "abd6a1f2-7488-450c-b1b9-17007d2b7984"
+      Hint: Room description
+      Value: <p>Your new home has been designed with a range of exclusive interior design finishes. Please make your choices from the options available.</p>
+    - ID: "b2166dc5-80b1-490e-96dc-69bfcecbe593"
+      Hint: CSS
+      Value: |
+        <link rel="preload" as="style" href="/Assets/css/bundle-options.min.css?v={assetVersion}" />
+        <link rel="stylesheet" href="/Assets/css/bundle-options.min.css?v={assetVersion}" />
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script src="/Assets/scripts/bundle-vendors-options-min.js?v={assetVersion}"></script>
+    - ID: "ef767594-22cb-4a1b-ab3a-d9b330f091c6"
+      Hint: Info selected
+      Value: |
+        <p><span style="font-size: 18px;"><strong>Hover over specific areas of interest for further details.</strong></span>
+        <br />
+        Your attention is drawn to the fact that it may not be possible to provide the products as referred to in the specification. In such cases, similar alternatives will be provided. The Berkeley Group plc reserve the right to make these changes if required.<br />
+        <br />
+        Please note that images are indicative only and may not represent the specific layout of your property. The colours on screen may vary slightly. </p>
+        <p>&nbsp;</p>
+    - ID: "f2e83254-39da-44ac-a582-08feb598b33e"
+      Hint: Image
+      Value: |
+        <image mediaid="{75EA95C9-A70F-45C5-AC2C-1EA615D1B20D}" />

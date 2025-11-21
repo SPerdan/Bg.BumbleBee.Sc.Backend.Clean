@@ -1,0 +1,42 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using Sitecore.Shell
+
+@model BG.Feature.Developments.Models.PropertyDescription
+
+<div class="development-description-wrapper themeable" sc-test="property-description-component">
+
+    <div class="grid">
+        <div class="col col-6 col-lg">
+            <div class="rich-text">
+                <h1>@Model.Title</h1>
+                    @if (!string.IsNullOrWhiteSpace(Model.DevelopmentTitle))
+                    {
+                        <h1>@Model.DevelopmentTitle</h1>
+                    }
+                <h2 class="address">@Model.Address</h2>
+                <p class="price">@Model.Price</p>
+                @Html.Raw(Model.LeftDescription)
+                @if (Model.DynamicsInformationLabels.Any())
+                {
+                    <ul>
+                        @foreach (var label in Model.DynamicsInformationLabels)
+                        {
+                            <li>@label</li>
+                        }
+                    </ul>
+                }
+            </div>
+        </div>
+        <div class="col col-6 col-lg">
+            <div class="rich-text">
+            @Html.Raw(@Model.RightDescription)
+            <a class="primary-button" alt="@Model.Anchor.Name" href="@Model.Anchor.Url">@Model.Anchor.Name</a>
+            </div>
+        </div>
+    </div>
+</div>

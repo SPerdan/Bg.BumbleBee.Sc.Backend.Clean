@@ -1,0 +1,45 @@
+﻿---
+ID: "1876ca44-5f9e-4690-b78f-0a1fb92857a9"
+Parent: "081f4724-be65-42f9-8fd3-fa8c68b037b3"
+Template: "1110358a-7eb2-40ab-a38b-81d43ac56908"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics Plots to Sitecore Sync Pipeline/Read Plot from Dynamics Pipeline/Publish Item Pipeline Step
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: BG.Foundation.DataExchange.PublishStep.PublishItemPipelineStepConverter, BG.Foundation.DataExchange
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: BG.Foundation.DataExchange.PublishStep.PublishItemPipelineStepProcessor, BG.Foundation.DataExchange
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 750
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201001T144250Z
+    - ID: "46a289ac-9a64-4c57-813d-7d63b948274c"
+      Hint: Publish Subitems
+      Type: Checkbox
+      Value: 1
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "c07b04d9-2b9f-4adf-ba60-a1b21fdc0d21"
+      Hint: ItemLocation
+      Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+    - ID: "c2272650-5380-4aca-8eb6-28ff62ffb1fb"
+      Hint: Publishing Targets
+      Type: Checklist
+      Value: "{8E080626-DDC3-4EF4-A1D1-F0BE4A200254}"
+    - ID: "cf1aee58-a40b-4a45-b2fe-c339d59f303d"
+      Hint: EndpointFrom
+      Value: "{6CD8F22D-F3C8-44B6-A893-35CADC36B131}"
+    - ID: "e46afade-0600-4b47-81d3-069df0ad076c"
+      Hint: Item
+      Value: "{987DC092-51C9-4C35-9D3F-B53E1174884D}"

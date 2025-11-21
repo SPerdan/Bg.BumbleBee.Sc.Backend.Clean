@@ -1,0 +1,53 @@
+﻿---
+ID: "d2f1d81f-910a-4dd6-956e-b38f8e4cfdd8"
+Parent: "5bd144ee-8d00-45e7-831c-9ef221986ac6"
+Template: "a0c54aed-9948-473d-b665-2491dada89a1"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Developments/Commercial Units
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {7C9A78B1-C65D-44AC-A024-42758F997313}
+    {1372E45F-7E0B-4553-88C9-3636CCFBB623}
+    {9642AF58-42BF-4E6D-95D8-B6AADC8D419E}
+    {79BAC52C-EE0E-49F8-9563-527201E66D37}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{53DFDB59-6A20-4D28-A78B-8F107A017FEF}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{09BEBBAD-637D-4553-B44C-6A1CC78364C8}"
+              s:ph="phMain" />
+            <r
+              uid="{187E9DF2-A320-4965-B66F-AB00770518B7}"
+              p:after="r[@uid='{53DFDB59-6A20-4D28-A78B-8F107A017FEF}']"
+              s:id="{09BEBBAD-637D-4553-B44C-6A1CC78364C8}"
+              s:ph="phMain" />
+            <r
+              uid="{4BD018D0-4F49-4FF2-82FA-24F55666FBF8}">
+              <p:d />
+            </r>
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Commercial Units
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200423T110054Z
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Commercial Units

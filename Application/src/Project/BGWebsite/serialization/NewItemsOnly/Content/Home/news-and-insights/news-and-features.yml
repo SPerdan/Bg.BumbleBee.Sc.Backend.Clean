@@ -1,0 +1,551 @@
+﻿---
+ID: "0fd97b19-6f24-412c-b62d-f7446783a0f3"
+Parent: "c8620d3d-c527-4370-8f59-837c45c2ec81"
+Template: "fa2aa10d-9397-436a-8d74-b04bbb9b125d"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/news-and-insights/news-and-features"
+DB: master
+SharedFields:
+- ID: "6fd695e7-7f6d-4ca5-8b49-a829e5950ae9"
+  Hint: __Subitems Sorting
+  Value: "{C3E3F0E3-0162-4F1F-AB3E-40348E371A3F}"
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|sitecore\Sales Manager Latest News|pe|+item:rename|+item:write|+item:read|-item:delete|+item:create|pd|+item:rename|+item:create|+item:write|+item:read|^*|ar|sitecore\External Affairs Limited|pe|+item:rename|+item:write|+item:read|+item:create|pd|+item:rename|+item:write|+item:read|+item:create|
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210313T230813Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\jamesp
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: News and Features
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211101T142456Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\GeorgeBoyce
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: News and Features
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211101T142456Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211122T140451Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\GeorgeBoyce
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: News and Features
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211122T140451Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220207T135114Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: News and Features
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220207T135114Z
+  - Version: 5
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220307T081051Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: News and Features
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220307T081051Z
+  - Version: 6
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220331T065626Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: News and Features
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220331T065626Z
+  - Version: 7
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: News and Features
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220412T100933Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\GeorgeBoyce
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: News and Features | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Latest News
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220412T100933Z
+  - Version: 8
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Latest News
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220531T115757Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Latest News | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Latest News
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220531T115757Z
+  - Version: 9
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{B60F47A0-9997-4521-9140-E5E6AAF834A2}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{99D76ED6-A85F-4E5B-9C6D-9292317F8A1B}"
+              s:id="{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phRssFeed" />
+            <r
+              uid="{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}"
+              p:after="r[@uid='{B60F47A0-9997-4521-9140-E5E6AAF834A2}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0/phPageTitle" />
+            <r
+              uid="{B2CF87FC-8293-42B4-A706-103F5617CA50}"
+              p:after="r[@uid='{AE7DCCCB-39DB-4F4F-B836-A15DEEEF134E}']"
+              s:ds=""
+              s:id="{A237DE5C-01B3-4E6D-876E-7DA3D18923A8}"
+              s:par="Number Of Items Per Page=%7b0646E1AC-B981-440A-84F2-02872CEF1688%7d"
+              s:ph="/phMain/phCentered-{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}-0" />
+            <r
+              uid="{23C3986C-FC21-4141-AFF1-4138B5B0DD2D}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Latest News
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220613T075953Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{422C5AA3-C30F-4FF9-B0CE-AD6F46B79C30}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Latest News | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Latest News
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220613T075953Z

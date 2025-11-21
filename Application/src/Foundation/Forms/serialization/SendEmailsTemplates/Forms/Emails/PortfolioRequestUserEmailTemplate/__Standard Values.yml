@@ -1,0 +1,26 @@
+﻿---
+ID: "5f19285b-a846-4bb1-aa8d-e4d749a9f3f7"
+Parent: "7fb6acec-240e-42c4-9e30-3ebe571fddf6"
+Template: "7fb6acec-240e-42c4-9e30-3ebe571fddf6"
+Path: /sitecore/templates/Foundation/Forms/Emails/PortfolioRequestUserEmailTemplate/__Standard Values
+DB: master
+SharedFields:
+- ID: "1c6d51d7-24e9-4d22-a6ea-7de58ff658a6"
+  Hint: Sending Mail To User
+  Type: Checkbox
+  Value: 1
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230421T093607Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

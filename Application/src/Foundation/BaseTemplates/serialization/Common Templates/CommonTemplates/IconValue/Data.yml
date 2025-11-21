@@ -1,0 +1,14 @@
+﻿---
+ID: "06353cca-7b48-40a1-94b4-0c87d2eaa749"
+Parent: "daf6d735-eb65-4b1c-8e28-386cda0df121"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/IconValue/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210105T091447Z

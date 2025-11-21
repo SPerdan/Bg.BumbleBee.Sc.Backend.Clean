@@ -1,0 +1,14 @@
+﻿---
+ID: "1d859e42-fe55-48bd-afd9-b7247ff30cbf"
+Parent: "707cbadf-1ef1-49ca-b52c-482fafbbc9ed"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_updateDate/Notifications
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201119T112601Z

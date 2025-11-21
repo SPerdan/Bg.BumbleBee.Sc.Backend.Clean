@@ -1,0 +1,28 @@
+﻿---
+ID: "a019991e-13cf-4711-a8b5-275fc8746b38"
+Parent: "53e23959-390e-4aaf-a7d6-f97c5a7eca89"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusConstructionProgressPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: People/32x32/worker2.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {85C91D91-83AB-404A-B97E-AA7D6CA71481}
+    {0AD87DA8-63FC-4935-A3E5-96830A11A1FA}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{DFF4BAA5-25F2-4092-B54E-D1FDD5566723}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T081633Z

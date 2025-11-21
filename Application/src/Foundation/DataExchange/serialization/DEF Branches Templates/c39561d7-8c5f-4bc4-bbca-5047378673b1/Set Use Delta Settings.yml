@@ -1,0 +1,21 @@
+﻿---
+ID: "2dfc147d-b007-4046-9466-71210d45a301"
+Parent: "c39561d7-8c5f-4bc4-bbca-5047378673b1"
+Template: "e2f11ae2-6c89-411c-879f-9ffbcab98c90"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xDB Reference Data Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Set Use Delta Settings
+DB: master
+SharedFields:
+- ID: "cac1d3bf-041f-46e8-abe1-74701e54554e"
+  Hint: ContextValueReader
+  Value: "{AE4DB4B1-17DB-41D8-86D6-3E1720C61236}"
+- ID: "cba1e09b-2b35-4165-a7f8-6300e7bce2b5"
+  Hint: Operator
+  Value: OnOrAfterSelectedDate
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171227T100737Z

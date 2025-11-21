@@ -1,0 +1,105 @@
+﻿@using System.Web.Mvc
+@using System.Web.Mvc.Html
+
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Forms
+@using BG.Foundation.Forms.Extensions
+
+@using Sitecore.ExperienceForms.Mvc.Html
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Links;
+
+@model BG.Foundation.Forms.CustomFields.GoogleRecaptcha
+
+@{
+    var reCaptchaTimeoutMessage = "Google reCaptcha* expired, please revalidate.";
+    if (Sitecore.Context.Database.Name != BG.Foundation.BumbleBeeScSettings.Constants.SitecoreTerms.Core)
+    {
+        reCaptchaTimeoutMessage = @DictionaryHelper.Dictionary("/Forms/GoogleRecaptcha/reCaptchaTimeoutMessage", reCaptchaTimeoutMessage);
+    }
+}
+
+<script src='@Constants.GoogleRecaptcha.API'></script>
+
+<div class="g-recaptcha" data-sitekey="@Model.PublicKey" data-callback="captchaCallback"></div>
+
+<input id="@Html.IdFor(m => Model.Value)"
+       name="@Html.NameFor(m => Model.Value)"
+       class="@Model.CssClass"
+       value="@Model.Value"
+       type="hidden"
+       data-sc-tracking="@Model.IsTrackingEnabled"
+       data-sc-field-name="@Model.Name"
+       @Html.GenerateUnobtrusiveValidationAttributes(m => m.Value)>
+
+<div style="margin:15px 0;">
+    @Html.ValidationMessageFor(m => Model.Value, "", new { id = "captcha-field-validation-error" })
+</div>
+
+<script type="text/javascript">
+    function captchaCallback()
+    {
+        return new Promise(function (resolve, reject) {
+            try {
+
+                captchaErrorHide();
+
+                if (grecaptcha === undefined) {
+                    captchaErrorReveal();
+                    return false;
+                }
+
+                var recaptchaResponse = grecaptcha.getResponse();
+
+                if (!recaptchaResponse) {
+                    captchaErrorReveal();
+                    return false;
+                }
+
+                if (recaptchaResponse.length == 0)
+                {
+                    captchaErrorReveal();
+                    return false;
+                }
+                else
+                {
+                    $('#' + '@Html.IdFor(m => Model.Value)').val(recaptchaResponse);
+                    setTimeout(() => {
+                        captchaExpire();
+                    }, 60000);
+                    resolve();
+                }
+
+            } catch (e) {
+                captchaErrorReveal();
+                return false;
+            }
+        });
+    }
+
+    function captchaErrorReveal() {
+        $('#captcha-field-validation-error')
+            .css('display', 'block')
+            .addClass('field-validation-error')
+            .text($('#' + '@Html.IdFor(m => Model.Value)').data('val-required'));
+    }
+
+    function captchaErrorHide() {
+        $('#captcha-field-validation-error')
+            .removeClass('field-validation-error')
+            .text('');
+    }
+
+    function captchaExpire() {
+        grecaptcha.reset();
+        $('#' + '@Html.IdFor(m => Model.Value)').val('');
+        $('#captcha-field-validation-error')
+            .css('display', 'block')
+            .addClass('field-validation-error')
+            .text('@reCaptchaTimeoutMessage');
+    }
+</script>

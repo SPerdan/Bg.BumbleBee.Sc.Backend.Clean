@@ -1,0 +1,14 @@
+﻿---
+ID: "5d64181e-9dfe-43b8-b299-66638a2aa4c2"
+Parent: "50b6fdc6-e01c-497c-8eaf-98faeefc0cfd"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Mappings Applied Action Rules/Base Templates
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170307T212810Z

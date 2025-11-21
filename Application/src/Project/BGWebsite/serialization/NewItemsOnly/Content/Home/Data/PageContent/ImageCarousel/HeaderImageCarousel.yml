@@ -1,0 +1,13 @@
+﻿---
+ID: "9f0ab78a-fab9-43d3-a670-e6f063b1a5a1"
+Parent: "5e33f7b8-f4dd-44f5-9c91-29de49d351a3"
+Template: "01b640da-dfd8-43b4-a738-20f673a6219f"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/ImageCarousel/HeaderImageCarousel
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20240319T112500:638464443001847403Z"

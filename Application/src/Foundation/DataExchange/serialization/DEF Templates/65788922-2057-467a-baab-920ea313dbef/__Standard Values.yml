@@ -1,0 +1,26 @@
+﻿---
+ID: "3aaf8620-fd37-4335-8d54-e74da03850f3"
+Parent: "65788922-2057-467a-baab-920ea313dbef"
+Template: "65788922-2057-467a-baab-920ea313dbef"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Method Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{ADCDD13E-2078-4CAE-A382-74E123B56E8F}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.MethodValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160326T053043Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

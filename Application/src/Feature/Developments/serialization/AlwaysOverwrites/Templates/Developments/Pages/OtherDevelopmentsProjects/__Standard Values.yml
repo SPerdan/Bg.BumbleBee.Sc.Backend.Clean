@@ -1,0 +1,90 @@
+﻿---
+ID: "1a27b7a9-8d6e-4282-b544-e3f56bcd527c"
+Parent: "a0c54aed-9948-473d-b665-2491dada89a1"
+Template: "a0c54aed-9948-473d-b665-2491dada89a1"
+Path: /sitecore/templates/Feature/Developments/Pages/OtherDevelopmentsProjects/__Standard Values
+DB: master
+SharedFields:
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{D37B84B8-3FD5-4293-AF4C-1CB9D1F1FC0E}">
+        <p
+          uid="{21694131-D481-4874-AE1A-2B580EC4BB4F}"
+          key="phHeader"
+          md="{C15E521A-E03C-4ECF-937F-261D263C8BA7}" />
+        <p
+          uid="{F2AD42D7-3A33-45AD-BAB9-BC6FF4642B0A}"
+          key="phFooter"
+          md="{278EDA83-81E1-4C15-92AE-73797EE37DA9}" />
+        <p
+          uid="{39D94519-56CA-4A07-A3B9-29034EF1650A}"
+          key="phMain"
+          md="{46FD960D-EEAF-45BC-BA4E-10C57DA7ED2B}" />
+        <r
+          ds=""
+          id="{95AC2B98-3986-41CB-A259-D452BA842641}"
+          par=""
+          ph="phTheme"
+          uid="{3966B41C-089A-42A0-90B6-767197B7B14C}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="phHeader"
+          uid="{AD56C587-255C-4706-B0DF-9FA950AF1E46}" />
+        <r
+          ds="{A3A0264F-5396-4881-A0AD-ABF5ADB883DE}"
+          id="{4D51552D-E9FC-4D3A-8DF3-BCCB5C1E3EBE}"
+          par=""
+          ph="phFooter"
+          uid="{654873E4-2125-4150-AABC-5560545B0D9D}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          par=""
+          ph="/phFooter/phFooterNavigation"
+          uid="{5546B3E3-2C0E-4D51-87A0-B05A870870DD}" />
+        <r
+          ds="{00F51FEB-233C-4909-9F12-6739E3895CFE}"
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          par=""
+          ph="/phHeader/phLogo"
+          uid="{647F34BB-1566-4C2D-8248-B3A50A6B5AB9}" />
+        <r
+          id="{5A6C1D49-962E-4BD6-AE5C-324933D3FE73}"
+          ph="phMain"
+          uid="{1BAEB1CE-1539-498F-B86B-400C65106E10}" />
+        <r
+          ds="{157B39D7-CF88-4BB5-A3BA-E1CC4B0B1160}"
+          id="{F8D39080-FBDB-4E2D-B5C9-83618F6F3136}"
+          par=""
+          ph="/phHeader/phMyHome"
+          uid="{E9E16A4C-45D4-4A28-8F40-F233A30DFCB6}" />
+        <r
+          ds="{471B80E6-9387-4D30-A3A7-A6A65359ACBC}"
+          id="{BE63AB9B-1AB4-4269-8172-33FAF4084725}"
+          par=""
+          ph="/phHeader/phMyHome"
+          uid="{C2242245-4FA4-49C8-9303-C713F83896F5}" />
+        <r
+          id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+          ph=""
+          uid="{6F7208F2-E868-4768-97D3-FBE9313AD64F}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200804T145202Z
+    - ID: "66edd00b-b1eb-4daa-b288-5e0ca1643018"
+      Hint: Preload Developments Count
+      Value: 2

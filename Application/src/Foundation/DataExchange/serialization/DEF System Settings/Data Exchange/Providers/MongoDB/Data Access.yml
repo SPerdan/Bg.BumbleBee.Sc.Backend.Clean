@@ -1,0 +1,18 @@
+﻿---
+ID: "500edf1d-b0c9-4ea9-9f17-442966c28f38"
+Parent: "218673ac-afb0-4f7e-8b80-2eb9f1bff163"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Settings/Data Exchange/Providers/MongoDB/Data Access
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/folder_open.png
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170503T074408Z

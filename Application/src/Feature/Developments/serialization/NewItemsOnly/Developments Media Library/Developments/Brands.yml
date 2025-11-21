@@ -1,0 +1,14 @@
+﻿---
+ID: "80d7d419-f583-4266-ad27-cfa3790f8d28"
+Parent: "6623965e-0476-4038-9823-b4f8849c1c3c"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Feature/Developments/Brands
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200730T065007Z

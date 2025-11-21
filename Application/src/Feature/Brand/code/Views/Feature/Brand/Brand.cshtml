@@ -1,0 +1,94 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.Brand
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Data.Fields
+
+@model IEnumerable<Sitecore.Data.Items.Item>
+
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @if (!Model.Any())
+    {
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+        }
+    }
+    else
+    {
+        <div sc-test="brand-component" class="brands-component--wrapper">
+            @foreach (var brandItem in Model)
+            {
+                <section class="brands-component--item" id="@brandItem.Name.ToLower().Trim().Replace(" ", "")">
+                    <header class="brands-component--header">
+                        <h2>@Html.Sitecore().Field(Templates.Brand.Fields.Title.ToString(), brandItem)</h2>
+                        @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                        {
+                            <article class="brands-component--images">
+                                @Html.Sitecore().Field(Templates.Brand.Fields.Logo.ToString(), brandItem, new { @class = "img--responsive" })
+                            </article>
+                        }
+                    </header>
+                    <article class="brands-component--main">
+                        <div class="brands-component--content">
+                            @Html.Sitecore().Field(Templates.Brand.Fields.Description.ToString(), brandItem)
+                        </div>
+                        <aside class="brands-component--actions">
+                            @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                            {
+                                @Html.Sitecore().BeginField(Templates.Brand.Fields.LinkButtonOurDevelopment.ToString(), brandItem,
+                new { haschildren = true, @class = "button button--primary button-icon--right" })
+                                @DictionaryHelper.Dictionary("/OurDevelopments", "Our Developments")
+                                @Html.Sitecore().EndField()
+
+                                @Html.Sitecore().BeginField(Templates.Brand.Fields.LinkButtonExploreMore.ToString(), brandItem,
+                new { haschildren = true, @class = "button button--tertiary button-icon--right" })
+                                @DictionaryHelper.Dictionary("/ExploreMore", "Explore more")
+                                @Html.Sitecore().EndField()
+                            }
+                            else
+                            {
+                                LinkField ButtonOurDevelopment = brandItem.Fields[Templates.Brand.Fields.LinkButtonOurDevelopment];
+                                LinkField ButtonExploreMore = brandItem.Fields[Templates.Brand.Fields.LinkButtonExploreMore];
+
+                                if (ButtonOurDevelopment != null)
+                                {
+                                    if (!string.IsNullOrWhiteSpace(ButtonOurDevelopment.GetFriendlyUrl()))
+                                    {
+                                        @Html.Sitecore().BeginField(Templates.Brand.Fields.LinkButtonOurDevelopment.ToString(), brandItem,
+                        new { haschildren = true, @class = "button button--primary button-icon--right" })
+                                        @DictionaryHelper.Dictionary("/OurDevelopments", "Our Developments")
+                                        @Html.Sitecore().EndField()
+                                    }
+                                }
+
+                                if (ButtonExploreMore != null)
+                                {
+                                    if (!string.IsNullOrWhiteSpace(ButtonExploreMore.GetFriendlyUrl()))
+                                    {
+                                        @Html.Sitecore().BeginField(Templates.Brand.Fields.LinkButtonExploreMore.ToString(), brandItem,
+                        new { haschildren = true, @class = "button button--tertiary button-icon--right" })
+                                        @DictionaryHelper.Dictionary("/ExploreMore", "Explore more")
+                                        @Html.Sitecore().EndField()
+                                    }
+                                }
+                            }
+                        </aside>
+                    </article>
+                    <article class="brands-component--images">
+                        @Html.Sitecore().BeginField(Templates.Brand.Fields.LinkImageLeft.ToString(), brandItem, new { haschildren = true })
+                        @Html.Sitecore().Field(Templates.Brand.Fields.ImageLeft.ToString(), brandItem, new { @class = "img--responsive" })
+                        @Html.Sitecore().EndField()
+
+                        @Html.Sitecore().BeginField(Templates.Brand.Fields.LinkImageRight.ToString(), brandItem, new { haschildren = true })
+                        @Html.Sitecore().Field(Templates.Brand.Fields.ImageRight.ToString(), brandItem, new { @class = "img--responsive" })
+                        @Html.Sitecore().EndField()
+                    </article>
+                </section>
+            }
+        </div>
+    }
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+

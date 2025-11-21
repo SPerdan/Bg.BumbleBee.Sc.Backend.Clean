@@ -1,0 +1,1 @@
+223855 Extra 'rel="noopener noreferrer"' substring is added to the markup when clicking "Accept" in RTE

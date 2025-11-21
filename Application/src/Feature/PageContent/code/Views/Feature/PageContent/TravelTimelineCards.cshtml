@@ -1,0 +1,53 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using System.Web.Mvc
+@using BG.Foundation.Utilities.Extensions
+@using BG.Feature.PageContent.Models
+
+@model TravelTimelineContainer
+
+@{
+    var HiddenFieldPrinted = false;
+}
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+
+@if (Sitecore.Context.PageMode.IsExperienceEditor && Model == null)
+{
+    @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+}
+else if (Model != null)
+{
+    foreach (var card in Model.TravelTimelineCards)
+    {
+        if (!string.IsNullOrWhiteSpace(card.LandmarkTitle) || !string.IsNullOrWhiteSpace(card.Distance) || !string.IsNullOrWhiteSpace(card.Measure))
+        {
+            <div sc-test="travel-timeline" class="description-callout-item travel-timeline themeable ">
+
+                <h2>@Html.Raw(card.LandmarkTitle)</h2>
+                <p>@Html.Raw(card.Distance) @Html.Raw(card.Measure)</p>
+                <div class="travel-timeline-icons">
+                    @foreach (var subTravelItem in card.ListTravelMethodsTimes)
+                    {
+                        <div class="travel-timeline-icon">
+                            <img src="@subTravelItem.IconUrl" alt="@subTravelItem.IconAlt">
+                            <p>@Html.Raw(subTravelItem.Time) @Html.Raw(subTravelItem.Period)</p>
+                        </div>
+                    }
+                </div>
+
+                @if (!string.IsNullOrEmpty(Model.TravelTimelineThemeColour) && !HiddenFieldPrinted)
+                {
+                    <!-- Colour control for non-themed pages -->
+                    <input type="hidden" class="travel-timeline-theme" data-travel-timeline-theme-color="@Model.TravelTimelineThemeColour">
+                    HiddenFieldPrinted = true;
+                }
+
+            </div>
+        }
+    }
+}
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

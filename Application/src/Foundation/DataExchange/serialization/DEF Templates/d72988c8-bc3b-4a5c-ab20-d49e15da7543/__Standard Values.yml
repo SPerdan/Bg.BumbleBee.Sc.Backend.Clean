@@ -1,0 +1,22 @@
+﻿---
+ID: "3725e7e7-7975-4c0a-92ec-922b9fb22e18"
+Parent: "d72988c8-bc3b-4a5c-ab20-d49e15da7543"
+Template: "d72988c8-bc3b-4a5c-ab20-d49e15da7543"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Readers/Page View Event Definition Id Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.Readers.PageViewEventDefinitionIdValueReaderConverter,Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170517T111345Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

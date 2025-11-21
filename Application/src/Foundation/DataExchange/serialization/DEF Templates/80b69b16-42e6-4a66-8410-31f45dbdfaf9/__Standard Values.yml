@@ -1,0 +1,24 @@
+﻿---
+ID: "cd9ab2a8-d817-4c7c-bc33-6fe9ed92a72f"
+Parent: "80b69b16-42e6-4a66-8410-31f45dbdfaf9"
+Template: "80b69b16-42e6-4a66-8410-31f45dbdfaf9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Pipeline Step Override Actions/Change Filter for MongoDB Read Override Action/__Standard Values
+DB: master
+SharedFields:
+- ID: "20cdc170-b06a-4294-9c39-da60a6a714af"
+  Hint: Filter
+  Value: 
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.PipelineSteps.ChangeFilterforMongoDBReadOverrideActionConverter, Sitecore.DataExchange.Providers.MongoDB
+- ID: "71b401eb-2a4a-48ea-bd23-7696204f4e5f"
+  Hint: NewProcessorType
+  Value: Sitecore.DataExchange.Providers.MongoDB.PipelineSteps.ReadMongoDBDocumentsVerificationStepProcessor, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170811T071534Z

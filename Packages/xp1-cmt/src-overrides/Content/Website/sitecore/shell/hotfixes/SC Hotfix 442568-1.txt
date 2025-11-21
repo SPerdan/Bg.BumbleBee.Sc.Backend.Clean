@@ -1,0 +1,2 @@
+371707 Inserting link using "insert an external link into Text field" in EE causes exception
+418798 [HF:419468] Cannot paste text from Experience Editor using Chrome browser

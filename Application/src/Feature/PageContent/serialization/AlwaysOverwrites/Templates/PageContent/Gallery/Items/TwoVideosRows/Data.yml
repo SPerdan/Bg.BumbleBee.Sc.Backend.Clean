@@ -1,0 +1,14 @@
+﻿---
+ID: "1da1055e-0437-42f2-8940-dd94573fcb9f"
+Parent: "05a76b3f-cfd7-41b5-a393-c64919043598"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/Gallery/Items/TwoVideosRows/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200526T193809Z

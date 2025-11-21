@@ -1,0 +1,14 @@
+﻿---
+ID: "b02f1ab7-3cf4-4bd2-9232-5882a1b9ba07"
+Parent: "2dc6c15c-7f13-4f20-abd9-fb296ab6eeea"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHome/DashboardMenuSettings/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T130515Z

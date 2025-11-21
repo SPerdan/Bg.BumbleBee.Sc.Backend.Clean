@@ -1,0 +1,55 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.BumbleBeeScSettings
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Resources.Media
+
+@model BG.Feature.Developments.Models.PropertyFloorPlan
+
+@if (!Model.PropertyFloorPlanItems.Any() && Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <div>
+        @DictionaryHelper.Dictionary("/NoItemsFoundPropertiesFloorPlanMessage", "No Images found.")
+    </div>
+}
+else if (Model.PropertyFloorPlanItems.Any())
+{
+    var defaultItemsToBeDisplayed = Sitecore.Configuration.Settings.GetSetting(BG.Foundation.BumbleBeeScSettings.Constants.DefaultValues.DefaultItemsToBeDisplayed);
+
+    var itemsToBeDisplayedResult = RenderingParametersHelper.GetItemsToBeDisplayed(defaultItemsToBeDisplayed);
+
+    var defaultItemsToBeSlideby = Sitecore.Configuration.Settings.GetSetting(BG.Foundation.BumbleBeeScSettings.Constants.DefaultValues.DefaultItemsToBeSlideby);
+
+    var itemsToBeSlidebyResult = RenderingParametersHelper.GetItemsToBeSlideby(defaultItemsToBeSlideby);
+
+    <div sc-test="property-floor-plan" class="main-container">
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+        @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+        <div class="simple-slider-component themeable"
+             data-items-to-be-displayed="@itemsToBeDisplayedResult"
+             data-items-to-be-slideby="@itemsToBeSlidebyResult">
+            <ul class="controls" aria-label="thumbnail Navigation" tabindex="-1">
+                <li class="prev icon-chevron-right" data-controls="prev" title="prev" tabindex="0">
+                </li>
+                <li class="next icon-chevron-left" data-controls="next" title="next" tabindex="0">
+                </li>
+            </ul>
+            <div class="simple-slider-wrapper">
+                @foreach (var propertyFloorPlan in Model.PropertyFloorPlanItems)
+                {
+                    <div class="title-image-component">
+                        <h3 class="font-heading--4">@propertyFloorPlan.Title</h3>
+                        <a class="floor-plan-item" data-src="@propertyFloorPlan.Image.Path" data-sub-html="<span>@propertyFloorPlan.Title</span>">
+                            <img src="@propertyFloorPlan.Image.Path" alt="@propertyFloorPlan.Image.Alt">
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+}

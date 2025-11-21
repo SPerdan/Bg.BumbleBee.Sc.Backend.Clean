@@ -1,0 +1,21 @@
+﻿---
+ID: "afcab5cc-5f93-4762-a830-df1ee57e5c2e"
+Parent: "f2c67423-8e38-4656-ae42-cebfb43e90a6"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/ButtonsLevels/PrimaryLevel
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200408T094020Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: "button--primary"

@@ -1,0 +1,25 @@
+﻿---
+ID: "53e44637-7c0c-4603-aedb-8702ff53e926"
+Parent: "27b95a7d-24f4-4066-b17b-a00e3c82101b"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics/CollectionPropertyMapping/Collection ebacs Plot Id on Dynamics Property Collection
+DB: master
+SharedFields:
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: bg_bg_collection_ebecs_plotid
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T132945Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

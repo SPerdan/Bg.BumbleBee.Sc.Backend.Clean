@@ -1,0 +1,18 @@
+﻿---
+ID: "98c22bdb-99cc-40a7-b8c5-1fe295236630"
+Parent: "63b2f471-c291-407e-9020-8ffaaa5c06bd"
+Template: "3a45a723-64ee-4919-9d41-02fd40fd1466"
+Path: /sitecore/layout/Layouts/Project/GroupWebsite/XML_Pages
+DB: master
+SharedFields:
+- ID: "a036b2bc-ba04-44f6-a75f-bae6cd242abf"
+  Hint: Path
+  Value: /Views/Project/GroupWebsite/XML_Pages.cshtml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200427T121506Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "95238e08-787c-4a86-b6dc-7113e82ac32d"
+Parent: "7f4c2821-95c6-4515-b143-869c808a203b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_iconZoom/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201015T094617Z

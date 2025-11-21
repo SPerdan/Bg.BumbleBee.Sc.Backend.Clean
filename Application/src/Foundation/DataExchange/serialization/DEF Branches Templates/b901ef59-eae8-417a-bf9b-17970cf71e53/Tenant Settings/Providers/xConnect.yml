@@ -1,0 +1,18 @@
+﻿---
+ID: "8238464b-5470-490c-be2f-6e7d5e5e25d3"
+Parent: "fe0be188-849d-465e-b25c-a72e4733b678"
+Template: "25653485-7ca1-480c-ae92-fc26e2044060"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{BC9A188F-6E3D-4EFA-83D8-AFC2B6EFBC2A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T130221Z

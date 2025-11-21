@@ -1,0 +1,18 @@
+﻿---
+ID: "8477d976-c5c4-456e-ae12-5a727de69007"
+Parent: "aa9a6acd-28c4-45b0-bc60-347b582d2ea5"
+Template: "aa9a6acd-28c4-45b0-bc60-347b582d2ea5"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/XObject Mapping Conditions/Value Matches Constant Condition/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.XObjectMapping.ValueMatchesConstantConditionConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170624T164537Z

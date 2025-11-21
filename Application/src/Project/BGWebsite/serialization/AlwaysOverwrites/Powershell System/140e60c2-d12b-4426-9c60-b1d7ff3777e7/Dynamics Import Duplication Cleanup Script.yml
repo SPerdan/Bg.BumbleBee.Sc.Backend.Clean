@@ -1,0 +1,151 @@
+﻿---
+ID: "bb065fab-d629-44c9-9517-48a9ea7a0d0a"
+Parent: "140e60c2-d12b-4426-9c60-b1d7ff3777e7"
+Template: "dd22f1b3-bd87-4db2-9e7d-f7a496888d43"
+Path: /sitecore/system/Modules/PowerShell/Script Library/SPE/BG Tools/Dynamics Import Duplications/Dynamics Import Duplication Cleanup Script
+DB: master
+SharedFields:
+- ID: "b1a94ff0-6897-47c0-9c51-aa6acb80b1f0"
+  Hint: Script
+  Value: |
+    # Duplicate Developments, Phases and Property Items clean up task
+    # Uploads a CSV file denoting the items that we require to be remove
+    # CSV format - PaddingColumn,Name,Published,ItemId,Value,Created,Updated,Version,Language,LastUpdateOn,LastVersion
+    
+    ###############################################################################
+    #                        !! STOP THE IMPORT TASK !!                           #
+    # /sitecore/system/Tasks/Schedules/Data Exchange/Dynamics Developments Import #
+    ###############################################################################
+    
+    try {
+    
+        # Set variables
+        $folderPath = "master:\media library\Files\"
+        $folderName = "Techincal"
+        $mediaFolderId = "{FE5DD826-48C6-436D-B87A-7C4210C7413B}"
+        $runOptions = @{
+            "Dry Run"="False"
+            "Action Deletion"="True"
+        }
+    
+        # Upload file    
+        $createFolder = Test-Path -Path $folderPath$folderName
+    
+        if(!$createFolder) {
+            New-Item -Path $folderPath -Name $folderName -ItemType $mediaFolderId
+        }
+        
+        $csvFile = Receive-File -ParentItem (Get-Item $folderPath$folderName) -Overwrite
+        
+        # Read the CSV contents
+        [system.io.stream]$body = $csvFile.Fields["blob"].GetBlobStream()
+        try
+        {
+            $contents = New-Object byte[] $body.Length
+            $body.Read($contents, 0, $body.Length) | Out-Null
+        }
+        finally
+        {
+            $body.Close()
+        }
+    
+        # Convert to dynamic object
+        $csvData = [System.Text.Encoding]::Default.GetString($contents) | ConvertFrom-Csv -Delimiter ","
+    
+        # Task type check Dry Run or not?
+        $props = @{
+            Parameters = @(
+                @{Name="selectedOption"; Title="Choose an option"; Options=$runOptions; Tooltip="Choose one."}
+            )
+            Title = "Define Action Type"
+            Description = "Decide whether this is a dry run or not"
+            Width = 300
+            Height = 300
+            ShowHints = $true
+        }
+        
+        $result = Read-Variable @props
+        
+        Write-Host ""
+        
+        # Action the deletion
+        if($result -eq "ok")
+        {
+            
+            if($selectedOption -eq "False")
+            {
+                Write-Host "DRY RUN!"
+            }
+    
+            $counter = 0
+            
+            New-UsingBlock (New-Object Sitecore.Data.BulkUpdateContext) {
+            
+                foreach($csvItem in $csvData) {
+                    
+                    Write-Host ""
+        
+                    $counter += 1
+                    Write-Host "Entry: $($counter)"
+        
+                    if($csvItem.LastVersion -eq "0")
+                    {
+                        $itemToDeletExists = "True"
+                        
+                        if(!($deleteItem = Get-Item -Path "master:" -Id $csvItem.ItemId -ErrorAction SilentlyContinue))
+                        {
+                            Write-Host "Item [$($csvItem.Name) - $($csvItem.ItemId)] not found"
+                            $itemToDeletExists = "False"
+                        }
+        
+                        if($itemToDeletExists -eq "True")
+                        {
+        
+                            if($deleteItem.Name -eq $csvItem.Name)
+                            {
+                                Write-Host "Deleting: [$($csvItem.Name) - $($csvItem.ItemId)]"
+                                Write-Host "Path: $($deleteItem.Paths.Path)"
+                    
+                                if($selectedOption -eq "True")
+                                {
+                                    Get-Item -Path "master:" -Id $csvItem.ItemId | Remove-Item
+                                    Start-Sleep -Seconds 5
+                                }
+                            }
+                            else
+                            {
+                                Write-Host "CSV Item [$($csvItem.Name) - $($csvItem.ItemId)] does not have a matching name for the Item in Sitecore? $($csvItem.Name) != $($deleteItem.Name)"
+                            }
+        
+                        }
+                        
+                    }
+                    else
+                    {
+                        Write-Host "CSV Item [$($csvItem.Name) - $($csvItem.ItemId)] has a LastVersion value of $($csvItem.LastVersion) which is not expected?"
+                    }
+                }
+    
+            }
+    
+        }
+        
+    }
+    catch {
+        Write-Host "An issue occurred:"
+        Write-Host $_.ScriptStackTrace
+    }
+    
+    Write-Host ""
+    Write-Host "========="
+    Write-Host "Completed!"
+    Write-Host "========="
+    
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240517T072043Z

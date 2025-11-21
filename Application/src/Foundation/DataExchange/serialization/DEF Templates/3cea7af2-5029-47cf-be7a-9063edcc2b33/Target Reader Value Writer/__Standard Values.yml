@@ -1,0 +1,18 @@
+﻿---
+ID: "61d1496d-d611-45b6-8a62-23705adf5345"
+Parent: "61504d52-28de-47c0-8b7f-dec4b1d6c30d"
+Template: "61504d52-28de-47c0-8b7f-dec4b1d6c30d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Writers/Target Reader Value Writer/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Writers.TargetReaderValueWriterConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160725T191453Z

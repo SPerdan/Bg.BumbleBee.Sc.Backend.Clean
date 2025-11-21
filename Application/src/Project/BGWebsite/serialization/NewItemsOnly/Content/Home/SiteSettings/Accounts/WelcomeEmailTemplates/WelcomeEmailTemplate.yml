@@ -1,0 +1,400 @@
+﻿---
+ID: "5dd075a3-7f45-4207-92e2-b1b44ab34275"
+Parent: "42f040f6-3e59-46d3-ba6a-52006422b44a"
+Template: "648a8d65-c810-4d18-8daf-ed3cb04a96c0"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Accounts/WelcomeEmailTemplates/WelcomeEmailTemplate
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201203T094850Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <title>
+        Your MyHome Account
+        </title>
+        <style type="text/css">
+            body{padding:0; margin:0; background-color:#F1F1F1;}
+            img{display:block; border:0;}
+            p{margin-top:0; margin-right:0; margin-bottom:0; margin-left:0; padding-top:0; padding-right:0; padding-bottom:0; padding-left:0;}
+            tr{margin-top:0; margin-right:0; margin-bottom:0; margin-left:0; padding-top:0; padding-right:0; padding-bottom:0; padding-left:0;}
+            td{margin-top:0; margin-right:0; margin-bottom:0; margin-left:0; padding-top:0; padding-right:0; padding-bottom:0; padding-left:0;}
+            .datetable{border:1px solid #000000; background-color:#000000;}
+            .maintable{border:1px solid #999999; background-color:#FFFFFF;}
+            .contentarea{background:#FFFFFF url(../Myhomeplus%20Email%20template/%7Bwebsitepath%7Dassets/images/email/background.gif) top left no-repeat;}
+            .subsiteLogo{color:#FFFFFF; text-decoration:none; font-size:28px; font-family:Trebuchet MS, Arial;}
+            .heading1{font-size:27px; font-family:Trebuchet MS, Arial;}
+            .heading2{font-size:22px; font-family:Trebuchet MS, Arial;}
+            .font10{font-size:10px; font-family:Arial, Helvetica, sans-serif;}
+            .font11{font-size:11px; font-family:Arial, Helvetica, sans-serif;}
+            .font12{font-size:12px; line-height:18px; font-family:Arial, Helvetica, sans-serif;}
+            .font14{font-size:14px; line-height:18px; font-family:Arial, Helvetica, sans-serif;}
+            .font15{font-size:15px; font-family:Arial, Helvetica, sans-serif;}
+            .font18{font-size:18px; font-family:Arial, Helvetica, sans-serif;}
+            .font22{font-size:22px; font-family:Arial, Helvetica, sans-serif;}
+            .font30{font-size:14px; line-height:34px; font-family:Arial, Helvetica, sans-serif;}
+            .link{color:#505050; text-decoration:underline; font-size:12px; line-height:18px; font-family:Arial, Helvetica, sans-serif;}
+            .linkFooter{color:#505050; text-decoration:none; font-size:12px; font-family:Arial, Helvetica, sans-serif;}
+            .link10disclaimer{font-size:10px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; text-decoration:none;}
+            .link10disclaimer:hover{font-size:10px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; text-decoration:underline;}
+            .footer{background: #D9D9D9;}
+        </style>
+        <style type="text/css">
+            body{padding:0; margin:0; background-color:#F1F1F1;}
+            img{display:block; border:0;}
+            p{margin-top:0; margin-right:0; margin-bottom:0; margin-left:0; padding-top:0; padding-right:0; padding-bottom:0; padding-left:0;}
+            tr{margin-top:0; margin-right:0; margin-bottom:0; margin-left:0; padding-top:0; padding-right:0; padding-bottom:0; padding-left:0;}
+            td{margin-top:0; margin-right:0; margin-bottom:0; margin-left:0; padding-top:0; padding-right:0; padding-bottom:0; padding-left:0;}
+            .datetable{border:1px solid #000000; background-color:#000000;}
+            .maintable{border:1px solid #999999; background-color:#FFFFFF;}
+            .contentarea{background:#FFFFFF url({websitepath}assets/images/email/background.gif) top left no-repeat;}
+            .subsiteLogo{color:#FFFFFF; text-decoration:none; font-size:28px; font-family:Trebuchet MS, Arial;}
+            .heading1{font-size:27px; font-family:Trebuchet MS, Arial;}
+            .heading2{font-size:22px; font-family:Trebuchet MS, Arial;}
+            .font10{font-size:10px; font-family:Arial, Helvetica, sans-serif;}
+            .font11{font-size:11px; font-family:Arial, Helvetica, sans-serif;}
+            .font12{font-size:12px; line-height:18px; font-family:Arial, Helvetica, sans-serif;}
+            .font14{font-size:14px; line-height:18px; font-family:Arial, Helvetica, sans-serif;}
+            .font15{font-size:15px; font-family:Arial, Helvetica, sans-serif;}
+            .font18{font-size:18px; font-family:Arial, Helvetica, sans-serif;}
+            .font22{font-size:22px; font-family:Arial, Helvetica, sans-serif;}
+            .font30{font-size:14px; line-height:34px; font-family:Arial, Helvetica, sans-serif;}
+            .link{color:#505050; text-decoration:underline; font-size:12px; line-height:18px; font-family:Arial, Helvetica, sans-serif;}
+            .linkFooter{color:#505050; text-decoration:none; font-size:12px; font-family:Arial, Helvetica, sans-serif;}
+            .link10disclaimer{font-size:10px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; text-decoration:none;}
+            .link10disclaimer:hover{font-size:10px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; text-decoration:underline;}
+            .footer{background: #D9D9D9;}
+        </style>
+        <div style="display:none;font-size:1px;color:#FFFFFF;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">
+        Log In Now
+        </div>
+        <!-- Insert &zwnj;&nbsp; hack after hidden preview text -->
+        <div style="display: none; max-height: 0px; overflow: hidden;">
+        &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+        </div>
+        <br />
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="datetable" style="background-color:#BF1E2E;" width="600">
+            <tbody>
+                <tr>
+                    <td align="right" style="margin: 0px; padding: 5px 10px; background-color: #bf1e2e; width: 580px;" valign="middle">&nbsp;
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="maintable" style="background-color:#FFFFFF;" width="600">
+            <tbody>
+                <tr>
+                    <td class="pad20" style="padding: 23px 0px;">
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                            <tr>
+                                <td align="center">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="width: 600px;" width="600">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td align="center" style="width: 560px;">
+                                                        <a rel="noopener noreferrer" href="{websitepath}my-home" target="_blank"><img alt="MyHome" class="img50pc" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/myhomeplus/myhomeplus.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; max-width: 155px; width: 150px; height: 60px;" /></a>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" colspan="2" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 600px;" valign="top">
+                    <table border="0" cellpadding="0" cellspacing="0" width="550">
+                        <tbody>
+                            <tr>
+                                <td align="center">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="background-color: #ffffff; width: 600px; margin: 0 auto;" width="600">
+                                    <tbody>
+                                        <tr>
+                                            <td style="padding: 23px 38px 23px 38px;">
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #666666; line-height: 20px; padding: 0px 0px 15px; text-align: center;">&nbsp;</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" style="font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: normal; color: #666666; text-align: center; line-height: 34px; padding: 0px 0px 15px 0px;">
+                                                        <p>Manage your new home through </p>
+                                                        <p>MyHome Plus </p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #666666; line-height: 20px; padding: 0px 0px 15px; text-align: center;">
+                                                        <p>&nbsp;</p>
+                                                        <p>Congratulations on the purchase of your new Berkeley Group home. MyHome Plus is designed to contain all of the information relevant to buying, moving into, and living in your new home in one easy-to-navigate place with 24-hour access. </p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #666666; line-height: 20px; padding: 0px 0px 15px; text-align: center;">
+                                                        <center>
+                                                        </center>
+                                                        <div style="margin: 0 auto;">
+                                                        <!--[if mso]>
+        <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{websitepath}my-home" style="height:40px;v-text-anchor:middle;width:200px;" arcsize="20%" strokecolor="#ffffff" fill="t">
+            <v:fill type="tile" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/buttons/button.jpg" color="#bd1e30" ></v:fill>
+            <w:anchorlock></w:anchorlock>
+            <center style="color:#ffffff;font-family:sans-serif;font-size:14px;font-weight:bold;letter-spacing: 1px;">Log In Now</center>
+          </v:roundrect>
+        <![endif]-->
+                                                        <div style="margin: 0 auto;mso-hide:all;">
+                                                        <table align="center" cellpadding="0" cellspacing="0" height="40" style="margin: 0 auto; mso-hide:all;" width="200">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td align="center" style="border-radius: 8px; vertical-align: middle; color: #ffffff; display: block; background-color: #bd1e30; background-image: url('https://www.berkeleygroup.co.uk/-/media/email-template-assets/buttons/button.jpg'); width: 200px; height: 40px;">
+                                                                    <a class="cta_button" href="{websitepath}my-home" style="letter-spacing: 1px;font-size:14px;-webkit-text-size-adjust:none; font-weight: bold; font-family:sans-serif; text-decoration: none; line-height:40px; width:200px; display:inline-block;" title="MyHome"><span style="color: #ffffff;">Log In Now</span> </a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <p>&nbsp;</p>
+                                                        <p><img alt="" src="https://www.berkeleygroup.co.uk/-/media/F7E7C8798E444C84A85FF78F660FAD98.ashx" width="385" height="274" style="margin: 0 auto;" /></p>
+                                                        </div>
+                                                        </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #666666; line-height: 20px; text-align: center;">
+                                                        <p>&nbsp;</p>
+                                                        <p><strong>Benefits</strong>
+                                                        </p>
+                                                        <ul>
+                                                            <li style="text-align: left;">
+                                                            <strong>Access your online Filing Cabinet</strong> - Access online  all documentation regarding your new home in one place
+                                                            </li>
+                                                            <li style="text-align: left;">
+                                                            <strong>Guides</strong> - View and download our helpful Buying and Living Guides to support you through this process
+                                                            </li>
+                                                            <li style="text-align: left;">
+                                                            <strong>Notifications </strong>- Be kept up to date about changes or events
+                                                            </li>
+                                                            <li style="text-align: left;">
+                                                            <strong>Construction Progress</strong> - Receive regular updates on your development
+                                                            </li>
+                                                            <li style="text-align: left;">
+                                                            <strong>Research your development</strong> - Keep up to date with activities at your development
+                                                            </li>
+                                                            <li style="text-align: left;">
+                                                            <strong>Meet the Team</strong> - Get to know your team facilitating the buying process, email a member of the team directly or access contact details
+                                                            </li>
+                                                            <li style="text-align: left;">
+                                                            <strong>Options &amp; Choices or Upgrades</strong> - Select the finishes for your new home, request further information for optional extras or request a unique upgrade
+                                                            </li>
+                                                        </ul>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #666666; line-height: 20px; padding: 0px 0px 15px; text-align: center;">
+                                                        <center>
+                                                        </center>
+                                                        <div style="margin: 0 auto;">
+                                                        <!--[if mso]>
+        <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{websitepath}my-home" style="height:40px;v-text-anchor:middle;width:200px;" arcsize="20%" strokecolor="#ffffff" fill="t">
+            <v:fill type="tile" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/buttons/button.jpg" color="#bd1e30" ></v:fill>
+            <w:anchorlock></w:anchorlock>
+            <center style="color:#ffffff;font-family:sans-serif;font-size:14px;font-weight:bold;letter-spacing: 1px;">Log In Now</center>
+          </v:roundrect>
+        <![endif]-->
+                                                        <div style="margin: 0 auto;mso-hide:all;">
+                                                        <table align="center" cellpadding="0" cellspacing="0" height="40" style="margin: 0 auto; mso-hide:all;" width="200">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td align="center" style="border-radius: 8px; vertical-align: middle; color: #ffffff; display: block; background-color: #bd1e30; background-image: url('https://www.berkeleygroup.co.uk/-/media/email-template-assets/buttons/button.jpg'); width: 200px; height: 40px;">
+                                                                    <a class="cta_button" href="{websitepath}my-home" style="letter-spacing: 1px;font-size:14px;-webkit-text-size-adjust:none; font-weight: bold; font-family:sans-serif; text-decoration: none; line-height:40px; width:200px; display:inline-block;" title="MyHome"><span style="color: #ffffff;">Log In Now</span> </a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </div>
+                                                        </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #666666; line-height: 20px; padding: 0px 0px 15px; text-align: center;">
+                                                        If you have any questions please contact your dedicated Customer Service representative.
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad20" style="background-color: #444444; padding: 0px 35px 0px;">
+                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                            <tr>
+                                <td style="padding: 10px 0px 5px 0px;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tbody>
+                                        <tr>
+                                            <td style="padding: 0px 0px 5px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 21px; font-weight: normal; color: #999999; line-height: 12px; text-align: center;">
+                                            <strong><span style="font-size: 12px;">Connect with us</span></strong>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" style="width: 195px;" width="195">
+                                                <tbody>
+                                                    <tr>
+                                                        <td align="center">
+                                                        <table align="center" border="0" cellpadding="0" cellspacing="0">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="https://www.facebook.com/Berkeley-Group-1183410411769830/" target="_blank"><img alt="Facebook" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/facebook.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                    </td>
+                                                                    <td style="width: 5px;">&nbsp;
+                                                                    </td>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="https://www.instagram.com/berkeley_group/" target="_blank"><img alt="Instagram" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/instagram.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                    </td>
+                                                                    <td style="width: 5px;">&nbsp;
+                                                                    </td>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="https://www.linkedin.com/company/berkeley-group-holdings-plc/" target="_blank"><img alt="LinkedIn" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/linkedin.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                    </td>
+                                                                    <td style="width: 5px;">&nbsp;
+                                                                    </td>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="https://www.pinterest.co.uk/berkeleygroup/" target="_blank"><img alt="Pinterest" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/pinterest.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                    </td>
+                                                                    <td style="width: 5px;">&nbsp;
+                                                                    </td>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="https://twitter.com/berkeleygroupuk/" target="_blank"><img alt="X" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/x.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                    </td>
+                                                                    <td style="width: 5px;">&nbsp;
+                                                                    </td>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="https://www.youtube.com/user/berkeleygroup/" target="_blank"><img alt="YouTube" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/youtube.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad20" style="padding: 20px 35px ;">
+                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                            <tr>
+                                <td style="padding: 0px 0px 0px 0px;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                            <table align="right" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc stack" style="width: 250px;" width="250">
+                                                <tbody>
+                                                    <tr>
+                                                        <td align="right">
+                                                        <table align="right" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="{websitepath}" target="_blank"><img alt="Berkeley Group Logo" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/footer-logos/berkeley_group_footer.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 132px; height: 44px;" /></a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <table align="left" border="0" cellpadding="0" cellspacing="0" style="width: 250px;" width="250">
+                                                <tbody>
+                                                    <tr>
+                                                        <td align="left">
+                                                        <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                    <a rel="noopener noreferrer" href="{websitepath}our-vision" target="_blank"><img alt="Our Vision Logo" src="https://www.berkeleygroup.co.uk/-/media/Migration/Berkeley%20Group/Generic%20Items/Our-Vision-2030-White-Email-Logo.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 83px; height: 45px;" /></a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: normal; color: #6a6a6a; text-align: left; line-height: 12px; padding: 20px 0px 0px 0px;">
+                                <p>
+                                Disclaimer
+                                <br />
+                                This email including attachments is confidential, may be covered by legal professional privilege and is intended for the addressee only. If you are not the intended recipient you are prohibited from printing, copying or distributing it. If you have received this email in error, please notify the sender immediately by email, fax or by telephone and delete this email from your system. Thank you.
+                                <br />
+                                <br />
+                                The Berkeley Group plc
+                                <br />
+                                Registered Office: Berkeley House, 19 Portsmouth Road, Cobham, Surrey, KT11 1JG
+                                <br />
+                                Registered in England and Wales Number 01454064
+                                <br />
+                                View a full list of all Berkeley Group UK operating companies and joint ventures <a rel="noopener noreferrer" href="{websitepath}brands-and-companies" style="color: #6a6a6a; text-decoration: underline;" target="_blank">here</a>.
+                                <br />
+                                The Berkeley Group Privacy Notice can be viewed <a rel="noopener noreferrer" href="{websitepath}privacy-policy" style="color: #6a6a6a; text-decoration: underline;" target="_blank">here</a>.</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: "test-sitecore-email@berkeleygroup.co.uk"
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Welcome from the Berkeley Group Portal

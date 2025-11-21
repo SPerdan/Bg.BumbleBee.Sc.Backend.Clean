@@ -1,0 +1,18 @@
+﻿---
+ID: "de7e4849-efe7-4ef9-9366-41310f68999f"
+Parent: "82f9ab54-7c4a-4cb8-859e-e7e8e78530c1"
+Template: "7ee0975b-0698-493e-b3a2-0b2ef33d0522"
+Path: /sitecore/layout/Renderings/Feature/PageContent/Generic
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240130T133250Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

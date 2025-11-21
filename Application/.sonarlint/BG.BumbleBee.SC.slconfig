@@ -1,0 +1,12 @@
+{
+  "ServerUri": "https://appsvc-uks-dev-bg-sonar-01.azurewebsites.net/",
+  "Organization": null,
+  "ProjectKey": "BRKDV002",
+  "ProjectName": "Berkeley",
+  "Profiles": {
+    "CSharp": {
+      "ProfileKey": "AXKn82WgQr5zsrdRnHzd",
+      "ProfileTimestamp": "2020-06-12T09:54:05Z"
+    }
+  }
+}

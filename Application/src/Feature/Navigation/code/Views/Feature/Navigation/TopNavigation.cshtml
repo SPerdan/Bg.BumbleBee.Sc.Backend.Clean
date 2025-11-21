@@ -1,0 +1,292 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.BumbleBeeScSettings.Models
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Feature.Navigation
+@using Sitecore.Configuration
+
+@model IEnumerable<BG.Feature.Navigation.Models.TopNavigationElementModel>
+
+<nav sc-test="top-navigation-component" class="navigation" aria-label="Main">
+    <div class="skip-container" id="skiptocontent">
+        <a class="skip-link" href="#main-content">Skip to content</a>
+    </div>
+    <div class="logo-wrapper">
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+        @Html.Sitecore().Placeholder("phLogo")
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    </div>
+
+    @{
+        var toolTipAttributeName = "title";
+        var targetAttributeName = "target";
+        var classAttributeName = "class";
+        var findAHomeTitle = DictionaryHelper.Dictionary("/FindAHomeTitle", "Find a Home");
+        var navigationSearchIconItem = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemByPath(Settings.GetSetting(Constants.SettingsItems.NavigationSearchIcon));
+        Image navigationSearchIconItemImage = null;
+        if (navigationSearchIconItem != null && navigationSearchIconItem[Templates.NavigationSearchIcon.Fields.PropertySearchIcon] != null)
+        {
+            navigationSearchIconItemImage = MediaItemHelper.GetImageData(navigationSearchIconItem, Templates.NavigationSearchIcon.Fields.PropertySearchIcon);
+        }
+    }
+
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    <ul class="menu" id="mainNav">
+        @foreach (var item in Model)
+        {
+            if (item.Title != null && item.Title.Equals(findAHomeTitle))
+            {
+            <li class="item">
+                <a href="javascript:void(0);" class="button button-icon--combo" id="searchTrigger">@findAHomeTitle<img alt="@navigationSearchIconItemImage.Alt" src="@navigationSearchIconItemImage.Path" height="24"></a>
+                @Html.Sitecore().ControllerRendering("DevelopmentsSearchPage", "GetMegaMenuSearchBar")
+            </li>
+                continue;
+            }
+
+            var isItemActive = item.IsActive ? "active" : "";
+            <li>
+                <a class="nav-item @isItemActive" href="@item.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, item.ToolTip) @SiteHtmlHelper.RenderHtmlConditionalAttribute(targetAttributeName, item.Target)>@item.Title</a>
+
+                @if (item.SecondLevelList != null && item.SecondLevelList.Count() > 0)
+                {
+                    <div class="menu-second-level--wrap">
+                        <div class="menu-second-level--inner container">
+                            <div class="menu-second-level--inner-most">
+                                @*special developments pages*@
+                                @if (item.IsSpecialTemplate)
+                                {
+                                    <ul class="menu-second-level--navigation">
+                                        @foreach (var childItem in item.SecondSpecialLevelList)
+                                        {
+                                            <li>
+                                                <a href="@childItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @childItem.ToolTip) @SiteHtmlHelper.RenderHtmlConditionalAttribute(targetAttributeName, @childItem.Target)>
+                                                    <span class="font--default--bold">@childItem.Title</span>
+                                                </a>
+                                            </li>
+                                        }
+                                    </ul>
+                                    <div class="menu-second-level--bordered cols-@item.NoOfColumns">
+                                        <div class="font--default--bold">@item.Title</div>
+                                        <ul class="menu-second-level--navigation cols-@item.NoOfColumns">
+                                            @foreach (var childItem in item.SecondLevelList)
+                                            {
+                                                var secondLevelHasChildrenCss = childItem.SecondLevelHasChildren ? "carett" : "";
+                                                <li>
+                                                    <a href="@childItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @childItem.ToolTip) @SiteHtmlHelper.RenderHtmlConditionalAttribute(targetAttributeName, @childItem.Target) @SiteHtmlHelper.RenderHtmlConditionalAttribute(classAttributeName, @secondLevelHasChildrenCss)>
+                                                        @childItem.Title
+                                                    </a>
+                                                    @if (childItem.SecondLevelHasChildren)
+                                                    {
+                                                        <div class="menu-third-level--wrap">
+                                                            <ul class="menu-third-level--navigation cols-@childItem.NoOfColumnsSecondLevel">
+                                                                @foreach (var grandChildItem in childItem.ThirdLevelList)
+                                                                {
+                                                                    <li>
+                                                                        <a href="@grandChildItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @grandChildItem.ToolTip) @SiteHtmlHelper.RenderHtmlConditionalAttribute(targetAttributeName, @grandChildItem.Target)>@grandChildItem.Title</a>
+                                                                    </li>
+                                                                }
+                                                            </ul>
+                                                        </div>
+                                                    }
+                                                </li>
+                                            }
+                                        </ul>
+                                    </div>
+
+                                    foreach (var cardItem in item.SubMenuCards)
+                                    {
+                                        <aside class="menu--item">
+                                            <figure>
+                                                @if (!String.IsNullOrEmpty(cardItem.CardImageAlt))
+                                                {
+                                                    <img data-src="@cardItem.CardImage" alt="@cardItem.CardImageAlt" class="img--responsive not-loaded" src="@BG.Feature.Navigation.Constants.TopNavigation.DataImage" width="@cardItem.CardImageField.Width" height="@cardItem.CardImageField.Height">
+                                                }
+                                                else
+                                                {
+                                                    <img data-src="@cardItem.CardImage" class="img--responsive not-loaded" src="@BG.Feature.Navigation.Constants.TopNavigation.DataImage" width="@cardItem.CardImageField.Width" height="@cardItem.CardImageField.Height">
+                                                }
+                                                <figcaption class="font--default--bold">
+                                                    @if (!String.IsNullOrEmpty(cardItem.CardLinkTarget))
+                                                    {
+                                                        <a href="@cardItem.CardLink" title="@cardItem.CardLinkTooltip" target="@cardItem.CardLinkTarget">
+                                                            @cardItem.CardLinkText
+                                                        </a>
+                                                    }
+                                                    else
+                                                    {
+                                                        <a href="@cardItem.CardLink" title="@cardItem.CardLinkTooltip">
+                                                            @cardItem.CardLinkText
+                                                        </a>
+                                                    }
+                                                </figcaption>
+                                            </figure>
+                                        </aside>
+                                    }
+                                }
+                                else
+                                {
+                                    <ul class="menu-second-level--navigation cols-@item.NoOfColumns">
+                                        <li><span class="font--default--bold">@item.Title</span></li>
+
+                                        @foreach (var childItem in item.SecondLevelList)
+                                        {
+                                            var secondLevelHasChildrenCss = childItem.SecondLevelHasChildren ? "carett" : "";
+                                            <li>
+                                                <a href="@childItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @childItem.ToolTip) @SiteHtmlHelper.RenderHtmlConditionalAttribute(targetAttributeName, @childItem.Target) @SiteHtmlHelper.RenderHtmlConditionalAttribute(classAttributeName, @secondLevelHasChildrenCss)>
+                                                    @childItem.Title
+                                                </a>
+                                                @if (childItem.SecondLevelHasChildren)
+                                                {
+                                                    <div class="menu-third-level--wrap">
+                                                        <ul class="menu-third-level--navigation cols-@childItem.NoOfColumnsSecondLevel">
+                                                            @foreach (var grandChildItem in childItem.ThirdLevelList)
+                                                            {
+                                                                <li>
+                                                                    <a href="@grandChildItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, grandChildItem.ToolTip) @SiteHtmlHelper.RenderHtmlConditionalAttribute(targetAttributeName, @grandChildItem.Target)>
+                                                                        @grandChildItem.Title
+                                                                    </a>
+                                                                </li>
+                                                            }
+                                                        </ul>
+                                                    </div>
+                                                }
+                                            </li>
+                                        }
+                                    </ul>
+                                    foreach (var cardItem in item.SubMenuCards)
+                                    {
+                                        <aside class="menu--item">
+                                            <figure>
+                                                @if (!String.IsNullOrEmpty(cardItem.CardImageAlt))
+                                                {
+                                                    <img data-src="@cardItem.CardImage" alt="@cardItem.CardImageAlt" class="img--responsive not-loaded" src="@BG.Feature.Navigation.Constants.TopNavigation.DataImage" width="@cardItem.CardImageField.Width" height="@cardItem.CardImageField.Height">
+                                                }
+                                                else
+                                                {
+                                                    <img data-src="@cardItem.CardImage" class="img--responsive not-loaded" src="@BG.Feature.Navigation.Constants.TopNavigation.DataImage" width="@cardItem.CardImageField.Width" height="@cardItem.CardImageField.Height">
+                                                }
+                                                <figcaption class="font--default--bold">
+                                                    @if (!String.IsNullOrEmpty(cardItem.CardLinkTarget))
+                                                    {
+                                                        <a href="@cardItem.CardLink" title="@cardItem.CardLinkTooltip" target="@cardItem.CardLinkTarget">
+                                                            @cardItem.CardLinkText
+                                                        </a>
+                                                    }
+                                                    else
+                                                    {
+                                                        <a href="@cardItem.CardLink" title="@cardItem.CardLinkTooltip">
+                                                            @cardItem.CardLinkText
+                                                        </a>
+                                                    }
+                                                </figcaption>
+                                            </figure>
+                                        </aside>
+                                    }
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            </li>
+        }
+    </ul>
+
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+    <div class="item">
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+
+        @Html.Sitecore().Placeholder("phMyHome")
+
+        <a href="javascript:void(0);" id="trigger" class="button button-icon--simple menu-trigger"><span></span><span></span><span></span><span></span></a>
+
+        @Html.Sitecore().Placeholder("phDevelopmentsSearchBar")
+
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    </div>
+</nav>
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+<div class="mp-pusher" id="mp-pusher" sc-test="top-navigation-mobile-component">
+    <!-- mp-menu -->
+    <nav id="mp-menu" class="mp-menu">
+        <div class="mp-level">
+            <ul>
+                @foreach (var item in Model)
+                {
+                    if (item.Title != null && item.Title.Equals(findAHomeTitle))
+                    {
+                        continue;
+                    }
+                    var itemHasChildren = item.SecondLevelList != null && item.SecondLevelList.Count() > 0 ? true : false;
+                    var firstLevelHasChildrenCss = itemHasChildren ? "carett" : "";
+                    if (itemHasChildren)
+                    {
+                        <li>
+                            <a class="@firstLevelHasChildrenCss" href="@item.Url" title="@item.Title">
+                                @item.Title
+                                <span class="icon-chevron"></span>
+                            </a>
+                            <div class="mp-level">
+                                <a class="mp-back" href="#"><span class="icon-arrow-left"></span></a>
+                                <div class="mp-level-wrap">
+                                    <div class="mp-level-title">
+                                        <a href="@item.Url" title="@item.Title"> @item.Title</a>
+                                    </div>
+                                    @if (item.SecondSpecialLevelList != null && item.SecondSpecialLevelList.Any())
+                                    {
+                                        item.SecondLevelList = item.SecondSpecialLevelList.Concat(item.SecondLevelList);
+                                    }
+
+                                    <ul>
+                                        @foreach (var childItem in item.SecondLevelList)
+                                        {
+                                            if (childItem.SecondLevelHasChildren)
+                                            {
+                                                var secondLevelHasChildrenCss = childItem.SecondLevelHasChildren ? "carett" : "";
+                                                <li>
+                                                    <a href="@childItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @childItem.ToolTip) class="@secondLevelHasChildrenCss">
+                                                        @childItem.Title <span class="icon-chevron"></span>
+                                                    </a>
+                                                    <div class="mp-level">
+                                                        <a class="mp-back" href="#"><span class="icon-arrow-left"></span></a>
+                                                        <div class="mp-level-wrap bg-grey">
+                                                            <div class="mp-level-title">
+                                                                <a href="@childItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @childItem.ToolTip)>@childItem.Title</a>
+                                                            </div>
+                                                            <ul>
+                                                                @foreach (var grandChildItem in childItem.ThirdLevelList)
+                                                                {
+                                                                    <li><a href="@grandChildItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @grandChildItem.ToolTip)>@grandChildItem.Title</a></li>
+                                                                }
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                            }
+                                            else
+                                            {
+                                                <li>
+                                                    <a href="@childItem.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @childItem.ToolTip)>@childItem.Title</a>
+                                                </li>
+                                            }
+
+                                        }
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                    }
+                    else
+                    {
+                        <li>
+                            <a href="@item.Url" @SiteHtmlHelper.RenderHtmlConditionalAttribute(toolTipAttributeName, @item.ToolTip)>@item.Title</a>
+                        </li>
+                    }
+                }
+            </ul>
+        </div>
+    </nav>
+    <!-- /mp-menu -->
+</div>
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

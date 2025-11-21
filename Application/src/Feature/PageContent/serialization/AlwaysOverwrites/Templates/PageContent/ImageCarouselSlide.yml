@@ -1,0 +1,30 @@
+﻿---
+ID: "89398406-a647-4675-a6b6-23ca93d3379a"
+Parent: "83901f28-123b-47e1-881d-ee0ce6ead8e1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/ImageCarouselSlide
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: multimedia/32x32/image.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {6985F1A2-A757-43A9-A540-4CC13E207A9B}
+    {8D84FA7F-7F69-4539-AAF5-7D3767068E37}
+    {8482C7C0-4737-4E15-A301-DCF43C6A5A05}
+    {D993D357-C27B-454E-B946-BEC61E32CDD2}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{7CC0B091-D0FF-43F7-A943-CC1870E439DD}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200228T073329Z

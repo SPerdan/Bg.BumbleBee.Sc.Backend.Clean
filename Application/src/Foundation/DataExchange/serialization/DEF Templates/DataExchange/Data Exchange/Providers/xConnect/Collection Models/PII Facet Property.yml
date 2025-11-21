@@ -1,0 +1,25 @@
+﻿---
+ID: "3551c612-ff27-4cbe-ac76-5a2f0003607f"
+Parent: "b1d69129-70df-4ae2-8e08-e27705232404"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/PII Facet Property
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/table_selection_block.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{DD11EFA5-CAAA-4345-8017-6CDD20017FAA}"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{B8E2C77B-77BF-4384-92A8-7562F90C7663}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170520T163245Z

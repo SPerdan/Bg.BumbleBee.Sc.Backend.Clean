@@ -1,0 +1,29 @@
+﻿---
+ID: "27d0bd63-5f8a-4600-9846-fe152b5f08f1"
+Parent: "4812f83f-7444-4783-b767-7f67718d98c2"
+Template: "4812f83f-7444-4783-b767-7f67718d98c2"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/Collection Model Folder/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {9C6FE1C6-12A5-4C17-84FA-EEFA0E7DA6D7}
+    {4812F83F-7444-4783-B767-7F67718D98C2}
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170506T193237Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

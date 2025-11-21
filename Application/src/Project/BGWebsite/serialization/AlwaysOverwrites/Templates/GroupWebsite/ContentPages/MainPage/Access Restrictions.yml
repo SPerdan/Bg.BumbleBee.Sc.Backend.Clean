@@ -1,0 +1,14 @@
+﻿---
+ID: "37f5d9d2-62d8-406e-9030-58bae8d3d38c"
+Parent: "07419a67-d189-4180-a119-7750e50cfda4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Project/GroupWebsite/ContentPages/MainPage/Access Restrictions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220413T085111Z

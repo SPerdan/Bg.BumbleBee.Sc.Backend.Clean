@@ -1,0 +1,18 @@
+﻿@using BG.Feature.PageContent
+@using Sitecore.Mvc
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var hasTitleField = Model.Item.Fields[Templates.Page.Fields.PageTitle.ToString()] != null ? true : false;
+}
+
+<div sc-test="page-title" class="page-title">
+    @if (hasTitleField)
+    {
+        <h1>@Html.Sitecore().Field(Templates.Page.Fields.PageTitle.ToString(), Model.Item)</h1>
+    }
+    else
+    {
+        <h1>@Html.Sitecore().Field(Templates.Page.Fields.PageTitle.ToString(), Sitecore.Context.Item)</h1>
+    }
+</div>

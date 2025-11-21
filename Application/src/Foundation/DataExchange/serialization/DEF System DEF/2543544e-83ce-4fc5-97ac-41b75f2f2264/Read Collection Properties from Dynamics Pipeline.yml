@@ -1,0 +1,18 @@
+﻿---
+ID: "d0c2e8ed-7a70-4ca1-8dc0-4b0c8c4b1fdd"
+Parent: "2543544e-83ce-4fc5-97ac-41b75f2f2264"
+Template: "2dc9c843-b841-483c-bb9b-ae0c9386404c"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics CollectionPropertyMapping to Sitecore Sync Pipeline/Read Collection Properties from Dynamics Pipeline
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125710Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

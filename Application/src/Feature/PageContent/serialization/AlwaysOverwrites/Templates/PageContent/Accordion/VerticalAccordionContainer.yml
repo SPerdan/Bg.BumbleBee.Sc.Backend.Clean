@@ -1,0 +1,33 @@
+﻿---
+ID: "43acdb0e-a358-44f5-a998-93f650b42a04"
+Parent: "1775471d-e5cd-4c05-be18-dc6b43bb3f2c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/Accordion/VerticalAccordionContainer
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Apps/32x32/Switch.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {24F15075-1DA9-4461-8086-AD820855098E}
+    {77CC037F-75E1-452B-90E3-4D3332D6BAA5}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{3F602197-F425-401E-B537-94ADF949933A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200602T101307Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

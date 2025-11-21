@@ -1,0 +1,25 @@
+﻿---
+ID: "e08b0f72-fc05-4cbe-a499-bedced472273"
+Parent: "c39561d7-8c5f-4bc4-bbca-5047378673b1"
+Template: "86a5f63e-a5d6-4de6-8fab-f20987e2620a"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xDB Reference Data Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Read Marketing Lists from Dynamics
+DB: master
+SharedFields:
+- ID: "8099fdc6-b566-4711-8b6e-ff2934187767"
+  Hint: EntityName
+  Value: list
+- ID: "95b8ab42-0b81-4bb0-a9cd-7804ef8c9b06"
+  Hint: AttributesToRead
+  Type: Treelist
+  Value: "{237ECCEA-9763-4E94-B6F8-D15CE96EC97A}"
+- ID: "ad963103-122c-48e1-b0bb-444e98572ab9"
+  Hint: EndpointFrom
+  Value: "{96BC5FAA-32C5-4B5A-AED0-259E9E853345}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171226T160755Z

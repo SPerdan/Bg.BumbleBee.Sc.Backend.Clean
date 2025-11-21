@@ -1,0 +1,24 @@
+﻿---
+ID: "7d960545-d34c-4850-9fa3-c263efd5cb9e"
+Parent: "0658be16-74f5-48f2-bc05-af4e714965ec"
+Template: "e2f11ae2-6c89-411c-879f-9ffbcab98c90"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Contacts to xConnect Sync Pipelines/Read Contacts from Dynamics Pipeline/Set Use Delta Settings
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 450
+- ID: "cac1d3bf-041f-46e8-abe1-74701e54554e"
+  Hint: ContextValueReader
+  Value: "{AE4DB4B1-17DB-41D8-86D6-3E1720C61236}"
+- ID: "cba1e09b-2b35-4165-a7f8-6300e7bce2b5"
+  Hint: Operator
+  Value: OnOrAfterSelectedDate
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170829T161337Z

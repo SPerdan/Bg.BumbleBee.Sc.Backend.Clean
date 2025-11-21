@@ -1,0 +1,1 @@
+380816 When a media throw exception during the index rebuild the whole batch gets discarded

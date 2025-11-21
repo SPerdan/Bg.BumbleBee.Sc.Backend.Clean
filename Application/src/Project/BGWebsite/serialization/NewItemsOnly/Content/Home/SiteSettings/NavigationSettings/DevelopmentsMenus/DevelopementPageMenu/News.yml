@@ -1,0 +1,21 @@
+﻿---
+ID: "4d7a6564-57d5-442a-b96d-0605b047a92e"
+Parent: "99d04e41-2ae1-4884-a568-c0d5d31e9d42"
+Template: "4b7c123d-0d43-4b25-a51e-2ec4c38ab11b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus/DevelopementPageMenu/News
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: News
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T065712Z

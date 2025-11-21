@@ -1,0 +1,69 @@
+parameters:
+- name: database
+- name: environmentServiceConnection
+
+steps:
+- task: DownloadPipelineArtifact@2
+  inputs:
+    artifact: deploy
+    targetPath: $(Pipeline.Workspace)/deploy
+
+- task: DownloadPipelineArtifact@2
+  inputs:
+    artifact: databases.xpscaled
+    targetPath: $(Pipeline.Workspace)/databases.xpscaled
+
+- task: DownloadPipelineArtifact@2
+  inputs:
+    artifact: databases.xpsingle
+    targetPath: $(Pipeline.Workspace)/databases.xpsingle
+
+- task: PowerShell@1
+  displayName: Set VSTS Variable - env-sqldb-user-name, env-sqldb-user-password
+  inputs:
+    scriptType: inlineScript
+    arguments: -Object @(@{'Variable'='env-sqldb-name';'Value'='sqldb-$(env-name)-sc-${{ parameters.database }}-$(env-name-suffix)';'IsSecret'='false'},@{'Variable'='env-sqldb-user-name';'Value'='$(env-sqldb-${{ parameters.database }}-user)';'IsSecret'='false'},@{'Variable'='env-sqldb-user-password';'Value'='$(env-sqldb-${{ parameters.database }}-password)';'IsSecret'='false'})
+    inlineScript: |
+      param ([hashtable[]] $Object)
+      foreach ($Obj in $Object) {
+          $Variable, $Value, $IsSecret = $Obj.Variable, $Obj.Value, ([string]($Obj.IsSecret -eq $true)).ToLower()
+          Write-Output ('##vso[task.setvariable variable={0};issecret={2}]{1}' -F $Variable, $Value, $IsSecret)
+      }
+
+- task: SqlAzureDacpacDeployment@1
+  displayName: SQLDB Create Sitecore Application User
+  inputs:
+    azureSubscription: ${{ parameters.environmentServiceConnection }}
+    ServerName: $(env-sql-hostname)
+    DatabaseName: $(env-sqldb-name)
+    SqlUsername: $(env-sql-user-name)
+    SqlPassword: $(env-sql-user-password)
+    deployType: SqlTask
+    SqlFile: $(Pipeline.Workspace)/databases.$(sitecore-topology)/CreateUser.${{ parameters.database }}.sql
+    SqlAdditionalArguments: -Variable ("SitecoreUser=$(env-sqldb-user-name)", "SitecoreUserPassword=$(env-sqldb-user-password)")
+
+- task: SqlAzureDacpacDeployment@1
+  displayName: SQLDB Create Sitecore Security User (core)
+  condition: and(succeeded(), eq(variables['env-sqldb-id'], 'core'))
+  inputs:
+    azureSubscription: ${{ parameters.environmentServiceConnection }}
+    ServerName: $(env-sql-hostname)
+    DatabaseName: $(env-sqldb-name)
+    SqlUsername: $(env-sql-user-name)
+    SqlPassword: $(env-sql-user-password)
+    deployType: SqlTask
+    SqlFile: $(Pipeline.Workspace)/databases.$(sitecore-topology)/CreateUser.${{ parameters.database }}(security).sql
+    SqlAdditionalArguments: -Variable ("SitecoreUser=$(env-sqldb-security-user)", "SitecoreUserPassword=$(env-sqldb-security-password)")
+
+- task: SqlAzureDacpacDeployment@1
+  displayName: SQLDB Set Sitecore Admin User Password
+  condition: and(succeeded(), eq(variables['env-sqldb-id'], 'core'))
+  inputs:
+    azureSubscription: ${{ parameters.environmentServiceConnection }}
+    ServerName: $(env-sql-hostname)
+    DatabaseName: $(env-sqldb-name)
+    SqlUsername: $(env-sql-user-name)
+    SqlPassword: $(env-sql-user-password)
+    deployType: SqlTask
+    SqlFile: $(Pipeline.Workspace)/databases.$(sitecore-topology)/SetSitecoreAdminPassword.sql
+    SqlAdditionalArguments: -Variable ("SitecoreAdminUser=$(sitecore-admin-user-name)", "SitecoreAdminUserPassword=$(sitecore-admin-user-password)")

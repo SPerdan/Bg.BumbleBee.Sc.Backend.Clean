@@ -1,0 +1,14 @@
+﻿---
+ID: "6d72b95d-7f42-464c-90e8-d4fdad34e643"
+Parent: "6f67da79-2665-45c6-912d-61769d196187"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: /sitecore/templates/Branches/Project/MyHomePlus/MyHomePlusDevelopmentPage
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20210225T072404:637498346448298405Z"

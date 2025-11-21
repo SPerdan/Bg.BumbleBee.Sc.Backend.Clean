@@ -1,0 +1,18 @@
+﻿---
+ID: "60c7810f-a6ba-4e88-be52-f1ef631bdd4d"
+Parent: "4ef57f01-19d0-4d17-b408-23973e6a8d5b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/SpamControls/FieldTypesToControl
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251001T073251Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

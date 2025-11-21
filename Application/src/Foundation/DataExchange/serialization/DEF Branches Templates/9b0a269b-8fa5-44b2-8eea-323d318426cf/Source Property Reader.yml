@@ -1,0 +1,21 @@
+﻿---
+ID: "0bb587d4-47e6-4227-ae7b-fc31d07a367e"
+Parent: "9b0a269b-8fa5-44b2-8eea-323d318426cf"
+Template: "34d69975-7ad7-460d-aac2-1988355f404d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Providers/xConnect/Body on Message Item Reader/Source Property Reader
+DB: master
+SharedFields:
+- ID: "169aeca8-d5ae-4a1a-8f79-f88fedcfe279"
+  Hint: PropertyName
+  Value: Source
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 150
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T110356Z

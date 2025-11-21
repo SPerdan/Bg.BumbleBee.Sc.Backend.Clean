@@ -1,0 +1,14 @@
+﻿---
+ID: "f64ca136-4d11-43c7-bf76-f3fdff8be7c2"
+Parent: "aa489aa3-76db-4115-b015-b34c7d74a4ae"
+Template: "aa489aa3-76db-4115-b015-b34c7d74a4ae"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Folders/SQL Add Object to Batch Rules Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170921T204318Z

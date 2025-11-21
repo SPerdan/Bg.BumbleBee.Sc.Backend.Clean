@@ -1,0 +1,14 @@
+﻿---
+ID: "b624f1ff-baf3-42e3-857a-48df6b40b3fe"
+Parent: "fba20c41-dfe9-438e-af2b-9fe815f3c14c"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/Gallery/Items/TwoImagesRows/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200526T193604Z

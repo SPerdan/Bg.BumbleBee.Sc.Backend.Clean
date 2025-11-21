@@ -1,0 +1,14 @@
+﻿---
+ID: "2c40e48e-ea1b-43ee-80e4-33aa4e80b75c"
+Parent: "c6d98921-1b4c-4406-a174-6f08d603ec60"
+Template: "9748075a-268b-4bd4-8444-c6898b12d502"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to xConnect Interaction Mappings/Dynamics Activity to xConnect Dynamics Interaction Facet
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T115515Z

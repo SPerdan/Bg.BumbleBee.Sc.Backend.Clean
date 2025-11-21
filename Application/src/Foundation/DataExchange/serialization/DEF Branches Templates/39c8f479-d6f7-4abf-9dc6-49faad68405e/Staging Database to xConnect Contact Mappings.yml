@@ -1,0 +1,14 @@
+﻿---
+ID: "21f79f89-45b2-4e2e-9c26-a31787e32d0b"
+Parent: "39c8f479-d6f7-4abf-9dc6-49faad68405e"
+Template: "5125162f-30a6-469a-bb6e-4facfcc306e2"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Staging Database to xConnect Contact Mappings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171020T144313Z

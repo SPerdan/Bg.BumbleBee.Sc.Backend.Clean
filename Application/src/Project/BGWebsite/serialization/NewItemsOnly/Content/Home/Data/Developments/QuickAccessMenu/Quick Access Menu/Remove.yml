@@ -1,0 +1,42 @@
+﻿---
+ID: "8438ed06-bd04-4c8e-b681-74dbdc65b3e5"
+Parent: "e2040aef-2beb-4212-805d-82abc0467a67"
+Template: "fe72c7ee-4c55-4b5d-afce-f5d206aefb0b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/QuickAccessMenu/Quick Access Menu/Remove
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1dcc1ad0-8a31-4408-8dd7-c07d4ce477ad"
+      Hint: Value
+      Value: Remove
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T160545Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: 
+    - ID: "44bf4e2d-508a-461b-81b3-11dd6a68d9f5"
+      Hint: Value
+      Value: Remove
+    - ID: "46754001-3b72-468a-916c-8d41ab481499"
+      Hint: Button type
+      Value: "{1F14F630-E5D4-4AB0-9F51-FDC2878029DA}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Remove
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{A2B95A12-A820-4F35-BC54-4BE421FB4F98}" ></image>
+

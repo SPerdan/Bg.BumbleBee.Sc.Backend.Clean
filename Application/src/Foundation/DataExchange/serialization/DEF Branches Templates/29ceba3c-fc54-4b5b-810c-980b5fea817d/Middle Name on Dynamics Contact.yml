@@ -1,0 +1,18 @@
+﻿---
+ID: "6968d3b4-1249-4dcf-94a7-425c6e161780"
+Parent: "29ceba3c-fc54-4b5b-810c-980b5fea817d"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/Dynamics/Dynamics Contact/Middle Name on Dynamics Contact
+DB: master
+SharedFields:
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: middlename
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T164617Z

@@ -1,0 +1,17 @@
+﻿---
+ID: "a959871e-c522-4937-b08b-635b2a6b8635"
+Parent: "e2040aef-2beb-4212-805d-82abc0467a67"
+Template: "e524d11f-f575-4b79-b0c0-d85598124425"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/QuickAccessMenu/Quick Access Menu/Register
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 5
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20240904T154645:638610616056511966Z"
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{7249D496-3DBC-4C87-A6A0-C9C067093D83}" />

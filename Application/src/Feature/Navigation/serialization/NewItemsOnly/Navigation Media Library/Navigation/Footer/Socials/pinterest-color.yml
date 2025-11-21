@@ -1,0 +1,31 @@
+﻿---
+ID: "941341a8-15ad-469d-9fb3-c587df305663"
+Parent: "e56ab8be-31fa-4c90-8e6c-e0cd106bc5d9"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/Navigation/Footer/Socials/pinterest-color"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/941341A815AD469D9FB3C587DF305663.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "1b5d2bba-a1eb-4c91-9c8b-0aab4c64b89f"
+  Value: PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMy45NCAyNCI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiNmZmY7fS5jbHMtMntmaWxsOiNiZDA4MWM7fTwvc3R5bGU+PC9kZWZzPjx0aXRsZT5waW50ZXJlc3QtY29sb3I8L3RpdGxlPjxjaXJjbGUgY2xhc3M9ImNscy0xIiBjeD0iMTIuMDEiIGN5PSIxMi4wNCIgcj0iMTEuMTkiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xMiwwQTEyLDEyLDAsMCwwLDcuNjUsMjMuMTVhMTEuMzcsMTEuMzcsMCwwLDEsMC0zLjQ0bDEuNC02QTQuMzMsNC4zMywwLDAsMSw4LjczLDEyYzAtMS42NiwxLTIuOTEsMi4xNy0yLjkxYTEuNTEsMS41MSwwLDAsMSwxLjUyLDEuNjksMjMuNzQsMjMuNzQsMCwwLDEtMSw0LDEuNzQsMS43NCwwLDAsMCwxLjc3LDIuMTdjMi4xMywwLDMuNzctMi4yNSwzLjc3LTUuNDlhNC43Myw0LjczLDAsMCwwLTUtNC44Nyw1LjE4LDUuMTgsMCwwLDAtNS40LDUuMiw0LjcxLDQuNzEsMCwwLDAsLjg4LDIuNzQuMzcuMzcsMCwwLDEsLjA5LjM1TDcuMiwxNi4yYy0uMDYuMjItLjE4LjI3LS40MS4xNi0xLjQ5LS42OS0yLjQzLTIuODctMi40My00LjY0LDAtMy43OCwyLjc1LTcuMjUsNy45Mi03LjI1LDQuMTYsMCw3LjM5LDMsNy4zOSw2LjkyLDAsNC4xMy0yLjYsNy40Ni02LjIzLDcuNDZhMy4yNiwzLjI2LDAsMCwxLTIuNzYtMS4zOGwtLjc1LDIuODVhMTMuNDcsMTMuNDcsMCwwLDEtMS40OSwzLjE1QTEyLjE0LDEyLjE0LDAsMCwwLDEyLDI0LDEyLDEyLDAsMCwwLDEyLDBaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMC4wMykiLz48L3N2Zz4=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 851
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200218T125828Z

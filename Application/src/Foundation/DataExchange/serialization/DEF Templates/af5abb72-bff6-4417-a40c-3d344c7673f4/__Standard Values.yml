@@ -1,0 +1,22 @@
+﻿---
+ID: "d61634d5-d5fc-4ea6-8da4-ae6b27e1c338"
+Parent: "af5abb72-bff6-4417-a40c-3d344c7673f4"
+Template: "af5abb72-bff6-4417-a40c-3d344c7673f4"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Data Access/Value Accessor Sets/Database Data Value Accessor Set/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{13303C94-A0C4-453D-9BB0-695BE0AD65B4}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.DataAccess.ValueAccessors.DataValueAccessorSetConverter, Sitecore.DataExchange.Providers.Sql
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170902T215444Z

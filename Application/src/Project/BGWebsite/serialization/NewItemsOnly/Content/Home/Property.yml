@@ -1,0 +1,368 @@
+﻿---
+ID: "c052bc83-b5fe-40d6-b8a9-62411dd07ef1"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "ece328b4-d2d9-4024-bf86-b64114b33566"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Property
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{DEE6FFF2-AD87-4ECE-A9B8-8FC33739A416}"
+          s:cnd=""
+          s:ds=""
+          s:mvt=""
+          s:par="LinkMenuItem=%7BCD8AA161-D8FC-4486-932B-C2FCC9A1CFAD%7D" />
+        <r
+          uid="{669360E0-3D8F-41E2-A014-05E91FD25FF4}"
+          p:after="r[@uid='{DEE6FFF2-AD87-4ECE-A9B8-8FC33739A416}']"
+          s:ds=""
+          s:id="{087F088B-3029-44D7-B55A-66AAB887E370}"
+          s:par=""
+          s:ph="/phMain/phCentered-{C6705D91-65C1-4C0D-AE85-6704DC4E963C}-0" />
+        <r
+          uid="{F886884D-06E9-4DA6-B9D2-FF0F1188E034}"
+          p:after="r[@uid='{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}']"
+          s:ds=""
+          s:id="{8226C209-DC02-40C6-AA88-2F990E54CDA7}"
+          s:par="Items To Be Displayed&amp;Items To Be Slideby&amp;LinkMenuItem"
+          s:ph="phMain" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{0B985ED4-5A22-477B-9859-6B12134907C6}"
+              p:after="p[@uid='{1E04BEEC-1C1A-466A-8AB8-978E1EFB1095}']"
+              s:ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+              s:id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+              s:ph="phHeader" />
+            <r
+              uid="{377252F9-0119-4178-AC42-9EA10AACB488}"
+              p:after="r[@uid='{0B985ED4-5A22-477B-9859-6B12134907C6}']"
+              s:id="{1E181763-B62B-49E1-9775-70F86D7C263D}"
+              s:ph="phMain" />
+            <r
+              uid="{83DC5415-890C-4642-A380-1655EE27DF66}">
+              <p:d />
+            </r>
+            <r
+              uid="{ADA441B9-CB31-460C-9B6A-61DA3593D42A}">
+              <p:d />
+            </r>
+            <r
+              uid="{8107AF17-E218-4BBD-BD0C-2A4F4A2E80A0}">
+              <p:d />
+            </r>
+            <r
+              uid="{BD047DB4-CCC5-4291-976B-77ED0482472B}">
+              <p:d />
+            </r>
+            <r
+              uid="{379A51B1-94B6-48B6-B55E-ABDF7D8443EC}">
+              <p:d />
+            </r>
+            <r
+              uid="{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}"
+              s:par="Items To Be Displayed=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;Items To Be Slideby=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;LinkMenuItem" />
+            <r
+              uid="{C6705D91-65C1-4C0D-AE85-6704DC4E963C}">
+              <p:d />
+            </r>
+            <r
+              uid="{631E7675-92AC-4DB3-8CCD-0622CA548D0F}">
+              <p:d />
+            </r>
+            <r
+              uid="{6D3B4573-A8DB-4B21-8430-E9D8010C2262}"
+              p:after="r[@uid='{B1F57E84-E7AF-40D3-AFF2-C06295AB724A}']"
+              s:ds=""
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:par="Alignment&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{DB9E6453-E856-4A89-B8AF-CD2A3295901A}-0" />
+            <r
+              uid="{A14CF34A-CE19-4B0B-BD14-97BF38C77935}"
+              p:after="r[@uid='{6D3B4573-A8DB-4B21-8430-E9D8010C2262}']"
+              s:ds="{F77C20CA-F946-43A3-8583-234D865FC788}"
+              s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+              s:ph="/phMain/phQuickAccessMenuContent_2" />
+            <r
+              uid="{AD18E59E-D337-4CE5-9E63-0D87A8B9B3ED}"
+              p:after="*[1=2]"
+              s:ds=""
+              s:id="{F4640015-7152-4514-9541-0BC92FAC8E61}"
+              s:par=""
+              s:ph="/phMain/phCentered-{DB9E6453-E856-4A89-B8AF-CD2A3295901A}-0" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200812T075735Z
+    - ID: "34ccb93b-4c33-40dc-86cb-07777d8db177"
+      Hint: Description
+      Value: |
+        <p style="color: #6c6c6c; background-color: #ffffff; width: 242px; margin-right: 0px; margin-bottom: 5px; margin-left: 0px;">The energy efficiency rating is a measure of the overall efficiency of a home. The higher the rating the more energy efficient the home is and the lower the fuel bills will be.</p>
+        <a data-rel="modal" data-modalclass="epc-modal" href="https://www.berkeleygroup.co.uk/plot?developmentID=29997&amp;propertyID=2F895C7A-240F-47E1-8B95-B98462341A5E#energyefficiency" style="color: #506070; background-color: #ffffff;">Click to read more about energy efficiency</a>
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{FC50DBA9-D33F-4A6E-B0A4-3BD8EF4430E2}"
+              p:after="p[@uid='{1E04BEEC-1C1A-466A-8AB8-978E1EFB1095}']"
+              s:ds="{F77C20CA-F946-43A3-8583-234D865FC788}"
+              s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+              s:ph="/phMain/phQuickAccessMenuContent_1" />
+            <r
+              uid="{9B949ABF-400E-4198-8D95-31E85A4A0DB2}"
+              p:after="r[@uid='{FC50DBA9-D33F-4A6E-B0A4-3BD8EF4430E2}']"
+              s:ds="{B0CFE072-CC1A-4CA3-A089-C19CB5BEF6FC}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phTitleColumns-{8FD42960-7CE0-4A36-B934-A666B3C02FE4}-0" />
+            <r
+              uid="{DC5C9A36-3CB9-4750-8601-20F8188F8837}"
+              p:after="r[@uid='{9B949ABF-400E-4198-8D95-31E85A4A0DB2}']"
+              s:ds="{1FD721EE-BFEA-4B2A-8534-C591D06B152C}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phTitleColumns-{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}-0" />
+            <r
+              uid="{5378824C-3F6D-4347-A7DF-7C11547A89D2}"
+              p:after="r[@uid='{DC5C9A36-3CB9-4750-8601-20F8188F8837}']"
+              s:id="{1E181763-B62B-49E1-9775-70F86D7C263D}"
+              s:ph="phMain" />
+            <r
+              uid="{176ADA89-CAA5-4F48-B2F3-AFA4C1CDD0AA}"
+              p:after="r[@uid='{5378824C-3F6D-4347-A7DF-7C11547A89D2}']"
+              s:ds="{C3894A44-0DF7-4CD6-8E02-F617359E1060}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phHeader/phDevelopmentsSearchBar" />
+            <r
+              uid="{2D56694A-13A3-47D5-A659-915AD921C2BC}">
+              <p:d />
+            </r>
+            <r
+              uid="{D6AB13CD-F20A-402A-A0CF-C352F9B939CA}">
+              <p:d />
+            </r>
+            <r
+              uid="{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}"
+              s:par="Items To Be Displayed=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;Items To Be Slideby=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;LinkMenuItem" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211014T123152Z
+    - ID: "34ccb93b-4c33-40dc-86cb-07777d8db177"
+      Hint: Description
+      Value: |
+        <p style="color: #6c6c6c; background-color: #ffffff; width: 242px; margin-right: 0px; margin-bottom: 5px; margin-left: 0px;">The energy efficiency rating is a measure of the overall efficiency of a home. The higher the rating the more energy efficient the home is and the lower the fuel bills will be.</p>
+        <a data-rel="modal" data-modalclass="epc-modal" href="https://www.berkeleygroup.co.uk/plot?developmentID=29997&amp;propertyID=2F895C7A-240F-47E1-8B95-B98462341A5E#energyefficiency" style="color: #506070; background-color: #ffffff;">Click to read more about energy efficiency</a>
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\skiss
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211014T123152Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{EB50371C-4156-42D8-B1B0-6EAB05A758CD}">
+              <p:d />
+            </r>
+            <r
+              uid="{2D56694A-13A3-47D5-A659-915AD921C2BC}">
+              <p:d />
+            </r>
+            <r
+              uid="{D6AB13CD-F20A-402A-A0CF-C352F9B939CA}">
+              <p:d />
+            </r>
+            <r
+              uid="{42692CE2-1266-4FFF-967E-54158675B4E0}">
+              <p:d />
+            </r>
+            <r
+              uid="{FC50DBA9-D33F-4A6E-B0A4-3BD8EF4430E2}"
+              p:after="p[@uid='{1E04BEEC-1C1A-466A-8AB8-978E1EFB1095}']"
+              s:ds="{F77C20CA-F946-43A3-8583-234D865FC788}"
+              s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+              s:ph="/phMain/phQuickAccessMenuContent_1" />
+            <r
+              uid="{9B949ABF-400E-4198-8D95-31E85A4A0DB2}"
+              p:after="r[@uid='{FC50DBA9-D33F-4A6E-B0A4-3BD8EF4430E2}']"
+              s:ds="{B0CFE072-CC1A-4CA3-A089-C19CB5BEF6FC}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phTitleColumns-{8FD42960-7CE0-4A36-B934-A666B3C02FE4}-0" />
+            <r
+              uid="{DC5C9A36-3CB9-4750-8601-20F8188F8837}"
+              p:after="r[@uid='{9B949ABF-400E-4198-8D95-31E85A4A0DB2}']"
+              s:ds="{1FD721EE-BFEA-4B2A-8534-C591D06B152C}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phTitleColumns-{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}-0" />
+            <r
+              uid="{5378824C-3F6D-4347-A7DF-7C11547A89D2}"
+              p:after="r[@uid='{DC5C9A36-3CB9-4750-8601-20F8188F8837}']"
+              s:id="{1E181763-B62B-49E1-9775-70F86D7C263D}"
+              s:ph="phMain" />
+            <r
+              uid="{176ADA89-CAA5-4F48-B2F3-AFA4C1CDD0AA}"
+              p:after="r[@uid='{5378824C-3F6D-4347-A7DF-7C11547A89D2}']"
+              s:ds="{C3894A44-0DF7-4CD6-8E02-F617359E1060}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phHeader/phDevelopmentsSearchBar" />
+            <r
+              uid="{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}"
+              s:par="Items To Be Displayed=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;Items To Be Slideby=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;LinkMenuItem" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211029T155706Z
+    - ID: "34ccb93b-4c33-40dc-86cb-07777d8db177"
+      Hint: Description
+      Value: |
+        <p style="color: #6c6c6c; background-color: #ffffff; width: 242px; margin-right: 0px; margin-bottom: 5px; margin-left: 0px;">The energy efficiency rating is a measure of the overall efficiency of a home. The higher the rating the more energy efficient the home is and the lower the fuel bills will be.</p>
+        <a rel="noopener noreferrer" data-rel="modal" data-modalclass="epc-modal" href="https://www.gov.uk/buy-sell-your-home/energy-performance-certificates" style="color: #506070; background-color: #ffffff;" target="_blank" title="Click to read more about energy efficiency">Click to read more about energy efficiency</a>
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211029T155706Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{EB50371C-4156-42D8-B1B0-6EAB05A758CD}">
+              <p:d />
+            </r>
+            <r
+              uid="{2D56694A-13A3-47D5-A659-915AD921C2BC}">
+              <p:d />
+            </r>
+            <r
+              uid="{D6AB13CD-F20A-402A-A0CF-C352F9B939CA}">
+              <p:d />
+            </r>
+            <r
+              uid="{42692CE2-1266-4FFF-967E-54158675B4E0}">
+              <p:d />
+            </r>
+            <r
+              uid="{F5E3F907-0E44-46BF-B8FB-4330332B8469}"
+              p:after="p[@uid='{1E04BEEC-1C1A-466A-8AB8-978E1EFB1095}']"
+              s:id="{07565414-18A7-4E16-939E-68D8337D8E5E}"
+              s:ph="/phMain/phCentered-{415E9058-3493-4EFA-B0A7-4171E4431499}-0" />
+            <r
+              uid="{FC50DBA9-D33F-4A6E-B0A4-3BD8EF4430E2}"
+              p:after="r[@uid='{F5E3F907-0E44-46BF-B8FB-4330332B8469}']"
+              s:ds="{F77C20CA-F946-43A3-8583-234D865FC788}"
+              s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+              s:ph="/phMain/phQuickAccessMenuContent_1" />
+            <r
+              uid="{9B949ABF-400E-4198-8D95-31E85A4A0DB2}"
+              p:after="r[@uid='{FC50DBA9-D33F-4A6E-B0A4-3BD8EF4430E2}']"
+              s:ds="{B0CFE072-CC1A-4CA3-A089-C19CB5BEF6FC}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phTitleColumns-{8FD42960-7CE0-4A36-B934-A666B3C02FE4}-0" />
+            <r
+              uid="{DC5C9A36-3CB9-4750-8601-20F8188F8837}"
+              p:after="r[@uid='{9B949ABF-400E-4198-8D95-31E85A4A0DB2}']"
+              s:ds="{1FD721EE-BFEA-4B2A-8534-C591D06B152C}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phTitleColumns-{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}-0" />
+            <r
+              uid="{5378824C-3F6D-4347-A7DF-7C11547A89D2}"
+              p:after="r[@uid='{DC5C9A36-3CB9-4750-8601-20F8188F8837}']"
+              s:id="{1E181763-B62B-49E1-9775-70F86D7C263D}"
+              s:ph="phMain" />
+            <r
+              uid="{176ADA89-CAA5-4F48-B2F3-AFA4C1CDD0AA}"
+              p:after="r[@uid='{5378824C-3F6D-4347-A7DF-7C11547A89D2}']"
+              s:ds="{C3894A44-0DF7-4CD6-8E02-F617359E1060}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phHeader/phDevelopmentsSearchBar" />
+            <r
+              uid="{C9D20721-3DC5-4131-AD54-5E4CB7A68B31}"
+              s:par="Items To Be Displayed=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;Items To Be Slideby=%7B37168264-EC3A-463E-A39D-5368765E449E%7D&amp;LinkMenuItem" />
+            <r
+              uid="{415E9058-3493-4EFA-B0A7-4171E4431499}"
+              p:after="r[@uid='{8FD42960-7CE0-4A36-B934-A666B3C02FE4}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{C9490DF3-1670-4FB3-9EA4-6714726A9D69}"
+              p:after="r[@uid='{8FD42960-7CE0-4A36-B934-A666B3C02FE4}']"
+              s:ds=""
+              s:id="{DBAD163C-DAF1-46ED-8101-A2510378158B}"
+              s:par="LinkMenuItem=%7B443622C2-FEE1-4D58-B42D-59C7ED20F0A0%7D"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220308T161526Z
+    - ID: "34ccb93b-4c33-40dc-86cb-07777d8db177"
+      Hint: Description
+      Value: |
+        <p>The energy efficiency rating is a measure of the overall efficiency of a home. The higher the rating the more energy efficient the home is and the lower the fuel bills will be.</p>
+        <p><a rel="noopener noreferrer" data-rel="modal" data-modalclass="epc-modal" href="https://www.gov.uk/buy-sell-your-home/energy-performance-certificates" target="_blank" title="Click to read more about energy efficiency" class="link--default">Click to read more about energy efficiency</a></p>
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220308T161526Z

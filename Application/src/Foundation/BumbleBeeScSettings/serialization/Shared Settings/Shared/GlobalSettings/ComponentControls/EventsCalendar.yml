@@ -1,0 +1,29 @@
+﻿---
+ID: "8278e10d-6024-4225-9aef-7f53d209f6a6"
+Parent: "424ebea4-4fd4-4759-9912-0422e9cd2535"
+Template: "a33aa1c3-8b52-4678-8fca-e3ff3639a0e7"
+Path: /sitecore/content/Shared/GlobalSettings/ComponentControls/EventsCalendar
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230622T095951Z
+    - ID: "2cca5a4c-ffd2-4381-bfe4-d67fb05b8a10"
+      Hint: JS
+      Value: |
+        <script src="/Assets/Scripts/fullcalendar.min.js?v={assetVersion}"></script>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70a30149-4390-477a-9b55-ce250048ec0c"
+      Hint: CSS
+      Value: |
+        <link rel="stylesheet" href="/Assets/css/fullcalendar.min.css?v={assetVersion}">
+    - ID: "ead9b15f-603c-4a45-8e4e-0f89e462c38c"
+      Hint: Component
+      Value: EventsCalendar

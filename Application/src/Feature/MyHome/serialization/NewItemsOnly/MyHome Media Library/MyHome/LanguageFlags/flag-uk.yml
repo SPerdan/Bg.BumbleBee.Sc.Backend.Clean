@@ -1,0 +1,54 @@
+﻿---
+ID: "2febb0a5-f380-40c7-b800-a20f73926497"
+Parent: "2900bd34-67ad-4339-86b8-3e59f28d1267"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/MyHome/LanguageFlags/flag-uk"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/2FEBB0A5F38040C7B800A20F73926497.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 32
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "45fd51f4-3349-49c2-9fcc-bf023962532a"
+  Value: iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsSAAALEgHS3X78AAAFdUlEQVRYhcVXa0wUVxT+ZtkHj50u2KKgVbbGxaZKQfijUgK1W5qUpGLsD5VEbU2JbpMGgz+MP0SNFjXBbJNW+oipiWKFNAFEm0hoSiu2ta0G67sisqyilOKyO+sMs69pzsisy+4KQ03jSWbvuXvP3O+be8895x5GkiSoldu3b5t9Pl+5KIp5oiiaBUHA6Ogoxto+QRD6eJ5vsdls3WrnVEVgaGhovd/vrxJFMdfn80EURfmJIiC3PM9T6+B5/jDP8/ba2tqR/0yA47jyUdFfDymY4ff7ZVCGYRC6Mwihai9CwRBCIXqCCLy3HFyeBVdv9EDkOZkIzwteQeDr7Hb7jidhaJ4AnMpx3GEAzdoEJuPOAxGbjzpw+JeHSEtLA+vmoT1/DfruG0j88yaSL/di5hCHgoIC3E1ZgsaeTIz49AAkI4CaysrK7oqKilRVBAgcQCeAddTfd8KJ13dfRtO5B/AF1PnL73+bcODqQnw/NBeSRkd/5TKAc8WKFXkTEogAz6U+bU9WeiLcfFAVcLTMeyUPa/8JIn34ISTAyDDMmdLSUvNEK2An8JDHC8/uz2UCawpn4OAGy5TBVxdOx94/jsN45DtU9HoxKzOT5qMtaYlLgBxOWXbPNju8+w/BvWmXPDZVEgq48M0paBdakNn6GTbabNDqE2k412q1hp0yTCAkSfXU1rY4UJf3jvwiTRBJYtObMycFL1v0/DjwaafqoTGxOH09gLP+IsWsxmq1msMEOI5br2GYDOfwKA6238UnXSPYs2pLDAlTsnZSAvP7b8SAHzs7CNuhm7jHZMGVMEsx3RG5AlX083GzA24+IP/x9QVvXBJqJBK867pbBlfklmGxoq6zWq2pWo7jzIrXWzKSsHX5nHEQ97+og7nthKz7L/0FXU72hBQYkzEMTnLJ+TBqzjm40nYWvGuAOuW0puR8ssdXvf1i/FkXfKD666MJxvObxtHX0NTURGoJEZCDQ7D/HgKOAVUgtBLREnTcg6/rgqr350t6RTUzHo+HAk/xcNlGiGfOq5rgaUXQarCl+NHKxM0F/7ckBUJhhGdCIFKeCQHaAkXICfvIB1I2r4WucJGqCcjhKDZEir4wH/qifFXv3+EeANd/I/WiQgCGN5ZAv2zxpC+TkLfHECjKh3GruuN6/+RJhUCfdiw71VCurzvZH2O8pnA65rwgJxFVgYhsJLdX1rU5FuzvdMXYXGk7raidWpZluzmOcxh0miznsIiGrsGw4eoIcArFCVmZkxKgcbJV8sHc7btQefxxfEkKebCUC/dbFG+g6xdsbz2OhARevyE7DB695BOJqX47klaXIXD5Jpbt2o4vVz2OhnN9vypqa0dHR59CwC5J8ObMToGtdFZccOY5IwxlxU9FwoRhzPRfU0zo8vPoGLIsO8IwqCO95t2X4oKf27Mbdb2JkwLvbe2X0280iaV7arDc9HPk13eGCYyRoPx8MUmvgUajgad6/zjwtT+ovxdS+o0m0ZAOeFyDdK0nD12v2EYHohJJkmQXTnl/JbQL5k0ZPJoEFSzHXk2HYzoLDRhBkqSijo6OcLEyjsCjrWCKiIQux4K0H4+iccQ0ZXBFdh7txoFPv0Jvby/AMHwIkq29vX1c2RZzxxo7ljl0RHT6hNwjH76Mn666sK/NqRp4msGPkhkDyE50QuAEuqZ4IUlFzc3NMTVj3FzAsmwfy7J0T9hJ/aXZLL79yIKV+cnwer3wGXSQ2OSwfTAlCW6jAT09PcjgL2BbwS3kTRtWhlsBaXZDQ0PcgnXS4tTlcpkDgcAOv9+/jmpDlcUpta1jxans7U8S1eX5wMBAqiiK5T6fr4RKc1EUi6MIXBwrzzsFQWiprq6Wc8yEAuBfD6fqISju8aYAAAAASUVORK5CYII=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 1475
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/png
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: png
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 32 x 32
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 32
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210422T134805Z
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: flag uk
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210422T134806Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

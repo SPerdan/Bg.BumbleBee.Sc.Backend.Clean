@@ -1,0 +1,535 @@
+﻿---
+ID: "cab2e5a8-d6b1-4527-b093-65cad598ad97"
+Parent: "9a8fa809-04f6-4287-85d7-b4ecfe48ce42"
+Template: "27f42b8b-ba2e-423a-adfe-937afb52c0d3"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/BuyingProcess/MyHomePlusBuyingProcess/Reservation Tab
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Provide us with details of your legal advisor and financial provider</li>
+            <li>Provide your legal adviser with details of your purchase and advise of the reservation period</li>
+            <li>Advise your solicitor of the reservation period</li>
+            <li>Selling a property? Supply details of your title deeds to your legal advisor</li>
+            <li>Applying for a mortgage? Send us and your legal advisor your confirmed acceptance details</li>
+            <li>Agree how to pay the deposit and balance with your legal advisor</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T125825Z
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reservation</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: 
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact The Team
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 2
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Provide us with details of your legal advisor and financial provider</li>
+            <li>Provide your legal adviser with details of your purchase and advise of the reservation period</li>
+            <li>Advise your solicitor of the reservation period</li>
+            <li>Selling a property? Supply details of your title deeds to your legal advisor</li>
+            <li>Applying for a mortgage? Send us and your legal advisor your confirmed acceptance details</li>
+            <li>Agree how to pay the deposit and balance with your legal advisor</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211110T091243Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: 
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact The Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211110T091243Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 3
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Provide us with details of your legal advisor and financial provider</li>
+            <li>Provide your legal adviser with details of your purchase and advise of the reservation period</li>
+            <li>Advise your solicitor of the reservation period</li>
+            <li>Selling a property? Supply details of your title deeds to your legal advisor</li>
+            <li>Applying for a mortgage? Send us and your legal advisor your confirmed acceptance details</li>
+            <li>Agree how to pay the deposit and balance with your legal advisor</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211115T173624Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: 
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact The Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211115T173624Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 4
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Provide us with details of your legal advisor and financial provider</li>
+            <li>Provide your legal adviser with details of your purchase and advise of the reservation period</li>
+            <li>Advise your solicitor of the reservation period</li>
+            <li>Selling a property? Supply details of your title deeds to your legal advisor</li>
+            <li>Applying for a mortgage? Send us and your legal advisor your confirmed acceptance details</li>
+            <li>Agree how to pay the deposit and balance with your legal advisor</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211119T090048Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: 
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact the Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211119T090048Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 5
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Provide us with details of your legal advisor and financial provider</li>
+            <li>Provide your legal adviser with details of your purchase and advise of the reservation period</li>
+            <li>Advise your solicitor of the reservation period</li>
+            <li>Selling a property? Supply details of your title deeds to your legal advisor</li>
+            <li>Applying for a mortgage? Send us and your legal advisor your confirmed acceptance details</li>
+            <li>Agree how to pay the deposit and balance with your legal advisor</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220208T153942Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AdamBrunt
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link id="{D33ED78D-A97E-48B4-9CA5-DB1DC186EBE2}" querystring="" target="" text="Options &amp; Choices" anchor="" title="Options &amp; Choices" class="" url="/BGTenant/GroupWebsite/Home/my-home/Developments/Options and Choices" linktype="internal" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact the Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220208T153942Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 6
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Your Sales Team will help guide you through the next few weeks to ensure that you successfully secure your new home with legal exchange of contracts.<br />
+            <br />
+            </li>
+            <li>Please click below for a simple guide showing what you can expect.<br />
+            <p><a href="https://www.berkeleygroup.co.uk/buying-with-us/myhomeplus/sales-progression-checklist" target="_self" title="View our guide on what to expect from reservation to exchange of contracts (mortgage required)" class="secondary-button" rel="nofollow">Mortgage offer required by exchange of contracts</a></p>
+            <p><a href="https://www.berkeleygroup.co.uk/buying-with-us/myhomeplus/sales-progression-checklist-2" target="_self" title="View our guide on what to expect from reservation to exchange of contracts (mortgage not required)" class="secondary-button" rel="nofollow">Mortgage offer not required by exchange of contracts</a>&nbsp;</p>
+            </li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240223T134713Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link id="{D33ED78D-A97E-48B4-9CA5-DB1DC186EBE2}" querystring="" target="" text="Options &amp; Choices" anchor="" title="Options &amp; Choices" class="" url="/BGTenant/GroupWebsite/Home/my-home/Developments/Options and Choices" linktype="internal" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact the Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240223T134713Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 7
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Your Sales Team will help guide you through the next few weeks to ensure that you successfully secure your new home with legal exchange of contracts.<br />
+            <br />
+            </li>
+            <li>Please click below for a simple guide showing what you can expect.<br />
+            <p><a href="https://www.berkeleygroup.co.uk/buying-with-us/myhomeplus/sales-progression-checklist" target="_self" title="View our guide on what to expect from reservation to exchange of contracts (mortgage required)" class="secondary-button" rel="nofollow">Mortgage offer required by exchange of contracts</a></p>
+            <p><a href="https://www.berkeleygroup.co.uk/buying-with-us/myhomeplus/sales-progression-checklist-2" target="_self" title="View our guide on what to expect from reservation to exchange of contracts (mortgage not required)" class="secondary-button" rel="nofollow">Mortgage offer not required by exchange of contracts</a>&nbsp;</p>
+            </li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240227T090640Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link id="{D33ED78D-A97E-48B4-9CA5-DB1DC186EBE2}" querystring="" target="" text="Options &amp; Choices" anchor="" title="Options &amp; Choices" class="" url="/BGTenant/GroupWebsite/Home/my-home/Developments/Options and Choices" linktype="internal" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact the Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240227T090640Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 8
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Your Sales Team will help guide you through the next few weeks to ensure that you successfully secure your new home with legal exchange of contracts.<br />
+            <br />
+            </li>
+            <li>Please click below for a simple guide showing what you can expect.</li>
+        </ul>
+        <p><a href="https://www.berkeleygroup.co.uk/buying-with-us/myhomeplus/sales-progression-checklist" target="_self" title="View our guide on what to expect from reservation to exchange of contracts (mortgage required)" class="secondary-button" rel="nofollow">Mortgage offer required by exchange of contracts</a></p>
+        <p><a href="https://www.berkeleygroup.co.uk/buying-with-us/myhomeplus/sales-progression-checklist-2" target="_self" title="View our guide on what to expect from reservation to exchange of contracts (mortgage not required)" class="secondary-button" rel="nofollow">Mortgage offer not required by exchange of contracts</a></p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240227T090934Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Reserved</h3>
+        <p>Congratulations on reserving your property, your reservation agreement will be sent to both your solicitor and ours, and a copy of this can be downloaded from your online filing cabinet.</p>
+        <p>When you reserved your property, the Sales Consultant will have discussed with you:</p>
+        <p>- The agreed price you are buying your&nbsp;property for<br />
+        - An estimated date for your completion<br />
+        - The planned date for exchanging contracts<br />
+        - Where your&nbsp;property is on the development<br />
+        - Information about the development (size, layout, parking, etc.)<br />
+        - Management services and related charges if applicable</p>
+        <p>Should you require any further information or should you decide to cancel your reservation prior to exchange of contracts, please contact us immediately.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link id="{D33ED78D-A97E-48B4-9CA5-DB1DC186EBE2}" querystring="" target="" text="Options &amp; Choices" anchor="" title="Options &amp; Choices" class="" url="/BGTenant/GroupWebsite/Home/my-home/Developments/Options and Choices" linktype="internal" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact the Team
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240227T090934Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>接下来的步骤</h3>
+        <ul>
+            <li>向我们提供您的法律顾问和财务供应者的详细信息</li>
+            <li>向您的法律顾问提供购买详情并告知预订期限</li>
+            <li>将预订期限告知您的律师</li>
+            <li>出售房产？向您的法律顾问提供您的产权契约详情</li>
+            <li>申请抵押贷款？向我们以及您的法律顾问提供确认的验收详情</li>
+            <li>与您的法律顾问商定如何支付定金和余额</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210518T145735Z
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>预订</h3>
+        <p>恭喜您预订房产，您的预订协议将发送给您的律师和我们的律师，并可从在线档案柜下载其副本。</p>
+        <p>当您预订房产时，销售顾问将与您讨论：</p>
+        <p>-您购买房产的约定价格<br />
+        - 房屋交付的预计日期&nbsp;<br />
+        -交换合同的计划日期<br />
+        - 您的房产在看看开发项目中所处的位置&nbsp;<br />
+        -关于开发项目的信息（大小、布局、停车位等）<br />
+        - 管理服务费及相关费用（如适用）</p>
+        <p>如果您需要任何进一步的信息，或者您在交换合同之前决定取消预订，请立即与我们联系。</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: 
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: 联系团队
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 2
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>接下来的步骤</h3>
+        <ul>
+            <li>向我们提供您的法律顾问和财务供应者的详细信息</li>
+            <li>向您的法律顾问提供购买详情并告知预订期限</li>
+            <li>将预订期限告知您的律师</li>
+            <li>出售房产？向您的法律顾问提供您的产权契约详情</li>
+            <li>申请抵押贷款？向我们以及您的法律顾问提供确认的验收详情</li>
+            <li>与您的法律顾问商定如何支付定金和余额</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220208T153817Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AdamBrunt
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>预订</h3>
+        <p>恭喜您预订房产，您的预订协议将发送给您的律师和我们的律师，并可从在线档案柜下载其副本。</p>
+        <p>当您预订房产时，销售顾问将与您讨论：</p>
+        <p>-您购买房产的约定价格<br />
+        - 房屋交付的预计日期&nbsp;<br />
+        -交换合同的计划日期<br />
+        - 您的房产在看看开发项目中所处的位置&nbsp;<br />
+        -关于开发项目的信息（大小、布局、停车位等）<br />
+        - 管理服务费及相关费用（如适用）</p>
+        <p>如果您需要任何进一步的信息，或者您在交换合同之前决定取消预订，请立即与我们联系。</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link id="{D33ED78D-A97E-48B4-9CA5-DB1DC186EBE2}" querystring="" target="" text="查看 选项和选择" anchor="" title="查看 选项和选择" class="" url="/BGTenant/GroupWebsite/Home/my-home/Developments/Options and Choices" linktype="internal" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: 联系团队
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220208T153817Z
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{F23A8137-1A84-4DCA-A0A2-A95D43066C78}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1

@@ -1,0 +1,22 @@
+﻿---
+ID: "e4784965-c40f-4a8a-bfb5-98b40e7c27c8"
+Parent: "4d88677b-597d-43f7-91d0-fa097e2a6656"
+Template: "34d69975-7ad7-460d-aac2-1988355f404d"
+Path: "/sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Readers/Common/Pipeline Batch Last Started Reader/Property Value Reader - PipelineBatchContext"
+DB: master
+SharedFields:
+- ID: "169aeca8-d5ae-4a1a-8f79-f88fedcfe279"
+  Hint: PropertyName
+  Value: PipelineBatchContext
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200702T111409Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

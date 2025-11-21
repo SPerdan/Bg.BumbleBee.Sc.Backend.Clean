@@ -1,0 +1,26 @@
+﻿---
+ID: "674de65a-8215-4613-ac86-42455ad920e2"
+Parent: "9d1008fc-4c93-4bec-adc7-fb6249a0eff5"
+Template: "0cc76c4b-81dd-4eb0-a0c6-e32253b7c847"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/HomeviewsWidget/Script
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241101T114217Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "b7e7ba43-20b9-4da2-8ada-97608c2a1a40"
+      Hint: Script
+      Value: |
+        <script> var homeViews_widget_id = 'a975312e48f67f579cf39e393d1ae3208bfb9f9fe4e49fd3455919efe6a6960c';</script>
+        <script type="text/javascript" src="https://api.homeviews.com/company-widget.js" async></script>
+    - ID: "d61c420d-c437-4473-8ed6-b3ed5b2c852f"
+      Hint: Description
+      Value: Homeview widget script.

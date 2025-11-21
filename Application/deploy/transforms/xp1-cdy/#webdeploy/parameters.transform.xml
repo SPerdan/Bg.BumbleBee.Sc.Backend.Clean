@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <parameter name="Host Name" description="SiteDefinition Host Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site[@name='BKWebsite']/@hostName" />
+  </parameter>
+  <parameter name="Target Host Name" description="SiteDefinition Target Host Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site/@targetHostName" />
+  </parameter>
+  <parameter name="Culture Name" description="SiteDefinition Culture Default Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site/@culture" />
+  </parameter>
+  <parameter name="ADB2C Client Id" description="ADB2C Client Id" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_ClientId']/@value" />
+  </parameter>
+  <parameter name="ADB2C Tenant Name" description="ADB2C Tenant Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_Tenant']/@value" />
+  </parameter>
+  <parameter name="ADB2C SignIn PolicyId" description="ADB2C SignIn PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_SignInPolicyId']/@value" />
+  </parameter>
+  <parameter name="ADB2C SignUp PolicyId" description="ADB2C SignUp PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_SignUpPolicyId']/@value" />
+  </parameter>
+  <parameter name="ADB2C EditProfile PolicyId" description="ADB2C EditProfile PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_EditProfilePolicyId']/@value" />
+  </parameter>
+  <parameter name="ADB2C ResetPassword PolicyId" description="ADB2C ResetPassword PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_ResetPasswordPolicyId']/@value" />
+  </parameter>
+  <parameter name="Azure Search Service Name" description="Azure Search Service Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.AzureSearch\.config$" match="/configuration/sitecore/settings/setting[@name='AzureSearchServiceName']/@value" />
+  </parameter>
+  <parameter name="Media Link Server Url" description="Media Link Server Url" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\BG\.Project\.BGWebsite\.config$" match="/configuration/sitecore/settings/setting[@name='Media.MediaLinkServerUrl']/patch:attribute[@name='value']/text()" />
+  </parameter>
+  <!-- Add Dynamics API URL-->
+  <parameter name="Dynamics API URL" description="Dynamics API URL" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='DynamicsBaseUrl']/@value" />
+  </parameter>
+  <!-- Add Dynamics API key-->
+  <parameter name="Dynamics Subscription Key" description="Dynamics Subscription Key" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='DynamicsSubscriptionKey']/@value" />
+  </parameter>
+  <!-- Add Dynamics Header key-->
+  <parameter name="Api Subscription Key Header" description="Api Subscription Key Header" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='ApiSubscriptionKeyHeader']/@value" />
+  </parameter>
+  <!-- Add My Home Plus API-->
+  <parameter name="MHP API Base URL" description="MHP API Base URL" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='MhpBaseUrl']/@value" />
+  </parameter>
+  <parameter name="MHP API Host Name" description="MHP API Host Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='MhpHostName']/@value" />
+  </parameter>
+  <parameter name="MHP API Authorization Key" description="MHP API Authorization Key" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='MhpAuthorizationKey']/@value" />
+  </parameter>
+  <parameter name="MHP Enable Proxy" description="MHP Enable Proxy" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ExternalWebAPI\.config$" match="//sitecore//settings/setting[@name='MhpEnableProxy']/@value" />
+  </parameter>
+  <!-- Bing Maps API Key -->
+  <parameter name="Bing Maps API Key" description="Bing Maps API Key" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.Maps\.config$" match="//configuration//sitecore//settings/setting[@name='BingMapsSubscriptionKey']/@value" />
+  </parameter>
+  <!-- SMTP Settings -->
+  <parameter name="Mail Server User Name" description="Mail Server User Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.BumbleBeeScSettings\.config$" match="//configuration//sitecore//settings/setting[@name='MailServerUserName']/@set:value" />
+  </parameter>
+  <parameter name="Mail Server Password" description="Mail Server Password" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.BumbleBeeScSettings\.config$" match="//configuration//sitecore//settings/setting[@name='MailServerPassword']/@set:value" />
+  </parameter>
+</parameters>

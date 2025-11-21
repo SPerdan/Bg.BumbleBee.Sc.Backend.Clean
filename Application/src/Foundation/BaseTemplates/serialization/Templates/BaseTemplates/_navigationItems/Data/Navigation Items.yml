@@ -1,0 +1,28 @@
+﻿---
+ID: "d1e6f5f7-c198-411d-a3c5-e1990302e49e"
+Parent: "73838c9a-83f4-4d7c-9aee-206bfeadad4c"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/BaseTemplates/_navigationItems/Data/Navigation Items
+DB: master
+SharedFields:
+- ID: "1eb8ae32-e190-44a6-968d-ed904c794ebf"
+  Hint: Source
+  Value: "query:./ancestor-or-self::*[@@templateId='{60615F8D-2C83-44A0-9705-676911530D9F}']/Home/*[@@templateid ='{07419A67-D189-4180-A119-7750E50CFDA4}' or @@templateid='{9642AF58-42BF-4E6D-95D8-B6AADC8D419E}' or @@templateid='{70BC68D0-2E5D-4F10-BED7-B6631CAE964C}' or @@templateid='{516C2F64-2C29-4E5F-ADF1-37B757FE2034}'or @@templateid='{845022E8-2A98-47F5-B707-59F79B837154}']"
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Multilist
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200213T152925Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

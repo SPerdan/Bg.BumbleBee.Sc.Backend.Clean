@@ -1,0 +1,18 @@
+﻿---
+ID: "1670c225-ea3e-4718-b97d-877e04a037af"
+Parent: "a482d430-2b77-4a2c-a1ea-97f847e6d208"
+Template: "de14f629-2f23-4d98-9b9c-a2017a20cafd"
+Path: /sitecore/system/Settings/Data Exchange/Providers/SQL/Column Data Types/Guid
+DB: master
+SharedFields:
+- ID: "ada40ce8-ac92-4c2f-8ef8-0bd01bbc2fa2"
+  Hint: TypeName
+  Value: System.Guid
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170921T001138Z

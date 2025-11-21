@@ -1,0 +1,18 @@
+﻿---
+ID: "22003981-8336-44c5-a4c6-ae9020523998"
+Parent: "0a430153-d2b3-4dcc-a969-b8854d3fa1d1"
+Template: "0a430153-d2b3-4dcc-a969-b8854d3fa1d1"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Data Access/Value Readers/Sitecore User Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sc.Local.Converters.DataAccess.Readers.CurrentSitecoreUserConverter, Sitecore.DataExchange.Providers.Sc.Local
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171005T120520Z

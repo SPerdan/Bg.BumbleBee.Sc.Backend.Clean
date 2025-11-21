@@ -1,0 +1,22 @@
+﻿---
+ID: "2d3c3367-ed93-48cc-a4a3-64d5203ee2a1"
+Parent: "4a4b923f-cfa6-47a6-b0ae-829b38492c8f"
+Template: "241a575b-7bb0-42c8-96f5-d6b24e3c9778"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/TravelTimelineData/TravelTypesIcons/BikeIcon
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230602T082004Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{BF92F6A4-0AB5-495B-8760-A90749793313}" />

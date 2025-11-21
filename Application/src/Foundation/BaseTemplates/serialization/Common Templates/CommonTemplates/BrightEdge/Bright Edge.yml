@@ -1,0 +1,18 @@
+﻿---
+ID: "a27d5008-71ae-4465-9a21-8134b0ebdb01"
+Parent: "6166240d-a4b6-43cb-8b83-de133ae8c64b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/BrightEdge/Bright Edge
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251030T141600Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,14 @@
+﻿---
+ID: "03d62738-5543-445c-889b-81b2d7ff4600"
+Parent: "d2214307-04ec-46ff-9a49-f46fca6e12c0"
+Template: "d2214307-04ec-46ff-9a49-f46fca6e12c0"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Folders/Dynamics Value Accessors Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T073323Z

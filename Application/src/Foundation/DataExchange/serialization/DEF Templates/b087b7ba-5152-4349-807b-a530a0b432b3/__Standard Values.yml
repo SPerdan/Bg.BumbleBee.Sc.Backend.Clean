@@ -1,0 +1,18 @@
+﻿---
+ID: "c8eec42b-6ddb-4129-90e7-303603a0de90"
+Parent: "b087b7ba-5152-4349-807b-a530a0b432b3"
+Template: "b087b7ba-5152-4349-807b-a530a0b432b3"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Folders/SQL Apply Mapping Rules Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170826T211526Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Anonymous

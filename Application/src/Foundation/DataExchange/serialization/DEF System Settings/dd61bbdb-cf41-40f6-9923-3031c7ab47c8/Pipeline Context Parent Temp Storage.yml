@@ -1,0 +1,14 @@
+﻿---
+ID: "2cdd6132-1e20-4311-acca-ada5259f90a8"
+Parent: "dd61bbdb-cf41-40f6-9923-3031c7ab47c8"
+Template: "efa4b462-dd6b-43ac-ad83-4c0dcd90a92d"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Pipeline Context Storage Locations/Pipeline Context Parent Temp Storage
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170906T160903Z

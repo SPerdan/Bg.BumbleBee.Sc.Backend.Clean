@@ -1,0 +1,25 @@
+﻿@using BG.Feature.PageContent.Models;
+@using BG.Feature.PageContent;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+
+@model IEnumerable<SimpleContentCardModel>
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+<div sc-test="simple-content-cards-component" class="description-callout-component themeable @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Theme.Fields.Theme_FieldName)">
+    <ul class="controls" aria-label="Carousel Navigation">
+        <li class="prev icon-chevron-right" data-controls="prev" title="@DictionaryHelper.Dictionary("/Previous", "Previous")">
+        </li>
+        <li class="next icon-chevron-left" data-controls="next" title="@DictionaryHelper.Dictionary("/Next", "Next")">
+        </li>
+    </ul>
+    <div class="description-callout-wrapper">
+        @foreach (var imageCard in Model)
+        {
+            @Html.Partial("~/Views/Feature/PageContent/SimpleContentCard.cshtml", imageCard);
+        }
+    </div>
+</div>
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

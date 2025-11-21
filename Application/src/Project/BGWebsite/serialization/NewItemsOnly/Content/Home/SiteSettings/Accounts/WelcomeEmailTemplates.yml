@@ -1,0 +1,19 @@
+﻿---
+ID: "42f040f6-3e59-46d3-ba6a-52006422b44a"
+Parent: "d8822349-dd27-4ee2-a9e3-49d3bba24847"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Accounts/WelcomeEmailTemplates
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{648A8D65-C810-4D18-8DAF-ED3CB04A96C0}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201203T094734Z

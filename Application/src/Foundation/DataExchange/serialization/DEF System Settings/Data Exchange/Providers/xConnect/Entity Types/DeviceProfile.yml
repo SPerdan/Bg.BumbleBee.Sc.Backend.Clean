@@ -1,0 +1,18 @@
+﻿---
+ID: "85ca2f5d-fa9d-acb0-0677-231e3d80d7a9"
+Parent: "0b9ef00e-fdd9-4c0e-add9-71ff2470b392"
+Template: "090d2f6f-f06d-458f-be14-6eeaa03806eb"
+Path: /sitecore/system/Settings/Data Exchange/Providers/xConnect/Entity Types/DeviceProfile
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20190823T061533Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        default\Anonymous

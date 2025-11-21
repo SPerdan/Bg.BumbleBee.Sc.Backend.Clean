@@ -1,0 +1,22 @@
+﻿---
+ID: "0eaa5dfe-a102-4527-96b6-1a19b7c00b2c"
+Parent: "625b857f-c180-4d7b-9609-5f0fe13815c4"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/DevelopmentsSearch/OneDevelopmentWithOneProperty
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: OneDevelopmentWithOneProperty
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: We found 1 development with 1 property in your search area.
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200915T072347Z

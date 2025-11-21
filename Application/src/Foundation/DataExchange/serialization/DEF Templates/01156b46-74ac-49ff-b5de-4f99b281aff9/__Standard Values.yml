@@ -1,0 +1,22 @@
+﻿---
+ID: "0b668b7b-b69e-473b-a2de-442fe5cce3a8"
+Parent: "01156b46-74ac-49ff-b5de-4f99b281aff9"
+Template: "01156b46-74ac-49ff-b5de-4f99b281aff9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect Entity Facet List Property Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.EntityFacetListPropertyValueAccessorConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170726T150331Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

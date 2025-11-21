@@ -1,0 +1,21 @@
+﻿---
+ID: "38b30608-902e-4f2a-b814-52a39efe6a66"
+Parent: "141ecd41-a0ed-4698-8b83-336e491e7c6f"
+Template: "141ecd41-a0ed-4698-8b83-336e491e7c6f"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Add Row to Data Table Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.AddRowToDataTableStepConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.AddRowToDataTableStepProcessor, Sitecore.DataExchange.Providers.Sql
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170907T143751Z

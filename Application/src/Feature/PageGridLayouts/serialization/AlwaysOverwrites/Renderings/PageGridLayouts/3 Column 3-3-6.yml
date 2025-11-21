@@ -1,0 +1,26 @@
+﻿---
+ID: "7baaeeb4-59e8-4f8e-ad9f-c2bff215e75f"
+Parent: "b402af1e-342c-484a-a4b5-c476da187f37"
+Template: "99f8905d-4a87-4eb8-9f8b-a9bebfb3add6"
+Path: "/sitecore/layout/Renderings/Feature/PageGridLayouts/3 Column 3-3-6"
+DB: master
+SharedFields:
+- ID: "51b435bc-f7b9-478a-9c51-52916af96ff5"
+  Hint: Path
+  Value: /Views/Feature/PageGridLayouts/ThreeColumn_3_3_6.cshtml
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{8CA5561E-70DC-458D-B189-4A2C71F6EA26}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200512T072749Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

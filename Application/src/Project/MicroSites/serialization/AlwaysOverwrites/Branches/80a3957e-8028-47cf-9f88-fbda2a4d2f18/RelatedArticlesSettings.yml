@@ -1,0 +1,22 @@
+﻿---
+ID: "f5b25df9-e41d-4efe-a101-a693792aaca3"
+Parent: "80a3957e-8028-47cf-9f88-fbda2a4d2f18"
+Template: "5acdfe5f-4368-4388-8dc3-9c1862091ce4"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/SiteSettings/GenericNewsSettings/RelatedArticlesSettings
+DB: master
+SharedFields:
+- ID: "3094d236-5985-4c4f-ae6a-e30740885532"
+  Hint: Caching
+  Value: 0|0|0|0|0|0|0|0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210412T130002Z
+    - ID: "ae200672-2086-43b5-853a-7e7e025cf807"
+      Hint: Hide Related Articles
+      Type: Checkbox
+      Value: 1

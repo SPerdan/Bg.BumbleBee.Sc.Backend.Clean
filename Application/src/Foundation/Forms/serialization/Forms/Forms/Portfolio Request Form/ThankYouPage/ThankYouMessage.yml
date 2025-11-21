@@ -1,0 +1,67 @@
+﻿---
+ID: "d437a4ec-a452-4b7b-b903-682b46c2c342"
+Parent: "c389f73a-99f0-4d46-98d5-2386b75edba7"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/Forms/Portfolio Request Form/ThankYouPage/ThankYouMessage
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{05CA0543-8E65-4964-98D4-FFC435B144EC}"
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: |
+    <div id="thank-you-message" class="thank-you--message">
+        <p><strong>Thank you</strong> for submitting your details. Please check your inbox for a confirmation email.</p>
+        <p>Have you created your MyHome account yet?</p>
+        <p><a href="/my-home" title="MyHome"><img width="150" height="64" alt="MyHome logo" src="https://www.berkeleygroup.co.uk/-/media/migration/berkeley-group/generic-items/myhomeplus/myhome-logo-01.ashx?h=64&amp;w=150&amp;rev=b3758435dd254e109c895fb4e1c2a7de&amp;extension=webp&amp;hash=C4BB0787DB8F2269643446616430F803" /></a></p>
+        <ul>
+            <li><img width="28" height="28" src="https://www.berkeleygroup.co.uk/-/media/feature/myhome/dashboardmenu/showmedia/search-and-alerts.ashx?rev=22c8756baab5497cad24ee8332fb951d&amp;extension=webp" alt="Searches and Alerts" /> Save your searches and get alerts for new homes</li>
+            <li><img width="28" height="28" src="https://www.berkeleygroup.co.uk/-/media/feature/myhome/dashboardmenu/showmedia/saved-properties.ashx?rev=c441f0592b854161b1dd5f7db96d4b00&amp;extension=webp" alt="Saved Properties" /> Save your favourite developments, phases or homes from across Berkeley Group for easy access</li>
+            <li><img width="28" height="28" src="https://www.berkeleygroup.co.uk/-/media/feature/myhome/dashboardmenu/showmedia/calculator.ashx?rev=6c83cc01313e4884b3880cdc2aaf3ac4&amp;extension=webp" alt="Calculator" /> Use the mortgage calculator to understand what your monthly payments could be</li>
+        </ul>
+        <p>&nbsp;</p>
+        <p><a href="/api/signup" target="_self" title="Create Your Account" class="secondary-button">Create My Account</a>
+        &nbsp; &nbsp;
+        <a href="/api/signin" target="_self" title="Sign In to Your Account" class="primary-button">Sign In</a></p>
+    </div>
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: FBFF46F40DA94491AEF9954DAD309846
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201019T105704Z
+    - ID: "6c7242c3-ddf1-4635-aa80-65c069e5f34e"
+      Hint: ScriptText
+      Value: |
+        <script>
+         window.dataLayer = window.dataLayer || []; 
+         dataLayer.push({
+         "event": "generate_lead",
+         "lead":{{FORM_LEAD_DATA}}
+        });
+        navUtils.scrollTo("register-interest-form");
+        </script>
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201019T105704Z
+    - ID: "6c7242c3-ddf1-4635-aa80-65c069e5f34e"
+      Hint: ScriptText
+      Value: |
+        <script>
+          navUtils.scrollTo("register-interest-form");
+        </script>

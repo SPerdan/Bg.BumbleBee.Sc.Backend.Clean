@@ -1,0 +1,25 @@
+﻿---
+ID: "7995c7da-10d3-46aa-b5dc-879359238796"
+Parent: "fb3b983c-5568-4a60-8e6b-5dfd55aca05f"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Dynamics to Sitecore Mappings/Dynamics Plot to Sitecore Property/Property TS Between Unit Holders Commonhold Association
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{F5D5A510-CF4B-4BCA-B9A8-6A43F07BAE0C}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 2300
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{CE3D1AF8-EE6D-4BC3-956E-E6FD4EBA1F2E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230224T143347Z

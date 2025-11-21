@@ -1,0 +1,27 @@
+﻿---
+ID: "f509591f-5c75-4220-b230-2ddf0c839938"
+Parent: "936570f6-abf8-4211-8e9a-a765ae49c7a9"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics/Plot/Plot PlotCode on Dynamics Plot
+DB: master
+SharedFields:
+- ID: "606e8665-78f7-4b0d-91d9-7d7bd37566dd"
+  Hint: ReferenceEntityPropertyName
+  Value: Id
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: ebecs_financeplotnumber
+- ID: "af18b76d-a9c5-4ea6-a4ea-1c9bd50d14b6"
+  Hint: ValueType
+  Value: 
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201013T150800Z

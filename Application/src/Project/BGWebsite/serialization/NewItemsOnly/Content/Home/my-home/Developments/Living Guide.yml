@@ -1,0 +1,48 @@
+﻿---
+ID: "1809250c-0b27-406c-b54f-28c683b9f124"
+Parent: "0cfed133-7b4c-4289-aafc-3d3059b9843c"
+Template: "f52c08f8-b31e-4760-99dd-11fa90f80cac"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/Developments/Living Guide"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/dictionary.png
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 150
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{530459E3-E860-4FBF-A453-65376B8EAD8C}"
+              p:after="r[@uid='{4D10152E-0424-45D3-ACF5-EE1D1F6B8C60}']"
+              s:ds="{E8CB1D0B-E007-48BE-9C9A-F3648DAA13BD}"
+              s:id="{E0545D47-FCFE-4D27-A3D1-7E209E0CDFA6}"
+              s:par=""
+              s:ph="mhpMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Living Guide
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T105612Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Living Guide

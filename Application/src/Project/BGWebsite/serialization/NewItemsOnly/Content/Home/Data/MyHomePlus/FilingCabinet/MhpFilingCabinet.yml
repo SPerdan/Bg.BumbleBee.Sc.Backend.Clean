@@ -1,0 +1,47 @@
+﻿---
+ID: "24df6e43-3198-43c0-bbc0-81e1c8a4d7d0"
+Parent: "f5214cb1-1469-4ab2-b3e9-c327ea19de47"
+Template: "1e7d375e-0b57-4bac-8249-225c0774b369"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/FilingCabinet/MhpFilingCabinet
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210518T110407Z
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: Filing Cabinet
+    - ID: "70d6684d-bb61-4dee-8bee-02e69f5f2b31"
+      Hint: SourceItems
+      Type: Multilist
+      Value: |
+        {D7A9A5C9-488B-4A82-9A44-0DA404B8AD8D}
+        {9FE5ADFA-6EE8-492A-B8CE-F4D5434A26EA}
+        {C8439904-16BD-477B-8649-ADF7BB2FB4C5}
+        {D2F1BAA8-5ACF-4859-93B5-2DD83481A3DF}
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210723T090823Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: 档案柜
+    - ID: "70d6684d-bb61-4dee-8bee-02e69f5f2b31"
+      Hint: SourceItems
+      Type: Multilist
+      Value: |
+        {D7A9A5C9-488B-4A82-9A44-0DA404B8AD8D}
+        {9FE5ADFA-6EE8-492A-B8CE-F4D5434A26EA}
+        {C8439904-16BD-477B-8649-ADF7BB2FB4C5}
+        {D2F1BAA8-5ACF-4859-93B5-2DD83481A3DF}

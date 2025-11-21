@@ -1,0 +1,33 @@
+﻿---
+ID: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Parent: "f8cca343-73f6-4983-863a-423d50d378b8"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Data Access/Value Accessors/Entity Attribute Value Accessor
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/radio_button_selected.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {505BEA68-33CE-4A82-9437-4C6CAFBFB1C5}
+    {5C8862A6-7B47-4354-92F6-11EB080E6D0C}
+    {F5A352B1-F9C3-446B-9BE7-4FC7E308D519}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{150A0FC7-B275-41F3-A173-AFA7DE290525}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160206T000238Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

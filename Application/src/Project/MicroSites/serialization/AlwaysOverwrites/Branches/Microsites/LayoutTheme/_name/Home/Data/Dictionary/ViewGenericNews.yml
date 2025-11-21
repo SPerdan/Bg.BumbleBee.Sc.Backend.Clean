@@ -1,0 +1,22 @@
+﻿---
+ID: "3f0c608c-2377-4fe9-8654-802d3d1c878b"
+Parent: "efcad581-fc22-422d-b07e-b9a683b7de2d"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/Data/Dictionary/ViewGenericNews
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: ViewGenericNews
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: Read More
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210416T091905Z

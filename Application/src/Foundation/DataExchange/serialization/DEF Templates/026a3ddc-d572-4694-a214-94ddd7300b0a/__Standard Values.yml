@@ -1,0 +1,14 @@
+﻿---
+ID: "a62a9a63-b83c-4124-9ccd-695609e2dead"
+Parent: "026a3ddc-d572-4694-a214-94ddd7300b0a"
+Template: "026a3ddc-d572-4694-a214-94ddd7300b0a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Apply Mapping Rules Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T074616Z

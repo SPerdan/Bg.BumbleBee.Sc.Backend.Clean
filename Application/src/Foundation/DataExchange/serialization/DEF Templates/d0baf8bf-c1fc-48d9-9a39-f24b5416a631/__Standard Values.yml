@@ -1,0 +1,14 @@
+﻿---
+ID: "03349928-ccd9-4a2f-9b05-ca4a2857f642"
+Parent: "d0baf8bf-c1fc-48d9-9a39-f24b5416a631"
+Template: "d0baf8bf-c1fc-48d9-9a39-f24b5416a631"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Folders/xConnect Value Accessors Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170207T103300Z

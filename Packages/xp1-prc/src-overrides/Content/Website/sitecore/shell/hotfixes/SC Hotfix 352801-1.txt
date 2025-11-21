@@ -1,0 +1,1 @@
+292970 handleNotification method can't resolve context and throws error

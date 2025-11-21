@@ -1,0 +1,14 @@
+﻿---
+ID: "21a21af3-6917-4a9e-bbf0-a2381980c19b"
+Parent: "1a8a7ece-1dcf-4515-9817-f11a8071ce6c"
+Template: "25b8bb50-7883-4bd0-a3d8-f302cff8ff5e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/XObject Mapping Settings/XObject Mapping Definitions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T210340Z

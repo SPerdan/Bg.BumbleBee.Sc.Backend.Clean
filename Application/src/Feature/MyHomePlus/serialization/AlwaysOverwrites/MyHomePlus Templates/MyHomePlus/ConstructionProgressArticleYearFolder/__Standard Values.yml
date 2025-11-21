@@ -1,0 +1,23 @@
+﻿---
+ID: "1900db13-1781-4512-a937-95bad70f11ae"
+Parent: "00b0ef40-940b-4b4d-891c-5f7c040e5ea6"
+Template: "00b0ef40-940b-4b4d-891c-5f7c040e5ea6"
+Path: /sitecore/templates/Feature/MyHomePlus/ConstructionProgressArticleYearFolder/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{30D69F35-B1A7-4A3F-BE60-B3391FB56A52}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T101339Z

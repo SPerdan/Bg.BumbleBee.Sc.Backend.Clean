@@ -1,0 +1,18 @@
+﻿---
+ID: "3f7fc058-e717-424b-9ba6-42cf4254689f"
+Parent: "943582e4-255b-4f8f-a3b2-8bbb9aed56c1"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/Forms/Portfolio Request Form Version A/Page/SectionGrid/SectionRight/ContactTypeSection/ContactTypeList/Settings/Datasource
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240108T095833Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

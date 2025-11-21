@@ -1,0 +1,22 @@
+﻿---
+ID: "6729b7d9-3e68-4b81-ac95-acde9072ea74"
+Parent: "ae24af5d-e4c6-4e90-8db9-85da8511e1d1"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/Navigation/phFooterNavigation
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phFooterNavigation
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: "{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200219T144108Z

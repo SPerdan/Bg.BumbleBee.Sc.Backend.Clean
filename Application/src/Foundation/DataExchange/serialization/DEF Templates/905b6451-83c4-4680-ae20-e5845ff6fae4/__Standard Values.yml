@@ -1,0 +1,14 @@
+﻿---
+ID: "9c0b9a75-20ea-4515-b377-2a3f0bf21c90"
+Parent: "905b6451-83c4-4680-ae20-e5845ff6fae4"
+Template: "905b6451-83c4-4680-ae20-e5845ff6fae4"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Steps/Base Pipeline Steps/Base Batch Entry Storage Processing Pipeline Step/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170807T160905Z

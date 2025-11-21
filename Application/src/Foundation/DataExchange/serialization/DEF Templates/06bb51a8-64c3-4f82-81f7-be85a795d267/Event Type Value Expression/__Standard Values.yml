@@ -1,0 +1,22 @@
+﻿---
+ID: "f4996064-1b36-4a1c-bbfe-e3f4bcc626e3"
+Parent: "0095e139-e4cb-4f18-a07c-ae01c2062996"
+Template: "0095e139-e4cb-4f18-a07c-ae01c2062996"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Conditions/Event Type Value Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Expressions.EventTypeExpressionConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171121T104319Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

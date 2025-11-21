@@ -1,0 +1,9 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Shell
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+<div class="profile--container">
+    @Html.Sitecore().DynamicPlaceholder("phUserProfileContainer", seed: Model.Item.IdHashAsInt())
+</div>

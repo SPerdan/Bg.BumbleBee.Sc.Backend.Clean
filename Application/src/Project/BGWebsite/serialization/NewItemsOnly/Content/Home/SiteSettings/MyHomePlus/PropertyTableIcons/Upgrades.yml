@@ -1,0 +1,30 @@
+﻿---
+ID: "ee39be4d-4b3c-473e-9781-1b7151af52fe"
+Parent: "ce84695d-8d58-45fb-a02d-bad18a2b35ad"
+Template: "71af4c9c-9201-43f2-a0c0-fa96bbcd9e18"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/PropertyTableIcons/Upgrades
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "006cf499-6127-441d-b1a1-ce44c9410b28"
+      Hint: Active Icon
+      Value: |
+        <image mediaid="{739807C0-8C3F-4AEF-A729-E1ECE7EDAE63}" />
+    - ID: "0d40b147-16ba-43d7-871f-86ad85e0795a"
+      Hint: Hover Icon
+      Value: |
+        <image mediaid="{14FAC57D-ED05-49A6-A843-079DF54A7501}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210330T092700Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "73b6aa32-a5b8-429a-ae82-b8016d4c967d"
+      Hint: Disabled Icon
+      Value: |
+        <image mediaid="{45237AD9-9E71-4832-A0B6-6A5C5CA0A9F2}" />

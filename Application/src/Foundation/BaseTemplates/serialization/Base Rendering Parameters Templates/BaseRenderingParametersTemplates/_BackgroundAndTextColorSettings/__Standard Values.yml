@@ -1,0 +1,14 @@
+﻿---
+ID: "cfb41465-9263-43ec-8020-205ab5b6dfe4"
+Parent: "91f2ed9a-ec5f-4a0a-98f5-a3c6f7bc807f"
+Template: "91f2ed9a-ec5f-4a0a-98f5-a3c6f7bc807f"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_BackgroundAndTextColorSettings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200227T140954Z

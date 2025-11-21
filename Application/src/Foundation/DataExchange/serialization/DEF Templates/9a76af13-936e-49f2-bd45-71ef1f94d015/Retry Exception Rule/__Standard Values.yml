@@ -1,0 +1,18 @@
+﻿---
+ID: "91cf5d46-4fe9-4c76-baba-7b4c8044d60b"
+Parent: "e943dd3e-a60d-4b00-8188-db2fd56b2c5c"
+Template: "e943dd3e-a60d-4b00-8188-db2fd56b2c5c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Retrying/Retry Exception Rules/Retry Exception Rule/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Retryers.RetryRules.RetryOnExceceptionRuleConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170915T091130Z

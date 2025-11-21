@@ -1,0 +1,37 @@
+﻿---
+ID: "d08aa734-72a0-44ed-9b67-66dcbf26f259"
+Parent: "1e7c1dcd-411e-4df1-9503-95dea69097b0"
+Template: "48cf045e-089d-43a0-8198-26606ebccc62"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/NavigationSearchIcon
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0960d84d-ce41-4ee5-b729-476d55c73038"
+      Hint: PropertySearchIcon
+      Value: |
+        <image mediaid="{B941DC70-4F3D-4095-8EB9-D4DDD55E7AB2}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241205T163535Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0960d84d-ce41-4ee5-b729-476d55c73038"
+      Hint: PropertySearchIcon
+      Value: |
+        <image mediaid="{B941DC70-4F3D-4095-8EB9-D4DDD55E7AB2}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250114T100143Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

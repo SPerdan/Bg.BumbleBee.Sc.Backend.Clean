@@ -1,0 +1,18 @@
+﻿---
+ID: "cc03e89b-233d-442d-984e-3be5fe25730b"
+Parent: "4e806945-f660-49c9-b037-5298d2f99668"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/Forms/Own Mortgage/Page/SectionGrid/SectionRight/SubmitButton/SubmitActions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250129T074747Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

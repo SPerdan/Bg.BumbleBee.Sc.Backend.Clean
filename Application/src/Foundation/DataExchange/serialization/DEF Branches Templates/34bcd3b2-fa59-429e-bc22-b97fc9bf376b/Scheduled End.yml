@@ -1,0 +1,22 @@
+﻿---
+ID: "8193f919-8008-4e83-83cd-4c66a0ed8f57"
+Parent: "34bcd3b2-fa59-429e-bc22-b97fc9bf376b"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to xConnect Event Mappings/Dynamics Activity to xConnect Event/Scheduled End
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{012C0B33-AC99-421A-8E58-088DF1AEA995}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{36FC7356-11EE-4ADA-ADDF-4E9FC23EF027}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T121544Z

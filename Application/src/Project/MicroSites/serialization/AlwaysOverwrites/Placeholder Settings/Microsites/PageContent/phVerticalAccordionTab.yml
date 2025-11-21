@@ -1,0 +1,26 @@
+﻿---
+ID: "9e8a0baf-393e-4f95-97f9-262c2c30971e"
+Parent: "ef4e5cab-82df-4418-a10c-c1ffaaa59cc6"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Project/Microsites/PageContent/phVerticalAccordionTab
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phVerticalAccordionTab
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: |
+    {AECF74BC-F742-4A11-8A54-0B894606D5DA}
+    {9A20DED6-789D-4F36-91A5-999FF41166E4}
+    {06B0D7CB-484B-4353-87FB-4FE1E7FB3E8B}
+    {D36DAFAB-FF4C-4463-BAA6-857F140DA77E}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200219T144108Z

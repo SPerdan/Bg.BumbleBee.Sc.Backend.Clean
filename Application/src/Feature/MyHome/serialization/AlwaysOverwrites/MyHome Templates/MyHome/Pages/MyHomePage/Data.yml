@@ -1,0 +1,14 @@
+﻿---
+ID: "f1eb2615-0d7f-47b5-9cf6-72109f90f9f7"
+Parent: "f6331aca-c068-4fce-8c9b-a69de3229d65"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHome/Pages/MyHomePage/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210408T103607Z

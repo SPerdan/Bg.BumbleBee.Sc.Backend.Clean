@@ -1,0 +1,25 @@
+﻿---
+ID: "b22ecfa2-8604-4748-9826-f8134093da5f"
+Parent: "af009b07-5548-46e0-afab-faa7bd1645f6"
+Template: "833f240f-18fb-4806-992c-eb436408f137"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Sitecore Developments to SQL Sync Pipeline/Read Developments from Sitecore Pipeline/Add Development Table to Context Pipeline Step
+DB: master
+SharedFields:
+- ID: "15162461-c4ba-4f50-a5a7-72b8c4b7be3a"
+  Hint: DatabaseTable
+  Value: "{69A1D78A-8AB8-4727-8E9E-661072933097}"
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200515T105829Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

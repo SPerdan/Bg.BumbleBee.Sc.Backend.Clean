@@ -1,0 +1,37 @@
+﻿---
+ID: "f141d12f-93c7-4e42-8b94-1fea7b0e6314"
+Parent: "86fa9a13-681b-4299-a7a4-ebeb84f04c69"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/MyHomePlus/PropertyTableIcons/svg-buying-guide-hover"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/f141d12f93c74e428b941fea7b0e6314.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "799e2869-2110-47a9-bf7d-b877f8211d03"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzNiI+CjxwYXRoIGZpbGw9IiNEMTAwMjAiIGQ9Ik0yOCwwSDRBNCw0LDAsMCwwLDAsNFYzMmE0LDQsMCwwLDAsNCw0SDI4YTQsNCwwLDAsMCw0LTRWNEE0LDQsMCwwLDAsMjgsMFptMCwzMkg0VjRIMjhaTTE4LDIySDh2MkgxOFptNi04SDE2djJoOFptLTgtMmg4VjhIMTZaTTE0LDhIOHY4aDZaTTEyLDE4SDh2Mmg0Wm0yLDJIMjRWMThIMTRabTEwLDZIOHYySDI0Wm0tNC0yaDRWMjJIMjBaIi8+Cjwvc3ZnPg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 286
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210809T133331Z
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20210809T133331:637641128112828913Z"

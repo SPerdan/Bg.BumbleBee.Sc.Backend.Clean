@@ -1,0 +1,22 @@
+﻿---
+ID: "2524de08-f394-4659-9e5f-a8a6ef55e454"
+Parent: "80015e82-dccd-4078-be42-961f6e735d96"
+Template: "80015e82-dccd-4078-be42-961f6e735d96"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Accessors/MongoDB Current Document Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.Converters.DataAccess.ValueAccessors.CurrentDocumentBsonValueAccessorConverter, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170614T115506Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

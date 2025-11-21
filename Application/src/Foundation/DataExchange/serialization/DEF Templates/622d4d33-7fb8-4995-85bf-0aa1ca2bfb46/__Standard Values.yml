@@ -1,0 +1,18 @@
+﻿---
+ID: "d9638fd5-fe6e-44e4-892a-e0724612c891"
+Parent: "622d4d33-7fb8-4995-85bf-0aa1ca2bfb46"
+Template: "622d4d33-7fb8-4995-85bf-0aa1ca2bfb46"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Base Templates/Base Object Condition Operators Expression/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171121T105231Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

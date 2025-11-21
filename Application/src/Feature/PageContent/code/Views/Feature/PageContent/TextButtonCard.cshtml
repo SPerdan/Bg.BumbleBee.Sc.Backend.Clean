@@ -1,0 +1,80 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var buttonLvlValue = RenderingParametersHelper.GetValue(Templates.TextButtonCard.Fields.ButtonsLevel_FieldName);
+    var buttonClass = !string.IsNullOrWhiteSpace(buttonLvlValue) ? buttonLvlValue : "button--secondary";
+
+    var applyTransparentBackground = Model.Item != null ? Model.Item[Templates.TextButtonCard.Fields.ApplyTransparentBackground] : string.Empty;
+
+    LinkField linkField = Model.Item != null ? Model.Item.Fields[Templates.TextButtonCard.Fields.Link] : null;
+    var btnSrc = linkField != null ? ItemExtensions.LinkFieldUrl(Model.Item, Templates.TextButtonCard.Fields.Link) : string.Empty;
+}
+
+@if (Model != null && Model.Item != null)
+{
+    <div sc-test="text-button-component" class="text-button-component">
+
+        @if (applyTransparentBackground.Equals("1"))
+        {
+            <p class="title">@Html.Sitecore().Field(Templates.TextButtonCard.Fields.Title.ToString(), Model)</p>
+            @Html.Sitecore().Field(Templates.TextButtonCard.Fields.Description.ToString(), Model)
+
+            if (Sitecore.Context.PageMode.IsExperienceEditor)
+            {
+                if (!String.IsNullOrEmpty(linkField.Target))
+                {
+                    <a href="@btnSrc" class="button @buttonClass" target="@linkField.Target" title="@linkField.Title">@linkField.Text</a>
+                }
+                else
+                {
+                    <a href="@btnSrc" class="button @buttonClass" title="@linkField.Title">@linkField.Text</a>
+                }
+
+            }
+            else if (!string.IsNullOrEmpty(btnSrc))
+            {
+                if (!String.IsNullOrEmpty(linkField.Target))
+                {
+                    <a href="@btnSrc" class="button @buttonClass" target="@linkField.Target" title="@linkField.Title">@linkField.Text</a>
+                }
+                else
+                {
+                    <a href="@btnSrc" class="button @buttonClass" title="@linkField.Title">@linkField.Text</a>
+                }
+            }
+        }
+        else
+        {
+            <div class="desktop-panel-card">
+                <p class="title-small">@Html.Sitecore().Field(Templates.TextButtonCard.Fields.Title.ToString(), Model)</p>
+                @Html.Sitecore().Field(Templates.TextButtonCard.Fields.Description.ToString(), Model)
+                @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                {
+                    if (!String.IsNullOrEmpty(linkField.Target))
+                    {
+                        <a href="@btnSrc" class="button @buttonClass" target="@linkField.Target" title="@linkField.Title">@linkField.Text</a>
+                    }
+                    else
+                    {
+                        <a href="@btnSrc" class="button @buttonClass" title="@linkField.Title">@linkField.Text</a>
+                    }
+                }
+                else if (!string.IsNullOrEmpty(btnSrc))
+                {
+                    if (!String.IsNullOrEmpty(linkField.Target))
+                    {
+                        <a href="@btnSrc" class="button @buttonClass" target="@linkField.Target" title="@linkField.Title">@linkField.Text</a>
+                    }
+                    else
+                    {
+                        <a href="@btnSrc" class="button @buttonClass" title="@linkField.Title">@linkField.Text</a>
+                    }
+                }
+            </div>
+        }
+    </div>
+}

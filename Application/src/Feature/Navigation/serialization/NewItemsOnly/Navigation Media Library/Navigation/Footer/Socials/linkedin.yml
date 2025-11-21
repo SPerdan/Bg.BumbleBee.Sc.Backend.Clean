@@ -1,0 +1,31 @@
+﻿---
+ID: "39ad02dd-3f0e-442c-8bdc-c9ef8d6f0219"
+Parent: "e56ab8be-31fa-4c90-8e6c-e0cd106bc5d9"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: /sitecore/media library/Feature/Navigation/Footer/Socials/linkedin
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/39AD02DD3F0E442C8BDCC9EF8D6F0219.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "be0e29f2-940b-4a1e-a2d9-5bb1a3905b8c"
+  Value: PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiNmZmY7fS5jbHMtMntmaWxsOiM2NzY3NjY7fTwvc3R5bGU+PC9kZWZzPjx0aXRsZT5saW5rZWRpbjwvdGl0bGU+PHJlY3QgY2xhc3M9ImNscy0xIiB4PSIyLjYyIiB5PSIyLjY5IiB3aWR0aD0iMTkuMTUiIGhlaWdodD0iMTkiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0yMC40NSwyMC40NUgxNi44OVYxNC44OGMwLTEuMzMsMC0zLTEuODUtM3MtMi4xMywxLjQ0LTIuMTMsMi45M3Y1LjY3SDkuMzVWOWgzLjQxdjEuNTZoLjA1YTMuNzUsMy43NSwwLDAsMSwzLjM3LTEuODVjMy42LDAsNC4yNywyLjM3LDQuMjcsNS40NnY2LjI4Wk01LjM0LDcuNDNBMi4wNiwyLjA2LDAsMSwxLDcuNCw1LjM3LDIuMDYsMi4wNiwwLDAsMSw1LjM0LDcuNDNabTEuNzgsMTNIMy41NlY5SDcuMTJaTTIyLjIzLDBIMS43N0ExLjc1LDEuNzUsMCwwLDAsMCwxLjczVjIyLjI3QTEuNzUsMS43NSwwLDAsMCwxLjc3LDI0SDIyLjIyQTEuNzUsMS43NSwwLDAsMCwyNCwyMi4yN1YxLjczQTEuNzUsMS43NSwwLDAsMCwyMi4yMiwwWiIvPjwvc3ZnPg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 637
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200306T113728Z

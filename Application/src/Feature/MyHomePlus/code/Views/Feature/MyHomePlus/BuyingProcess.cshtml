@@ -1,0 +1,121 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.MyHomePlus
+@using BG.Feature.MyHomePlus.Models
+@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.BaseTemplates
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Kernel
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Extensions
+@using Sitecore.Mvc.Presentation
+@using Templates = BG.Feature.MyHomePlus.Templates
+@using BuyingProcessTabFields = BG.Feature.MyHomePlus.Templates.BuyingProcessTab.Fields
+
+@model BG.Feature.MyHomePlus.Models.BuyingProcessModel
+
+@{
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+    var buyingProcessTabEditFrame = "/sitecore/content/Applications/WebEdit/Custom Experience Buttons/Feature/MyHomePlus/BuyingProcessTabs";
+}
+
+@if (isExperienceEditor)
+{
+    if (Model == null || Model.Tabs == null || !Model.Tabs.Any())
+    {
+        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+    }
+    else
+    {
+        <div class="@SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper tab-component-buying themeable")">
+            <div sc-test="paragraph-component" class="simple-callout-component themeable text-left">
+                <h2>@Model.Title</h2>
+            </div>
+            <div class="tab-buying-link">
+                @foreach (var tab in Model.Tabs)
+                {
+                    <button class="tablinks">@tab.PurchaseStatus.Status</button>
+                }
+            </div>
+            <div class="tab-buying-wrapper">
+                @foreach (var tab in Model.Tabs)
+                {
+                    using (Html.EditFrame(tab.Item.ID.ToString(), buyingProcessTabEditFrame, tab.Item.Name, "Buying Process Tab", "tab-buying-content", null))
+                    {
+                        <div class="grid">
+                            <div class="col-6 col-sm">
+                                @Html.Sitecore().Field(BuyingProcessTabFields.LeftContent.ToString(), tab.Item)
+                            </div>
+                            <div class="col-6 col-sm panelRight">
+                                @Html.Sitecore().Field(BuyingProcessTabFields.RightContent.ToString(), tab.Item)
+                            </div>
+                        </div>
+                        <div class="footer-tab themeable">
+                            @Html.Sitecore().Field(Templates.BuyingProcessTab.Fields.PrimaryButtonLink.ToString(), tab.Item, new { @class = "button" })
+                            <a href="#" class="button">@Html.Sitecore().Field(BuyingProcessTabFields.ContactButtonLabel.ToString(), tab.Item)</a>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+    }
+}
+else
+{
+    if (Model != null && Model.Tabs != null && Model.Tabs.Any())
+    {
+        <div class="tab-component-buying">
+            <div sc-test="paragraph-component" class="simple-callout-component themeable text-left">
+                <h2>@Model.Title</h2>
+            </div>
+            <div class="tab-buying-link">
+                @foreach (var tab in Model.Tabs)
+                {
+                    var svgClass = tab.PurchaseStatus.Stage == BuyingProcessStage.Completed ? "svg-tick-bold" : "svg-times-light";
+                    var useBorder = tab.PurchaseStatus.Stage == BuyingProcessStage.NotCompleted;
+                    <button class="tablinks @tab.PurchaseStatus.Stage" data-id="@tab.PurchaseStatus.Status" title="@tab.PurchaseStatus.Status">
+                        @if (tab.PurchaseStatus.Stage == BuyingProcessStage.Completed || tab.PurchaseStatus.Stage == BuyingProcessStage.NotCompleted)
+                        {
+                            <svg role="img" aria-hidden="false" class="svg-panel @tab.PurchaseStatus.Stage">
+                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/assets/images/svg/bg-icons.svg#@svgClass"></use>
+                            </svg>
+                        }
+                        @tab.PurchaseStatus.Status
+
+                        @if (useBorder)
+                        {
+                            <div class="border"></div>
+                        }
+                        <div class="arrow"></div>
+                    </button>
+                }
+            </div>
+            <div class="tab-buying-wrapper">
+                @foreach (var tab in Model.Tabs)
+                {
+                    <div data-id="@tab.PurchaseStatus.Status" class="tab-buying-content">
+                        <div class="grid">
+                            <div class="col-6 col-sm">
+                                @Html.Raw(tab.LeftContent)
+                            </div>
+                            <div class="col-6 col-sm panelRight">
+                                @Html.Raw(tab.RightContent)
+                            </div>
+                        </div>
+                        <div class="footer-tab themeable">
+                            @if (tab.PrimaryButtonLink != null && !string.IsNullOrEmpty(tab.PrimaryButtonLink.Text) && Model.HasOptionsAndChoices)
+                            {
+                                var buttonLink = tab.PrimaryButtonLink.GetFriendlyUrl() + "?plotcode=" + Model.PlotCode + "&sitecode=" + Model.SiteCode;
+                                <a title="@tab.PrimaryButtonLink.Text" href="@buttonLink" class="button"><span class="text-btn">@tab.PrimaryButtonLink.Text</span></a>
+                                <br>
+                            }
+                            @if (tab.ShowContactButton && !string.IsNullOrEmpty(tab.ContactButtonLabel))
+                            {
+                                <a title="@tab.ContactButtonLabel" href="@tab.ContactButtonLink" class="button"><span class="text-btn">@tab.ContactButtonLabel</span></a>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+}

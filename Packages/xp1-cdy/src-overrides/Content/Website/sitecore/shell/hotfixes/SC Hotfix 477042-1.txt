@@ -1,0 +1,1 @@
+477034 LinkBuilder uses hostname instead of sitename.

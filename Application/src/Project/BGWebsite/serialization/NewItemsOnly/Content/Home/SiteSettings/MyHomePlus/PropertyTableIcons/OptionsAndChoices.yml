@@ -1,0 +1,30 @@
+﻿---
+ID: "f64f9550-191b-47a7-bca2-e70d86175b23"
+Parent: "ce84695d-8d58-45fb-a02d-bad18a2b35ad"
+Template: "71af4c9c-9201-43f2-a0c0-fa96bbcd9e18"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/PropertyTableIcons/OptionsAndChoices
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "006cf499-6127-441d-b1a1-ce44c9410b28"
+      Hint: Active Icon
+      Value: |
+        <image mediaid="{EDA92DE8-3D78-4D95-9B51-77388B26E199}" />
+    - ID: "0d40b147-16ba-43d7-871f-86ad85e0795a"
+      Hint: Hover Icon
+      Value: |
+        <image mediaid="{29FC5963-CE35-481A-9281-8F882BF0C7C8}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210330T092633Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "73b6aa32-a5b8-429a-ae82-b8016d4c967d"
+      Hint: Disabled Icon
+      Value: |
+        <image mediaid="{CCE94AEC-6F2D-4D67-9BEC-516AF9A54423}" />

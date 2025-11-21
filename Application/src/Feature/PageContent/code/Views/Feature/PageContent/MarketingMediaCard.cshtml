@@ -1,0 +1,81 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Links
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Items
+
+@model BG.Feature.PageContent.Models.MarketingMediaCard
+
+@{
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+}
+
+@if (isExperienceEditor && !string.IsNullOrWhiteSpace(Model.EmptyComponentMessage))
+{
+    <div>
+        @Model.EmptyComponentMessage
+    </div>
+}
+
+@if (Model.MarketingMediaItems != null && Model.MarketingMediaItems.Any()) // MyHomePlus Property, Output 1...n Items
+{
+    foreach (var marketingMediaItem in Model.MarketingMediaItems)
+    {
+        var mediaLinkValue = marketingMediaItem.Fields[Templates.MarketingMediaCard.Fields.MediaLink].Value;
+
+        <div sc-test="download-content-card-componet" class="download-wrapper">
+            @Html.Sitecore().BeginField(Templates.MarketingMediaCard.Fields.Link.ToString(), marketingMediaItem, new { haschildren = true, @class = "download-item" })
+            @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.Image.ToString(), marketingMediaItem)
+            @Html.Sitecore().EndField()
+
+            <p>
+                @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.Text.ToString(), marketingMediaItem)
+            </p>
+
+            @Html.Sitecore().BeginField(Templates.MarketingMediaCard.Fields.Link.ToString(), marketingMediaItem, new { haschildren = true, @class = "download" })
+            @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.InteractIcon.ToString(), marketingMediaItem, new { @class = "icon-view" })
+            @Html.Sitecore().EndField()
+
+            @if (mediaLinkValue != null && !string.IsNullOrEmpty(mediaLinkValue) || isExperienceEditor)
+            {
+                @Html.Sitecore().BeginField(Templates.MarketingMediaCard.Fields.MediaLink.ToString(), marketingMediaItem, new { haschildren = true, @class = "download" })
+                @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.DownloadIcon.ToString(), marketingMediaItem, new { @class = "icon-download" })
+                @Html.Sitecore().EndField()
+            }
+        </div>
+    }
+}
+else if (Model.MarketingMediaItem != null) // Single Item Output
+{
+    var mediaLinkValue = Model.MarketingMediaItem.Fields[Templates.MarketingMediaCard.Fields.MediaLink].Value;
+
+    <div sc-test="download-content-card-componet" class="download-wrapper">
+        @Html.Sitecore().BeginField(Templates.MarketingMediaCard.Fields.Link.ToString(), Model.MarketingMediaItem, new { haschildren = true, @class = "download-item" })
+        @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.Image.ToString(), Model.MarketingMediaItem)
+        @Html.Sitecore().EndField()
+
+        <p>
+            @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.Text.ToString(), Model.MarketingMediaItem)
+        </p>
+
+        @Html.Sitecore().BeginField(Templates.MarketingMediaCard.Fields.Link.ToString(), Model.MarketingMediaItem, new { haschildren = true, @class = "download" })
+        @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.InteractIcon.ToString(), Model.MarketingMediaItem, new { @class = "icon-view" })
+        @Html.Sitecore().EndField()
+
+        @if (mediaLinkValue != null && !string.IsNullOrEmpty(mediaLinkValue) || isExperienceEditor)
+        {
+            @Html.Sitecore().BeginField(Templates.MarketingMediaCard.Fields.MediaLink.ToString(), Model.MarketingMediaItem, new { haschildren = true, @class = "download" })
+            @Html.Sitecore().Field(Templates.MarketingMediaCard.Fields.DownloadIcon.ToString(), Model.MarketingMediaItem, new { @class = "icon-download" })
+            @Html.Sitecore().EndField()
+        }
+    </div>
+}
+else
+{
+    <div sc-test="download-content-card-componet" class="download-wrapper">
+        <p></p>
+    </div>
+}

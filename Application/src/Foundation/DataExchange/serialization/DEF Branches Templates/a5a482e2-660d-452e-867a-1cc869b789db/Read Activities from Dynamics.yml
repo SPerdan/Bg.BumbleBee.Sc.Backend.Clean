@@ -1,0 +1,40 @@
+﻿---
+ID: "f637a92f-3d45-40a3-964c-c2875aa707e8"
+Parent: "a5a482e2-660d-452e-867a-1cc869b789db"
+Template: "86a5f63e-a5d6-4de6-8fab-f20987e2620a"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Read Activities from Dynamics Pipeline/Read Activities from Dynamics
+DB: master
+SharedFields:
+- ID: "1fe9c9a1-2fbc-4f60-87da-25b8556c193b"
+  Hint: ExcludeUseDeltaSettings
+  Type: Checkbox
+  Value: 1
+- ID: "2ac84eaf-03b8-4388-84b3-9d153df5d9a9"
+  Hint: FilterExpression
+  Value: "{87D39B64-9029-45DF-9161-F2777D08DD27}"
+- ID: "3ecc7c7f-341d-4bec-bb3f-2d4f1a07d78a"
+  Hint: LinkEntities
+  Type: Treelist
+  Value: "{85DB1B3F-8491-4C5B-9052-83FF9B0ECD59}"
+- ID: "57cf77ae-1d9c-4e2e-b817-11349bf292ea"
+  Hint: ExcludeActiveFilter
+  Type: Checkbox
+  Value: 1
+- ID: "8099fdc6-b566-4711-8b6e-ff2934187767"
+  Hint: EntityName
+  Value: activitypointer
+- ID: "95b8ab42-0b81-4bb0-a9cd-7804ef8c9b06"
+  Hint: AttributesToRead
+  Type: Treelist
+  Value: "{E950CC7A-9ABA-4688-9C8B-1B011648BE5F}"
+- ID: "ad963103-122c-48e1-b0bb-444e98572ab9"
+  Hint: EndpointFrom
+  Value: "{96BC5FAA-32C5-4B5A-AED0-259E9E853345}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171009T215938Z

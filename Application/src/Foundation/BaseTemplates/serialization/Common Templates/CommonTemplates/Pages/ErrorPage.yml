@@ -1,0 +1,45 @@
+﻿---
+ID: "2f82e494-a50d-4104-a762-e131247babc5"
+Parent: "b5a5e8ae-73ed-43a2-a16a-47b95b7b2c00"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/CommonTemplates/Pages/ErrorPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Core2/32x32/alarm.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {6985F1A2-A757-43A9-A540-4CC13E207A9B}
+    {FC9E9A2C-32E6-44E9-815F-DF1E4575F262}
+    {CBE454B5-D1F6-476F-A1EA-D2E01482C3FD}
+    {8E360ED5-E9A1-405D-A9E8-9CB8FA8E1DF7}
+    {D993D357-C27B-454E-B946-BEC61E32CDD2}
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{F662E55B-C454-4D74-ABA5-56D458996ECA}">
+        <p
+          uid="{AC5B6429-2495-42A3-8FF8-FBBFF20AF0A8}"
+          key="phMain"
+          md="{46FD960D-EEAF-45BC-BA4E-10C57DA7ED2B}" />
+      </d>
+    </r>
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{73D3024F-8643-499D-AD1C-A7E6D4CC0143}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200312T082216Z

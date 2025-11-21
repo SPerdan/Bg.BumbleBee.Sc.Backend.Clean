@@ -1,0 +1,25 @@
+﻿---
+ID: "dcbcbf41-4d97-4729-8b44-91bb31363ef4"
+Parent: "a3fefe43-56e1-45ff-80c2-0f015e60ef42"
+Template: "933f3c2b-2f32-4cb1-b749-b8cd3400164f"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/Guides/BuyingGuides/MyHomePlusBuyingGuide
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d29e2d9-d50d-47d1-8738-9d7baf3485ca"
+      Hint: Source Items
+      Type: Multilist
+      Value: 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210527T072456Z
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: My Buying Guide
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{CF261285-6C29-4A3B-8BAC-FD12F164D91A}" />

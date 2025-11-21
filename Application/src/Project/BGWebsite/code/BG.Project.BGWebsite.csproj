@@ -1,0 +1,588 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B0D628C3-C549-492E-943A-8DE81C81DD56}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BG.Project.BGWebsite</RootNamespace>
+    <AssemblyName>BG.Project.BGWebsite</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <CodeAnalysisRuleSet>..\..\..\..\.sonarlint\brkdv002csharp.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>..\..\..\..\.sonarlint\brkdv002csharp.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>..\..\..\..\.sonarlint\brkdv002csharp.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <HintPath>..\..\..\..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Extensions.DependencyInjection.2.1.1\lib\net461\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.2.1.1\lib\netstandard2.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.Common.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.TransientFaultHandling.6.0.1304.0\lib\portable-net45+win+wp8\Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.Caching, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.TransientFaultHandling.Caching.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.Caching.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.Configuration, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.TransientFaultHandling.Configuration.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.Configuration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.Data, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.TransientFaultHandling.Data.6.0.1304.1\lib\NET45\Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.ServiceBus, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.TransientFaultHandling.ServiceBus.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.ServiceBus.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.WindowsAzure.Storage, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\EnterpriseLibrary.TransientFaultHandling.WindowsAzure.Storage.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.TransientFaultHandling.WindowsAzure.Storage.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mvp.Xml, Version=2.3.0.0, Culture=neutral, PublicKeyToken=6ead800d778c9b9f, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Mvp.Xml.2.3.0\lib\net20\Mvp.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Newtonsoft.Json.11.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RazorGenerator.Mvc, Version=2.0.0.0, Culture=neutral, PublicKeyToken=7b26dc2a43f6a0d4, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\RazorGenerator.Mvc.2.4.9\lib\net40\RazorGenerator.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ContentSearch, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ContentSearch.9.2.0\lib\net471\Sitecore.ContentSearch.dll</HintPath>
+    </Reference>
+    <Reference Include="Sitecore.ExperienceForms.Mvc, Version=3.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ExperienceForms.Mvc.9.2.0\lib\net471\Sitecore.ExperienceForms.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Kernel, Version=13.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Kernel.9.2.0\lib\net471\Sitecore.Kernel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Logging, Version=13.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Logging.9.2.0\lib\net471\Sitecore.Logging.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Logging.Client, Version=13.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Logging.Client.9.2.0\lib\net471\Sitecore.Logging.Client.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Mvc, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Mvc.9.2.0\lib\net471\Sitecore.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Mvc.Analytics, Version=13.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Mvc.Analytics.9.2.0\lib\net471\Sitecore.Mvc.Analytics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Nexus.Consumption, Version=1.0.0.0, Culture=neutral, PublicKeyToken=9de34fe2109de40c, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Nexus.Consumption.1.1.0\lib\netstandard2.0\Sitecore.Nexus.Consumption.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Nexus.Licensing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=9de34fe2109de40c, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Nexus.Licensing.2.0.6\lib\netstandard2.0\Sitecore.Nexus.Licensing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.NVelocity, Version=10.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.NVelocity.9.2.0\lib\net471\Sitecore.NVelocity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Web, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Web.9.2.0\lib\net471\Sitecore.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Zip, Version=12.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Zip.9.2.0\lib\net471\Sitecore.Zip.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="sysglobl">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.OracleClient">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Design">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.DirectoryServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives" />
+    <Reference Include="System.Net">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.6.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebApi.Client.5.2.6\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Caching">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceProcess">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.DynamicData">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Entity">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Extensions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Http, Version=5.2.6.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebApi.Core.5.2.6\lib\net45\System.Web.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.6.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.6\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.EnterpriseServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="WebActivatorEx, Version=2.0.0.0, Culture=neutral, PublicKeyToken=7b26dc2a43f6a0d4, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\WebActivatorEx.2.0.3\lib\net40\WebActivatorEx.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AdditionalFiles Include="..\..\..\..\.sonarlint\brkdv002\CSharp\SonarLint.xml">
+      <Link>SonarLint.xml</Link>
+    </AdditionalFiles>
+    <Content Include="400.aspx" />
+    <Content Include="404.aspx" />
+    <Content Include="500.html" />
+    <Content Include="android-chrome-192x192.png" />
+    <Content Include="android-chrome-256x256.png" />
+    <Content Include="apple-touch-icon-120x120-precomposed.png" />
+    <Content Include="apple-touch-icon-120x120.png" />
+    <Content Include="apple-touch-icon-152x152-precomposed.png" />
+    <Content Include="apple-touch-icon-152x152.png" />
+    <Content Include="apple-touch-icon-precomposed.png" />
+    <Content Include="apple-touch-icon.png" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Collections.Index.config" />
+    <Content Include="Assets\images\cta-savings.svg" />
+    <Content Include="Assets\images\icon-calculator.svg" />
+    <Content Include="Assets\images\info-icon.svg" />
+    <Content Include="Assets\images\info-icon-filled.svg" />
+    <Content Include="Assets\images\percent.gif" />
+    <Content Include="Assets\images\pound.gif" />
+    <Content Include="browserconfig.xml" />
+    <Content Include="build\subsites\berkeleygroup\favicons\apple-touch-icon.png" />
+    <Content Include="build\subsites\berkeleygroup\favicons\favicon-16x16.png" />
+    <Content Include="build\subsites\berkeleygroup\favicons\favicon-32x32.png" />
+    <Content Include="build\subsites\berkeleygroup\favicons\mstile-144x144.png" />
+    <Content Include="favicon.ico" />
+    <Content Include="LLMS.txt" />
+    <Content Include="mstile-70x70.png" />
+    <Content Include="mstile-144x144.png" />
+    <Content Include="mstile-150x150.png" />
+    <Content Include="mstile-310x310.png" />
+    <Content Include="mstile-310x150.png" />
+    <Content Include="Robots.txt" />
+    <Content Include="safari-pinned-tab.svg" />
+    <Content Include="site.webmanifest" />
+    <Content Include="Assets\images\apple-touch-icon.png" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Serialization.config" />
+    <Content Include="App_Config\Include\Project\SiteDefinition.config" />
+    <Content Include="Assets\css\*.css" />
+    <Content Include="Assets\css\*.map" />
+    <Content Include="Assets\images\brands\berkeley-group-color.svg" />
+    <Content Include="Assets\images\close.svg" />
+    <Content Include="Assets\images\livingguide\buying-guide-icons.png" />
+    <Content Include="Assets\images\livingguide\buying-living-guide-icons-inverse.png" />
+    <Content Include="Assets\images\livingguide\buying-living-guide-icons.png" />
+    <Content Include="Assets\images\livingguide\living-guide-icons.png" />
+    <Content Include="Assets\images\livingguide\living-guide-icons.svg" />
+    <Content Include="Assets\images\livingguide\readme.txt" />
+    <Content Include="Assets\images\functional\close.svg" />
+    <Content Include="Assets\images\minus.svg" />
+    <Content Include="Assets\images\plus.svg" />
+    <Content Include="Assets\images\svg\bg-icons.svg" />
+    <Content Include="Assets\images\loading.gif" />
+    <Content Include="Assets\img\*.*" />
+    <Content Include="Assets\Scripts\*.js" />
+    <Content Include="Assets\Scripts\*.map" />
+    <Content Include="Assets\boundaries\*.json" />
+    <Content Include="App_Config\Include\Project\BG.Project.Search.Azure.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Awards.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Awards.Web.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Global.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Global.Web.Index.config" />
+    <Content Include="Assets\fonts\lg.eot" />
+    <Content Include="Assets\fonts\lg.svg" />
+    <Content Include="Assets\fonts\lg.ttf" />
+    <Content Include="Assets\fonts\lg.woff" />
+    <Content Include="Assets\fonts\lg.woff2" />
+    <Content Include="Assets\fonts\source-sans-3-v9-latin_latin-ext-600.woff2" />
+    <Content Include="Assets\fonts\source-sans-3-v9-latin_latin-ext-600italic.woff2" />
+    <Content Include="Assets\fonts\source-sans-3-v9-latin_latin-ext-700.woff2" />
+    <Content Include="Assets\fonts\source-sans-3-v9-latin_latin-ext-700italic.woff2" />
+    <Content Include="Assets\fonts\source-sans-3-v9-latin_latin-ext-italic.woff2" />
+    <Content Include="Assets\fonts\source-sans-3-v9-latin_latin-ext-regular.woff2" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Developments.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Developments.Web.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Properties.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Properties.Web.Index.config" />
+    <Content Include="..\..\..\..\.sonarlint\brkdv002csharp.ruleset">
+      <Link>brkdv002csharp.ruleset</Link>
+    </Content>
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Phases.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Phases.Web.Index.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.ContentSearch.Azure.IndexingRole.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.MHP.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.MHP.Web.Index.config" />
+    <Content Include="App_Config\Include\Project\LanguageFallback.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Redirects.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Redirects.Serialization.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.PowershellExtensions.Serialization.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.CollectionPropertyMap.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.CollectionPropertyMap.Web.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.Collections.Web.Index.config" />
+    <Content Include="App_Config\Include\Project\BG.Project.BGWebsite.MinifyMarkup.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.576660.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.PDXP-9109.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.PDXP-11460.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.628372.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.629358-1.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.629358-2.config" />
+    <Content Include="App_Config\Include\Project\zzz.Sitecore.Support.PDXP-7180.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\Publish local.pubxml" />
+    <Content Include="Assets\images\myhomelogo.png" />
+    <Content Include="Global.asax">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="sitecore\shell\Applications\Page Modes\PlaceholderInsertion.js" />
+    <Content Include="Views\Project\GroupWebsite\MainPage.cshtml" />
+    <Content Include="Views\Project\GroupWebsite\OuterLayout.cshtml" />
+    <Content Include="Views\Project\GroupWebsite\XML_Pages.cshtml" />
+    <Content Include="Views\Project\GroupWebsite\MyHomePlus\MhpPage.cshtml" />
+    <None Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\RazorGeneratorMvcStart.cs" />
+    <Compile Include="App_Start\ServiceConfigurator.cs" />
+    <Compile Include="Constants.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="Pipelines\CustomLanguageResolver.cs" />
+    <Compile Include="Pipelines\MhpUserPageAccess.cs" />
+    <Compile Include="Pipelines\MinifyMarkupProcessor.cs" />
+    <Compile Include="Pipelines\MyHomeMyHomePlusAuthentication.cs" />
+    <Compile Include="Pipelines\PerformOperationsPerRequest.cs" />
+    <Compile Include="Pipelines\PageItemProcessorError.cs" />
+    <Compile Include="Pipelines\HandleRequestError.cs" />
+    <Compile Include="Pipelines\MediaRequestHandlerError.cs" />
+    <Compile Include="Pipelines\ResponseHeaders.cs" />
+    <Compile Include="Pipelines\SetRecentlyViewedCookieProcessor.cs" />
+    <Compile Include="PortalFeed\Builders\IPortalFeedBuilder.cs" />
+    <Compile Include="PortalFeed\Builders\PortalFeedBuilder.cs" />
+    <Compile Include="PortalFeed\Models\PortalFeedBuilderSettings.cs" />
+    <Compile Include="PortalFeed\Services\IPortalFeedMediaService.cs" />
+    <Compile Include="PortalFeed\Services\PortalFeedMediaService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PortalFeed\Commands\RunPortalFeedCommand.cs" />
+    <Compile Include="Repositories\MinifyMarkupRepository.cs" />
+    <Compile Include="Services\MinifyMarkupService.cs" />
+    <Compile Include="Templates.cs" />
+    <Compile Include="Utils\LoggedInUserState.cs" />
+    <Compile Include="Utils\MinifiedStream.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Views\TrackingDetailsCookie\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Feature\Accounts\code\BG.Feature.Accounts.csproj">
+      <Project>{e66917b5-0441-4b7f-95a9-43dd15f734bc}</Project>
+      <Name>BG.Feature.Accounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\Developments\code\BG.Feature.Developments.csproj">
+      <Project>{134966d5-2418-473a-97c1-549c6b1a816f}</Project>
+      <Name>BG.Feature.Developments</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\Dianoga\code\BG.Feature.Dianoga.csproj">
+      <Project>{4a198311-2925-460e-9362-1bbd155490c9}</Project>
+      <Name>BG.Feature.Dianoga</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\Metadata\code\BG.Feature.Metadata.csproj">
+      <Project>{919171c9-08cd-400c-a2dc-b7db817efe86}</Project>
+      <Name>BG.Feature.Metadata</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\MyHomePlus\code\BG.Feature.MyHomePlus.csproj">
+      <Project>{dc0bca51-0b59-46a4-a570-c24775100e87}</Project>
+      <Name>BG.Feature.MyHomePlus</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\MyHome\code\BG.Feature.MyHome.csproj">
+      <Project>{dd99592d-195b-43a8-b6ea-17d543a8a218}</Project>
+      <Name>BG.Feature.MyHome</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\PageContent\code\BG.Feature.PageContent.csproj">
+      <Project>{d90faca9-613c-4edb-b388-dc1fa503a415}</Project>
+      <Name>BG.Feature.PageContent</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\PortalFeed\code\BG.Feature.PortalFeed.csproj">
+      <Project>{87c336e0-56ce-4e2a-b3ad-ac7f5de3cad5}</Project>
+      <Name>BG.Feature.PortalFeed</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Feature\Redirect\code\BG.Feature.Redirect.csproj">
+      <Project>{4e90763c-85ff-4a29-917f-1106bb07fa6e}</Project>
+      <Name>BG.Feature.Redirect</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\AzureSearch\code\BG.Foundation.AzureSearch.csproj">
+      <Project>{f356dc20-b91b-47ce-9425-6d12d64bb44f}</Project>
+      <Name>BG.Foundation.AzureSearch</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\BaseTemplates\code\BG.Foundation.BaseTemplates.csproj">
+      <Project>{FB3F8375-F49D-48B3-9EEC-23F1123AE00A}</Project>
+      <Name>BG.Foundation.BaseTemplates</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\BumbleBeeScSettings\code\BG.Foundation.BumbleBeeScSettings.csproj">
+      <Project>{b4327fa3-7208-411e-b0f9-caa69e633d59}</Project>
+      <Name>BG.Foundation.BumbleBeeScSettings</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Common\code\BG.Foundation.Common.csproj">
+      <Project>{5245DA10-A70B-49AD-90DE-7DF5A89B93A7}</Project>
+      <Name>BG.Foundation.Common</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\CookieManager\code\BG.Foundation.CookiesManager.csproj">
+      <Project>{D0BC5FEF-6273-4AAA-9C19-29694315F9B0}</Project>
+      <Name>BG.Foundation.CookiesManager</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Dictionary\code\BG.Foundation.Dictionary.csproj">
+      <Project>{f901550c-b882-4f43-8a9f-81024ccdff9c}</Project>
+      <Name>BG.Foundation.Dictionary</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\EntityFramework\code\BG.Foundation.EntityFramework.csproj">
+      <Project>{CE171B00-F9D1-4B13-9985-9F0A96AA15E7}</Project>
+      <Name>BG.Foundation.EntityFramework</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\ExternalWebAPI\code\BG.Foundation.ExternalWebAPI.csproj">
+      <Project>{f31dcc5f-b296-43ac-9f8f-bb187d8a42a0}</Project>
+      <Name>BG.Foundation.ExternalWebAPI</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Forms\code\BG.Foundation.Forms.csproj">
+      <Project>{5c27d4ab-c482-4a0f-9950-d43617c6f2f9}</Project>
+      <Name>BG.Foundation.Forms</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\JsonResult\code\BG.Foundation.JsonResults.csproj">
+      <Project>{10ad6179-1521-43bd-b857-f5426219cc26}</Project>
+      <Name>BG.Foundation.JsonResults</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\QueryStringsManager\code\BG.Foundation.QueryStringsManager.csproj">
+      <Project>{a8a7c911-a181-4239-8758-36b1fbfb3a33}</Project>
+      <Name>BG.Foundation.QueryStringsManager</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\SessionManager\code\BG.Foundation.SessionManager.csproj">
+      <Project>{fe8eebd8-6958-450a-9883-560c45a80e21}</Project>
+      <Name>BG.Foundation.SessionManager</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Utilities\code\BG.Foundation.Utilities.csproj">
+      <Project>{fc2501c7-c1cd-4da3-88fc-900dd88b5ec0}</Project>
+      <Name>BG.Foundation.Utilities</Name>
+      <Private>False</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50694</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:50694/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

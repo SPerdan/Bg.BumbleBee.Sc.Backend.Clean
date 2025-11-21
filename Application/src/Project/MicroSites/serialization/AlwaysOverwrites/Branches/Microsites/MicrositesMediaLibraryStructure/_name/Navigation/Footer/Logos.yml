@@ -1,0 +1,14 @@
+﻿---
+ID: "099a2192-3ec8-4787-a3f4-a101941f1a5d"
+Parent: "865f2c18-256f-49cb-ae77-aeab9cb79f87"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/templates/Branches/Project/Microsites/MicrositesMediaLibraryStructure/$name/Navigation/Footer/Logos
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210525T101202Z

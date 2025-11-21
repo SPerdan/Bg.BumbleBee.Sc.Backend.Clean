@@ -1,0 +1,47 @@
+﻿---
+ID: "8d6b1a74-fbcc-48a4-8996-1023480f2f57"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "2f82e494-a50d-4104-a762-e131247babc5"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/500
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200311T144508Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="Berkeley" target="" querystring="" id="{471F7567-62B0-414E-BF98-E3AB009B12BA}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Page Not Found
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{18A369A8-6FD7-4DF1-A842-B5D0B7038973}" />
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: 500
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p>The page cannot be found</p>
+        <p>
+        The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
+        </p>
+        <p>
+        Please try the following:
+        </p>
+        <ul class="user-action-list">
+            <li><a href="#" class="link--default return-link">Click here</a> to return to the previous page</li>
+            <li><a href="/" class="link--default">Click here</a> to go to the Home page</li>
+        </ul>
+        <p>- 500</p>

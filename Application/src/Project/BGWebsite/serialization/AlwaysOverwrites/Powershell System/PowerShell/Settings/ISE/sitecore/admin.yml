@@ -1,0 +1,116 @@
+﻿---
+ID: "6ba21420-91b8-42df-98dc-17a70f27644c"
+Parent: "9cae6c13-d603-4071-b3eb-904904d65d7e"
+Template: "69316117-03a6-4679-a34a-21e8ce8701d5"
+Path: /sitecore/system/Modules/PowerShell/Settings/ISE/sitecore/admin
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/users3.png
+- ID: "6209f0c2-e2b0-4f0c-95e3-037061cb866c"
+  Hint: SaveLastScript
+  Type: Checkbox
+  Value: 1
+- ID: "6f442ac9-7001-4124-9bc3-589875876c27"
+  Hint: FontSize
+  Value: 14
+- ID: "86ecc435-0924-4ea0-92d8-cca12ed7e644"
+  Hint: FontFamily
+  Value: Monaco
+- ID: "aeeb1bb0-87b9-4e16-b5de-d4cc544a992f"
+  Hint: BackgroundColor
+  Value: DarkBlue
+- ID: "d0620274-d94d-4b13-bd66-ce3104daee0d"
+  Hint: LastScript
+  Value: |
+    function RunQuery {
+        param(
+            [scriptblock]$ScriptBlock
+        )
+        Write-Host &quot;$($ScriptBlock.ToString())&quot; -ForegroundColor &quot;Green&quot;
+        
+        &amp; $ScriptBlock
+        
+        Write-Host &quot;&quot;
+        
+    }
+    
+    Write-Host &quot;The following examples are just enough for you to see what the Windows PowerShell syntax looks like.&quot; -BackgroundColor Black -ForegroundColor Yellow
+    Write-Host &quot;&quot;
+    
+    Write-Host &quot;Start work in the context of &#39;master&#39; database&quot;
+    RunQuery { Set-Location -Path master:\content }
+    
+    Write-Host &quot;Get all children of the root item (&#39;sitecore&#39; is the root of the drive), you can add -Recurse parameter to list the whole tree&quot;
+    RunQuery { Get-ChildItem | Format-Table -Property Name, Languages, Children, ID -AutoSize | Out-Default }
+    
+    Write-Host &quot;List all sitecore databases&quot;
+    RunQuery { Get-Database * | Format-Table -Property Name, Languages, ProxiesEnabled, Protected, ReadOnly, SecurityEnabled -AutoSize }
+    
+    Write-Host &quot;List all sitecore search indexes&quot;
+    RunQuery { Get-SearchIndex | Format-Table -Property Name }
+    
+    Write-Host &quot;List all available drives including sitecore databases&quot;
+    RunQuery { Get-PSDrive | Format-Table -Property Name, Root, Description, CurrentLocation -AutoSize }
+    
+    Write-Host &quot;Piping sample - select master database and get its archives&quot;
+    RunQuery { Get-Database -Name master | Get-Archive | Format-Table }
+    
+    Write-Host &quot;Thanks for installing the Sitecore PowerShell Extensions module! - Team SPE&quot; -BackgroundColor Black -ForegroundColor Yellow
+    Write-Host &quot;&quot;
+    Write-Host &quot;Below are some helpful links:&quot; -BackgroundColor Black -ForegroundColor Yellow
+    [PSCustomObject]@{&quot;Title&quot;=&quot;Github&quot;;&quot;Link&quot;=&quot;https://git.io/spe&quot;},
+    [PSCustomObject]@{&quot;Title&quot;=&quot;Gitbook&quot;;&quot;Link&quot;=&quot;https://doc.sitecorepowershell.com&quot;}
+- ID: "e81731f2-d79d-4f63-a36d-29502b0dc406"
+  Hint: LiveAutocompletion
+  Type: Checkbox
+  Value: 0
+- ID: "f59378a5-f21d-4e07-b7de-7986dda3a510"
+  Hint: HostWidth
+  Value: 240
+- ID: "f810eec7-9a73-43e6-84c1-36e4951d2b3e"
+  Hint: ForegroundColor
+  Value: White
+Languages:
+- Language: da
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Alle brugerer
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20190718T151933Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20111016T113400
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+- Language: "ja-JP"
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: すべてのユーザー
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160829T010214
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

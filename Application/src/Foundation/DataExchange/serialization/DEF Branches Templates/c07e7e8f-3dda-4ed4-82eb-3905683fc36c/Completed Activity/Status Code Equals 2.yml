@@ -1,0 +1,27 @@
+﻿---
+ID: "b16c94ed-e5cc-46a1-b326-6561cefe38a3"
+Parent: "87d39b64-9029-45df-9161-f2777d08dd27"
+Template: "81748153-7100-4c60-8a09-29c1109128e8"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/Dynamics/Filter Expressions/Activities/Completed Activity/Status Code Equals 2
+DB: master
+SharedFields:
+- ID: "677a262f-7d7c-45ab-8d3c-9d612e502310"
+  Hint: ValueType
+  Value: "{49D45275-E135-48D0-99D6-0C1A5BAF889E}"
+- ID: "7a97a031-8c1a-4a31-b97a-329afaff9017"
+  Hint: LeftValueAccessor
+  Value: "{328AC959-6321-4673-9F99-E6CCE52BE3D5}"
+- ID: "9e4e3098-9e1a-4075-9345-bf96f49ce081"
+  Hint: ConditionOperator
+  Value: "{9449E935-2E93-4A5D-ACCD-6DECB350974D}"
+- ID: "a5b4631c-ca3e-41b6-816c-6d7d3d11ffbe"
+  Hint: Value
+  Value: 2
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171013T091741Z

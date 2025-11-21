@@ -1,0 +1,59 @@
+﻿@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using BG.Feature.NewsAndInsights
+@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+@using Sitecore.Data.Items
+@using Sitecore.Links
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    MultilistField newsList = Model.Item != null ? Model.Item.Fields[Templates.LatestNews.Fields.NewsArticlesList] : null;
+    var newsListItems = newsList != null ? newsList.GetItems() : new Item[0];
+}
+
+@if (Model.Item != null)
+{
+    <div sc-test="latest-news" class="main-container @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")">
+        <div class="latest-news-wall">
+            <h2>@Html.Sitecore().Field(Templates.LatestNews.Fields.Title.ToString(), Model.Item)</h2>
+            <p>@Html.Sitecore().Field(Templates.LatestNews.Fields.Text.ToString(), Model.Item)</p>
+            <div class="news-article-component">
+                @if (newsListItems.Any())
+                {
+                    foreach (var item in newsListItems)
+                    {
+                        ImageField image = item.Fields[Templates.NewsArticle.Fields.ImageRequired];
+                        ReferenceField contentType = item.Fields[Templates.NewsArticle.Fields.ContentType];
+                        var itemUrl = @LinkManager.GetItemUrl(item);
+                        var itemDate = item.GetItemDate(Templates.NewsArticle.Fields.Date, BG.Foundation.BumbleBeeScSettings.Templates.SitecoreStatistics.Fields.Updated);
+                        <div class="news-article-item">
+                            <a href="@itemUrl" class="image-wrapper">
+                                @if (image != null)
+                                {
+                                    <img src="@MediaItemHelper.GetMediaUrl(image.MediaItem)" alt="@image.Alt" loading="lazy" height="@image.Height" width="@image.Width">
+                                }
+                                else
+                                {
+                                    <img src="@MediaItemHelper.GetMediaUrl(image.MediaItem)" alt="@image.Alt" loading="lazy">
+                                }
+                                <span class="article-tag">@(contentType.TargetItem != null ? contentType.TargetItem.Fields[Templates.NewsFilter.Fields.Text].Value : string.Empty)</span>
+                            </a>
+                            <div class="news-article-content">
+                                <h3><a href="@itemUrl">@item.Fields[Templates.CommonFields.Fields.PageTitle]</a></h3>
+                                <p class="date">@itemDate.ToString(DatetimeHelper.GetLongSuffixedDateFormat(itemDate))</p>
+                                <div>@Html.Raw(item.Fields[Templates.NewsArticle.Fields.PreviewTextContent])</div>
+                                <a href="@itemUrl" class="button button--link" title="@(string.Format("{0}{1}", DictionaryHelper.Dictionary("/ReadMoreAbout", "Read more about"), item.Fields[Templates.CommonFields.Fields.PageTitle]))">
+                                    @DictionaryHelper.Dictionary("/ReadMore", "Read More")
+                                </a>
+                            </div>
+                        </div>
+                    }
+                }
+            </div>
+            @Html.Sitecore().Field(Templates.LatestNews.Fields.Link.ToString(), Model.Item, new { @class = "button button--primary" })
+        </div>
+    </div>
+}

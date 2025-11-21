@@ -1,0 +1,16 @@
+﻿---
+Role: |
+  sitecore\CMS uat Developers
+MemberOf:
+  Role: |
+    sitecore\Developer
+  Role: |
+    sitecore\Author
+  Role: |
+    sitecore\CMS Write
+  Role: |
+    sitecore\Sitecore Client Publishing
+  Role: |
+    sitecore\Forms Editor
+  Role: |
+    sitecore\Designer

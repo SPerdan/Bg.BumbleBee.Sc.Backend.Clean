@@ -1,0 +1,14 @@
+﻿---
+ID: "46e4baec-6d03-403d-9c58-a16b18114d73"
+Parent: "6d4de2c6-d5e7-4f81-8900-050c4f6b2e6e"
+Template: "83ae0b7e-ce1b-4a1f-99c7-8564cd062912"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Branches/Dynamics Tenant Settings Root/Dynamics/Filter Expressions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160509T180908Z

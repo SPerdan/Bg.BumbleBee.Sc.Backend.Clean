@@ -1,0 +1,14 @@
+﻿---
+ID: "2f4a3d73-09a2-4890-a8c5-d6283a00a0cd"
+Parent: "943e64b9-d846-48bf-bcdd-63888a9e42f9"
+Template: "943e64b9-d846-48bf-bcdd-63888a9e42f9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Filter Expressions/Base Value Accessor Condition Expression/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T152521Z

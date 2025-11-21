@@ -1,0 +1,14 @@
+﻿---
+ID: "1a93fc36-c6cc-40b2-bfae-e110fe3f7f44"
+Parent: "550d1ca7-0b9c-4f90-aed5-8ecdd13b2bbe"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/WebEdit/Custom Experience Buttons/Feature/PageContent/Gallery/Slider
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T123024Z

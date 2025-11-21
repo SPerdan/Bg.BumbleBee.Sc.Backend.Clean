@@ -1,0 +1,89 @@
+﻿---
+ID: "fc846add-6af1-4878-be67-04937a1a7a65"
+Parent: "9a8fa809-04f6-4287-85d7-b4ecfe48ce42"
+Template: "27f42b8b-ba2e-423a-adfe-937afb52c0d3"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/BuyingProcess/MyHomePlusBuyingProcess/Completion
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Confirm arrangements with your removal company&nbsp;</li>
+            <li>Find out when you will have access to your new property</li>
+            <li>Prepare for a change of address by visiting&nbsp;<a href="http://www.iammoving.com/">www.iammoving.com</a>&nbsp;or&nbsp;<a href="http://www.helpiammoving.com/">www.helpiammoving.com</a>&nbsp;</li>
+            <li>Arrange an appointment for your handover and home demonstration</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T125935Z
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Completion</h3>
+        <p>Following successful quality inspections your legal advisor will receive Notice to Complete, which states the day by which your purchase should be completed.</p>
+        <p>The property will be legally yours once all monies have been received and leases have been signed and returned. If completion does not happen on the agreed date, you will be in breach of contract.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link text="Options &amp; Choises" anchor="" linktype="internal" class="" title=""  querystring="" id="{4066F03E-4E78-4D7F-8E19-2CBE4BE7205B}" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact The Team
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{690D922F-58F2-4CF2-82B0-07841B6FEB96}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+  - Version: 3
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20220125T104633:637787043934532865Z"
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link text="Options &amp; Choices" anchor="" linktype="internal" class="" title="Options &amp; Choices" target="" querystring="" id="{D33ED78D-A97E-48B4-9CA5-DB1DC186EBE2}" />
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>房屋交付</h3>
+        <p>成功完成质量检查后，您的法律顾问将收到房屋交付通知，说明您应该完成购买的日期。</p>
+        <p>收到所有款项并签署并返还租约后，该房产即属于您的合法财产。如果未在约定日期完成房屋交付，则视为您违反合同。</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210519T103316Z
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>房屋交付</h3>
+        <p>成功完成质量检查后，您的法律顾问将收到房屋交付通知，说明您应该完成购买的日期。</p>
+        <p>收到所有款项并签署并返还租约后，该房产即属于您的合法财产。如果未在约定日期完成房屋交付，则视为您违反合同。</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link linktype="internal" text="查看 选项和选择" querystring="" target="" id="{4066F03E-4E78-4D7F-8E19-2CBE4BE7205B}" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: 联系团队
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{690D922F-58F2-4CF2-82B0-07841B6FEB96}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1

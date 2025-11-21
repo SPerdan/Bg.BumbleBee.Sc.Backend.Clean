@@ -1,0 +1,14 @@
+﻿---
+ID: "a6ebb611-3fbe-44c2-a996-a4b9b0a58282"
+Parent: "b5f53ef6-9edb-47eb-9855-861ac8cb704f"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Commands
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170208T171800Z

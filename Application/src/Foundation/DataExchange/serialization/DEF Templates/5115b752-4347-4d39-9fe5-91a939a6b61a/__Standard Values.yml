@@ -1,0 +1,24 @@
+﻿---
+ID: "4d2dd9a8-73a8-45d8-a789-2f8074a2b153"
+Parent: "5115b752-4347-4d39-9fe5-91a939a6b61a"
+Template: "5115b752-4347-4d39-9fe5-91a939a6b61a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Cleanup Staging Data/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.CleanupStagingStepConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "521f11b8-4f71-4cd2-b2df-27fa73b81fbb"
+  Hint: MaxBatchesToKeep
+  Value: 3
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.CleanupStagingStepProcessor, Sitecore.DataExchange.Providers.Sql
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20190318T134633Z

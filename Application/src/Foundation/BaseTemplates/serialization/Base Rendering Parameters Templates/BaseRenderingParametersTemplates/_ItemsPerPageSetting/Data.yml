@@ -1,0 +1,14 @@
+﻿---
+ID: "4ef983bb-d825-4af5-8dd8-b1372dfc6178"
+Parent: "6020e878-9ce0-42c9-a6f8-0255931f7731"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ItemsPerPageSetting/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200326T160136Z

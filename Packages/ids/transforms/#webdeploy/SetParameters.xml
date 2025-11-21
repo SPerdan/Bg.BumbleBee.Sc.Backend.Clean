@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="AllowedCorsOrigins" value="#{config-appsettings-allowed-cors-origins}#" />
+  <setParameter name="ClientSecret" value="#{config-appsettings-client-secret}#" />
+  <setParameter name="Security Connection String" value="#{config-appsettings-security-connectionstring}#" />
+  <setParameter name="PasswordRecoveryUrl" value="#{config-appsettings-password-recovery-url}#" />
+  <setParameter name="CertificateThumbprint" value="#{config-appsettings-certificate-thumbprint}#" />
+  <setParameter name="CertificateStoreLocation" value="#{config-appsettings-certificate-store-location}#" />
+  <setParameter name="CertificateStoreName" value="#{config-appsettings-certificate-store-name}#" />
+  <setParameter name="License Xml" value="LicenseContent" />
+  <setParameter name="Application Default HostName" value="#{config-sitecore-default-hostname}#" />
+  <setParameter name="Sitecore AD Integration Client ID" value="#{config-sitecore-ad-client-id}#" />
+  <setParameter name="Sitecore AD Integration Tenant ID" value="#{config-sitecore-ad-tenant-id}#" />
+  <setParameter name="Sitecore AD Integration Content Editors Groups ID" value="#{config-sitecore-ad-content-editors-groups-id}#" />
+  <setParameter name="Sitecore AD Integration Content Editors Role" value="#{config-sitecore-ad-content-editors-role}#" />
+  <setParameter name="Sitecore AD Integration Developers Groups ID" value="#{config-sitecore-ad-developers-groups-id}#" />
+  <setParameter name="Sitecore AD Integration Developers Role" value="#{config-sitecore-ad-developers-role}#" />
+  <setParameter name="Sitecore AD Integration Admin Group ID" value="#{config-sitecore-ad-admin-group-id}#" />
+  <setParameter name="Sitecore AD Integration Sales Manager Group ID" value="#{config-sitecore-ad-content-sales-manager-groups-id}#" />
+  <setParameter name="Sitecore AD Integration Sales Manager Role" value="#{config-sitecore-ad-sale-manager-role}#" />
+  <setParameter name="Sitecore AD Integration External Affairs Group ID" value="#{config-sitecore-ad-content-external-affairs-groups-id}#" />
+  <setParameter name="Sitecore AD Integration External Affairs Role" value="#{config-sitecore-ad-external-affairs-role}#" />
+</parameters>

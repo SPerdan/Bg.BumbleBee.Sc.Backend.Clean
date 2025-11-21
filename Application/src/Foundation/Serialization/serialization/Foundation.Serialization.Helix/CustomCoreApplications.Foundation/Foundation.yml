@@ -1,0 +1,14 @@
+﻿---
+ID: "fa658f59-d1fe-40bb-a3fd-ab3a4b440b8e"
+Parent: "c74ac643-53c8-4f1e-9508-840cdc72aaca"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/Foundation
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210324T073303Z

@@ -1,0 +1,26 @@
+﻿---
+ID: "08d8d49c-4978-41b3-a85d-b0078a13cd2b"
+Parent: "6f122875-08b0-456e-8eff-769e29feda83"
+Template: "6f122875-08b0-456e-8eff-769e29feda83"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Accessor Sets/MongoDB Document Value Accessor Set/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A4F0F70B-5BB9-4E6A-AD1F-ED4146E1A42F}
+    {80015E82-DCCD-4078-BE42-961F6E735D96}
+    {5C8862A6-7B47-4354-92F6-11EB080E6D0C}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170613T065933Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

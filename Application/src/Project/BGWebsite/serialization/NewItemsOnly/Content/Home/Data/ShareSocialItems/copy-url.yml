@@ -1,0 +1,25 @@
+﻿---
+ID: "3de69c7f-c531-4945-a475-f6386b867f9d"
+Parent: "4119d201-1f52-4cc9-a376-395806f3ce77"
+Template: "d8e11f94-a14f-44e1-9fd8-eabcd6f29279"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/Data/ShareSocialItems/copy-url"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T111143Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: "copy-url"
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{5370A3EB-72B6-45BC-8BAA-E29073F4832F}" />

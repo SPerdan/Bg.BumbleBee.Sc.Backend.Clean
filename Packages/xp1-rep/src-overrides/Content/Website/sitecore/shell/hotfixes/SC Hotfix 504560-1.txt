@@ -1,0 +1,1 @@
+﻿503828 Sitecore caches are not cleared on CD if the 'Caching.CacheKeyIndexingEnabled.ItemCache' setting is set to true.

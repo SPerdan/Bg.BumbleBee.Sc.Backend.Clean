@@ -1,0 +1,14 @@
+﻿---
+ID: "15685ae2-e530-47f4-beef-f4bccda2fd2f"
+Parent: "5da4f352-cc68-471f-91b3-5761a3788ac9"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/_phaseId/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200626T112519Z

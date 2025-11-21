@@ -1,0 +1,44 @@
+﻿---
+ID: "b2e228e1-c9fa-4e55-af7f-614e629557b3"
+Parent: "e6dca512-a4fa-47f3-aaf2-06939f51d547"
+Template: "a60edcaf-1285-46b5-8380-d790bb8c8708"
+Path: /sitecore/system/Settings/Forms/Field Types/Security/Google Recaptcha
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Apps/32x32/Direction-1.png"
+- ID: "12594037-53e5-44c0-ad63-deb52dead374"
+  Hint: View Path
+  Value: FieldTemplates/GoogleRecaptcha
+- ID: "16882a65-d10b-4e9e-9d6a-b13480a34f2d"
+  Hint: Model Type
+  Value: BG.Foundation.Forms.CustomFields.GoogleRecaptcha,BG.Foundation.Forms
+- ID: "73f3c325-9b2a-4854-b698-038e06887fcd"
+  Hint: Property Editor
+  Value: "{07237ECB-1DBF-4E53-87F0-BFA7F61917F8}"
+- ID: "8e45815d-adcd-4dd9-9e20-fefdb01aad8a"
+  Hint: BackgroundColor
+  Value: Tomato
+- ID: "8f40d151-4155-4564-b343-fa445410e3e0"
+  Hint: Icon
+  Value: "Apps/32x32/Direction-1.png"
+- ID: "b63df058-0f28-469c-aa25-e228690462ac"
+  Hint: Allowed Validations
+  Type: Treelist
+  Value: "{F246C77E-8A24-4AD7-B009-12DF3600D9D5}"
+- ID: "f2322bb9-bf52-45a6-a969-ac3735cc7cbf"
+  Hint: Field Template
+  Value: "{656CBB19-4974-4E16-84A9-D4A88A0B9606}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20231005T123131Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

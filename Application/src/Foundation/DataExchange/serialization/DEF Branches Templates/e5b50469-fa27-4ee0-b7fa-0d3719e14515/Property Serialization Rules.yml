@@ -1,0 +1,18 @@
+﻿---
+ID: "9755238b-6044-4cdd-a43b-97715209a3ef"
+Parent: "e5b50469-fa27-4ee0-b7fa-0d3719e14515"
+Template: "40d23d26-c6c9-4113-8ef6-9030dd38b1bd"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Verification/Property Serialization Rules
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{30C67F52-1316-4460-ACDF-500593810B63}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T130223Z

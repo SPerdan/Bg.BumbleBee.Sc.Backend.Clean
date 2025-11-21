@@ -1,0 +1,25 @@
+﻿---
+ID: "e749c581-0f03-44a5-a3a0-9df4ca6e1858"
+Parent: "d73bcaae-2502-43c7-8c74-a7051fcf9a54"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Sitecore Developments to Dynamics Sync Pipeline/Process Single Development from Sitecore Pipeline/Apply Mapping from Sitecore Development to Dynamics Development
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+- ID: "cb970e4d-aa7c-4ad1-8984-59bf01163d08"
+  Hint: MappingSet
+  Value: "{A196E587-CC2C-4CAE-A2F8-8FA9E3040347}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200514T214356Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

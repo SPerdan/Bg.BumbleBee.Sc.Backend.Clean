@@ -1,0 +1,18 @@
+﻿---
+ID: "86f3614f-c98f-43ee-a9ff-c02a8b7e49de"
+Parent: "662d7923-19dc-4c02-a14f-95318232636b"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/Developments/Marketing/Emails
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241104T145750Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

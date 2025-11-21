@@ -1,0 +1,25 @@
+﻿---
+ID: "4ba5aef9-e9b4-47dc-b9f5-1bcbdb30f4b1"
+Parent: "59b5dea9-c68d-45f3-a3a0-b0b4a47128ea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Constructor Value Reader
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/graph_from.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{F015F1EC-BFE9-4889-9F2F-7B24393E64A7}"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{C15B8FE9-3A04-4269-9526-7F6D2E188A3E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170301T125259Z

@@ -1,0 +1,22 @@
+﻿---
+ID: "8849d5f1-6129-4831-a564-0a13124bed06"
+Parent: "eb85c5eb-5130-44b7-ab03-1b4184c86ba5"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MyHomePlusPropertiesList/ActionRequired
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: property_action_required_tooltip
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "Action required for property {0} at {1}"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210329T093335Z

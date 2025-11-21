@@ -1,0 +1,28 @@
+﻿---
+ID: "a6b4a99a-1f6a-4ebf-85fc-67a55ea263d3"
+Parent: "008e00de-c923-43da-85b4-989853e13826"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/Microsites/ContentPages/Page
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: applications/32x32/form_red.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {76FA0D8E-5E4B-4E77-B2FB-E134D6D09751}
+    {828B78E6-BD77-4D63-9D0A-B969A31E6FA7}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{3D3FC2C8-A999-4BE3-AF00-2333EE14A4DA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210224T092743Z

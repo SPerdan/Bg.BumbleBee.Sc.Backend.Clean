@@ -1,0 +1,20 @@
+﻿---
+ID: "09dc926d-4c7d-4bfb-9f82-1d733077ae3b"
+Parent: "7e61e0d7-41ec-44c3-9bcb-d2f109dfd1b1"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/AwardsYears/2021
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20210202T070813:637478464938285089Z"
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: 2021

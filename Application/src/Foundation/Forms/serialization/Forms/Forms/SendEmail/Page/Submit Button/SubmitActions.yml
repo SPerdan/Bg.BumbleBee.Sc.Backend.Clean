@@ -1,0 +1,14 @@
+﻿---
+ID: "6df99bcc-66fc-45f5-8d43-d8b3c9a36bce"
+Parent: "a0aef805-1576-49d2-a4b6-ae80c98f67ff"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/Forms/SendEmail/Page/Submit Button/SubmitActions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T032811Z

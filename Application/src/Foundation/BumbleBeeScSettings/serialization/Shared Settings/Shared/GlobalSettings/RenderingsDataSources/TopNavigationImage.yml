@@ -1,0 +1,21 @@
+﻿---
+ID: "7b7321a6-165f-45aa-af91-0d78363ba337"
+Parent: "dbb39418-d26d-431c-9eb7-c476a31f976a"
+Template: "ebd50489-5d8f-44c1-8f18-cbccf0d2c0eb"
+Path: /sitecore/content/Shared/GlobalSettings/RenderingsDataSources/TopNavigationImage
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210414T162807Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "a58a3908-dfd6-48a0-add6-26195ecc4e7e"
+      Hint: "Default Datasource - relative path starting with Home item"
+      Value: /Home/SiteSettings/GlobalSettings/SiteLogo/SiteLogo

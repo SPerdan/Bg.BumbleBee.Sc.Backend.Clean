@@ -1,0 +1,28 @@
+﻿---
+ID: "49e2ee0d-438b-43da-ad5c-7275632b7a6c"
+Parent: "4f9639fe-e685-468e-adf4-af6b27c2b36b"
+Template: "06affe27-febb-4fd5-8966-5fc19567c7b8"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Write Membership Data to Staging Table
+DB: master
+SharedFields:
+- ID: "21ce76ba-9487-455e-b6ec-0dda15513e6f"
+  Hint: AlwaysWriteData
+  Type: Checkbox
+  Value: 1
+- ID: "2e2e1432-ddef-445a-8fa0-83125a2f50fd"
+  Hint: EndpointTo
+  Value: "{46446607-ED44-44F9-B281-F633527E5B18}"
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{E49156A8-710A-4007-B196-37B44EB8047C}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 650
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T154217Z

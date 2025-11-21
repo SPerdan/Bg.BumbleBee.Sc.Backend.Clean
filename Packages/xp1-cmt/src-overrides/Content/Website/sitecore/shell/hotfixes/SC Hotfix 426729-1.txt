@@ -1,0 +1,1 @@
+426644 [HF: 426729] General Link field is rendered incorrectly in the Experience Editor, after editing, if it contains text field and additional parameters inside.

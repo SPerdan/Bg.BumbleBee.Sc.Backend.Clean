@@ -1,0 +1,42 @@
+﻿---
+ID: "0cef197f-0fd6-4261-837e-c28c07a506c2"
+Parent: "11d22bc8-c3ff-4385-a497-8bb5ba535270"
+Template: "9d6e9372-40da-46fe-ac00-8bf783c0d093"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/ParagraphComponent/MHPMeetTheTeamTopDescription
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210408T085704Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: Dedicated Berkeley SEL professionals are on hand to guide you through the home buying process, from reservation to completion and beyond. The Sales Team will be your initial point of contact up until exchange, where the Customer Relations Managers will take over and begin their journey with you to completion. Once your property has completed, the Customer Service Team will be on hand to assist you with any queries about your new home.
+  - Version: 4
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20220330T094331:637842302116555110Z"
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p>Dedicated Berkeley Group professionals are on hand to guide you through the home buying process, from reservation to completion and beyond. The Sales Team will be your initial point of contact up until exchange, where the Customer Relations Managers will take over and begin their journey with you to completion. Once your property has completed, the Customer Service Team will be on hand to assist you with any queries about your new home.</p>
+        <p>We have offices across a number of overseas locations to assist where required. Please visit this page for further Information: <a href="~/link.aspx?_id=8DDDF214CE01406BB393FC151B206D24&amp;_z=z">International Offices Contact Details</a></p>
+        <div>&nbsp;</div>
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20220401T093658:637844026182269651Z"
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p>伯克利集团的专业人员随时为您提供指导，从预订到完成等等。销售团队将是您交换之前的初始联系人，客户关系经理将接管并与您一起开始他们的旅程。一旦您的房产完工，客户服务团队将随时为您提供有关新家的任何疑问。</p>
+        <p>我们在多个海外地点设有办事处，以在需要时提供帮助。请<a href="~/link.aspx?_id=DB98203284E0493884971D44BEC06C5B&amp;_z=z" title="我们在多个海外地点设有办事处，以在需要时提供帮助。请访问此页面以获取更多信息。" class="link--default">访问此页面以获取更多信息</a>。</p>

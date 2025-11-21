@@ -1,0 +1,18 @@
+﻿---
+ID: "c57800d7-7f55-4d40-8bb9-96e98ad7f344"
+Parent: "a92b867d-cb57-43ff-80d9-8d8182d71416"
+Template: "6f7375cc-9942-4e30-8c63-95281b69c65f"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Sitecore/Property/Property TS Ground Rent Review Period in Sitecore Property
+DB: master
+SharedFields:
+- ID: "a011c1d5-1c40-4420-8592-d0ce0306e0dd"
+  Hint: Field
+  Value: "{A6D8B801-F9E2-48E3-A390-EB5678930919}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230224T133517Z

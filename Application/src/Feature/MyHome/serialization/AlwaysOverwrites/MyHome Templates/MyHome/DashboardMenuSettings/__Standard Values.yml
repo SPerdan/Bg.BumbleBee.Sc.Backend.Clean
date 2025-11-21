@@ -1,0 +1,23 @@
+﻿---
+ID: "29aec173-b7f8-4598-8404-e8236e5e7cf0"
+Parent: "2dc6c15c-7f13-4f20-abd9-fb296ab6eeea"
+Template: "2dc6c15c-7f13-4f20-abd9-fb296ab6eeea"
+Path: /sitecore/templates/Feature/MyHome/DashboardMenuSettings/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210423T143533Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

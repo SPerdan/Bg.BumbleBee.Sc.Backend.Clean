@@ -1,0 +1,33 @@
+﻿---
+ID: "de7b3412-1105-4d54-a676-bfbc53e78df2"
+Parent: "a411668a-1247-48bc-8959-43f4e2728e93"
+Template: "1d0be1bd-1ee8-4a3e-bfec-689bfacf2860"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/Dynamics/Link Entities/List Members/List Member to Contact Link
+DB: master
+SharedFields:
+- ID: "3d908798-0b3f-4ed8-9dcf-9df00a713ae8"
+  Hint: LinkToAttributeValueAccessor
+  Value: "{6BBDD30E-5945-4CB1-9CA3-F33EAFD1DFEE}"
+- ID: "7f4cf79f-73fd-42e5-9c07-2184193affaf"
+  Hint: LinkFromEntityName
+  Value: listmember
+- ID: "a54f7604-52ec-4474-9cb6-f5978cab2888"
+  Hint: JoinOperator
+  Value: Inner
+- ID: "c726e7a4-a377-4a84-ae23-91e2cad7da3d"
+  Hint: LinkToEntityName
+  Value: contact
+- ID: "f9e3d2d8-c4fe-4e83-9633-d74fa825cecc"
+  Hint: LinkFromAttributeValueAccessor
+  Value: "{C58AE139-942A-44AC-8175-AEC58DF9D533}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008f2ccd-7b44-4d13-b78a-87f134a7e460"
+      Hint: EntityAlias
+      Value: contact
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171013T052614Z

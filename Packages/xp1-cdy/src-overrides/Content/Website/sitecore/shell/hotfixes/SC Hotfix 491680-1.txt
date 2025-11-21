@@ -1,0 +1,1 @@
+﻿116954 Cloned items are published in 'Draft' workflow state when 'InheritWorkflowData' is set to 'true'

@@ -1,0 +1,14 @@
+﻿---
+ID: "eb908565-dd69-4bcf-b08c-e61849807ec4"
+Parent: "734d325b-0969-452e-8355-b42e2b2c3d41"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/WebEdit/Custom Experience Buttons/Feature/Developments/QuickAccessMenu
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T173418Z

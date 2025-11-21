@@ -1,0 +1,14 @@
+﻿---
+ID: "dea14035-e2aa-4822-ba29-3931fa1edeac"
+Parent: "657ce15c-f428-4cae-ac53-875457a8490c"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/Gallery/Items/OneVideoRow/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200602T063238Z

@@ -1,0 +1,53 @@
+﻿---
+ID: "aa9b17b5-96aa-4abb-8778-f9bcfcbadb05"
+Parent: "2ca1706b-87cf-4c72-96be-2828f2eb8914"
+Template: "fc9e9a2c-32e6-44e9-815f-df1e4575f262"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Developments/ListingsHTMLTemplates/CommercialBlock-HTML"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240614T100514Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <div data-id="{{development-id}}" class="wrapper" id="{{development-id}}">
+            <div class="item-wrapper">
+                <div class="result-wrapper">
+                    <a href="{{view-button-url}}" class="image-wrapper" title="{{preview-image-alt}}">
+                        <img src="{{preview-image-path}}" alt="{{preview-image-alt}}" />
+                    </a>
+                    <div class="content-wrapper">
+                        <div class="content-info">
+                            <div class="info-wrapper">
+                                <h2>{{development-name}}</h2>
+                                <span class="address">{{development-address}}</span>
+                            </div>
+                        </div>
+                        <div class="bottom-wrapper">
+                            <div class="bottom-info">
+                                <div class="details-content">
+                                    <div class="icon">
+                                        <img src="{{unit-icon-path}}" alt="{{unit-icon-alt}}" /> {{unit-types}}
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="description">{{short-description}}</p>
+                            <div class="cta-wrapper">
+                                <a href="{{view-button-url}}" class="button button--primary" title="{{view-button-name}}">
+                                    {{view-button-name}}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>

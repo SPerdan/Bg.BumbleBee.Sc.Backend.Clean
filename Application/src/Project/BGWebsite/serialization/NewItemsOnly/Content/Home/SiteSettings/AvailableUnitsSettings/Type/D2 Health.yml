@@ -1,0 +1,24 @@
+﻿---
+ID: "8ed8122c-7f4d-4efb-8629-bcef7197f58a"
+Parent: "a21ab0cf-eb71-419a-93e0-25936d91339e"
+Template: "4f76ffb8-8a97-4a08-a78d-481fc3a2cd03"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/AvailableUnitsSettings/Type/D2 Health
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200603T160146Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: D2 Health
+    - ID: "f49459f7-eb83-4100-8875-5ac9a46f2798"
+      Hint: Key
+      Value: "{98E1DA8C-14A3-4086-9E82-6822893710AE}"

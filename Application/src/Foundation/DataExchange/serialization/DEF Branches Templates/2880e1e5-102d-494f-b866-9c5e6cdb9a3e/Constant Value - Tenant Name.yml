@@ -1,0 +1,18 @@
+﻿---
+ID: "ce75e5f7-d88c-4930-9834-f9c3963efb78"
+Parent: "2880e1e5-102d-494f-b866-9c5e6cdb9a3e"
+Template: "5c8862a6-7b47-4354-92f6-11eb080e6d0c"
+Path: "/sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessors/Common/Constant Value - Tenant Name"
+DB: master
+SharedFields:
+- ID: "e08e3c9c-a3c1-447b-ae78-0aea3a691e6e"
+  Hint: ValueReader
+  Value: "{2A79FAB4-D529-4E55-AEF3-4AECE903D4DC}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T214228Z

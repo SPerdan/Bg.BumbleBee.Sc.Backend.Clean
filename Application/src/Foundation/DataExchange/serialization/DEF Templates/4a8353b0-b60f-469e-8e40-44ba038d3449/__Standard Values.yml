@@ -1,0 +1,18 @@
+﻿---
+ID: "cd2d54e5-b92a-4aca-9e14-ea19b4b4cdc4"
+Parent: "4a8353b0-b60f-469e-8e40-44ba038d3449"
+Template: "4a8353b0-b60f-469e-8e40-44ba038d3449"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Writers/Raw Value Writer/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Writers.RawValueWriterConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171024T150928Z

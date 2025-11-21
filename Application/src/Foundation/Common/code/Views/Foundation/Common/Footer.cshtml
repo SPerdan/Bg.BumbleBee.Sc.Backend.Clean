@@ -1,0 +1,7 @@
+﻿@using BG.Foundation.Utilities.Extensions
+
+@model string
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+@Html.Sitecore().Placeholder(Model)
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

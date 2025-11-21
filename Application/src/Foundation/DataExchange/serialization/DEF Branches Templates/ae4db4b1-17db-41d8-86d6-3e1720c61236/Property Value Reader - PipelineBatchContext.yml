@@ -1,0 +1,18 @@
+﻿---
+ID: "3d0482a6-2721-4233-97d1-73c03042f468"
+Parent: "ae4db4b1-17db-41d8-86d6-3e1720c61236"
+Template: "34d69975-7ad7-460d-aac2-1988355f404d"
+Path: "/sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Common/Pipeline Batch Last Started Reader/Property Value Reader - PipelineBatchContext"
+DB: master
+SharedFields:
+- ID: "169aeca8-d5ae-4a1a-8f79-f88fedcfe279"
+  Hint: PropertyName
+  Value: PipelineBatchContext
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170829T161602Z

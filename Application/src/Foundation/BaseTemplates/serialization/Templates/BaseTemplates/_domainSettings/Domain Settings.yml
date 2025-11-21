@@ -1,0 +1,14 @@
+﻿---
+ID: "cd6f0e32-c491-41d5-8053-ea5752bc8ea0"
+Parent: "e45d6fe0-af1e-4dc5-b9f6-52083b6ca5b0"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_domainSettings/Domain Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200709T061854Z

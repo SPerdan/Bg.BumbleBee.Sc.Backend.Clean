@@ -1,0 +1,21 @@
+﻿---
+ID: "198c72fa-6902-4a18-b656-e59911039740"
+Parent: "8fda0efc-f74e-49ce-b8b3-6940b89a5e41"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Readers/Base BSON Readers/Base BSON Value Reader/Data Exchange Framework
+DB: master
+SharedFields:
+- ID: "6fd695e7-7f6d-4ca5-8b49-a829e5950ae9"
+  Hint: __Subitems Sorting
+  Value: "{C1FF011E-B02A-44E3-8444-9FC89CFC28CE}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 10000
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170623T114016Z

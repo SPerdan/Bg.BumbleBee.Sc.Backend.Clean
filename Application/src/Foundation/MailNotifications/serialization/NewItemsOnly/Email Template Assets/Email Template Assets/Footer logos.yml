@@ -1,0 +1,18 @@
+﻿---
+ID: "03724d0b-1162-4696-9ee7-6e13816ad5ec"
+Parent: "a789640d-c70d-45f0-b96a-bbcdd57ddb49"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Email Template Assets/Footer logos
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230915T103728Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\StephenScott

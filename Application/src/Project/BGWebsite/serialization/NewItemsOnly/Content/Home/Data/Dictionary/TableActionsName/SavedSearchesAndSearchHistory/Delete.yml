@@ -1,0 +1,22 @@
+﻿---
+ID: "a2d93a38-f125-440a-8c05-5ae2de01b9ab"
+Parent: "0e990335-34da-41db-bf56-2e6d3936ad4f"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/TableActionsName/SavedSearchesAndSearchHistory/Delete
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: delete
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: Delete
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210107T130407Z

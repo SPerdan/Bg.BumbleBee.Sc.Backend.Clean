@@ -1,0 +1,44 @@
+﻿---
+ID: "41b74a22-da34-4f96-b5d8-62d19232482d"
+Parent: "3af33853-bb39-4e22-8515-655e755a8830"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Foundation/BumbleBeeScSettings/SystemRenderingThumbnail/PageGridLayouts/3Column_2-5-5"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/41B74A22DA344F96B5D862D19232482D.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 538
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "1af1c855-d4e8-4ede-9dbd-c210d99be5c3"
+  Value: iVBORw0KGgoAAAANSUhEUgAAAhoAAAA3CAYAAABKFOPnAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAMbSURBVHhe7daxiR1QDETRbcVNuzF34XRj8xflF/MCKTvBSQSTCAbm69fv7w8AwAVDAwA4Y2gAAGcMDQDgjKEBAJwxNACAM4YGAHDm68/ffx/+rx5XKgvcqA6WygL7qn/D0HhQjyuVBW5UB0tlgX3Vv2FoPKjHlcoCN6qDpbLAvurfMDQe1ONKZYEb1cFSWWBf9W8YGg/qcaWywI3qYKkssK/6NwyNB/W4UlngRnWwVBbYV/0bhsaDelypLHCjOlgqC+yr/g1D40E9rlQWuFEdLJUF9lX/hqHxoB5XKgvcqA6WygL7qn/D0HhQjyuVBW5UB0tlgX3Vv2FoPKjHlcoCN6qDpbLAvurfMDQe1ONKZYEb1cFSWWBf9W8YGg/qcaWywI3qYKkssK/6NwyNB/W4UlngRnWwVBbYV/0bhsaDelypLHCjOlgqC+yr/g1D40E9rlQWuFEdLJUF9lX/hqHxoB5XKgvcqA6WygL7qn/D0HhQjyuVBW5UB0tlgX3Vv2FoPKjHlcoCN6qDpbLAvurfMDQe1ONKZYEb1cFSWWBf9W8YGg/qcaWywI3qYKkssK/6NwyNB/W4UlngRnWwVBbYV/0bhsaDelypLHCjOlgqC+yr/g1D40E9rlQWuFEdLJUF9lX/hqHxoB5XKgvcqA6WygL7qn/D0HhQjyuVBW5UB0tlgX3Vv2FoPKjHlcoCN6qDpbLAvurfMDQe1ONKZYEb1cFSWWBf9W8YGg/qcaWywI3qYKkssK/6NwyNB/W4UlngRnWwVBbYV/0bhsaDelypLHCjOlgqC+yr/g1D40E9rlQWuFEdLJUF9lX/hqHxoB5XKgvcqA6WygL7qn/D0HhQjyuVBW5UB0tlgX3Vv2FoPKjHlcoCN6qDpbLAvurfMDQe1ONKZYEb1cFSWWBf9W8YGg/qcaWywI3qYKkssK/6NwyNB/W4UlngRnWwVBbYV/0bhsaDelypLHCjOlgqC+yr/g1D40E9rlQWuFEdLJUF9lX/xlcdAQA2GBoAwBlDAwA4Y2gAAGcMDQDgjKEBAJwxNACAM4YGAHDk+/MDvTOQ/+mV0bAAAAAASUVORK5CYII=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 902
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/png
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: PNG
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 538 x 55
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 55
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200512T102753Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

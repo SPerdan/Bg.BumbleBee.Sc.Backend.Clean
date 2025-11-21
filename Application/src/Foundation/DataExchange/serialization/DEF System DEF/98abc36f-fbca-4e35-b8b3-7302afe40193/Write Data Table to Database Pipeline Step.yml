@@ -1,0 +1,28 @@
+﻿---
+ID: "3c126574-1194-4d7d-88fc-643d598e8841"
+Parent: "98abc36f-fbca-4e35-b8b3-7302afe40193"
+Template: "06affe27-febb-4fd5-8966-5fc19567c7b8"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Sitecore Developments to SQL Sync Pipeline/Process Single Development from Sitecore Pipeline/Write Data Table to Database Pipeline Step
+DB: master
+SharedFields:
+- ID: "2e2e1432-ddef-445a-8fa0-83125a2f50fd"
+  Hint: EndpointTo
+  Value: "{85F8DD8E-44E7-4567-834C-C1DC13E69847}"
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200515T110347Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

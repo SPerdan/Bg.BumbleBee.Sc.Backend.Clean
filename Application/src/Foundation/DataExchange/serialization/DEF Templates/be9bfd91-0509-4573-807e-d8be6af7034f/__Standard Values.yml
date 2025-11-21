@@ -1,0 +1,26 @@
+﻿---
+ID: "89c7ec82-c7dc-4658-bfa6-729c9835c180"
+Parent: "be9bfd91-0509-4573-807e-d8be6af7034f"
+Template: "be9bfd91-0509-4573-807e-d8be6af7034f"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/Declared Facet/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.CollectionModels.DeclaredXdbFacetDefinitionConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170515T192441Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

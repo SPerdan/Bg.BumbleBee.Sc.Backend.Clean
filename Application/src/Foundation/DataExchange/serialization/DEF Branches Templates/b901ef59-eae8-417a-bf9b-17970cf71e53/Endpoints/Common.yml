@@ -1,0 +1,14 @@
+﻿---
+ID: "9fff7f1d-1b1f-4ad0-9614-092f3db7e76e"
+Parent: "ee70bfbe-ea1b-469c-a2e4-066995a98192"
+Template: "eb3a967e-9778-4ec1-a6fc-fdabda935927"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Endpoints/Common
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170824T031147Z

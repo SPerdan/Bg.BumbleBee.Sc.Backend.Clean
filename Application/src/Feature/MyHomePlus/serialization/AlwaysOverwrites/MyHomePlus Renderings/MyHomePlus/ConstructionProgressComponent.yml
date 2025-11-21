@@ -1,0 +1,28 @@
+﻿---
+ID: "b6581be1-e27b-424f-b519-75c28be6340e"
+Parent: "9e24f67a-e12f-4fb8-ab5f-ed48039bbc24"
+Template: "2a3e91a0-7987-44b5-ab34-35c2d9de83b9"
+Path: /sitecore/layout/Renderings/Feature/MyHomePlus/ConstructionProgressComponent
+DB: master
+SharedFields:
+- ID: "13f89250-ad6b-4548-882e-118a12c18094"
+  Hint: Parameters Template
+  Value: "{6020E878-9CE0-42C9-A6F8-0255931F7731}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{AB0C1D4E-6B98-47E0-B8C9-80AF17A6558F}" />
+- ID: "ded9e431-3604-4921-a4b3-a6ec7636a5b6"
+  Hint: Controller Action
+  Value: GetConstructionProgress
+- ID: "e64ad073-dfcc-4d20-8c0b-fe5aa6226cd7"
+  Hint: Controller
+  Value: BG.Feature.MyHomePlus.Controllers.MhpConstructionProgressController, BG.Feature.MyHomePlus
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210406T062449Z

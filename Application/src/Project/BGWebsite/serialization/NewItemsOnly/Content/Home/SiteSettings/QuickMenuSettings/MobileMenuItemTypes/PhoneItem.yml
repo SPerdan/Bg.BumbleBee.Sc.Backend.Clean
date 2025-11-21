@@ -1,0 +1,21 @@
+﻿---
+ID: "fc5b74b3-5e5d-4078-91cf-ad8235372c13"
+Parent: "1bbbe89a-bf15-4568-98e1-eb4c018762a1"
+Template: "949c4bc8-ee01-49cc-88eb-f10d94927d85"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/QuickMenuSettings/MobileMenuItemTypes/PhoneItem
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200619T125633Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "909562ea-ae82-4994-a7df-f1cb82855f62"
+      Hint: Css Class
+      Value: "call-tracking-call-us"

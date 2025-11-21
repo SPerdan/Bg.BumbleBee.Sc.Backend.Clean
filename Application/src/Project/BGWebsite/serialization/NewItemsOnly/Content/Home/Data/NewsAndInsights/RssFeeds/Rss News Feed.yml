@@ -1,0 +1,22 @@
+﻿---
+ID: "99d76ed6-a85f-4e5b-9c6d-9292317f8a1b"
+Parent: "58182500-fe42-43e7-aac0-66ef61b7106b"
+Template: "624a8ea2-8e83-4dbe-9bfc-e5c857ef159c"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/NewsAndInsights/RssFeeds/Rss News Feed
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210314T140921Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link linktype="internal" text="RSS Feed" title="RSS Feed" querystring="" target="_blank" id="{224D50E0-5805-4036-B49C-2748D1B47D3A}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\jamesp

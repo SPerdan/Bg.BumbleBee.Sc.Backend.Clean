@@ -1,0 +1,22 @@
+﻿---
+ID: "48849c6f-6a11-4793-92ce-d19ca269f9de"
+Parent: "d8168af1-c5a9-4553-aff4-2e5df6bed4ce"
+Template: "d8168af1-c5a9-4553-aff4-2e5df6bed4ce"
+Path: /sitecore/templates/Feature/PageContent/TimelineCard/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211019T125905Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

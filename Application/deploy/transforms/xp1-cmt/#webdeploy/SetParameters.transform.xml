@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <setParameter name="Unicorn Shared Secret" value="#{config-sitecore-unicorn-sharedsecret}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Host Name" value="#{config-sitecore-site-definition-host-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Host Name Preview" value="#{config-sitecore-site-definition-host-name-preview}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Target Host Name" value="#{config-sitecore-site-definition-target-host-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Culture Name" value="en-GB" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C Client Id" value="#{config-settings-adb2c-client-id}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C Tenant Name" value="#{config-settings-adb2c-tenant-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Azure Search Service Name" value="#{config-settings-azuresearch-servicename}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Media Link Server Url" value="#{config-settings-media-link-server-url-cm}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Dynamics API URL" value="#{config-dynamicsapi-url}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Dynamics Subscription Key" value="#{config-dynamicsapi-key}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Api Subscription Key Header" value="#{config-dynamicsheader-key}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="MHP API Base URL" value="#{config-mhp-baseurl}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="MHP API Host Name" value="#{config-mhp-hostname}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="MHP API Authorization Key" value="#{config-mhp-apikey}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="MHP Enable Proxy" value="#{config-mhp-enableproxy}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Bing Maps API Key" value="#{config-bing-map-api-key}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Mail Server User Name" value="#{config-mail-server-user-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Mail Server Password" value="#{config-mail-server-password}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Publishing Service URL" value="#{config-publishing-service-url}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Interactive Brochures Endpoint Host Name" value="#{config-interactive-brochures-hostname}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+</parameters>

@@ -1,0 +1,24 @@
+﻿---
+ID: "2c039de1-6f03-473d-ab41-7cf3f81d1c58"
+Parent: "dc13ffed-e87d-446b-81f9-d4781e63c3a0"
+Template: "48f9d03d-8305-43b2-bd90-64a91a00c5ab"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MortgageCalculator/MortgageYears/20Years
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T143443Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "7168ad57-445b-4757-bce8-acd0a7eb647f"
+      Hint: Value
+      Value: 20
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: 20 Years

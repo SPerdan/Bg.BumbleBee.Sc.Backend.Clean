@@ -1,0 +1,18 @@
+﻿---
+ID: "2a216a27-dac4-4729-86fc-72b70216ca81"
+Parent: "7b42e23a-1f84-43f7-bd9e-2043fabe4991"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/SpecificationCard/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200521T073929Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

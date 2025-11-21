@@ -1,0 +1,21 @@
+﻿---
+ID: "36f5c381-9fad-4065-96f7-cc9e4c678afb"
+Parent: "8a96346e-59a4-4d2b-96c6-7c9c4983f749"
+Template: "8fda0efc-f74e-49ce-b8b3-6940b89a5e41"
+Path: /sitecore/system/Settings/Data Exchange/Providers/MongoDB/Data Access/Value Readers/Bson Value Readers/Bson Document Elements To Dictionary Value Reader
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "d09785e9-869d-4d88-ba42-53df64910223"
+  Hint: ReaderType
+  Value: Sitecore.DataExchange.Providers.MongoDB.DataAccess.Readers.Bson.BsonDocumentElementsToDictionaryValueReader, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170623T113323Z

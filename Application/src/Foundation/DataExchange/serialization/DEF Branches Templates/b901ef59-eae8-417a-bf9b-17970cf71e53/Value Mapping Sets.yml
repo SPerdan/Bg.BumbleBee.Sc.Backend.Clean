@@ -1,0 +1,14 @@
+﻿---
+ID: "39c8f479-d6f7-4abf-9dc6-49faad68405e"
+Parent: "b901ef59-eae8-417a-bf9b-17970cf71e53"
+Template: "00dca38d-89ac-42c4-9e24-fe19eb81bc36"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170824T030445Z

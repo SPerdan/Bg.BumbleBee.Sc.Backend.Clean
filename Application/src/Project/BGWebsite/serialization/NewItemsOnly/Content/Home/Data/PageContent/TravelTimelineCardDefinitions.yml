@@ -1,0 +1,21 @@
+﻿---
+ID: "2739cc03-ee2f-4c1a-83a8-b0db27d6b656"
+Parent: "55830f24-9256-4699-8340-4f209bd6fa1b"
+Template: "9609bb8b-0e12-479f-82a3-cc7f9752a0b1"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/TravelTimelineCardDefinitions
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 2050
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1dabba0c-4368-434e-9248-4d9b343f0d45"
+      Hint: Primary
+      Value: 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230403T103507Z

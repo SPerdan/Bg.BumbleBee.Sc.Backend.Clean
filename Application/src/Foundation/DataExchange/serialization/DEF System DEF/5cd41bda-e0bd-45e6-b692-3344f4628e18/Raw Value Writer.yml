@@ -1,0 +1,18 @@
+﻿---
+ID: "96dfb51b-8e63-4dd1-94bd-a4a97949189a"
+Parent: "5cd41bda-e0bd-45e6-b692-3344f4628e18"
+Template: "4a8353b0-b60f-469e-8e40-44ba038d3449"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Writers/Common/Raw Value Writer
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T145412Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,50 @@
+﻿@using BG.Feature.PageContent;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+
+@{
+    var anchorValue = RenderingParametersHelper.GetAnchorValue();
+}
+
+<div sc-test="two-columns-component" class="main-container">
+
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    <!-- two column with slider for mobile-->
+    <div class="columns-mobile-slider themeable">
+        <!-- slider arrows container -->
+        <ul class="controls" aria-label="thumbnail Navigation" tabindex="-1">
+            <li class="prev icon-chevron-right" data-controls="prev" title="@DictionaryHelper.Dictionary("/Previous", "Previous")" tabindex="0">
+            </li>
+            <li class="next icon-chevron-left" data-controls="next" title="@DictionaryHelper.Dictionary("/Next", "Next")" tabindex="0">
+            </li>
+        </ul>
+        <!-- end slider arrows container -->
+        <!-- main container/ row for all column items -->
+        <div class="grid">
+            <!-- column item in which we can insert components -->
+            <div class="col">
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                @Html.Sitecore().DynamicPlaceholder("phTwoColumnsColumn1")
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+            </div>
+            <!-- end column item in which we can insert components -->
+            <!-- column item in which we can insert components -->
+            <div class="col">
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                @Html.Sitecore().DynamicPlaceholder("phTwoColumnsColumn2")
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+            </div>
+            <!-- end column item in which we can insert components -->
+        </div> <!-- end main container/ row for all column items  -->
+    </div>
+    <!-- end two column with slider for mobile -->
+</div>

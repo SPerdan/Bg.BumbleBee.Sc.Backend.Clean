@@ -1,0 +1,38 @@
+﻿---
+ID: "ba44e8b3-5da5-48f6-9e47-582edf207b06"
+Parent: "d73bcaae-2502-43c7-8c74-a7051fcf9a54"
+Template: "4f66e11c-2402-4a4f-a6ee-a2ea53897130"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Sitecore Developments to Dynamics Sync Pipeline/Process Single Development from Sitecore Pipeline/Resolve Dynamics Development By Identifier Pipeline Step
+DB: master
+SharedFields:
+- ID: "010e5d89-6409-4fbc-843b-ceb84c8ed3bb"
+  Hint: IdentifierObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "08f5cf95-e339-4934-bcfe-ec0022a36d6b"
+  Hint: EntityName
+  Value: ebecs_development
+- ID: "0a5bfbc1-1690-4736-a8a1-354b9dbec60a"
+  Hint: EndpointFrom
+  Value: "{8BAE29AF-A0EB-43FA-9739-6216F9C91F8D}"
+- ID: "4ce9ed44-bc7f-44e5-886d-97d9a6890faa"
+  Hint: IdentifierValueAccessor
+  Value: "{26F20CE5-BE58-456A-9B75-1195141E4A8C}"
+- ID: "5c061c42-ff86-4f43-b5ad-831dc03dc77d"
+  Hint: ResolvedObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "d8dcad31-3541-407a-8b1c-b92ec252bbf1"
+  Hint: AttributesToRead
+  Type: Treelist
+  Value: "{151EE2B3-97D1-4074-81C5-575CAB009FA0}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200514T213909Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,28 @@
+﻿---
+ID: "96275b6e-ac65-4c4c-bf0e-5713be7f5c10"
+Parent: "83901f28-123b-47e1-881d-ee0ce6ead8e1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/EventCalendar
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Business/16x16/date-time.png"
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {D993D357-C27B-454E-B946-BEC61E32CDD2}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{EFB13598-7737-442D-B8DA-E723DE078323}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210322T102810Z

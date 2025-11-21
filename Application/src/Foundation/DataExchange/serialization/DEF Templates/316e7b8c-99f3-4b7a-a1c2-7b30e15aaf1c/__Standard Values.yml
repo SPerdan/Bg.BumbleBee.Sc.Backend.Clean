@@ -1,0 +1,22 @@
+﻿---
+ID: "4259edc7-1174-4811-be15-3696e0dd0301"
+Parent: "316e7b8c-99f3-4b7a-a1c2-7b30e15aaf1c"
+Template: "316e7b8c-99f3-4b7a-a1c2-7b30e15aaf1c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect XObject List Property Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.XObjectListPropertyValueAccessorConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170727T162132Z
+    - ID: "2e7e2c11-1230-4d9d-8dcf-35cea62387a4"
+      Hint: CreateNewListIfPropertyIsNull
+      Type: Checkbox
+      Value: 1

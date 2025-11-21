@@ -1,0 +1,14 @@
+﻿---
+ID: "0190feaf-0c0e-4221-8d77-d7bf85f9edc8"
+Parent: "fcca91d2-193c-40b3-967d-a3bd3eef6c27"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_AnchorSettings/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210721T111933Z

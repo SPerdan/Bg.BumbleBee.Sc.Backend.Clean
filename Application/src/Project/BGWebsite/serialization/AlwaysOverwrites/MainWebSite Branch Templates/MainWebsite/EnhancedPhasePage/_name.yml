@@ -1,0 +1,227 @@
+﻿---
+ID: "549a9c50-4f05-425d-8d39-55abf27e20e6"
+Parent: "18e9edfe-409a-4b93-ac5f-1ec3351f637d"
+Template: "37469eda-3fb1-4500-b023-1e809e900e2b"
+Path: /sitecore/templates/Branches/Project/MainWebsite/EnhancedPhasePage/$name
+DB: master
+SharedFields:
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <p
+          uid="{B15294D3-2B56-40D8-81A2-EF1C7A282A93}">
+          <p:d />
+        </p>
+        <p
+          uid="{D7502030-BFC8-4871-85EB-AC825763245B}">
+          <p:d />
+        </p>
+        <p
+          uid="{5AFB5544-E9F9-4CFF-9D45-FE79E8DDDF4E}">
+          <p:d />
+        </p>
+        <r
+          uid="{E4401820-F656-4B1B-9A64-228374FA181E}">
+          <p:d />
+        </r>
+        <p
+          uid="{4D3E437B-0BD8-4EF3-B407-4A79080E49E2}"
+          p:after="p[@uid='{F2AD42D7-3A33-45AD-BAB9-BC6FF4642B0A}']"
+          s:key="phMain"
+          s:md="{BA56B00B-015D-40EE-9737-1495C71EF076}" />
+        <p
+          uid="{BD409A95-31FD-4EC2-A3EF-B75A8D95FDBF}"
+          p:after="p[@uid='{4D3E437B-0BD8-4EF3-B407-4A79080E49E2}']"
+          s:key="/phMain/phCentered"
+          s:md="{9689E9F8-FF0C-4969-BA38-5ACB9621868C}" />
+        <p
+          uid="{39D94519-56CA-4A07-A3B9-29034EF1650A}"
+          p:after="p[@uid='{BD409A95-31FD-4EC2-A3EF-B75A8D95FDBF}']"
+          s:key="phMain"
+          s:md="{46FD960D-EEAF-45BC-BA4E-10C57DA7ED2B}" />
+        <r
+          uid="{CF2EE9AD-BC49-4631-AC31-2624F4BD7FBF}"
+          p:after="p[@uid='{39D94519-56CA-4A07-A3B9-29034EF1650A}']"
+          s:id="{95AC2B98-3986-41CB-A259-D452BA842641}"
+          s:ph="phTheme" />
+        <r
+          uid="{647F34BB-1566-4C2D-8248-B3A50A6B5AB9}"
+          s:par="" />
+        <r
+          uid="{F0EF3ABE-E177-41B9-AA76-42856A769051}">
+          <p:d />
+        </r>
+        <r
+          uid="{18BAF711-EB3A-428D-9F75-F8080C05CD2D}"
+          p:after="r[@uid='{647F34BB-1566-4C2D-8248-B3A50A6B5AB9}']"
+          s:ds="{37C0C374-8EA8-4650-9664-9C7235A6E4E6}"
+          s:id="{4E9E3125-D4FF-4F66-BBDD-003543E9BFCD}"
+          s:par="Display On Desktop"
+          s:ph="phMain" />
+        <r
+          uid="{AD0E62A1-54A9-4641-AEE7-EFA96980792C}">
+          <p:d />
+        </r>
+        <r
+          uid="{0873D594-926E-48C6-A85D-F1F90D6AFC5A}">
+          <p:d />
+        </r>
+        <r
+          uid="{C2242245-4FA4-49C8-9303-C713F83896F5}"
+          p:after="r[@uid='{E9E16A4C-45D4-4A28-8F40-F233A30DFCB6}']"
+          s:ds="{471B80E6-9387-4D30-A3A7-A6A65359ACBC}"
+          s:id="{BE63AB9B-1AB4-4269-8172-33FAF4084725}"
+          s:par=""
+          s:ph="/phHeader/phMyHome" />
+        <r
+          uid="{C90D6E23-EA58-4E6C-8709-9383E3B8188B}"
+          p:after="r[@uid='{C2242245-4FA4-49C8-9303-C713F83896F5}']"
+          s:ds="{E2040AEF-2BEB-4212-805D-82ABC0467A67}"
+          s:id="{EAAA722C-6345-4525-8D25-A9EAD948662D}"
+          s:par="Primary Color=%23d1001f&amp;Secondary Color=%23636363"
+          s:ph="phMain" />
+        <r
+          uid="{F0A527A4-EB38-44B8-A312-8D06ECF0DDFE}">
+          <p:d />
+        </r>
+        <r
+          uid="{6773B856-BCD0-4580-A68A-88BED0DB806E}">
+          <p:d />
+        </r>
+        <r
+          uid="{FCFC4B9F-3329-49F9-BE54-67767650F40F}">
+          <p:d />
+        </r>
+        <r
+          uid="{1CCD2CD8-6C6D-4326-A3C2-E40798101461}">
+          <p:d />
+        </r>
+        <r
+          uid="{91B0B362-D69E-4546-AFF7-4B58413EB39F}">
+          <p:d />
+        </r>
+        <r
+          uid="{4BD018D0-4F49-4FF2-82FA-24F55666FBF8}"
+          p:after="r[@uid='{6F7208F2-E868-4768-97D3-FBE9313AD64F}']"
+          s:ds="{C3894A44-0DF7-4CD6-8E02-F617359E1060}"
+          s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+          s:par=""
+          s:ph="/phHeader/phDevelopmentsSearchBar" />
+        <r
+          uid="{D1DAD834-521D-404A-B974-1967E6B3514B}"
+          p:after="r[@uid='{4BD018D0-4F49-4FF2-82FA-24F55666FBF8}']"
+          s:id="{F0E03779-AF3B-4CE2-ADD4-887567F3F911}"
+          s:ph="/phMain/phImageCarouselOverlay" />
+        <r
+          uid="{1D1FF4F0-85B1-4341-A3A0-DD8E73455FC5}"
+          p:after="r[@uid='{D1DAD834-521D-404A-B974-1967E6B3514B}']"
+          s:id="{A6EFBD33-D03C-4FF6-9755-5D8268C30A77}"
+          s:ph="/phMain/phImageCarouselOverlay" />
+        <r
+          uid="{7FAB966D-FE4C-43E9-AF46-3B2CB7D823D9}"
+          p:after="r[@uid='{1D1FF4F0-85B1-4341-A3A0-DD8E73455FC5}']"
+          s:ds="{37C0C374-8EA8-4650-9664-9C7235A6E4E6}"
+          s:id="{4E9E3125-D4FF-4F66-BBDD-003543E9BFCD}"
+          s:par="Display On Desktop"
+          s:ph="phMain" />
+        <r
+          uid="{83426186-7F3C-409F-9CB7-A73BDA4AF892}"
+          p:after="r[@uid='{7FAB966D-FE4C-43E9-AF46-3B2CB7D823D9}']"
+          s:ds="{A3FDFD26-A8EC-48BE-8763-3FABECC5796A}"
+          s:id="{0C389C2C-AFD0-4ADC-934D-1AB88E764338}"
+          s:par=""
+          s:ph="/phMain/phCentered-{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}-0/phDevelopmentsForm-{F622E338-8442-43BD-8F81-6C10F1B7EC25}-1925781002" />
+        <r
+          uid="{F622E338-8442-43BD-8F81-6C10F1B7EC25}"
+          p:after="r[@uid='{83426186-7F3C-409F-9CB7-A73BDA4AF892}']"
+          s:ds="{A22F9504-62F1-401A-8656-3B977088CF9E}"
+          s:id="{C2D9E913-BE69-4DD9-8E6D-8B654EEECD0F}"
+          s:par=""
+          s:ph="/phMain/phCentered-{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}-0" />
+        <r
+          uid="{8EC7B9CC-26BA-4DCC-B792-C364987DFD7B}"
+          p:after="r[@uid='{F622E338-8442-43BD-8F81-6C10F1B7EC25}']"
+          s:id="{FC2BBFBC-69E1-4E52-9EE5-0F3DE77F5590}"
+          s:ph="phMain" />
+        <r
+          uid="{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}"
+          p:after="r[@uid='{8EC7B9CC-26BA-4DCC-B792-C364987DFD7B}']"
+          s:ds="{2AB53233-4756-4819-B84F-7E0BBDD3D936}"
+          s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+          s:par=""
+          s:ph="phMain" />
+        <r
+          uid="{DE4AA4E1-1C5D-4F76-82B6-C8C9692D7817}"
+          p:after="r[@uid='{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}']"
+          s:ds="{7A297592-0908-475C-B3B3-D7F1C33C36AE}"
+          s:id="{D23DF296-F0D7-44CA-8976-DDADDD4F197C}"
+          s:ph="/phMain/phCentered-{5714CF32-3DEA-4B6C-9BDB-626056445FDC}-0" />
+        <r
+          uid="{3FD55F67-9F71-4E01-84CE-A258043B2D79}"
+          p:after="r[@uid='{DE4AA4E1-1C5D-4F76-82B6-C8C9692D7817}']"
+          s:ds="{2AB53233-4756-4819-B84F-7E0BBDD3D936}"
+          s:id="{4DB81743-3077-4ABC-959D-C35B2EB5F7C2}"
+          s:par=""
+          s:ph="phMain" />
+        <r
+          uid="{5714CF32-3DEA-4B6C-9BDB-626056445FDC}"
+          p:after="r[@uid='{3FD55F67-9F71-4E01-84CE-A258043B2D79}']"
+          s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+          s:ph="phMain" />
+        <r
+          uid="{156CBAE1-8538-4363-9177-63E45513D80C}"
+          p:after="r[@uid='{5714CF32-3DEA-4B6C-9BDB-626056445FDC}']"
+          s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+          s:ph="/phMain/phCentered-{37AFC6EC-18A5-4532-A600-928FB8F641C3}-0" />
+        <r
+          uid="{2BF8EC5F-1729-4A70-BB6C-B090B0EB317D}"
+          p:after="r[@uid='{156CBAE1-8538-4363-9177-63E45513D80C}']"
+          s:ds="{F77C20CA-F946-43A3-8583-234D865FC788}"
+          s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+          s:par=""
+          s:ph="/phMain/phShare" />
+        <r
+          uid="{A55DBDCC-FAEE-4E7B-9698-C82345DCBBF2}"
+          p:after="r[@uid='{2BF8EC5F-1729-4A70-BB6C-B090B0EB317D}']"
+          s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+          s:ph="phMain" />
+        <r
+          uid="{B2B1071B-7FC5-4F7A-A30E-B427E2D12E43}"
+          p:after="*[1=2]"
+          s:id="{F4640015-7152-4514-9541-0BC92FAC8E61}"
+          s:ph="/phMain/phCentered-{A55DBDCC-FAEE-4E7B-9698-C82345DCBBF2}-0" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{83426186-7F3C-409F-9CB7-A73BDA4AF892}"
+              s:ds="{37415738-A118-43A9-8986-B5D42FAB5774}" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230116T135511Z
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: $name
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 0

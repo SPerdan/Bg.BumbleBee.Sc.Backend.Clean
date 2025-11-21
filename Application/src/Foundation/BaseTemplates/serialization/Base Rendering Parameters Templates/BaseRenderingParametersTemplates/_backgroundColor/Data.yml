@@ -1,0 +1,14 @@
+﻿---
+ID: "00be36f7-d870-4d5d-9e93-305202a28d9e"
+Parent: "2d3336ef-ef84-4a2f-bd5e-0a6ee61704a9"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_backgroundColor/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210217T205612Z

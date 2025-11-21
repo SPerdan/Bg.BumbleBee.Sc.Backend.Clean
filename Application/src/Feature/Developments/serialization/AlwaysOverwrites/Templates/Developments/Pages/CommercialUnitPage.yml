@@ -1,0 +1,40 @@
+﻿---
+ID: "79bac52c-ee0e-49f8-9563-527201e66d37"
+Parent: "4c451140-ded9-4f8a-8bc9-f275f092b0d7"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/Pages/CommercialUnitPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/32x32/folder2_blue.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {CCE44482-2583-450B-BFC6-7CFDC3F637B8}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {A84490C6-F98F-4AE3-8D32-89B68F14515A}
+    {0EF47AFC-E54F-44C4-A7EB-DF30D3D59125}
+    {F30F10D6-4061-4FFA-AD37-0425B151B236}
+    {828B78E6-BD77-4D63-9D0A-B969A31E6FA7}
+    {A427A9E9-8BE6-4845-A16C-0AC8D4B1C283}
+    {9278FB48-5639-40BD-B854-5B00AF2CD2A6}
+    {0AFCF919-6ACB-4AE5-BFD7-2BE39E87645D}
+    {76FA0D8E-5E4B-4E77-B2FB-E134D6D09751}
+    {B340A7BE-DB4A-40B2-B34E-9FA55623A604}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{CBFC3B60-014A-43F5-86EA-0E33913134AE}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200609T054459Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "b8d1b116-4589-41cc-94c9-321663771e53"
+Parent: "79b24f97-3d6d-47be-8f3a-c4ad2bf2c3e3"
+Template: "79b24f97-3d6d-47be-8f3a-c4ad2bf2c3e3"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Verification/Property Serialization Rules/Base Templates/Base Property Serialization Rule/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170905T151026Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

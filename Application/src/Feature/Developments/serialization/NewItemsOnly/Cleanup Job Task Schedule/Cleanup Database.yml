@@ -1,0 +1,14 @@
+﻿---
+ID: "17fee51b-b4bc-4618-9159-b439de8f1b80"
+Parent: "990da247-b9c0-4b85-bd82-da4a70f7745f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Tasks/Berkeley Schedules/Cleanup Database
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210113T163927Z

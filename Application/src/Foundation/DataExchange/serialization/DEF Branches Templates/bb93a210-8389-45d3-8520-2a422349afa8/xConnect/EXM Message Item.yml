@@ -1,0 +1,14 @@
+﻿---
+ID: "cf05c436-e58e-4d58-a4ab-3faa69bd0112"
+Parent: "7d409ac7-2358-4d8d-a70b-a81cef866c67"
+Template: "0ec4d8a7-8e8d-4a20-9f1c-feb7cc07893b"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/EXM Message Item
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T090118Z

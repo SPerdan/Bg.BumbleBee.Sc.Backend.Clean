@@ -1,0 +1,14 @@
+﻿---
+ID: "5a0d9cd2-ca9e-4aab-9e0f-35b47d2bdf21"
+Parent: "655a79e5-c976-47fe-94b8-699187ea8502"
+Template: "3198f74f-6018-4354-854a-65428b580355"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Guid Formats/Digits With Hyphens With Braces Upper Case
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170919T171853Z

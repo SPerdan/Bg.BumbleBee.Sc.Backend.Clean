@@ -1,0 +1,14 @@
+﻿---
+ID: "bc5e4ae9-5901-4f0a-86e9-434d5726192b"
+Parent: "11fe591e-c05f-4cb4-8bc8-96dd0345b745"
+Template: "e45f46f1-7172-49da-99c2-5d2fbbbe32cd"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Mappings Applied Action Rules Root/$name
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170307T215110Z

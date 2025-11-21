@@ -1,0 +1,22 @@
+﻿---
+ID: "9b403da4-7791-4ac9-a38e-2002bc45ed0e"
+Parent: "1c1fcc98-b99b-4f74-a014-7df8efef12ad"
+Template: "1c1fcc98-b99b-4f74-a014-7df8efef12ad"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Guid Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.GuidValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170609T124334Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

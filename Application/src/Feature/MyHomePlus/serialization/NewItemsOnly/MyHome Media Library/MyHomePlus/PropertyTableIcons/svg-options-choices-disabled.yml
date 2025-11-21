@@ -1,0 +1,37 @@
+﻿---
+ID: "cce94aec-6f2d-4d67-9bec-516af9a54423"
+Parent: "86fa9a13-681b-4299-a7a4-ebeb84f04c69"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/MyHomePlus/PropertyTableIcons/svg-options-choices-disabled"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/cce94aec6f2d4d679bec516af9a54423.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "f1d25dfd-9e2a-4942-9e5e-2b9a85f7a640"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CjxwYXRoIGZpbGw9IiNiM2IzYjMiIGQ9Ik0yNy40LDkuODdsLTMuMjctOUExLjI1LDEuMjUsMCwwLDAsMjIuNTQuMDdMLjc5LDhBMS4yNiwxLjI2LDAsMCwwLC4wOCw5LjYzbDMuNDUsOS41MVYxNGE0LjE0LDQuMTQsMCwwLDEsNC4xLTQuMTdoNS43NWw2Ljg1LTQuODEsNCw0LjgxWm0zLjM4LDIuODlINy42M0ExLjI2LDEuMjYsMCwwLDAsNi40MSwxNFYyOS4xMkExLjI1LDEuMjUsMCwwLDAsNy42MywzMC40SDMwLjc4QTEuMjUsMS4yNSwwLDAsMCwzMiwyOS4xMlYxNEExLjI2LDEuMjYsMCwwLDAsMzAuNzgsMTIuNzZaTTI5LDI3LjE5SDkuODJWMjQuNDRsMy02Ljg3LDQuNDIsNS41LDQuMTYtNC4yNiw1LjM0LTEuOTNMMjksMjJaIi8+Cjwvc3ZnPg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 427
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210809T133329Z
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20210809T133330:637641128103019885Z"

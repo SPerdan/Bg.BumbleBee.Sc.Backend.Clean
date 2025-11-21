@@ -1,0 +1,22 @@
+﻿---
+ID: "36a09efb-779d-4ae9-90af-b8f1495c3117"
+Parent: "9e2ad14a-e396-4d17-a088-119815c5762d"
+Template: "f015f1ec-bfe9-4889-9f2f-7b24393e64a7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Readers/Common/Null String Value Reader
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: BG.Foundation.DataExchange.Converters.DataAccess.Readers.CustomNullStringValueReader, BG.Foundation.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210120T063631Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

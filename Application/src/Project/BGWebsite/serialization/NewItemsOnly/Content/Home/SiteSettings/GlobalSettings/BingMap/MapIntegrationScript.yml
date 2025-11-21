@@ -1,0 +1,27 @@
+﻿---
+ID: "7ad2d7bd-fa7a-4a36-9119-4468c57cef3c"
+Parent: "e8890277-c2d2-4261-a358-ea11a80f7c79"
+Template: "d05b38ef-0bc6-4392-b33f-fe13ed0bb5a8"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/BingMap/MapIntegrationScript
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200917T102105Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script src="https://www.bing.com/api/maps/mapcontrol?key=An1zkUFsNx8blPuBBm6RM5_fs7QDq1NjKo2qmM0PLgver-ZHzi5Ean5yxQ_gdKN2&callback=initBingMap" async defer ></script>

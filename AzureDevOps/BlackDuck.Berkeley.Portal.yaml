@@ -1,0 +1,109 @@
+name: $(build-phase).$(build-milestone).$(build-sprint)$(Rev:.r)
+
+schedules:
+  - cron: "0 21 * * 2"
+    displayName: Weekly Tuesday at Noon Run
+    branches:
+      include:
+        - develop
+    always: true
+
+trigger:
+  branches:
+    exclude:
+      - "*"
+
+pool:
+  name: LocalMachine
+
+variables:
+  - group: BuildVersion
+  - name: bd-version
+    value: 1.0
+
+jobs:
+  - job: Job_1
+    displayName: Run tools
+    workspace:
+      clean: all
+    steps:
+      - checkout: self
+      # - powershell: |
+      #     cd $(Build.SourcesDirectory)
+      #     git init
+      #     git config core.sparsecheckout true
+      #     Set-Content .git\info\sparse-checkout "Application/*" -Encoding Ascii
+      #     git remote remove origin
+      #     git remote add -f origin https://$(System.AccessToken)@dev.azure.com/BerkeleyGroupDevOps/Digital-Web-and-Apps/_git/Bg.BumbleBee.Sc.Backend
+      #     git pull origin $(Build.SourceBranch)
+      #   displayName: 'Get only Application directory'
+      #   env:
+      #     SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+      - task: DownloadSecureFile@1
+        name: SitecoreLicense
+        displayName: "Download Sitecore License"
+        inputs:
+          secureFile: "licenseXPScaled.xml"
+
+      - pwsh: New-Item -ItemType Directory -Name lib -Path $(Build.SourcesDirectory)/Application/ -ErrorAction SilentlyContinue
+        displayName: Create Sitecore License directory
+
+      - pwsh: Copy-Item -Path $(Agent.TempDirectory)\licenseXPScaled.xml -Destination '$(Build.SourcesDirectory)\Application\lib\licenseXPScaled.xml'
+        displayName: Copy Sitecore License file
+
+      - task: DeleteFiles@1
+        displayName: "Delete package-lock.json"
+        inputs:
+          SourceFolder: "$(Build.SourcesDirectory)/Application"
+          Contents: "package-lock.json"
+
+      - task: UseNode@1
+        displayName: "Use Node 10"
+
+      - task: Npm@1
+        displayName: "npm install"
+        inputs:
+          workingDir: "$(Build.SourcesDirectory)/Application"
+          verbose: true
+
+      - task: PowerShell@1
+        displayName: "Show contents of package-lock.json"
+        inputs:
+          scriptType: inlineScript
+          arguments: '-Path ''$(Build.SourcesDirectory)\Application\package-lock.json'''
+          inlineScript: |
+            param ([string] $Path)
+            if ((-not [System.String]::IsNullOrEmpty($Path)) -and (Test-Path -Path $Path -PathType Leaf)) {
+                Get-Content -Path $Path
+            }
+
+      - task: NuGetCommand@2
+        displayName: "NuGet restore"
+        inputs:
+          command: "restore"
+          restoreSolution: "Application/BG.BumbleBee.SC.sln"
+          feedsToUse: "config"
+          nugetConfigPath: "Application/nuget.config"
+          verbosityRestore: "Normal"
+
+      - task: Gulp@0
+        displayName: Run Gulp CI
+        inputs:
+          gulpFile: "$(Build.SourcesDirectory)/Application/gulpfile-ci.js"
+          arguments: '--artifactDirectory "$(Build.ArtifactStagingDirectory)" --buildConfiguration "$(Build.Configuration)" --loglevel -LLLL'
+
+      - powershell: >
+          powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12';
+          irm https://detect.synopsys.com/detect.ps1?$(Get-Random) | iex; detect" 
+          --blackduck.url=https://blackduckhub.endava.net 
+          --blackduck.api.token=$(bd-token) 
+          --blackduck.trust.cert=true
+          --insecure
+          --detect.source.path=$(Build.SourcesDirectory)/Application
+          --detect.project.name=BerkeleyGroup\Sitecore 
+          --detect.project.version.name=$(Build.BuildNumber)
+          # --detect.bom.aggregate.remediation.mode=DIRECT
+        displayName: Run BlackDuck Scan
+        env:
+          BD_TOKEN: $(bd-token)

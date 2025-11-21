@@ -1,0 +1,22 @@
+﻿---
+ID: "dc10ae1e-564d-4fd0-a0b9-033145278ce7"
+Parent: "647be8e2-569a-44e8-8724-eaa3737ff7d7"
+Template: "6f7375cc-9942-4e30-8c63-95281b69c65f"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Sitecore/Collection/Collection Marketing Name in Sitecore Collection
+DB: master
+SharedFields:
+- ID: "a011c1d5-1c40-4420-8592-d0ce0306e0dd"
+  Hint: Field
+  Value: "{07CAC197-667A-4132-B478-822F6FA4BAFF}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T124853Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

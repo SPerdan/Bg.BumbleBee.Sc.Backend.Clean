@@ -1,0 +1,26 @@
+﻿---
+ID: "cf958ad3-f825-4b95-8066-5857ce6ae04b"
+Parent: "28a6e17b-4089-41ea-88f8-c76fabc345a9"
+Template: "60f1f44e-03fe-4298-bfae-aee700929101"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/HomeviewsBanner/HomeviewsBanner
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241129T152254Z
+    - ID: "5c001956-b108-4637-82e1-93514cfba2c9"
+      Hint: StarsLogo
+      Value: |
+        <image mediaid="{54C925F9-47BE-46C4-A89E-15F74CEC40FC}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "697e3444-7052-4bd4-8d9d-d0fc1d2ae6d3"
+      Hint: BrandLogo
+      Value: |
+        <image mediaid="{BB243DD7-8EDA-40D4-B8F8-2B17B8C3A558}" />

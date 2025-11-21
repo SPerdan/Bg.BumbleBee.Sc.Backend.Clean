@@ -1,0 +1,36 @@
+﻿---
+ID: "75df4ef6-f00f-49a9-99f0-c66a602b31fb"
+Parent: "9635f877-1d09-4c97-9f33-5f81a3c5a511"
+Template: "9635f877-1d09-4c97-9f33-5f81a3c5a511"
+Path: /sitecore/templates/Feature/NewsAndInsights/RssNewsFeedPage/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{98C22BDB-99CC-40A7-B8C5-1FE295236630}">
+        <r
+          id="{F0887C1F-BC22-46C9-BA64-94CDAA194DD8}"
+          ph="phXML"
+          uid="{FF47F201-C97A-4291-96D8-65A6E8548C77}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200427T125620Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

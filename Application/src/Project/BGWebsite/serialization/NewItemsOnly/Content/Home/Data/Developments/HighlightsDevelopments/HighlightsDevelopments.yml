@@ -1,0 +1,26 @@
+﻿---
+ID: "af86c26e-8c92-4630-8459-227a60a0d34d"
+Parent: "d5163357-2b62-4c62-8c42-1cd031cadb23"
+Template: "bad5b6c7-630f-4493-af98-ed2eb3922074"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/HighlightsDevelopments/HighlightsDevelopments
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201028T101235Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "f01e3643-2329-4461-b0dd-19d6e5354110"
+      Hint: Developments List
+      Type: Treelist
+      Value: |
+        {F2CA3AF2-E2F2-4ECA-A3DF-EF9854BB4569}
+        {5CA0B682-DA10-4217-B394-36BF59ABCD0F}
+        {F3052029-2C62-4F47-AC87-02E0C690B387}
+        {DF1077A0-E7CF-4A53-B872-231882AD6989}

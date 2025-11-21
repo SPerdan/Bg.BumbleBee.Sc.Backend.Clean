@@ -1,0 +1,25 @@
+﻿---
+ID: "1aa9a3a9-c3d3-4b73-b80f-81af773867ad"
+Parent: "c6907d18-4827-47e2-889c-abbc494c85a9"
+Template: "c6907d18-4827-47e2-889c-abbc494c85a9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Resolve Marketing Definition from Repository Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Local.Converters.PipelineSteps.ResolveMarketingDefinitionFromRepositoryStepConverter, Sitecore.DataExchange.Providers.XConnect.Local
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.Local.Processors.PipelineSteps.ResolveMarketingDefinitionFromRepositoryStepProcessor, Sitecore.DataExchange.Providers.XConnect.Local
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170518T122552Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

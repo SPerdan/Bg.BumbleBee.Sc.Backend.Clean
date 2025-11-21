@@ -1,0 +1,25 @@
+﻿---
+ID: "1ee05f6c-ef78-43e1-b907-e61cc29feeb2"
+Parent: "ba53e604-82f3-4652-9207-a4602d554280"
+Template: "ba53e604-82f3-4652-9207-a4602d554280"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Conditions/Entity Facet Property Value Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.FilterExpressions.EntityFacetPropertyValueExpressionConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "a80d1399-8451-4db6-88b8-d3707c9803ec"
+  Hint: ConditionOperator
+  Value: "{BA6E2187-9063-4503-9820-D2258AEF1615}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170522T083701Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

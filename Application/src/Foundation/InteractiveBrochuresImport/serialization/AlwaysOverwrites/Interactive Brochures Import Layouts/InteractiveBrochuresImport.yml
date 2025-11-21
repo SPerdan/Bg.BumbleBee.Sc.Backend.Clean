@@ -1,0 +1,14 @@
+﻿---
+ID: "1eb61b73-c8f9-4aaf-b95f-910dace5b66e"
+Parent: "a41ce2ef-51cd-400f-8436-07d56a10c01f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/layout/Layouts/Foundation/InteractiveBrochuresImport
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210311T095309Z

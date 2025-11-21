@@ -1,0 +1,41 @@
+﻿---
+ID: "b7c08374-0f52-4e63-bdfa-c16b2c6dfb20"
+Parent: "57c736a4-09bc-4476-8b18-cf44384fdf5d"
+Template: "60615f8d-2c83-44a0-9705-676911530d9f"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T114605Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "b2166dc5-80b1-490e-96dc-69bfcecbe593"
+      Hint: CSS
+      Value: |
+        <!-- bundle custom css -->
+        <link rel="preload" as="style" href="/Assets/css/stylesMicrosites.min.css?v={assetVersion}" />
+        <!-- end main css --> 
+        <!-- bundle css for vendors-->
+        <link rel="preload" as="style" href="/Assets/css/bundle-microsites-vendors.min.css?v={assetVersion}" />
+        
+        <link rel="stylesheet" href="/Assets/css/stylesMicrosites.min.css?v={assetVersion}" />
+        <link rel="stylesheet" href="/Assets/css/bundle-microsites-vendors.min.css?v={assetVersion}"/>
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script src="/Assets/scripts/bundle-microsites-vendors-min.js?v={assetVersion}"></script>
+        <script src="/Assets/scripts/bundle-microsites-min.js?v={assetVersion}"></script>
+        <script>
+        if(document.getElementById('mp-menu')){
+        new mlPushMenu(document.getElementById('mp-menu'), document.getElementById('trigger'), {
+        type: 'cover'
+        });
+        }
+        </script>

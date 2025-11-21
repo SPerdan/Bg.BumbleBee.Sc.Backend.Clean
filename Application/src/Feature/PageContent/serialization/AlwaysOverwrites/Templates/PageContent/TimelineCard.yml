@@ -1,0 +1,29 @@
+﻿---
+ID: "d8168af1-c5a9-4553-aff4-2e5df6bed4ce"
+Parent: "83901f28-123b-47e1-881d-ee0ce6ead8e1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/TimelineCard
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/calendar_clock.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {6985F1A2-A757-43A9-A540-4CC13E207A9B}
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {0E92A1CA-CDED-4DF8-A051-ED2FB6E3A52C}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{48849C6F-6A11-4793-92CE-D19CA269F9DE}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210301T143949Z

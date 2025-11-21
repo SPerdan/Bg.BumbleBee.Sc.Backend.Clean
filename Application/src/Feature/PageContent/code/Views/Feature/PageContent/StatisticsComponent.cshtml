@@ -1,0 +1,86 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Extensions
+@using Sitecore.Shell
+
+@model BG.Feature.PageContent.Models.StatisticsComponentModel
+
+@{
+    string imageUrl = string.Empty;
+    string style = string.Empty;
+    if (!Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        if (Model.BackgroundImageItem != null)
+        {
+            imageUrl = MediaItemHelper.GetMediaUrl(Model.BackgroundImageItem);
+            style = string.Format("background-size: cover; background-repeat: no-repeat; background-position: center;");
+        }
+    }
+}
+
+<div sc-test="statistics-component" class="statistic-component @Model.Theme" style="@style" data-background-image="@imageUrl" >
+    @if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        @Html.Sitecore().Field(Templates.Statistics.Fields.Image.ToString(), Model)
+    }
+    <div class="main-container">
+        <ul class="controls" aria-label="Carousel Navigation">
+            <li class="prev icon-chevron-right" data-controls="prev" title="@DictionaryHelper.Dictionary("/Previous", "Previous")">
+            </li>
+            <li class="next icon-chevron-left" data-controls="next" title="@DictionaryHelper.Dictionary("/Next", "Next")">
+            </li>
+        </ul>
+
+        @{
+            if (!Model.StatisticsComponentTiles.Any())
+            {
+                if (Sitecore.Context.PageMode.IsExperienceEditor)
+                {
+                    @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+                }
+            }
+            else
+            {
+                <div class="statistic-wrapper">
+
+                    @foreach (var item in Model.StatisticsComponentTiles)
+                    {
+                        if (Sitecore.Context.PageMode.IsExperienceEditor)
+                        {
+                            <div class="statistic-item">
+                                <h2 class="number">
+                                    @Html.Sitecore().Field(Templates.StatisticsTile.Fields.Text.ToString(), item)
+                                </h2>
+                                <div class="description">
+                                    <p>
+                                        @Html.Sitecore().Field(Templates.StatisticsTile.Fields.DescriptionText.ToString(), item)
+                                    </p>
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            if (!string.IsNullOrWhiteSpace(item.Fields[Templates.StatisticsTile.Fields.Text].Value) ||
+                                !string.IsNullOrWhiteSpace(item.Fields[Templates.StatisticsTile.Fields.DescriptionText].Value))
+                            {
+                                <div class="statistic-item">
+                                    <h2 class="number">
+                                        @Html.Sitecore().Field(Templates.StatisticsTile.Fields.Text.ToString(), item)
+                                    </h2>
+                                    <div class="description">
+                                        <p>
+                                            @Html.Sitecore().Field(Templates.StatisticsTile.Fields.DescriptionText.ToString(), item)
+                                        </p>
+                                    </div>
+                                </div>
+                            }
+                        }
+                    }
+                </div>
+            }
+        }
+    </div>
+</div>

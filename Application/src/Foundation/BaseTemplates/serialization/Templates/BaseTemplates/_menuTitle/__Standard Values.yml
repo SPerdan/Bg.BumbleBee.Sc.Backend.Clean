@@ -1,0 +1,21 @@
+﻿---
+ID: "a9e50393-164c-42b3-8be7-bb4a3da964bf"
+Parent: "31e276ec-bad2-4698-bf41-f3bc36cc0835"
+Template: "31e276ec-bad2-4698-bf41-f3bc36cc0835"
+Path: /sitecore/templates/Foundation/BaseTemplates/_menuTitle/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: $name
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200409T081713Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

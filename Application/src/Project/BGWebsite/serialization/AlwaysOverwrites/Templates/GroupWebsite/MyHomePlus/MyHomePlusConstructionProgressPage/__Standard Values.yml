@@ -1,0 +1,113 @@
+﻿---
+ID: "dff4baa5-25f2-4092-b54e-d1fdd5566723"
+Parent: "a019991e-13cf-4711-a8b5-275fc8746b38"
+Template: "a019991e-13cf-4711-a8b5-275fc8746b38"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusConstructionProgressPage/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{00B0EF40-940B-4B4D-891C-5F7C040E5EA6}"
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B20890F7-1808-454C-B3F4-C8475814FE9F}">
+        <p
+          uid="{E53AA55D-FEB2-44F5-87B7-DC313EAB2707}"
+          key="mhpHeader"
+          md="{57A3B47B-0DE4-4887-A207-2781A62ED0B8}" />
+        <p
+          uid="{BFD92E6B-2321-42B6-967D-5B4FC248378D}"
+          key="mhpFooter"
+          md="{E50CF832-4D20-4722-ACA5-F18DCA3E30ED}" />
+        <p
+          uid="{D444674D-E7BD-431C-8760-A2FA6A3EB10B}"
+          key="mhpMain"
+          md="{FB39C68E-7B2E-4CAB-855E-022B19ADA75F}" />
+        <p
+          uid="{71AE772E-44AD-4CB9-A7A6-01308234E07C}"
+          key="phCentered"
+          md="{584B6492-CC4F-4466-89B9-3D26208A8333}" />
+        <r
+          id="{1A19D4CC-9D5E-4702-AC94-8F6A7B8B626F}"
+          ph="mhpTheme"
+          uid="{ADF72908-F0BB-4446-9424-87CA8243FA2D}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="mhpHeader"
+          uid="{E3476D7C-9F59-456A-9C2F-642AD14B77A0}" />
+        <r
+          ds="{00F51FEB-233C-4909-9F12-6739E3895CFE}"
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          par=""
+          ph="/mhpHeader/phLogo"
+          uid="{66976B28-157B-4918-85DC-2C0BC31B6D54}" />
+        <r
+          ds="{157B39D7-CF88-4BB5-A3BA-E1CC4B0B1160}"
+          id="{F8D39080-FBDB-4E2D-B5C9-83618F6F3136}"
+          par=""
+          ph="/mhpHeader/phMyHome"
+          uid="{9D053E54-A580-4D9F-A841-E5666D80A64A}" />
+        <r
+          ds="{471B80E6-9387-4D30-A3A7-A6A65359ACBC}"
+          id="{BE63AB9B-1AB4-4269-8172-33FAF4084725}"
+          par=""
+          ph="/mhpHeader/phMyHome"
+          uid="{10161C46-727F-4497-8338-556BE974B448}" />
+        <r
+          ds="{37C0C374-8EA8-4650-9664-9C7235A6E4E6}"
+          id="{4E9E3125-D4FF-4F66-BBDD-003543E9BFCD}"
+          par="Display On Desktop=1"
+          ph="mhpMain"
+          uid="{26BDB170-FE4C-46B2-AB6E-0A3FCF5CC502}" />
+        <r
+          id="{29408A09-7418-4D90-BD7A-920A83D320F7}"
+          ph="mhpMain"
+          uid="{DB149648-BCBC-4A09-B4A9-9AEE9B0D3358}" />
+        <r
+          id="{5A6C1D49-962E-4BD6-AE5C-324933D3FE73}"
+          ph="mhpMain"
+          uid="{A0530D41-CE8F-4C6B-A79C-0A73CF53BAEC}" />
+        <r
+          id="{06833951-9DA1-4633-9879-600E028FB220}"
+          ph="mhpMain"
+          uid="{4FABC209-D436-45EE-8262-C7C25F8349D0}" />
+        <r
+          ds="{A3A0264F-5396-4881-A0AD-ABF5ADB883DE}"
+          id="{4D51552D-E9FC-4D3A-8DF3-BCCB5C1E3EBE}"
+          par=""
+          ph="mhpFooter"
+          uid="{4E825D5F-00C7-4C5D-880B-C247B96FCBD9}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          par=""
+          ph="/mhpFooter/phFooterNavigation"
+          uid="{6F441346-817E-4AF6-82C3-B294A2CFFE1A}" />
+        <r
+          id="{B6581BE1-E27B-424F-B519-75C28BE6340E}"
+          ph="/mhpMain/phCentered-{4FABC209-D436-45EE-8262-C7C25F8349D0}-0"
+          uid="{B446C568-7EE0-42AB-A922-F7C65500C5D4}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T082753Z
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: $name

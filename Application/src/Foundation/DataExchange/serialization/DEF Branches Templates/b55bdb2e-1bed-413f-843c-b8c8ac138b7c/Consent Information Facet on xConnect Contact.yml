@@ -1,0 +1,25 @@
+﻿---
+ID: "a7454bbd-66c7-4a2f-8b31-6f351d1b79df"
+Parent: "b55bdb2e-1bed-413f-843c-b8c8ac138b7c"
+Template: "40c62e1a-4985-49bc-bbe6-aef11228151a"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Contact/Consent Information Facet on xConnect Contact
+DB: master
+SharedFields:
+- ID: "19e74327-edb8-4aa8-b696-ff88f096310b"
+  Hint: FacetDefinition
+  Value: "{E298A470-F684-401B-0DF2-4E54AC2FDE1D}"
+- ID: "c43a22d0-f73e-4b09-af5e-84e346ec515b"
+  Hint: MappingSet
+  Value: "{285262F9-04E0-4B1A-A57E-0BBC3C0069ED}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171004T183920Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

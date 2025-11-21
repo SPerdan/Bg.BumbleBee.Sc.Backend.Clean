@@ -1,0 +1,8 @@
+﻿@using BG.Feature.Navigation
+@model Sitecore.Data.Items.Item
+
+    @Html.Sitecore().BeginField(Templates.NavigationSettings.Fields.LinkID.ToString(), Model, new {haschildren=true, @class="nav-item"})
+    @Html.Sitecore().Field(Templates.NavigationSettings.Fields.ImageID.ToString(), Model, new { @class = "img--responsive berkeley-group-svg" })
+    @Html.Sitecore().EndField()
+
+

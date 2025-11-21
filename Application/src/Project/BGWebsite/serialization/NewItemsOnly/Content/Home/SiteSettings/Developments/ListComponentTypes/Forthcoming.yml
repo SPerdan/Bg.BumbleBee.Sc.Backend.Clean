@@ -1,0 +1,21 @@
+﻿---
+ID: "2d615318-88eb-4ce8-a1da-d63dcfc23751"
+Parent: "de22faf3-65a7-482e-b9d3-b2a9b139c29d"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Developments/ListComponentTypes/Forthcoming
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200803T093449Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: Forthcoming

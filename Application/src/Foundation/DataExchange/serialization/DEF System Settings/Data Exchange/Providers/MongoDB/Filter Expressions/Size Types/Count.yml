@@ -1,0 +1,18 @@
+﻿---
+ID: "43b20e29-4531-4a3c-b8b9-8f1bbba3a0ee"
+Parent: "2d8782a5-17d8-4575-ac22-0ee5865a86ea"
+Template: "2f1034de-9d85-46ba-9cfc-8166117ae8b0"
+Path: /sitecore/system/Settings/Data Exchange/Providers/MongoDB/Filter Expressions/Size Types/Count
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170810T150651Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

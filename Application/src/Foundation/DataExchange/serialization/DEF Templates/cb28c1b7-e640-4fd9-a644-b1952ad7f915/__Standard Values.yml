@@ -1,0 +1,18 @@
+﻿---
+ID: "ad035dba-dd5e-4c68-b3bf-5401993ae95e"
+Parent: "cb28c1b7-e640-4fd9-a644-b1952ad7f915"
+Template: "cb28c1b7-e640-4fd9-a644-b1952ad7f915"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Folders/Folders for Verification/xConnect JSON Contract Resolvers Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T101419Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,14 @@
+﻿---
+ID: "b314e12d-831f-4893-ac8d-9b6205e82b31"
+Parent: "8df96461-8066-42f1-8713-723fa1f59cf7"
+Template: "8df96461-8066-42f1-8713-723fa1f59cf7"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Value Writers Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T072740Z

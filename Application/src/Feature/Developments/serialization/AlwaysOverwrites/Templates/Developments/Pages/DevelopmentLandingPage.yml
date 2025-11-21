@@ -1,0 +1,30 @@
+﻿---
+ID: "63fd6b81-a899-48d6-970d-21e5173a6271"
+Parent: "4c451140-ded9-4f8a-8bc9-f275f092b0d7"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/Pages/DevelopmentLandingPage
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {0AFCF919-6ACB-4AE5-BFD7-2BE39E87645D}
+    {76FA0D8E-5E4B-4E77-B2FB-E134D6D09751}
+    {A427A9E9-8BE6-4845-A16C-0AC8D4B1C283}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{8AFF8969-FD29-40B0-90E2-52AA0B7661F7}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210610T123907Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "6477d5c1-5755-4119-9674-81a21fb62d84"
+Parent: "b3435676-de30-4835-bdfb-ca6ed2869ea4"
+Template: "13303c94-a0c4-453d-9bb0-695be0ad65b4"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/SQL/Staging Database Table/Batch Id column in Staging Database Table
+DB: master
+SharedFields:
+- ID: "82e0bc14-7c91-4486-903a-74c6b449650c"
+  Hint: Column
+  Value: "{46FC337D-6FB6-432C-9E37-981C09B1CE26}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T095732Z

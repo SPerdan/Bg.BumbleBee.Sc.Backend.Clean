@@ -1,0 +1,19 @@
+﻿---
+ID: "9feebe28-d9cf-44d8-a01e-f041f3b3d43d"
+Parent: "48f7e46e-0841-405c-bc94-10dd0db7d71a"
+Template: "075c4fbd-f54e-4e6d-bd54-d49bda0913d8"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipeline Batches/Dynamics Contacts to xConnect Sync
+DB: master
+SharedFields:
+- ID: "9061beea-df25-4b2b-a698-3f5b4e867d18"
+  Hint: Pipelines
+  Type: Treelist
+  Value: "{0658BE16-74F5-48F2-BC05-AF4E714965EC}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T032903Z

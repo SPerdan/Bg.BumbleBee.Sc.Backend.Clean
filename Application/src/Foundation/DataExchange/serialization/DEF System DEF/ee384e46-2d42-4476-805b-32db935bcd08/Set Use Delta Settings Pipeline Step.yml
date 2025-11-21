@@ -1,0 +1,31 @@
+﻿---
+ID: "d4731a20-1c20-4716-bb57-086e1d00f822"
+Parent: "ee384e46-2d42-4476-805b-32db935bcd08"
+Template: "e2f11ae2-6c89-411c-879f-9ffbcab98c90"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics Development to Sitecore Sync Pipeline/Read Development from Dynamics Pipeline/Set Use Delta Settings Pipeline Step
+DB: master
+SharedFields:
+- ID: "310a89e0-9a72-497b-8e28-e0523bfb89ac"
+  Hint: Offset
+  Value: "-1"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: BG.Foundation.DataExchange.SetUseDeltaSettingsPipelineStep.SetUseDeltaSettingsPipelineStepProcessorEx, BG.Foundation.DataExchange
+- ID: "cac1d3bf-041f-46e8-abe1-74701e54554e"
+  Hint: ContextValueReader
+  Value: "{4D88677B-597D-43F7-91D0-FA097E2A6656}"
+- ID: "cba1e09b-2b35-4165-a7f8-6300e7bce2b5"
+  Hint: Operator
+  Value: OnOrAfterSelectedDate
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200626T125856Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

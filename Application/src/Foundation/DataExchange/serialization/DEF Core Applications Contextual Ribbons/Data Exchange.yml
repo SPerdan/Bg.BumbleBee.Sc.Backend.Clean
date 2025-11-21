@@ -1,0 +1,25 @@
+﻿---
+ID: "3f3e933e-df5c-4347-98e2-c1b7a80e37ee"
+Parent: "e9690d91-e157-4ab0-8bbd-0af2098a6ce5"
+Template: "3a1a3b48-3434-4e5a-8f05-ad6e1687d888"
+Path: /sitecore/content/Applications/Content Editor/Ribbons/Contextual Ribbons/Data Exchange
+DB: core
+SharedFields:
+- ID: "77280bfa-35a9-4f0a-9642-d5c8b21c9eae"
+  Hint: Sticky Chunk
+  Value: "{42F1FD88-20E3-42BD-9217-A9468F115928}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1000
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160308T162517Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

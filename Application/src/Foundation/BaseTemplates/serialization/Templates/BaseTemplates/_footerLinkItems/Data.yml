@@ -1,0 +1,14 @@
+﻿---
+ID: "eefda379-621d-45dd-abc4-7c6b9ecc501b"
+Parent: "ec3f533d-e1c7-4cff-bcf6-ca876ce99988"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_footerLinkItems/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200217T090835Z

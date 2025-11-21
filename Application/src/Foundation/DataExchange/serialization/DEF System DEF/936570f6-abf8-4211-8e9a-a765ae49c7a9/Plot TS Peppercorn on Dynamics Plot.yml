@@ -1,0 +1,21 @@
+﻿---
+ID: "605ad012-4f94-41ed-807d-5ad93d67a7e5"
+Parent: "936570f6-abf8-4211-8e9a-a765ae49c7a9"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics/Plot/Plot TS Peppercorn on Dynamics Plot
+DB: master
+SharedFields:
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: new_groundrentpeppercorn
+- ID: "af18b76d-a9c5-4ea6-a4ea-1c9bd50d14b6"
+  Hint: ValueType
+  Value: "{27372ADF-79D6-42ED-8F50-67E584385094}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230224T114643Z

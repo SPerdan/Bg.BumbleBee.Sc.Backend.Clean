@@ -1,0 +1,18 @@
+﻿---
+ID: "b2f7b6ba-5ef1-4bbb-9716-de0e1555e476"
+Parent: "0ebdc817-3297-4c1f-9c68-c0d3462ea4ce"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/Forms/GDPR form/Page/Section/Section/Submit Button/SubmitActions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210706T083527Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

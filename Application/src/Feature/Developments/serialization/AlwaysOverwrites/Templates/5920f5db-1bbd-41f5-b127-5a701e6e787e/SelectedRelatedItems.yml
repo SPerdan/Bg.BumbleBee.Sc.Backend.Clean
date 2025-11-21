@@ -1,0 +1,28 @@
+﻿---
+ID: "99b10559-5d9b-4432-bd33-9a7438acf5e5"
+Parent: "5920f5db-1bbd-41f5-b127-5a701e6e787e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/Developments/Marketing/Emails/SettingItemEmailTracking/Data/SelectedRelatedItems
+DB: master
+SharedFields:
+- ID: "1eb8ae32-e190-44a6-968d-ed904c794ebf"
+  Hint: Source
+  Value: "StartSearchLocation={B701850A-CB8A-4943-B2BC-DDDB1238C103}&TemplateFilter={6ABEE1F2-4AB4-47F0-AD8B-BDB36F37F64C}&PageSize=10"
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Multilist with Search
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241104T144136Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

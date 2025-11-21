@@ -1,0 +1,14 @@
+﻿---
+ID: "171cf9ff-2c95-416a-8339-8fb6fe2aceed"
+Parent: "b901ef59-eae8-417a-bf9b-17970cf71e53"
+Template: "b7e30777-e37b-4712-a9f8-763d48843c87"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170824T030402Z

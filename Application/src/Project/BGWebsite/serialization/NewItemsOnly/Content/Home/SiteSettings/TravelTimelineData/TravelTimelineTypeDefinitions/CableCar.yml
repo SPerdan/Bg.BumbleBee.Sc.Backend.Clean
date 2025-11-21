@@ -1,0 +1,14 @@
+﻿---
+ID: "efacbd3f-3c5b-4ed6-a22e-ddcccc0a8c16"
+Parent: "d6b5c7d0-06de-4041-aa22-bf1a991331fb"
+Template: "56a2aff9-ef61-4b86-8855-303d6fdcf2ed"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/TravelTimelineData/TravelTimelineTypeDefinitions/CableCar
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230531T135711Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "6713c860-a4b7-4df4-843e-12a7da38775b"
+Parent: "e88f73e0-8d84-4dfc-832e-2188e62747e5"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Foundation/BumbleBeeScSettings/SystemRenderingThumbnail/Brand
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200325T072059Z

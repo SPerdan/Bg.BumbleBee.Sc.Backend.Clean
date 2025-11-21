@@ -1,0 +1,32 @@
+﻿---
+ID: "532924df-2016-47de-90f2-c8aa8ec9e3bd"
+Parent: "e8d28335-2421-4c5c-ab9c-ccc3c9a46a6e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusConstructionProgress/Data Filtering/Filter Articles By
+DB: master
+SharedFields:
+- ID: "074f44ca-359a-4c13-b3aa-4a6be2a675b1"
+  Hint: Validation
+  Value: .
+- ID: "1eb8ae32-e190-44a6-968d-ed904c794ebf"
+  Hint: Source
+  Value: "query:./ancestor-or-self::*[@@templateId='{60615F8D-2C83-44A0-9705-676911530D9F}']/Home/SiteSettings/MyHomePlus/ConstructionProgressArticleFilters/*"
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Droplink
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Fields:
+  - ID: "b12e4906-b96b-495e-b343-cd2e92dc6347"
+    Hint: ValidationText
+    Value: |
+      "Filter Articles By" field is required!
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T082411Z

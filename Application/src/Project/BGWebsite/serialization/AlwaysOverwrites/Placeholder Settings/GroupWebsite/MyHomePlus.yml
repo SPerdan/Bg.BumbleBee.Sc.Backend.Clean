@@ -1,0 +1,18 @@
+﻿---
+ID: "956b4b25-9d07-4a20-b20a-2901d92df19c"
+Parent: "3e070598-4ef9-46ce-b0d4-bfbb10f5aaf8"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/layout/Placeholder Settings/Project/GroupWebsite/MyHomePlus
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210301T125952Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "25682472-9f53-4452-a786-02df595194ae"
+Parent: "6e2c17a8-d9b7-49b0-9461-a582a0917d4f"
+Template: "51584883-f27f-4094-94d1-06fa7370f657"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Providers/Dynamics/Dynamics Gender Description to Code Reader
+DB: master
+SharedFields:
+- ID: "6b0ac486-dd95-43d9-b408-4838ab64029e"
+  Hint: CodeDefinitionSet
+  Value: "{C788FC67-728D-40D1-9087-E4BCE2709B28}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171110T143442Z

@@ -1,0 +1,317 @@
+﻿---
+ID: "a6d6f3fd-3ee2-4239-9f73-51b08393442b"
+Parent: "f97ef05a-4ebb-47d7-a381-88ba4a1072f6"
+Template: "72b4e510-e68a-472c-97d6-9e2255c75f83"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/searches-and-alerts"
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{1BAEB1CE-1539-498F-B86B-400C65106E10}"
+          p:after="r[@uid='{BF375602-0032-4347-99C7-150817DF2F4C}']" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{6B60251E-AF82-4054-96E7-4FFEAFE65680}"
+              p:after="p[@uid='{2730FE92-E2D2-41A1-A4CF-0B10E3AD210E}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{45D82CD3-8DD2-4D4F-AB87-CD723908393E}-0" />
+            <r
+              uid="{68060772-9DFD-41C8-A930-9588BA200F2C}"
+              p:after="r[@uid='{6B60251E-AF82-4054-96E7-4FFEAFE65680}']"
+              s:ds="{456A8245-E4EF-4AAA-A935-0806345A6EBD}"
+              s:id="{CD3D644B-8B96-4C8B-9B00-E7335F73E4DC}"
+              s:ph="/phMain/phCentered-{B2F5387E-00BC-43AB-B3AD-A982577240A2}-0" />
+            <r
+              uid="{45D82CD3-8DD2-4D4F-AB87-CD723908393E}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B2F5387E-00BC-43AB-B3AD-A982577240A2}"
+              p:after="r[@uid='{45D82CD3-8DD2-4D4F-AB87-CD723908393E}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Searches & alerts
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210317T101209Z
+    - ID: "47101b27-5597-40a3-91de-a464f03e60e7"
+      Hint: Menu Icon
+      Value: |
+        <image mediaid="{00F6E545-5661-437B-86A4-187C90CA2E5B}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\jamesp
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Searches & alerts | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Searches & Alerts
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{6B60251E-AF82-4054-96E7-4FFEAFE65680}"
+              p:after="p[@uid='{2730FE92-E2D2-41A1-A4CF-0B10E3AD210E}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{45D82CD3-8DD2-4D4F-AB87-CD723908393E}-0" />
+            <r
+              uid="{68060772-9DFD-41C8-A930-9588BA200F2C}"
+              p:after="r[@uid='{6B60251E-AF82-4054-96E7-4FFEAFE65680}']"
+              s:ds="{456A8245-E4EF-4AAA-A935-0806345A6EBD}"
+              s:id="{CD3D644B-8B96-4C8B-9B00-E7335F73E4DC}"
+              s:ph="/phMain/phCentered-{B2F5387E-00BC-43AB-B3AD-A982577240A2}-0" />
+            <r
+              uid="{45D82CD3-8DD2-4D4F-AB87-CD723908393E}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B2F5387E-00BC-43AB-B3AD-A982577240A2}"
+              p:after="r[@uid='{45D82CD3-8DD2-4D4F-AB87-CD723908393E}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Searches & alerts
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211027T105542Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "47101b27-5597-40a3-91de-a464f03e60e7"
+      Hint: Menu Icon
+      Value: |
+        <image mediaid="{00F6E545-5661-437B-86A4-187C90CA2E5B}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Searches & alerts | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Searches & Alerts
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211027T105542Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{6B60251E-AF82-4054-96E7-4FFEAFE65680}"
+              p:after="p[@uid='{2730FE92-E2D2-41A1-A4CF-0B10E3AD210E}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{45D82CD3-8DD2-4D4F-AB87-CD723908393E}-0" />
+            <r
+              uid="{68060772-9DFD-41C8-A930-9588BA200F2C}"
+              p:after="r[@uid='{6B60251E-AF82-4054-96E7-4FFEAFE65680}']"
+              s:ds="{456A8245-E4EF-4AAA-A935-0806345A6EBD}"
+              s:id="{CD3D644B-8B96-4C8B-9B00-E7335F73E4DC}"
+              s:ph="/phMain/phCentered-{B2F5387E-00BC-43AB-B3AD-A982577240A2}-0" />
+            <r
+              uid="{45D82CD3-8DD2-4D4F-AB87-CD723908393E}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B2F5387E-00BC-43AB-B3AD-A982577240A2}"
+              p:after="r[@uid='{45D82CD3-8DD2-4D4F-AB87-CD723908393E}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Searches & Alerts
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211109T110833Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "47101b27-5597-40a3-91de-a464f03e60e7"
+      Hint: Menu Icon
+      Value: |
+        <image mediaid="{00F6E545-5661-437B-86A4-187C90CA2E5B}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Searches & alerts | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Searches & Alerts
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211109T110833Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{6B60251E-AF82-4054-96E7-4FFEAFE65680}"
+              p:after="p[@uid='{2730FE92-E2D2-41A1-A4CF-0B10E3AD210E}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{45D82CD3-8DD2-4D4F-AB87-CD723908393E}-0" />
+            <r
+              uid="{68060772-9DFD-41C8-A930-9588BA200F2C}"
+              p:after="r[@uid='{6B60251E-AF82-4054-96E7-4FFEAFE65680}']"
+              s:ds="{456A8245-E4EF-4AAA-A935-0806345A6EBD}"
+              s:id="{CD3D644B-8B96-4C8B-9B00-E7335F73E4DC}"
+              s:par=""
+              s:ph="/phMain/phCentered-{B2F5387E-00BC-43AB-B3AD-A982577240A2}-0" />
+            <r
+              uid="{45D82CD3-8DD2-4D4F-AB87-CD723908393E}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B2F5387E-00BC-43AB-B3AD-A982577240A2}"
+              p:after="r[@uid='{45D82CD3-8DD2-4D4F-AB87-CD723908393E}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Searches & Alerts
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220613T143601Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "47101b27-5597-40a3-91de-a464f03e60e7"
+      Hint: Menu Icon
+      Value: |
+        <image mediaid="{00F6E545-5661-437B-86A4-187C90CA2E5B}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Searches & alerts | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Searches & Alerts
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220613T143601Z
+  - Version: 5
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{6B60251E-AF82-4054-96E7-4FFEAFE65680}"
+              p:after="p[@uid='{2730FE92-E2D2-41A1-A4CF-0B10E3AD210E}']"
+              s:id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+              s:ph="/phMain/phCentered-{45D82CD3-8DD2-4D4F-AB87-CD723908393E}-0" />
+            <r
+              uid="{68060772-9DFD-41C8-A930-9588BA200F2C}"
+              p:after="r[@uid='{6B60251E-AF82-4054-96E7-4FFEAFE65680}']"
+              s:ds="{456A8245-E4EF-4AAA-A935-0806345A6EBD}"
+              s:id="{CD3D644B-8B96-4C8B-9B00-E7335F73E4DC}"
+              s:par=""
+              s:ph="/phMain/phCentered-{B2F5387E-00BC-43AB-B3AD-A982577240A2}-0" />
+            <r
+              uid="{45D82CD3-8DD2-4D4F-AB87-CD723908393E}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B2F5387E-00BC-43AB-B3AD-A982577240A2}"
+              p:after="r[@uid='{45D82CD3-8DD2-4D4F-AB87-CD723908393E}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Searches & Alerts
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220613T144047Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "47101b27-5597-40a3-91de-a464f03e60e7"
+      Hint: Menu Icon
+      Value: |
+        <image mediaid="{00F6E545-5661-437B-86A4-187C90CA2E5B}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Searches & Alerts | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Searches & Alerts
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220613T144047Z

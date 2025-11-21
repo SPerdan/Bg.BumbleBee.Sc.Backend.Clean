@@ -1,0 +1,55 @@
+﻿---
+ID: "4bd785dd-ac64-47b0-8dd4-327cee6192e0"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "07419a67-d189-4180-a119-7750e50cfda4"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/search-results"
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1300
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{FABDC5EF-1492-4F61-83FB-533CFB44CB24}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{4BE44301-4E9D-42D2-ABAE-A807DFE6CDAF}"
+              s:id="{64C1CEDD-17DC-418F-BD10-51BF43EBA853}"
+              s:ph="phMain" />
+            <r
+              uid="{BC3CD494-B100-4609-A36F-34585905116D}"
+              p:after="r[@uid='{FABDC5EF-1492-4F61-83FB-533CFB44CB24}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Search Results
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210317T090759Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AdelaT
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Search Results | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Search Results
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: Search Results

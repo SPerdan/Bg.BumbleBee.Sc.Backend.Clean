@@ -1,0 +1,25 @@
+﻿---
+ID: "533341ab-f3cc-4cc8-b20c-1d407223056c"
+Parent: "59f37069-3118-4151-8c01-5da0ef12cb4e"
+Template: "f5d247e0-80e6-4f31-9921-d30d00b61b3c"
+Path: /sitecore/content/Applications/Content Editor/Gutters/Published Status
+DB: core
+SharedFields:
+- ID: "7a108204-dc61-4d25-a138-fd6f53f48abf"
+  Hint: Type
+  Value: BG.Foundation.BumbleBeeScSettings.Extensions.PublicationStatus, BG.Foundation.BumbleBeeScSettings
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220214T090156Z
+    - ID: "5024402f-0b92-4c13-a7d2-86ed85ff3560"
+      Hint: Header
+      Value: Published Status
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

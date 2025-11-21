@@ -1,0 +1,18 @@
+﻿---
+ID: "bbd2ea78-485d-49f6-b4b5-882f0a8a15e8"
+Parent: "3bfbfb81-3b32-408a-82ca-db602a3c8471"
+Template: "83ae0b7e-ce1b-4a1f-99c7-8564cd062912"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/Dynamics/Filter Expressions
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{46E4BAEC-6D03-403D-9C58-A16B18114D73}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T121236Z

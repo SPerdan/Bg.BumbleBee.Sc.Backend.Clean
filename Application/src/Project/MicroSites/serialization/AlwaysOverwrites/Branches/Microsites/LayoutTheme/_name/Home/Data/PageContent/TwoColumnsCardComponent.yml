@@ -1,0 +1,19 @@
+﻿---
+ID: "08175aa7-a74d-4d27-b30a-a90f29a73296"
+Parent: "679a4303-cdd3-4cf8-bfa8-3cc3ad929d76"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/Data/PageContent/TwoColumnsCardComponent
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{D8B998B1-E4B1-4933-A1FF-15A020CE68C2}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200302T111943Z

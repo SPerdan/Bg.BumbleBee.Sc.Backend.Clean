@@ -1,0 +1,132 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using BG.Feature.Developments.Models
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using Sitecore.Configuration
+
+@model PropertyImageCarousel
+
+@{
+    LinkField media = Model.HeroVideo != null ? Model.HeroVideo.Fields[Templates.Video.Fields.VideoItem] : null;
+    LinkField videoSubtitle = Model.HeroVideo != null ? Model.HeroVideo.Fields[Templates.Video.Fields.VideoSubtitle] : null;
+    ImageField thumbnail = Model.HeroVideo != null ? Model.HeroVideo.Fields[Templates.Video.Fields.Thumbnail] : null;
+
+    var defaultWidth = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemByPath(Settings.GetSetting(Constants.SiteSettings.Video.DefaultWidth));
+    var defaultHeight = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemByPath(Settings.GetSetting(Constants.SiteSettings.Video.DefaultHeight));
+
+    var width = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Width_FieldName, false, defaultWidth[BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value]);
+    var height = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.DisplaySizeSettings.Fields.Height_FieldName, false, defaultHeight[BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value]);
+
+    var ariaLabel = "";
+    var applyOverlay = false;
+    var overlay = "";
+    var autoplay = "";
+    var controls = "";
+    var disablepictureinpicture = "";
+    var loop = "";
+    var muted = "";
+    var playsinline = "";
+    var preloadHTML = "";
+    var displayFallbackMessage = false;
+    var fullViewVideo = false;
+
+    if (Model.HeroVideo != null && media.IsMediaLink)
+    {
+        ariaLabel = Model.HeroVideo.Fields[Templates.Video.VideoControlFields.AriaLabel].Value.ToString();
+        applyOverlay = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Overlay]).Checked;
+        autoplay = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Autoplay]).Checked ? Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Autoplay].Name : "";
+        controls = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Controls]).Checked ? Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Controls].Name : "";
+        disablepictureinpicture = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.DisablePictureInPicture]).Checked ? Model.HeroVideo.Fields[Templates.Video.VideoControlFields.DisablePictureInPicture].Name : "";
+        loop = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Loop]).Checked ? Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Loop].Name : "";
+        muted = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Muted]).Checked ? Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Muted].Name : "";
+        playsinline = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.PlaysInline]).Checked ? Model.HeroVideo.Fields[Templates.Video.VideoControlFields.PlaysInline].Name : "";
+        fullViewVideo = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.FullViewVideo]).Checked;
+
+        if (applyOverlay)
+        {
+            overlay = Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Overlay].Name;
+            controls = "";
+        }
+
+        preloadHTML = "";
+        var preloadGuid = Model.HeroVideo.Fields[Templates.Video.VideoControlFields.Preload].Value.ToString();
+        if (!string.IsNullOrEmpty(preloadGuid))
+        {
+            var preloadValue = BG.Foundation.BumbleBeeScSettings.Extensions.ItemExtensions.GetItemById(new ID(preloadGuid)).Name;
+            preloadHTML = "preload=\"" + preloadValue + "\"";
+        }
+
+        displayFallbackMessage = ((CheckboxField)Model.HeroVideo.Fields[Templates.Video.VideoControlFields.DisplayFallbackMessage]).Checked;
+    }
+}
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+@if (Model != null)
+{
+    if (@fullViewVideo)
+    {
+        @:<div class="fullscreen-video-component themeable">
+            <button type="button" class="slide-down icon-chevron-right" title="@DictionaryHelper.Dictionary("/FullViewVideoButtonToolTitle", "Click or tap to view more information about this development.")"></button>
+    }
+
+          <div sc-test="video-component" class="video-component themeable @overlay">
+              @if (media != null)
+              {
+                  if (media.IsMediaLink)
+                  {
+                      <video aria-label="@ariaLabel"
+                             class="page-movie"
+                             poster="@MediaItemHelper.GetMediaUrl(thumbnail.MediaItem)"
+                             @autoplay
+                             @preloadHTML
+                             @controls
+                             @disablepictureinpicture
+                             @loop
+                             @muted
+                             @playsinline>
+
+                          <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/mp4">
+                          <track src="@MediaItemHelper.GetMediaUrl(videoSubtitle.TargetItem)" kind="descriptions" srclang="en" label="English">
+
+                          @if (displayFallbackMessage)
+                          {
+                              <p>@DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.")</p>
+                          }
+                      </video>
+                      <div class="video-controls" data-state="hidden">
+                          <button class="play-pause" type="button" data-state="pause">Play/Pause</button>
+                      </div>
+                  }
+                  else
+                  {
+                      <div class="iframe-wrap">
+                          <iframe sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"
+                                  width="@width"
+                                  height="@height"
+                                  src="@media.Url"
+                                  title="@media.Title"
+                                  loading="lazy"
+                                  allow="fullscreen">
+                          </iframe>
+                      </div>
+                  }
+              }
+          </div>
+
+        if (!string.IsNullOrWhiteSpace(Model.Strapline))
+        {
+            <div sc-test="hero-strapline-component" class="hero-strapline-component">
+                <p>@Model.Strapline</p>
+            </div>
+        }
+
+        if (@fullViewVideo)
+        {
+        @:</div>
+        }
+}
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

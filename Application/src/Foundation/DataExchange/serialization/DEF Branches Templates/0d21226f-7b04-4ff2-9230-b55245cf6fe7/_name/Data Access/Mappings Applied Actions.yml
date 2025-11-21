@@ -1,0 +1,14 @@
+﻿---
+ID: "524d0463-9b23-4d5f-a9fd-f417984753d9"
+Parent: "52932b05-1c23-45c1-8518-4e452bb8bf85"
+Template: "47be8904-bbac-4c35-a2e6-bacc963bc881"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Empty Data Exchange Tenant Branch/$name/Data Access/Mappings Applied Actions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20161012T105627Z

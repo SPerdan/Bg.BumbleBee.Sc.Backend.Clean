@@ -1,0 +1,31 @@
+﻿---
+ID: "d4095036-62dd-4bdf-a986-a404fe276c3e"
+Parent: "53e23959-390e-4aaf-a7d6-f97c5a7eca89"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusPropertyPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/home.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {0B57C43D-E008-42CC-A5BE-09A7117CFC32}
+    {E154785F-8D22-4B98-B000-9F9B7B6D0138}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{B4F333F2-8C33-4A2C-9252-9160800B28FF}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T105503Z

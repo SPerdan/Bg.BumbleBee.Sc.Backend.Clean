@@ -1,0 +1,22 @@
+﻿---
+ID: "6d27a976-1a97-4e9f-9373-950179ca0dbd"
+Parent: "9498593b-b959-4c96-b519-12a10b4225b4"
+Template: "078cd81d-a90d-4e21-bd2e-7c055b0bb317"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/EmailLoggingControls/EmailLoggingControl
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250807T091008Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "beca27ae-5f8d-422c-aec9-796f70a36f5a"
+      Hint: Log
+      Type: Checkbox
+      Value: 0

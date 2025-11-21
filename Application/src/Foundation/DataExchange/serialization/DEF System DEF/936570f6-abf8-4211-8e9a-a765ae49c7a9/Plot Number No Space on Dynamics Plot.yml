@@ -1,0 +1,28 @@
+﻿---
+ID: "dfa40755-f77a-4a82-afb8-4214fca36c86"
+Parent: "936570f6-abf8-4211-8e9a-a765ae49c7a9"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics/Plot/Plot Number No Space on Dynamics Plot
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: BG.Foundation.DataExchange.Converters.DataAccess.Readers.DynamicsEntityAttributeValueAccessorConverter, BG.Foundation.DataExchange
+- ID: "90e1b80f-e650-414c-9d98-6c52e6708a0d"
+  Hint: AttributeName
+  Value: ebecs_marketingplotnumber
+- ID: "e08e3c9c-a3c1-447b-ae78-0aea3a691e6e"
+  Hint: ValueReader
+  Value: "{DA1FE868-4A6B-4D44-87AC-17DFE4FB0D2E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T133550Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,14 @@
+﻿---
+ID: "ae344581-b4b8-48a9-894c-58e0ffd24f83"
+Parent: "98a6d566-47be-477c-a3e0-47795522df09"
+Template: "98a6d566-47be-477c-a3e0-47795522df09"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Folders/MongoDB Tenant Settings Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170209T090200Z

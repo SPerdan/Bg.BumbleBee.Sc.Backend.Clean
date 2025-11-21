@@ -1,0 +1,118 @@
+﻿@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Feature.PageContent
+@using Sitecore.Mvc
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@if (Model.Item != null)
+{
+    var settingsItem = Sitecore.Context.Database.GetItem(Sitecore.Context.Site.ContentStartPath);
+    bool showLinks = false;
+    if (settingsItem != null)
+    {
+        var checkboxField = settingsItem.Fields[Templates.MortgageCalculator.Fields.ShowLinks];
+        if (checkboxField != null)
+        {
+            showLinks = ((CheckboxField)checkboxField).Checked;
+        }
+    }
+
+    <div sc-test="mortgage-calculator" class="simple-callout-component">
+        <div class="main-container">
+            <div data-id="Mortgage-Calculator">
+                <div id="mortgage-calculator">
+
+                    <div class="advice-wrap resize">
+                        <div class="wrap">
+                            <div class="headicon mortgage-calculator-icon">
+                                <h2 class="tool-title">Repayments calculator</h2>
+                                <p>Calculate how much your monthly mortgage repayments will cost.</p>
+                            </div>
+                            <div class="form">
+                                <label for="borrow" class="full">Amount you want to borrow</label>
+                                <input class="pound" id="borrow" onblur="comma(this);" type="text">
+                                <a class="tooltip-bottom" data-tooltip="This is the amount you want to borrow as a mortgage. Don't include your deposit in your answer."></a>
+
+                                <label for="term" class="full">To be paid back over</label>
+                                <div class="years">
+                                    <input id="term" type="text" value="25">
+                                </div>
+                                <a class="tooltip-bottom" data-tooltip="This is the mortgage term, which can be up to 40 years."></a>
+
+                                <label for="rate" class="full">Interest rate</label>
+                                <input class="percent" id="rate" type="text">
+                                <a class="tooltip-bottom" data-tooltip="Enter the introductory interest rate being offered by the lender. If it's a variable-rate (eg tracker or discount) mortgage, your payments could go up or down from month to month. If it's a fixed-rate mortgage, your payments will remain the same for the deal period and probably increase at the end of that time."></a>
+
+                                <label for="fees" class="full">Mortgage fees to pay <span class="light">(optional)</span></label>
+
+                                <input id="fees" class="pound" type="text">
+
+                                <div class="element">
+                                    <p>How will these fees be paid?</p><br>
+
+                                    <div class="form-check">
+                                        <input name="paid" id="add" type="radio" value="add" checked="">
+                                        <label for="add" class="radio-label"><span></span> Add to mortgage</label>
+                                    </div>
+
+                                    <div class="form-check">
+                                        <input name="paid" id="upfront" type="radio" value="upfront">
+                                        <label for="upfront" class="radio-label"><span></span> Pay fees upfront</label>
+                                    </div>
+                                </div>
+
+                                <div class="element">
+                                    <p>Type of mortgage</p> <a class="tooltip-bottom" data-tooltip="With a repayment mortgage, you pay off part of the loan as well as some interest each month. With an interest-only mortgage, you just pay the interest each month, and then repay the loan at the end of the mortgage term. If you're buying a property to live in, you'll usually take out a repayment mortgage."></a><br>
+
+                                    <div class="form-check">
+                                        <input name="type" id="repayment" type="radio" value="repayment" checked="">
+                                        <label for="repayment" class="radio-label"><span></span> Repayment</label>
+                                    </div>
+
+                                    <div class="form-check">
+                                        <input name="type" id="interest" type="radio" value="interest">
+                                        <label for="interest" class="radio-label"><span></span> Interest-only</label>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="button" id="calculate">Calculate</button>
+                                <p class="error"></p>
+                            </div>
+
+                            <div class="result">
+                                <div class="result-box">
+                                    <div class="summary">
+                                        Your monthly payment
+                                        <span class="boldred" id="monthly-payment">0</span>
+                                    </div>
+                                    <div class="summary">
+                                        Total you'll pay back
+                                        <span class="boldred" id="total-payment">0</span>
+                                    </div>
+                                </div>
+
+                                @if (showLinks)
+                                {
+                                    <div class="mccta">
+
+                                        <div class="cta-panel cta-savings">
+                                            <h3>More on Which? Money</h3>
+                                            <a title="Access more calculators from Which?" rel="noopener" class="secondary-button" href="https://www.which.co.uk/money/mortgages-and-property/mortgage-calculators" target="_blank">More calculators</a>
+                                            <a title="Information on how to choose a mortage broker" rel="noopener" class="secondary-button" href="https://www.which.co.uk/money/mortgages-and-property/mortgages/getting-a-mortgage/choosing-a-mortgage-broker-a26cg5u83k9q" target="_blank">How to choose a mortgage broker</a>
+                                            <a title="Find mortgage deals using the Which? Money Compare tool" rel="noopener" class="secondary-button" href="https://www.which.co.uk/money/mortgages-and-property/compare-mortgages" target="_blank">Find deals with Which? Money Compare</a>
+                                        </div>
+
+                                    </div>
+                                }
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}

@@ -1,0 +1,25 @@
+﻿---
+ID: "2e4711cf-6a6d-4c38-b9dc-00e7ea8c527a"
+Parent: "cdc38c25-f927-4cc8-a279-45ca0f25db20"
+Template: "cdc38c25-f927-4cc8-a279-45ca0f25db20"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Constant Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.ConstantValueReaderConverter, Sitecore.DataExchange
+- ID: "b25f5c36-6a07-4b0e-b34f-cfed8794fc51"
+  Hint: ValueType
+  Value: "{453214B8-F9EE-4654-B7C4-A0CE9941B049}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160302T210621Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,214 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using Sitecore.Resources.Media
+@using System
+@using System.Linq
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var items = ((MultilistField)Model.Item.Fields[Templates.GallerySlider.Fields.Items]).GetItems();
+    var itemsPerSlide = 4;
+    var itemsPerSlideSetting = RenderingParametersHelper.GetValue(Templates.GallerySliderParametersSettings.Fields.ItemsToBeDisplayed_FieldName);
+    if (!int.TryParse(itemsPerSlideSetting, out itemsPerSlide))
+    {
+        itemsPerSlide = 4;
+    }
+    var noOfSlides = (items.Length + itemsPerSlide - 1) / itemsPerSlide;
+
+    var imageZoomInIcon = ItemExtensions.GetItemById(BG.Foundation.BumbleBeeScSettings.SitecoreItems.MediaSettingsItems.ImageZoomInIconId);
+    var videoPlayIcon = ItemExtensions.GetItemById(BG.Foundation.BumbleBeeScSettings.SitecoreItems.MediaSettingsItems.VideoPlayIconId);
+}
+
+@if (Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    if (!items.Any())
+    {
+        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+    }
+}
+<div class="simple-slider-component @RenderingParametersHelper.GetValue(Templates.GallerySliderParametersSettings.Fields.Theme_FieldName)" data-items-to-be-displayed="1" data-items-to-be-slideby="1">
+    <ul class="controls" aria-label="thumbnail Navigation" tabindex="-1">
+        <li class="prev icon-chevron-right" data-controls="prev" title="prev" tabindex="0">
+        </li>
+        <li class="next icon-chevron-left" data-controls="next" title="next" tabindex="0">
+        </li>
+    </ul>
+    <div class="simple-slider-wrapper">
+        @{
+            var itemIndex = 0;
+        }
+        @for (int i = 0; i < noOfSlides; i++)
+        {
+            <div class="gallery-layout">
+                <div class="grid">
+                    @foreach (var item in items.Skip(i * itemsPerSlide).Take(itemsPerSlide))
+                    {
+                        var initialItemIndex = itemIndex;
+                        //Single image
+                        if (item.TemplateID == Templates.OneImageRow.ID)
+                        {
+                            ImageField imageField = item.Fields[Templates.OneImageRow.Fields.Image];
+                            <a class="gallery-item two-row"
+                                    data-index="@itemIndex"
+                                    data-src="@MediaItemHelper.GetMediaUrl(imageField.MediaItem)"
+                                    data-sub-html="<span>@item.Fields[Templates.OneImageRow.Fields.Text]</span>">
+                                @Html.Sitecore().Field(Templates.OneImageRow.Fields.Image.ToString(), item, new { width = item.Fields[Templates.OneImageRow.Fields.ThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), imageZoomInIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                        }
+                        //Two images
+                        else if (item.TemplateID == Templates.TwoImagesRows.ID)
+                        {
+                            ImageField topImageField = item.Fields[Templates.TwoImagesRows.Fields.TopImage];
+                            ImageField bottomImageField = item.Fields[Templates.TwoImagesRows.Fields.BottomImage];
+                            <a class="gallery-item"
+                                    data-index="@itemIndex"
+                                    data-src="@MediaItemHelper.GetMediaUrl(topImageField.MediaItem)"
+                                    data-sub-html="<span>@item.Fields[Templates.TwoImagesRows.Fields.TopImageText]</span>">
+                                @Html.Sitecore().Field(Templates.TwoImagesRows.Fields.TopImage.ToString(), item, new { width = item.Fields[Templates.TwoImagesRows.Fields.TopImageThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), imageZoomInIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                            <a class="gallery-item"
+                                    data-index="@(++itemIndex)"
+                                    data-src="@MediaItemHelper.GetMediaUrl(bottomImageField.MediaItem)"
+                                    data-sub-html="<span>@item.Fields[Templates.TwoImagesRows.Fields.BottomImageText]</span>">
+                                @Html.Sitecore().Field(Templates.TwoImagesRows.Fields.BottomImage.ToString(), item, new { width = item.Fields[Templates.TwoImagesRows.Fields.BottomImageThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), imageZoomInIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                        }
+                        //Single Video
+                        else if (item.TemplateID == Templates.OneVideoRow.ID)
+                        {
+                            ImageField imageField = item.Fields[Templates.OneVideoRow.Fields.Thumbnail];
+                            <div style="display: none;" id="video_@item.IdHashAsInt()">
+                                <video class="lg-video-object lg-html5" controls preload="none">
+                                    <source src="@item.LinkFieldUrl(Templates.OneVideoRow.Fields.Media)"
+                                            type="video/mp4">
+                                    @DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.").
+                                </video>
+                            </div>
+                            <a class="gallery-item two-row"
+                                    data-index="@itemIndex"
+                                    data-poster="@MediaItemHelper.GetMediaUrl(imageField.MediaItem)"
+                                    data-sub-html="@item.Fields[Templates.OneVideoRow.Fields.Text]"
+                                    data-html="#video_@item.IdHashAsInt()">
+                                @Html.Sitecore().Field(Templates.OneVideoRow.Fields.Thumbnail.ToString(), item, new { width = item.Fields[Templates.OneVideoRow.Fields.ThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), videoPlayIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                        }
+                        //Two videos
+                        else if (item.TemplateID == Templates.TwoVideosRows.ID)
+                        {
+                            ImageField topImageField = item.Fields[Templates.TwoVideosRows.Fields.TopVideoThumbnail];
+                            ImageField bottomImageField = item.Fields[Templates.TwoVideosRows.Fields.BottomVideoThumbnail];
+                            <div style="display: none;" id="video1_@item.IdHashAsInt()">
+                                <video class="lg-video-object lg-html5" controls preload="none">
+                                    <source src="@item.LinkFieldUrl(Templates.TwoVideosRows.Fields.TopMedia)"
+                                            type="video/mp4">
+                                    @DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.").
+                                </video>
+                            </div>
+                            <a class="gallery-item"
+                                    data-index="@itemIndex"
+                                    data-poster="@MediaItemHelper.GetMediaUrl(topImageField.MediaItem)"
+                                    data-sub-html="@item.Fields[Templates.TwoVideosRows.Fields.TopText]"
+                                    data-html="#video1_@item.IdHashAsInt()">
+                                @Html.Sitecore().Field(Templates.TwoVideosRows.Fields.TopVideoThumbnail.ToString(), item, new { width = item.Fields[Templates.TwoVideosRows.Fields.TopImageThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), videoPlayIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+
+                            <div style="display: none;" id="video2_@item.IdHashAsInt()">
+                                <video class="lg-video-object lg-html5" controls preload="none">
+                                    <source src="@item.LinkFieldUrl(Templates.TwoVideosRows.Fields.BottomMedia)"
+                                            type="video/mp4">
+                                    @DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.").
+                                </video>
+                            </div>
+                            <a class="gallery-item"
+                                    data-index="@(++itemIndex)"
+                                    data-poster="@MediaItemHelper.GetMediaUrl(bottomImageField.MediaItem)"
+                                    data-sub-html="@item.Fields[Templates.TwoVideosRows.Fields.BottomText]"
+                                    data-html="#video2_@item.IdHashAsInt()">
+                                @Html.Sitecore().Field(Templates.TwoVideosRows.Fields.BottomVideoThumbnail.ToString(), item, new { width = item.Fields[Templates.TwoVideosRows.Fields.BottomImageThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), videoPlayIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                        }
+                        //Single Iframe
+                        if (item.TemplateID == Templates.OneIframeRow.ID)
+                        {
+                            ImageField imageField = item.Fields[Templates.OneIframeRow.Fields.Thumbnail];
+                            <a class="gallery-item two-row"
+                                    data-index="@itemIndex"
+                                    data-src="@item.LinkFieldUrl(Templates.OneIframeRow.Fields.Media)"
+                                    data-sub-html="<span>@item.Fields[Templates.OneIframeRow.Fields.Text]</span>">
+                                @Html.Sitecore().Field(Templates.OneIframeRow.Fields.Thumbnail.ToString(), item, new { width = item.Fields[Templates.OneIframeRow.Fields.ThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), videoPlayIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                        }
+                        //Two Iframes
+                        else if (item.TemplateID == Templates.TwoIframesRows.ID)
+                        {
+                            ImageField topImageField = item.Fields[Templates.TwoIframesRows.Fields.TopMediaThumbnail];
+                            ImageField bottomImageField = item.Fields[Templates.TwoIframesRows.Fields.BottomMediaThumbnail];
+                            <a class="gallery-item"
+                                    data-index="@itemIndex"
+                                    data-src="@item.LinkFieldUrl(Templates.TwoIframesRows.Fields.TopMedia)"
+                                    data-sub-html="<span>@item.Fields[Templates.TwoIframesRows.Fields.TopText]</span>">
+                                @Html.Sitecore().Field(Templates.TwoIframesRows.Fields.TopMediaThumbnail.ToString(), item, new { width = item.Fields[Templates.TwoIframesRows.Fields.TopImageThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), videoPlayIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                            <a class="gallery-item"
+                                    data-index="@(++itemIndex)"
+                                    data-src="@item.LinkFieldUrl(Templates.TwoIframesRows.Fields.BottomMedia)"
+                                    data-sub-html="<span>@item.Fields[Templates.TwoIframesRows.Fields.BottomText]</span>">
+                                @Html.Sitecore().Field(Templates.TwoIframesRows.Fields.BottomMediaThumbnail.ToString(), item, new { width = item.Fields[Templates.TwoIframesRows.Fields.BottomImageThumbnailWidth].Value, @loading = "lazy" })
+
+                                @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                                {
+                                    @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.MediaIconItem.Fields.Icon.ToString(), videoPlayIcon, new { @class = "overlay-icon" })
+                                }
+                            </a>
+                        }
+                        itemIndex += 1;
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,17 @@
+﻿---
+ID: "bffc4bd7-b588-4419-b2b8-e0a4e2639bf2"
+Parent: "9b932ccb-86b1-4b13-afd2-68d3df703936"
+Template: "da7a9f39-9b6c-4997-bcaf-84b967ea84b1"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/Image Carousel/FindOutMoreIcon
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230814T131332Z
+    - ID: "7e8866df-96dd-486b-bae3-5779ce04fe24"
+      Hint: Icon
+      Value: 

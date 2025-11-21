@@ -1,0 +1,30 @@
+﻿---
+ID: "8cfc8d04-aaca-4301-83c8-acd1f36373d2"
+Parent: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Template: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Steps/Iterate Data and Run Pipelines Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "0158aad9-e2d4-4096-a358-2f9d04dfab3f"
+  Hint: IterableDataLocation
+  Value: "{84F3ABCC-1E40-489C-9DA4-16BABC820091}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.PipelineSteps.IterateDataAndRunPipelinesStepConverter, Sitecore.DataExchange
+- ID: "44ac03a6-54f0-42ca-9fd3-acaa2a898a75"
+  Hint: DataLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Processors.PipelineSteps.IterateAndRunPipelinesStepProcessor, Sitecore.DataExchange
+- ID: "ac22e9bf-88f9-49bc-881a-22670f53761c"
+  Hint: MaxThreadCount
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160514T163619Z

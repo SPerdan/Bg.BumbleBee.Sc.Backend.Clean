@@ -1,0 +1,18 @@
+﻿---
+ID: "fbd250cb-08da-498e-bbd9-528151dc32bc"
+Parent: "e5234998-c014-4d1c-9ace-db490cb03e56"
+Template: "8a140187-897f-4c90-8024-46dc953f9344"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Contact Personal Info Facet/First Name on Personal Info Facet on xConnect Contact
+DB: master
+SharedFields:
+- ID: "cf5ccc8a-af4d-4ac3-9f69-1e0aea9bf9e1"
+  Hint: FacetProperty
+  Value: "{7B8EE352-7286-D535-5ADE-073232DC560A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T165603Z

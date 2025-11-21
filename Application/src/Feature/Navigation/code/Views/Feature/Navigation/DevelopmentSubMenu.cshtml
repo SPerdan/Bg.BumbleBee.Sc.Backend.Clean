@@ -1,0 +1,138 @@
+﻿@using BG.Feature.Navigation
+@using BG.Feature.Navigation.Extension
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Feature.Developments.Extension
+@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.Common.Helpers
+
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Items;
+@using Sitecore.Data.Fields
+
+@model BG.Feature.Navigation.Models.DevelopmentSubMenuNavigationModel
+
+<script>
+    function submitAction() {
+        document.getElementById('saveToFavoritesFrmQAM').click();
+    }
+</script>
+
+@{
+    var developmentPage = Sitecore.Context.Item;
+
+    var HideCTAonDesktop = NavigationHelper.HideCTA(BG.Foundation.BaseTemplates.Templates.HideCTA.Fields.HideCTAonDesktop);
+    var HideCTAonMobile = NavigationHelper.HideCTA(BG.Foundation.BaseTemplates.Templates.HideCTA.Fields.HideCTAonMobile);
+}
+
+<div class="submenu-component themeable" sc-test="development-submenu">
+    <div class="main-container">
+
+        <ul class="submenu-list mobile-hidden">
+
+            <li>
+                <div class="select-wrapper-list ">
+                    <a href="#top">
+                        @Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.PageTemplatesIds.Fields.MenuTitle.ToString(), Sitecore.Context.Item)
+                    </a>
+                </div>
+            </li>
+
+            @foreach (Item item in Model.SubmenuDataSource.GetChildren())
+            {
+                if (!ID.IsNullOrEmpty(Model.MenuItemList.FirstOrDefault(itemID => itemID.Equals(item.ID))) || item.HasChildren)
+                {
+                    if (item.HasChildren)
+                    {
+                        <li class="open">
+                            <a class="open-submenu">@item.Fields[Templates.SimpleMenuItem.Fields.Label].Value</a>
+                            <div class="submenu-wrapper" id="submenuNav" hidden>
+                                <ul class="subnav">
+                                    @foreach (Item child in item.GetChildren())
+                                    {
+                                        var linkChild = child.GetLinkForDevelopmentMenuItems();
+                                        if (!ID.IsNullOrEmpty(Model.MenuItemList.FirstOrDefault(itemID => itemID.Equals(child.ID))))
+                                        {
+                                            <li class="open">
+                                                <a class="active" href='@linkChild'>@child.Fields[Templates.SimpleMenuItem.Fields.Label].Value </a>
+                                            </li>
+                                        }
+                                    }
+                                </ul>
+                            </div>
+                        </li>
+                    }
+                    else
+                    {
+                        var link = item.GetLinkForDevelopmentMenuItems();
+                        <li>
+                            <a class="active" href='@link'>@item.Fields[Templates.SimpleMenuItem.Fields.Label].Value</a>
+                        </li>
+                    }
+                }
+            }
+
+            @if (HideCTAonDesktop)
+            {
+                <li>
+                    @if (Model.IsEntrySaved)
+                    {
+                        <span class="call-tracking-number">
+                            <a href="javascript:submitAction();">@DictionaryHelper.Dictionary("/Remove", "Remove")</a>
+                        </span>
+                    }
+                    else
+                    {
+                        <span class="call-tracking-number">
+                            <a href="javascript:submitAction();">@DictionaryHelper.Dictionary("/Save", "Save")</a>
+                        </span>
+                    }
+                </li>
+            }
+
+            <li>
+                <span class="call-tracking-number">
+                    <a href="tel:@Model.PhoneNumber.CollapseSpaces()">@Model.PhoneNumber</a>
+                </span>
+            </li>
+
+        </ul>
+
+        <div class="mobile-visible desktop-hidden">
+            <div class="select-wrapper-list ">
+                <a href="#top">
+                    @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.MobileDevelopmentLogo.Fields.MobileDevelopmentLogo.ToString(), Sitecore.Context.Item)
+                </a>
+                <select id="dropDown" aria-label="@DictionaryHelper.Dictionary("/JumpTo", "Jump To")">
+                    <option value="" hidden>@DictionaryHelper.Dictionary("/JumpTo", "Jump To")</option>
+                    @foreach (Item item in Model.MobileMenuItemList)
+                    {
+                        if (!item.HasChildren)
+                        {
+                            if (!ID.IsNullOrEmpty(Model.MenuItemList.FirstOrDefault(itemID => itemID.Equals(item.ID))))
+                            {
+                                var link = item.GetLinkForDevelopmentMenuItems();
+                                <option value='@link'>@item.Fields[Templates.SimpleMenuItem.Fields.Label].Value</option>
+                            }
+                        }
+                    }
+
+                    @if (HideCTAonMobile)
+                    {
+                        if (Model.IsEntrySaved)
+                        {
+                            <option value='javascript:submitAction();'>@DictionaryHelper.Dictionary("/Remove", "Remove")</option>
+                        }
+                        else
+                        {
+                            <option value='javascript:submitAction();'>@DictionaryHelper.Dictionary("/Save", "Save")</option>
+                        }
+                    }
+                </select>
+                <span class="form-carett form-carett--down"></span>
+            </div>
+        </div>
+    </div>
+
+</div>

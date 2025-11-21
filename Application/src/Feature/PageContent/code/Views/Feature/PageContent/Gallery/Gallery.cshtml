@@ -1,0 +1,72 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Data.Fields
+@using Sitecore.Data
+@using Sitecore.Data.Items
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var field = Model.Item != null ? (MultilistField)Model.Item.Fields[Templates.Gallery.Fields.Categories] : null;
+    var tabs = field != null ? field.GetItems() : new Item[0];
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+}
+
+@if (Model.Item != null)
+{
+    <div class="gallery-component themeable" sc-test="gallery-component">
+        @if (!string.IsNullOrEmpty(anchorValue))
+        {
+            <a id="@anchorValue"></a>
+        }
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+        @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+        <div class="gallery-header text-center">
+            @if (Sitecore.Context.PageMode.IsExperienceEditor)
+            {
+                if (!tabs.Any())
+                {
+                    @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+                }
+                foreach (var item in tabs)
+                {
+                    var tabName = item.Fields[Templates.GalleryCategory.Fields.Title];
+
+                    <div class="gallery-tab-header-links">
+                        <span class="gallery-tab-link" data-tab="@tabName" title="@tabName">@Html.Sitecore().Field(Templates.GalleryCategory.Fields.Title.ToString(), item)</span>
+                    </div>
+                    <div data-tab="@tabName" class="gallery-tab-header-content experience-editor-placeholder-wrapper">
+                        @Html.Sitecore().DynamicPlaceholder("phGalleryCategories", seed: item.IdHashAsInt())
+                    </div>
+                }
+            }
+            else
+            {
+                if (tabs.Any())
+                {
+                    <div class="gallery-tab-header-links">
+                        @foreach (var item in tabs)
+                        {
+                            var tabName = item.Fields[Templates.GalleryCategory.Fields.Title];
+
+                            <button type="button" class="gallery-tab-link" data-tab="@tabName" title="@tabName">@Html.Sitecore().Field(Templates.GalleryCategory.Fields.Title.ToString(), item)</button>
+                        }
+                    </div>
+                    <div class="gallery-main-wrapper">
+                        @foreach (var item in tabs)
+                        {
+                            <div data-tab="@item.Fields[Templates.GalleryCategory.Fields.Title]" class="gallery-tab-header-content">
+                                @Html.Sitecore().DynamicPlaceholder("phGalleryCategories", seed: item.IdHashAsInt())
+                            </div>
+                        }
+                    </div>
+                }
+            }
+        </div>
+    </div>
+}

@@ -1,0 +1,26 @@
+﻿---
+ID: "e9c72a24-e72e-4ba5-9169-075e0622afc1"
+Parent: "b216a192-9345-42dd-b401-53ed869851bc"
+Template: "55ba870a-fcd3-46d3-866c-1ba9610900af"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/MyHomeLogo/MyHomeLogo
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200214T111157Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link linktype="internal" title="my home" querystring="" target="" id="{30F82EF0-E4DB-405F-99ED-2FDA83BEBAD9}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{6312BA78-3B17-4263-A380-ED0307D62A75}" />

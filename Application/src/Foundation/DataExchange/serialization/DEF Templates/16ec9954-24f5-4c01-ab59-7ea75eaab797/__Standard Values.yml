@@ -1,0 +1,19 @@
+﻿---
+ID: "9adaef1b-0fa3-4132-80d8-1933381bc105"
+Parent: "16ec9954-24f5-4c01-ab59-7ea75eaab797"
+Template: "16ec9954-24f5-4c01-ab59-7ea75eaab797"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessor Sets/xDB Reference Data Definition Value Accessor Set/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{0687CA5B-1D0A-4F44-8FBF-90CFFC2A5620}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170808T170916Z

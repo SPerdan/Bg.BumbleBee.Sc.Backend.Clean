@@ -1,0 +1,19 @@
+﻿---
+ID: "1b6d5ada-b99e-4092-854d-2998a53f1428"
+Parent: "dcda6cc9-60b4-447c-b360-94e3ad808469"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/SiteSettings/DisplaySizeSettings/Video
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{E4BEE86C-465E-455B-8825-58CA58B1CEF7}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210706T122834Z

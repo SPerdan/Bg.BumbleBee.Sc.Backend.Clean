@@ -1,0 +1,150 @@
+resources:
+  - repo: self
+
+name: $(build-phase).$(build-milestone).$(build-sprint)$(Rev:.r)
+
+schedules:
+  - cron: "0 0 * * *"
+    displayName: Daily midnight build
+    branches:
+      include:
+        - develop
+
+trigger:
+  branches:
+    include:
+      - develop
+
+pool:
+  name: Azure Pipelines
+  vmImage: "windows-2022"
+
+variables:
+  - group: BuildVersion
+  - name: SONAR_KEY
+    value: "BRKDV002"
+  - name: SONAR_HOST
+    value: "https://$(sonarAppServiceName).azurewebsites.net"
+  - name: SONAR_SCANNER_PATH
+    value: '$(Build.SourcesDirectory)/sonar-scanner/'
+  - name: SONAR_VERSION
+    value: '5.15.1.88158'
+
+jobs:
+  - job: Job_1
+    displayName: Run tools
+    steps:
+      - task: AzurePowerShell@4
+        displayName: "Allow ClientIP to Sonar"
+        inputs:
+          azureSubscription: "sc-dev"
+          ScriptType: "FilePath"
+          ScriptPath: "$(Build.SourcesDirectory)/Deploy/scripts/New-WebAppIPSecurityRestrictions.ps1"
+          ScriptArguments: "-ResourceGroupName $(sonarResourceGroupName) -WebAppName $(sonarAppServiceName) -IPAddress @() -IncludeClientIP -Append -Verbose"
+          FailOnStandardError: true
+          azurePowerShellVersion: "LatestVersion"
+
+      - powershell: sleep 30
+        displayName: Wait for WebApp to update
+
+      - task: DownloadSecureFile@1
+        name: SitecoreLicense
+        displayName: "Download Sitecore License"
+        inputs:
+          secureFile: "licenseXPScaled.xml"
+
+      - pwsh: New-Item -ItemType Directory -Name lib -Path $(Build.SourcesDirectory)/Application/ -ErrorAction SilentlyContinue
+        displayName: Create Sitecore License directory
+
+      - pwsh: Copy-Item -Path $(Agent.TempDirectory)\licenseXPScaled.xml -Destination '$(Build.SourcesDirectory)\Application\lib\license.xml'
+        displayName: Copy Sitecore License file
+
+      - powershell: |
+          Invoke-WebRequest -Uri "https://github.com/SonarSource/sonar-scanner-msbuild/releases/download/$(SONAR_VERSION)/sonar-scanner-msbuild-$(SONAR_VERSION)-net46.zip" -OutFile "$(Build.SourcesDirectory)\sonar-scanner-$(SONAR_VERSION).zip"
+          Expand-Archive -Path "$(Build.SourcesDirectory)\sonar-scanner-$(SONAR_VERSION).zip" -DestinationPath "$(SONAR_SCANNER_PATH)"
+        displayName: 'Download Version $(SONAR_VERSION) of SonarScanner for MSBuild'
+
+      - task: DeleteFiles@1
+        displayName: "Delete File: $(Build.SourcesDirectory)/Application/package-lock.json"
+        inputs:
+          SourceFolder: "$(Build.SourcesDirectory)/Application"
+          Contents: "package-lock.json"
+
+      - task: JavaToolInstaller@0
+        displayName: 'Install Java 11'
+        inputs:
+          versionSpec: '11'
+          jdkArchitectureOption: 'x64'
+          jdkSourceOption: 'PreInstalled'
+
+      - script: |
+          java -version
+        displayName: 'Check Java 11 version'
+
+      - task: UseNode@1
+        displayName: "Use Node 10"
+
+      - task: Npm@1
+        displayName: "npm install"
+        inputs:
+          workingDir: "$(Build.SourcesDirectory)/Application"
+          verbose: true
+
+      - task: PowerShell@1
+        displayName: "package-lock.json"
+        inputs:
+          scriptType: inlineScript
+          arguments: '-Path ''$(Build.SourcesDirectory)\Application\package-lock.json'''
+          inlineScript: |
+            param ([string] $Path)
+            if ((-not [System.String]::IsNullOrEmpty($Path)) -and (Test-Path -Path $Path -PathType Leaf)) {
+                Get-Content -Path $Path
+            }
+
+      - task: NuGetCommand@2
+        displayName: "NuGet restore"
+        inputs:
+          command: "restore"
+          restoreSolution: "Application/BG.BumbleBee.SC.sln"
+          feedsToUse: "config"
+          nugetConfigPath: "Application/nuget.config"
+          verbosityRestore: "Normal"
+
+      # Sonar Variables
+      # $(SONAR_KEY) $(SONAR_HOST) $(SONARTOKEN)
+      - script: |
+          "$(SONAR_SCANNER_PATH)/SonarScanner.MSBuild.exe" begin /k:$(SONAR_KEY) /d:sonar.host.url=$(SONAR_HOST) /d:sonar.login=$(SONARTOKEN) /v:"1.0.0"
+        displayName: 'Begin SonarQube Analysis - Scanner Version $(SONAR_VERSION)'
+
+      - task: Gulp@0
+        displayName: "gulp "
+        inputs:
+          gulpFile: "$(Build.SourcesDirectory)/Application/gulpfile-ci.js"
+          arguments: '--artifactDirectory "$(Build.ArtifactStagingDirectory)" --buildConfiguration "$(Build.Configuration)" --loglevel -LLLL'
+
+      - task: VSTest@2
+        displayName: "Run Unit Tests"
+        inputs:
+          testSelector: "testAssemblies"
+          testAssemblyVer2: |
+            **\*test*.dll
+            !**\*TestAdapter.dll
+            !**\obj\**
+          searchFolder: "$(System.DefaultWorkingDirectory)/Application"
+          codeCoverageEnabled: true
+          publishRunAttachments: true
+
+      - script: |
+          "$(SONAR_SCANNER_PATH)/SonarScanner.MSBuild.exe" end /d:sonar.login=$(SONARTOKEN)
+        displayName: 'End SonarQube Analysis - Scanner Version $(SONAR_VERSION)'
+
+      - task: AzurePowerShell@4
+        displayName: "Remove ClientIP from Sonar"
+        condition: always()
+        inputs:
+          azureSubscription: "sc-dev"
+          ScriptType: "FilePath"
+          ScriptPath: "$(Build.SourcesDirectory)/Deploy/scripts/Remove-WebAppIPSecurityRestrictions.ps1"
+          ScriptArguments: "-ResourceGroupName $(sonarResourceGroupName) -WebAppName $(sonarAppServiceName) -IPAddress @() -IncludeClientIP -Verbose"
+          FailOnStandardError: true
+          azurePowerShellVersion: "LatestVersion"

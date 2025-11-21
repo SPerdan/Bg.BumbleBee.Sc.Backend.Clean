@@ -1,0 +1,14 @@
+﻿---
+ID: "7a89ce7d-a396-48e8-9ccf-f6c27ddb1e3b"
+Parent: "7b12ef9d-3552-4304-9f9b-fc2f91fbde02"
+Template: "7eeec607-8f3f-4a5d-8192-026027cb1607"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/Verification/Hash Generators
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T173237Z

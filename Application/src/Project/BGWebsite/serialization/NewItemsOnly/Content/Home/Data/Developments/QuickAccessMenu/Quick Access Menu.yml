@@ -1,0 +1,47 @@
+﻿---
+ID: "e2040aef-2beb-4212-805d-82abc0467a67"
+Parent: "0818ccb3-799f-4fdc-8cdb-6dd72914d5da"
+Template: "d8b78337-f41b-452c-ad4c-b87acd60964b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/QuickAccessMenu/Quick Access Menu
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "127aac46-7427-4bdb-a3db-af90955efd2e"
+      Hint: Secondary
+      Value: green
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T160832Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "81e80461-6ab2-4c0b-92eb-5ee13c3627f2"
+      Hint: Primary
+      Value: red
+    - ID: "b84f1112-9abe-4c79-832e-3390b523f39f"
+      Hint: Mobile Items
+      Type: Multilist
+      Value: |
+        {A959871E-C522-4937-B08B-635B2A6B8635}
+        {B741B449-259C-4452-B842-6B5093D49D7A}
+        {B0B51258-79C7-4390-AE2D-CBEF3EBC17C5}
+        {3544418A-8419-42AF-B0B2-15AC9AB01AB9}
+    - ID: "e017ae9f-f020-414c-8248-e54b43471420"
+      Hint: Desktop Items
+      Type: Multilist
+      Value: |
+        {69956FF7-70E6-4F0A-8488-1031E6C5C028}
+        {8438ED06-BD04-4C8E-B681-74DBDC65B3E5}
+        {0452C0A5-A1D7-4B9A-A72A-50027F1B47BA}
+        {15C88DA2-6ED6-420B-B141-195B435C1B8E}
+  - Version: 7
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20221027T093351:638024600314349934Z"
+    - ID: "5768d3f2-df0a-4532-9a19-0211ad71b77e"
+      Hint: Tertiary
+      Value: #bfbfbf

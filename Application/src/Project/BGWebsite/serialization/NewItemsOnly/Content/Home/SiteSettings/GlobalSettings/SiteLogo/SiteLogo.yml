@@ -1,0 +1,26 @@
+﻿---
+ID: "00f51feb-233c-4909-9f12-6739e3895cfe"
+Parent: "3accc16a-b095-4a27-b845-73700cd007e1"
+Template: "55ba870a-fcd3-46d3-866c-1ba9610900af"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/SiteLogo/SiteLogo
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200214T111117Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link linktype="internal" title="berkeley" querystring="" target="" id="{471F7567-62B0-414E-BF98-E3AB009B12BA}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{18A369A8-6FD7-4DF1-A842-B5D0B7038973}" alt="Berkeley Group PLC logo" height="" width="" hspace="" vspace="" />

@@ -1,0 +1,1 @@
+334586 Publish the same item version as administrator when resetting to standard values does not publish change upon first publish attempt.

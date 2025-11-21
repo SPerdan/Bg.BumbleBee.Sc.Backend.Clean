@@ -1,0 +1,14 @@
+﻿---
+ID: "7d0a2208-3ec6-4feb-86c8-6158db972e0f"
+Parent: "2aa74161-4e9c-4c8d-9ea3-32c18e79809a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ItemsToBeDisplayedAndSlideby/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200508T105139Z

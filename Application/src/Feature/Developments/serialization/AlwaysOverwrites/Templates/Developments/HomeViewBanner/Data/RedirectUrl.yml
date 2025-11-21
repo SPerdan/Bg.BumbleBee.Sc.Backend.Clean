@@ -1,0 +1,28 @@
+﻿---
+ID: "ac31a49a-5613-4f2b-bfe2-2729fa363567"
+Parent: "6c7cd9fd-91e1-4271-a0ff-c08b530d4d09"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/Developments/HomeViewBanner/Data/RedirectUrl
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "b118496a-0f78-4a27-b55f-0a6c4b0b0fe1"
+  Hint: Default value
+  Value: "https://www.homeviews.com/company/berkeley-group?utm_source=partner&utm_medium=widget_company-widget&utm_campaign=berkeley-group&utm_term=developer"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241202T164552Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

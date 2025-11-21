@@ -1,0 +1,25 @@
+﻿---
+ID: "02d139ff-0faa-42f5-a20a-3648a7de17ab"
+Parent: "c3b8a5f2-8b6f-4467-9c7b-2be72ed332a9"
+Template: "c3b8a5f2-8b6f-4467-9c7b-2be72ed332a9"
+Path: /sitecore/templates/Feature/Navigation/LinkMenuItem/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {C3B8A5F2-8B6F-4467-9C7B-2BE72ED332A9}
+    {4B7C123D-0D43-4B25-A51E-2EC4C38AB11B}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200721T053559Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

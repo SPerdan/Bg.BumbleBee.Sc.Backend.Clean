@@ -1,0 +1,14 @@
+﻿---
+ID: "a01fe546-1f81-4639-a405-31c5fb3873c8"
+Parent: "50318e9d-1ea8-47be-9fe2-44c3824d1a86"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Inspiration/Filters/AllInspirationsFilter/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200604T112723Z

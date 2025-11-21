@@ -1,0 +1,26 @@
+﻿---
+ID: "c7863459-765c-4f4b-a2b7-45b1c982144f"
+Parent: "6d538fa6-f7fd-4135-97d8-683208f31f12"
+Template: "6d538fa6-f7fd-4135-97d8-683208f31f12"
+Path: /sitecore/templates/Foundation/Forms/Emails/OwnNew/OwnNewCommonEmailTemplate/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250204T103620Z
+    - ID: "4fdafbc6-4c8f-4e60-b68e-80194673186e"
+      Hint: OwnNewLogo
+      Value: |
+        <image mediaid="{25B2F8D0-20D9-45D8-BA5A-138B5F327BBD}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "c0d21628-97e5-4e39-9a80-4139893a139e"
+      Hint: CompanyLogo
+      Value: |
+        <image mediaid="{9A31C10F-1F12-47CD-A10F-3CB90E136497}" />

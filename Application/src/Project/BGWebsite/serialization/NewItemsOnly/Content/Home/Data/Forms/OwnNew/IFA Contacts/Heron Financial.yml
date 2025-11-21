@@ -1,0 +1,30 @@
+﻿---
+ID: "ecbf727d-23b0-4df2-a1eb-3ee887815aca"
+Parent: "3c31f58b-24f4-442f-9a0c-de12ea0b143b"
+Template: "11e98a87-0612-4d9b-adda-2b426e3480ad"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Forms/OwnNew/IFA Contacts/Heron Financial
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250403T124119Z
+    - ID: "481cd113-b613-42ec-8234-30bb7e9b6f3a"
+      Hint: Email
+      Value: Berkeleygroup@heronfinancial.co.uk
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\GeorgeBoyce
+    - ID: "7492d2b7-7821-4020-a30f-a4d9bc06d2e6"
+      Hint: Url
+      Value: "https://heronfinancial.co.uk/"
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: Visit Heron Financials' Website
+    - ID: "fad4e2ae-134c-4e0f-87c1-3736cb38e1aa"
+      Hint: Label
+      Value: Heron Financial Mortgage Broker

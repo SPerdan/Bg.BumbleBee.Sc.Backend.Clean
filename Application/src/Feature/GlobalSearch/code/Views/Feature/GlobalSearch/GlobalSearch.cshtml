@@ -1,0 +1,22 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.Dictionary.Helpers
+
+<div sc-test="global-search" class="global-search-wrapper">
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().Placeholder("phPageTitle")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    <form action="" class="global-search">
+        <div class="form-group form-group-icon--right">
+            <label for="global-search-input"></label>
+            <input type="text" class="form-field" id="global-search-input" autocomplete="off">
+            <i class="icon-search" aria-hidden="true"></i>
+        </div>
+    </form>
+    <div class="global-search--info" id="global-search-info"></div>
+    <div class="global-search--results" id="list-card-component"></div>
+    <ul class="pagination--default" id="pagination-wrapper"></ul>
+    <input type="hidden" class="page-number" value="@Sitecore.Configuration.Settings.GetSetting("GlobalSearchNoOfItemsPerPage")">
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+</div>

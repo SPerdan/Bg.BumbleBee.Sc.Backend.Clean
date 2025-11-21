@@ -1,0 +1,234 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model BG.Feature.MyHomePlus.Models.Upgrades.UpgradesInfo
+
+@if (!Sitecore.Context.PageMode.IsNormal)
+{
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Sitecore().Field(Templates.Upgrades.Fields.UpgradesTitle.ToString(), Model)
+        </div>
+        <div id="upgrades-description">
+            @if (Model.IsPurchaser)
+            {
+                @Html.Sitecore().Field(Templates.Upgrades.Fields.UpgradesDescription.ToString(), Model)
+            }
+            else
+            {
+                @Html.Sitecore().Field(Templates.Upgrades.Fields.UpgradesDescriptionNonInteractive.ToString(), Model)
+            }
+        </div>
+    </div>
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectUpgradesTitle.ToString(), Model)
+        </div>
+        <div>
+            @Html.Raw(Model.SelectUpgradesDescription)
+        </div>
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @if (Model.IsPurchaser)
+            {
+                @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectedOptionText.ToString(), Model)
+            }
+            else
+            {
+                @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectedOptionTextNonInteractive.ToString(), Model)
+            }
+        </div>
+        <br>
+        <div>
+            @if (Model.IsPurchaser)
+            {
+                @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectOptionsText.ToString(), Model)
+            }
+            else
+            {
+                @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectOptionsTextNonInteractive.ToString(), Model)
+            }
+        </div>
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>
+            @Html.Raw(Model.ConfirmSelectionDescription)
+        </div>
+    </div>
+
+    <div class="col col-6 col-lg">
+        @Html.Sitecore().Field(Templates.Upgrades.Fields.ThankYouDescription.ToString(), Model)
+    </div>
+    <div class="col col-6 col-lg">
+        @Html.Sitecore().Field(Templates.Upgrades.Fields.ThankYouPageImage.ToString(), Model)
+    </div>
+
+    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+        <div>@Html.Sitecore().Field(Templates.Upgrades.Fields.ErrorMessageNoSelection.ToString(), Model)</div>
+    </div>
+}
+else
+{
+    <div id="mhpUpgradesSelection" class="themeable">
+        <div class="main-container">
+            <div class="simple-callout-component themeable">
+                <h2>@Html.Sitecore().Field(Templates.Upgrades.Fields.UpgradesTitle.ToString(), Model)</h2>
+            </div>
+            <div id="upgrades-description" class="grid hidden">
+                <div class="col col-12 col-lg">
+                    @if (Model.IsPurchaser)
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.UpgradesDescription.ToString(), Model)
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.UpgradesDescriptionNonInteractive.ToString(), Model)
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="upgrades-aditional-wrapper themeable hidden">
+            <div class="main-container">
+                <h2>@Html.Sitecore().Field(Templates.Upgrades.Fields.SelectUpgradesTitle.ToString(), Model)</h2>
+                <div class="grid">
+                    <div class="col col-12 col-lg">
+                        @Html.Raw(Model.SelectUpgradesDescription)
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-container upgrades-select-section">
+            <!-- Selected UnConfirmed Upgrades -->
+            <div id="selected-unconfirmed-upgrades" class="hidden">
+                <div class="grid">
+                    <div class="col col-12 col-lg">
+                        @if (Model.IsPurchaser)
+                        {
+                            @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectedOptionDescriptionText.ToString(), Model)
+                        }
+                        else
+                        {
+                            @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectedOptionDescriptionTextNonInteractive.ToString(), Model)
+                        }
+                    </div>
+                </div>
+                <h4 id="upgrades-unSelected-title" class="hidden">
+                    @if (Model.IsPurchaser)
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectOptionsText.ToString(), Model)
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectOptionsTextNonInteractive.ToString(), Model)
+                    }
+                </h4>
+                <h4 id="upgrades-select-title" class="hidden">
+                    @if (Model.IsPurchaser)
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectedOptionText.ToString(), Model)
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.SelectedOptionTextNonInteractive.ToString(), Model)
+                    }
+                </h4>
+            </div>
+
+            <!-- Confirmed Upgrades -->
+            <div id="selected-confirmed-upgrades" class="hidden">
+                <div class="grid">
+                    <div class="col col-12 col-lg">
+                        @if (Model.IsPurchaser)
+                        {
+                            @Html.Raw(Model.ConfirmSelectionDescription)
+                        }
+                        else
+                        {
+                            @Html.Sitecore().Field(Templates.Upgrades.Fields.ConfirmedUpgradesDescriptionNonInteractive.ToString(), Model)
+                        }
+                    </div>
+                </div>
+                <h4 id="upgrades-confirmed-title">
+                    @if (Model.IsPurchaser)
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.ConfirmedUpgradesText.ToString(), Model)
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.ConfirmedUpgradesTextNonInteractive.ToString(), Model)
+                    }
+                </h4>
+            </div>
+
+            <form class="mhp-upgrades-form custom--forms">
+            </form>
+
+            @if (Model.IsPurchaser)
+            {
+                <button type="button" title="@DictionaryHelper.Dictionary("/MhpUpgrades/Buttons/Tooltips/Request","Request optional upgrades")" 
+                    data-modal="schemePopUpdates"
+                    id="schemeUpdatesCheck" 
+                    class="schemeUpgradesPopUp hidden button button--theme">
+                    @DictionaryHelper.Dictionary("/MhpUpgrades/Buttons/Request", "Request optional upgrades")
+                </button>
+            }
+        </div>
+
+        <!-- Confirmation modal  -->
+        <dialog id="schemePopUpdates" class="modal modal-lg modal-dialog-centered modal-container">
+            <form method="dialog">
+                <div class="modal-header">
+                    <button type="submit" class="close bgmodalclose">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="upgrades-success">
+                        @Html.Raw(Model.ConfirmSelectionDescription)
+                    </div>
+                    <div class="upgrades-error">
+                        @Html.Sitecore().Field(Templates.Upgrades.Fields.ErrorMessageNoSelection.ToString(), Model)
+                    </div>
+                </div>
+                <div class="modal-footer upgrades-success">
+                    <button type="button" id="confirm_upgrades_btn"
+                        class="button button--primary text-nowrap confirm_btn"
+                        title="@DictionaryHelper.Dictionary("/MhpUpgrades/Buttons/Tooltips/ConfirmSelections","Confirm selections")">
+                        @DictionaryHelper.Dictionary("/MhpUpgrades/Buttons/ConfirmSelections","Confirm selections")
+                    </button>
+                </div>
+            </form>
+        </dialog>
+        <!-- End Confirmation modal  -->
+
+        <div class="main-container themeable hidden" id="mhpUpgradesThankYou">
+            <div class="grid">
+                <div class="col col-6 col-lg">
+                    @Html.Raw(Model.ThankYouDescription)
+                </div>
+                <div class="col col-6 col-lg">
+                    @{
+                        ImageField thankYouImage = Sitecore.Context.Item.Fields[Templates.Upgrades.Fields.ThankYouPageImage];
+                    }
+                    <img src="@MediaItemHelper.GetMediaUrl(thankYouImage.MediaItem)" alt="@thankYouImage.Alt" class="img--responsive">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-container rest-message—fail" id="error-msg">
+    </div>
+}
+
+<input type="hidden" data-id="upgradesLang" value="@Model.Language">
+<input type="hidden" data-id="upgradesSiteCode" value="@Model.SiteCode">
+<input type="hidden" data-id="upgradesPlotCode" value="@Model.PlotCode">
+<input type="hidden" data-id="upgradesPendingMessage" value="@Model.PendingStatusText">

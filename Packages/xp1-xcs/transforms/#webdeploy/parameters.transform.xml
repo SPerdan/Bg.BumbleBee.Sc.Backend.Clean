@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <!-- remove unwanted parameters -->
+  <parameter name="Database Server Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Database Server Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Shard Map Manager Database Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Search Service Url" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Search Index Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Search Query Api Key" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Search Worker Api Key" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Database Application User Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Collection Database Application User Password" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Marketing Automation Database Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Marketing Automation Database Application User Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Marketing Automation Database Application User Password" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Messaging Database Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Messaging Database Application User Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Messaging Database Application User Password" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Processing Pools Database Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Processing Pool Database Application User Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Processing Pool Database Application User Password" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="XConnect Server Configuration Environment" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="XConnect Server Certificate Validation Thumbprint" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="XConnect Server Log Level" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="XConnect Server Application Insights Key" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="XConnect Server Instance Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="XConnect Server Instance Name App Setting" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <parameter name="Allow Invalid Client Certificates" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+  <!-- amend scope for existing parameters -->
+  <parameter>
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Collection Shard Map Manager Database Application Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_data\\jobs\\continuous\\IndexWorker\\App_config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Collection Shard Map Manager Database Application Connection String']/parameterEntry[2])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Collection Search Query Application Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_data\\jobs\\continuous\\IndexWorker\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Collection Search Worker Application Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Processing Pool Database Application Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Marketing Automation Database Application Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Messaging Database Application Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\AppSettings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Configuration Environment App Setting']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_data\\jobs\\continuous\\IndexWorker\\App_Config\\AppSettings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Configuration Environment App Setting']/parameterEntry[2])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\AppSettings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Certificate Validation Thumbprint App Setting']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_data\\config\\sitecore\\CoreServices\\sc\.Serilog\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Log Level App Setting']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_data\\jobs\\continuous\\IndexWorker\\App_data\\config\\Sitecore\\CoreServices\\sc\.Serilog\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Log Level App Setting']/parameterEntry[2])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\AppSettings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Application Insights Key App Setting']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_data\\jobs\\continuous\\IndexWorker\\App_Config\\AppSettings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='XConnect Server Application Insights Key App Setting']/parameterEntry[2])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\AppSettings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Allow Invalid Client Certificates App Setting']/parameterEntry[1])" />
+    <parameterEntry type="TextFile" scope="^Website\\App_Data\\license\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='License Xml']/parameterEntry[1])" />
+    <parameterEntry type="TextFile" scope="^Website\\App_data\\jobs\\continuous\\IndexWorker\\App_Data\\license\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='License Xml']/parameterEntry[2])" />
+  </parameter>
+  <!-- add new parameters -->
+  <!-- Project: Application Warm Up -->
+  <parameter name="Application Default HostName" description="Application Default HostName" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.webServer/applicationInitialization/add[@initializationPage='/Default.aspx' and @hostName='localhost']/@hostName" />
+  </parameter>
+</parameters>

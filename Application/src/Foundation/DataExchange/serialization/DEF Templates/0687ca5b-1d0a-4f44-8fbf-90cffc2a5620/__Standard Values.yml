@@ -1,0 +1,18 @@
+﻿---
+ID: "3b85bdce-b6c2-4d5e-ba04-aeb4138c59e7"
+Parent: "0687ca5b-1d0a-4f44-8fbf-90cffc2a5620"
+Template: "0687ca5b-1d0a-4f44-8fbf-90cffc2a5620"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xDB Reference Data Definition Property Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.XdbReferenceDataDefinitionPropertyValueAccessorConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170808T132746Z

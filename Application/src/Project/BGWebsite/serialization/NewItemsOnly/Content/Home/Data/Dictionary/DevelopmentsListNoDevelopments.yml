@@ -1,0 +1,22 @@
+﻿---
+ID: "88279712-6438-4106-ba2b-0fa548fff783"
+Parent: "f6e7e085-378b-433d-b955-ce4acdbe6bba"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/DevelopmentsListNoDevelopments
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: DevelopmentsListNoDevelopments
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "<p>We do not currently have any active developments in this location. You can browse all our available <a class='link--default' href='{0}' title='{1}'>{1}</a>.</p>"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220906T134502Z

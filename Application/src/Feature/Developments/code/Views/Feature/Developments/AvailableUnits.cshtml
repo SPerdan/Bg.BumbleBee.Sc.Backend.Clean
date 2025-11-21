@@ -1,0 +1,40 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data
+@using Sitecore.Shell
+
+@{
+    var result = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfItems = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out noOfItems) ? 10 : noOfItems;
+
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+
+    var availableUnitsDataSource = Sitecore.Context.Item.Fields[Templates.Pages.CommercialUnitPage.Fields.AvailableUnits].Value;
+}
+
+<div sc-test="available-units-component" class="main-container">
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+    <div class="available-units-component alt-background">
+        <input type="hidden" class="loading-message" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+        <input type="hidden" class="error-message" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+        <input type="hidden" class="num-per-page" value="@noOfItems">
+        <input type="hidden" class="available-units-id" value="@availableUnitsDataSource">
+        <div class="color-code-wrapper mobile-hidden">
+        </div>
+        <div class="table-wrapper">
+        </div>
+    </div>
+</div>

@@ -1,0 +1,14 @@
+﻿---
+ID: "7c65cd81-dc53-430c-b113-62cd23dc4842"
+Parent: "83b34fff-0bab-4cac-abe9-871a29dfe638"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/Metadata/WebsiteMetadata/Website SEO Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200423T085350Z

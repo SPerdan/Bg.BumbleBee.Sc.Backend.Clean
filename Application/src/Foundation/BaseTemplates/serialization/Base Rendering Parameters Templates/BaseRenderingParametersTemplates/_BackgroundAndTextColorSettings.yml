@@ -1,0 +1,25 @@
+﻿---
+ID: "91f2ed9a-ec5f-4a0a-98f5-a3c6f7bc807f"
+Parent: "1f1bec65-6892-4fee-ad9e-8b8a3470787c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_BackgroundAndTextColorSettings
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {8CA06D6A-B353-44E8-BC31-B528C7306971}
+    {DE84048E-5A9E-4261-BFDA-933B847F4BF0}
+    {2F15C8A1-1ADC-4106-B921-4D704D981433}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{CFB41465-9263-43EC-8020-205AB5B6DFE4}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200227T083735Z

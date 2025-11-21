@@ -1,0 +1,14 @@
+﻿---
+ID: "7be43913-ed36-4be3-b57e-a1c01dd6f788"
+Parent: "44a7a1f6-c487-4c56-9bd6-80e68fa6fe48"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Feature/Developments/PropertiesFloorPlan/H550_0599
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201016T081942Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "c552c610-6ea7-428b-8c2a-5d307dc87b42"
+Parent: "bac9aafc-4b28-4e68-be0a-044faa75a1b6"
+Template: "bac9aafc-4b28-4e68-be0a-044faa75a1b6"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Date Time Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.DateTimeValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T052857Z

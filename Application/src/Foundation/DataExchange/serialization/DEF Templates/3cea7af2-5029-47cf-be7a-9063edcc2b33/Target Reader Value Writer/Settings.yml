@@ -1,0 +1,18 @@
+﻿---
+ID: "9ad24c0c-8a3e-432e-8ab4-fdb4bd9b651e"
+Parent: "61504d52-28de-47c0-8b7f-dec4b1d6c30d"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Writers/Target Reader Value Writer/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160725T190050Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

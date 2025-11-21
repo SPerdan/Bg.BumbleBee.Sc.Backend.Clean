@@ -1,0 +1,21 @@
+﻿---
+ID: "b8ddcc7c-d0b6-441b-bc46-d61f3f199a01"
+Parent: "c51fea9b-9029-42b7-974f-402c21825bd6"
+Template: "609a4721-255a-490e-8ba9-5e821db3ccd4"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/PageContent/TabbedContentComponent/MHPTabbedContentComponent/Reservation
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210401T134928Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Reservation

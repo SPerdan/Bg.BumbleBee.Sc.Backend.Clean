@@ -1,0 +1,19 @@
+﻿---
+ID: "c20adaff-7045-4efc-b621-7955cc1a530c"
+Parent: "e08971c9-3e9a-4ead-909b-b17138ec17a7"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHome/SavedSearchesAndSearchHistory
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{9288E6FF-5868-4344-A9AF-CB9F741BECB7}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201123T114616Z

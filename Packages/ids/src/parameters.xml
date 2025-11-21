@@ -1,0 +1,40 @@
+<parameters>
+    <parameter name="IIS Web Application Name" defaultValue="" tags="IisApp">
+        <parameterEntry type="ProviderPath" scope="iisapp" match="WebSite" />
+        <parameterEntry kind="ProviderPath" scope="setAcl" match="WebSite" />
+    </parameter>
+
+    <parameter name="AllowedCorsOrigins" description="Pipe-separated list of instances (URIs) that are allowed to login via Sitecore Identity.">
+      <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForClientOriginsGroup" />
+    </parameter>
+    <parameter name="ClientSecret" description="Client secret of PasswordClient section. It's a random string between 1 and 100 symbols long.">
+      <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForClientSecret" />
+    </parameter>
+
+    <parameter name="Security Connection String" tags="Hidden, SQLConnectionString, NoStore" description="Security database connection string.">
+        <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForConnectionString" />
+    </parameter>
+    <parameter name="PasswordRecoveryUrl" tags="Hidden, NoStore" description="Password recovery Url.">
+        <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForPasswordRecoveryUrl" />
+    </parameter>
+    
+    <parameter name="CertificateThumbprint" description="Certificate Thumbprint." defaultValue="">
+        <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForCertificateThumbprint" />
+    </parameter>
+    <parameter name="CertificateStoreLocation" description="Certificate Location." defaultValue="LocalMachine">
+        <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForCertificateStoreLocation" />
+    </parameter>
+    <parameter name="CertificateStoreName" description="Certificate Store Name." defaultValue="My">
+        <parameterEntry kind="TextFile" scope="website\\config\\production\\Sitecore.IdentityServer.Host\.xml" match="PlaceholderForCertificateStoreName" />
+    </parameter>
+
+    <parameter name="Application Insights Instrumentation Key" description="Sitecore Application Insights Instrumentation Key" defaultValue="">
+        <parameterValidation kind="AllowEmpty" />
+        <parameterEntry kind="TextFile" scope="website\\sitecorehost\.xml" match="PlaceholderForInstrumentationKey" />
+    </parameter>
+
+    <parameter name="License Xml" tags="Hidden,NoStore" description="Content of license.xml." defaultValue="">
+        <parameterValidation kind="AllowEmpty" />
+        <parameterEntry type="TextFile" scope= "sitecoreruntime\\license.xml" match="LicenseContent" />
+    </parameter>
+</parameters>

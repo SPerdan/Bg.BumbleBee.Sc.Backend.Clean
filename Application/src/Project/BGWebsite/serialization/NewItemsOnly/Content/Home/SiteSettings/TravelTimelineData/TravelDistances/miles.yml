@@ -1,0 +1,25 @@
+﻿---
+ID: "f1384159-9663-48e2-8f2d-d81d3db4fece"
+Parent: "d550e236-28ac-4749-9828-7b212e8656de"
+Template: "2dbce4c8-937a-4094-8c19-fe8a2fd66e4a"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/TravelTimelineData/TravelDistances/miles
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230403T080721Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: miles

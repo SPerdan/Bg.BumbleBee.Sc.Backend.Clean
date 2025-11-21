@@ -1,0 +1,18 @@
+﻿---
+ID: "c5ddd571-52f2-41b1-9606-548cb5b58c68"
+Parent: "d1ba5ad1-e23a-46e3-99cb-a2eaa10cbbff"
+Template: "d1ba5ad1-e23a-46e3-99cb-a2eaa10cbbff"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Apply Mapping Rules/Null Value Mapping Rule/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.ApplyMappingRules.NullValueMappingRuleConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160507T033849Z

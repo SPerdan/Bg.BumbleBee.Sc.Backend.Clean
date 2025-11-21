@@ -1,0 +1,14 @@
+﻿---
+ID: "06e10f55-2577-495d-9b73-d9a07e809434"
+Parent: "e88f73e0-8d84-4dfc-832e-2188e62747e5"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Foundation/BumbleBeeScSettings/SystemRenderingThumbnail/NewsAndInsights
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200326T160130Z

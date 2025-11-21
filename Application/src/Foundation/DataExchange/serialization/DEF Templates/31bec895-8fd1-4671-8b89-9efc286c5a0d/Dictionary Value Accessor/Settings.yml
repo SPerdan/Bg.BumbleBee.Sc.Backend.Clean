@@ -1,0 +1,14 @@
+﻿---
+ID: "d07c4eed-f4da-44bf-abc6-4064713246f4"
+Parent: "69468e3d-1620-4674-ae35-8279ad8ba8fa"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Accessors/Dictionary Value Accessor/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170524T154056Z

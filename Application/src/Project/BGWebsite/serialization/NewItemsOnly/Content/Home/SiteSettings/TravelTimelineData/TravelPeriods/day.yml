@@ -1,0 +1,21 @@
+﻿---
+ID: "ed1145de-56e5-4896-8317-c0ebb2625849"
+Parent: "6d819d6d-38d3-46fa-9f96-9af1b6fe645a"
+Template: "8f2a1cb3-1202-423b-8d5b-ffcee2bbe5b0"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/TravelTimelineData/TravelPeriods/day
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230403T075445Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: day

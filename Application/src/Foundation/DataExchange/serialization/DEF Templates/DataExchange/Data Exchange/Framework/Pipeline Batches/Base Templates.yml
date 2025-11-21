@@ -1,0 +1,18 @@
+﻿---
+ID: "2025dd6b-6bed-431a-8d5a-611df84067ec"
+Parent: "e8274856-c0d9-4b38-967e-f594e2b018fa"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Batches/Base Templates
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170706T153253Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

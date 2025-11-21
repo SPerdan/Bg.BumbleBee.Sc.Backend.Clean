@@ -1,0 +1,90 @@
+﻿---
+ID: "a3a0264f-5396-4881-a0ad-abf5adb883de"
+Parent: "1e7c1dcd-411e-4df1-9503-95dea69097b0"
+Template: "87f0f8ba-9eab-4dbb-b474-4fc9c2cddd0b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/FooterSettings
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: applications/16x16/gears.png
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{55BA870A-FCD3-46D3-866C-1BA9610900AF}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "030bb718-b783-41dd-9d4b-1828b79367f0"
+      Hint: Search Results
+      Value: |
+        <link text="Site Search" anchor="" linktype="internal" class="" title="Site Search" target="" querystring="" id="{9E1A4FF4-AE7C-4190-B2D4-04C9D14E4C30}" />
+    - ID: "048aa802-70f6-4e5e-a052-a0b19d3b85c6"
+      Hint: HomeviewsFooterImage
+      Value: |
+        <image mediaid="{35364C26-B854-4170-8C0F-7C08A863E1F2}" />
+    - ID: "0589b216-8b92-44be-ab11-aec549c8ea2d"
+      Hint: Strapline Items
+      Type: Multilist
+      Value: |
+        {A4E8A3DC-65AB-4A84-AD94-59F4E46D56B2}
+        {9B5BA753-EB38-48E3-836E-08FDBB4FE47A}
+        {2E8A2F92-40A6-4727-9D41-5EEB0743F046}
+        {2650A8DC-ADAB-47C1-A5DE-2CBB7BE990BA}
+        {83553F1A-F3E7-4435-A705-A90F7335AC74}
+        {D014ED91-E145-41AC-B25D-ACA936BE2D64}
+    - ID: "1b213d6d-cd01-44b9-8e52-e4b08ce8c034"
+      Hint: Social Items
+      Type: Multilist
+      Value: |
+        {41AB6113-A622-4B8E-B548-4DEC71DDE6AC}
+        {FB85C76D-07FD-41F9-8506-938B0217B148}
+        {0082F6FD-178C-41F4-8C79-BAE7F39004F4}
+        {8511473E-24F9-40DF-A7A8-C1CBC6823751}
+        {3ACBA732-FB73-46E8-AE7F-988D3C872E4C}
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200217T092258Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link linktype="internal" title="The Berkeley Group PLC" querystring="" target="" id="{110D559F-DEA5-42EA-9C1C-8A5DF7E70EF9}" />
+    - ID: "558cf57b-f24c-4076-b4d7-59856e03e23d"
+      Hint: Link Items
+      Type: Treelist
+      Value: |
+        {84C3F397-3BBA-466F-B2C8-91C17595011B}
+        {54DEB37E-2BA1-4381-A941-581106084E77}
+        {2F2B91D8-E008-4084-9A22-AE03BD0DDCC6}
+        {49C60668-9A76-4D97-89CD-09E31CBAF81A}
+        {81503316-D6C7-46BD-AD87-8670E3C3FB8F}
+        {6C0449CE-B13E-4572-B32E-EB8BEEEB6BC6}
+        {476D5F62-87C0-412A-A775-DA23A15B1452}
+        {E3E42228-A22B-4A56-A8D4-25B185052102}
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: © 2024 Berkeley Group. All trademarks are the property of their respective owners.
+    - ID: "85becda0-fd15-417a-931b-4370b9839fef"
+      Hint: StarsLogo
+      Value: 
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{18A369A8-6FD7-4DF1-A842-B5D0B7038973}" />
+    - ID: "96b9cc56-4a09-4b92-9a87-07c95f02496e"
+      Hint: "Search aria-label"
+      Value: Search through site content
+    - ID: "ffee0e85-2465-409b-a826-0641012e0746"
+      Hint: Logo Items
+      Type: Multilist
+      Value: "{9A6CE818-BD01-4B86-9F0F-C319946F5AF6}"

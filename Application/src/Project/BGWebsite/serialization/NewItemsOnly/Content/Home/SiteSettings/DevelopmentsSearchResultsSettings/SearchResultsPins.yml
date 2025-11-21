@@ -1,0 +1,26 @@
+﻿---
+ID: "a6d39f0f-7dad-40a6-9c14-721a177fe13e"
+Parent: "bc3b81a5-af37-4484-a9ed-ac16063841bf"
+Template: "226c0a18-a161-47f0-9689-be5c5287067b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/DevelopmentsSearchResultsSettings/SearchResultsPins
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "20d7eeba-ba24-4119-acf5-8ac525f74715"
+      Hint: Hover Pin Image
+      Value: |
+        <image mediaid="{4AD0CF95-C942-47DA-983C-2AD096FD698C}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201005T091722Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "7f2c0e08-6e91-4d4f-8034-8f0ce1435a89"
+      Hint: Normal Pin Image
+      Value: |
+        <image mediaid="{2A8B437E-15CB-41CA-A76E-5D9987154043}" />

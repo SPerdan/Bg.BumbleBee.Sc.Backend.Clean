@@ -1,0 +1,1 @@
+380821 Accessing sitecore/ path does not redirect to Launchpad

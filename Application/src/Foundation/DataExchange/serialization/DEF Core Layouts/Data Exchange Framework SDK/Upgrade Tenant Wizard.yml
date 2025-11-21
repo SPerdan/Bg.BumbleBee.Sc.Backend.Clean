@@ -1,0 +1,22 @@
+﻿---
+ID: "a1e56279-21b8-4885-a7f6-af9e517009e5"
+Parent: "a425a15e-dd67-4f3d-8035-7218f0458aaf"
+Template: "1163da83-b2ef-4381-bf09-b2ff714b1b3f"
+Path: /sitecore/layout/Layouts/Data Exchange Framework SDK/Upgrade Tenant Wizard
+DB: core
+SharedFields:
+- ID: "5851d498-15f9-4b1a-bb02-0b736c13afe3"
+  Hint: Control
+  Value: UpgradeTenantWizard
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170406T195242Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

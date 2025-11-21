@@ -1,0 +1,22 @@
+﻿---
+ID: "d0f62f91-d6f5-40ba-a27e-90d3736b4bc5"
+Parent: "799dbe60-5068-4c12-8410-1b29e7c6b3a0"
+Template: "799dbe60-5068-4c12-8410-1b29e7c6b3a0"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Common/Troubleshootable/__Standard Values
+DB: master
+SharedFields:
+- ID: "0c894aab-962b-4a84-b923-cb24b05e60d2"
+  Hint: __Ribbon
+  Value: "{3F3E933E-DF5C-4347-98E2-C1B7A80E37EE}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170406T130832Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

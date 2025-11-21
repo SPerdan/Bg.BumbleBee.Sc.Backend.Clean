@@ -1,0 +1,35 @@
+﻿---
+ID: "53fde944-99d5-4851-b8e1-e6e57e37b72f"
+Parent: "0ae468a0-0577-43ab-aa45-4693a0d608b4"
+Template: "8f8e2549-c77f-4860-b83b-54fa31e2befa"
+Path: /sitecore/system/Settings/Validation Rules/Field Rules/Foundation/Regex Field Validator
+DB: master
+SharedFields:
+- ID: "43a829d1-43da-465c-b772-ebaa0d515e3e"
+  Hint: Type
+  Value: BG.Foundation.BumbleBeeScSettings.CustomFieldValidationRules.CustomRegexFieldValidator,BG.Foundation.BumbleBeeScSettings
+- ID: "8f9d8603-2e34-4c5f-b0bb-f0d91eb956ca"
+  Hint: Parameters
+  Value: "templateid={B97B2835-659A-459B-A569-66ACC2BA2759}"
+Languages:
+- Language: en
+  Fields:
+  - ID: "5dcf6ff3-41c5-466c-ad5e-991cfcd55716"
+    Hint: Text
+    Value: 
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200401T143915Z
+    - ID: "58014183-26fe-4568-b19f-c26745824c32"
+      Hint: Description
+      Value: Validates if the regex inserted in field is actually a regex rule.
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "da43c533-cbae-43d0-9019-65b1e346f984"
+      Hint: Title
+      Value: Regex is not valid.

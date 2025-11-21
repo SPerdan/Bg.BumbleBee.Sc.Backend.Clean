@@ -1,0 +1,21 @@
+﻿---
+ID: "4b21fce3-7aa5-4738-840e-83a272c54bff"
+Parent: "c63abd36-fb54-4bf2-8136-2c5f4784b791"
+Template: "c63abd36-fb54-4bf2-8136-2c5f4784b791"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Verification/Hash Generators/xConnect Hash Generator/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Hashing.XConnectHashGeneratorConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "6fd1e32a-e4c5-4493-ab18-eb9218fc12c6"
+  Hint: ContractResolver
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T093347Z

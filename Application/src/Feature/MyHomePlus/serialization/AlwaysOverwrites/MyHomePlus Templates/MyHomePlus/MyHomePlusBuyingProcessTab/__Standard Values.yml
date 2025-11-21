@@ -1,0 +1,26 @@
+﻿---
+ID: "ed2306b1-2749-4d05-8ece-a3bcebbe9548"
+Parent: "27f42b8b-ba2e-423a-adfe-937afb52c0d3"
+Template: "27f42b8b-ba2e-423a-adfe-937afb52c0d3"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusBuyingProcessTab/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T125628Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

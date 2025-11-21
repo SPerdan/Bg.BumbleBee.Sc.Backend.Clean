@@ -1,0 +1,14 @@
+﻿---
+ID: "9994e1dc-75d5-45ac-9f18-0f73c165e414"
+Parent: "70541963-05b3-4459-8f16-72678cd79e3e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Feature/Awards
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200327T061001Z

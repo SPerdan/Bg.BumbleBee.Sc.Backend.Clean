@@ -1,0 +1,14 @@
+﻿---
+ID: "9d120e8c-98ea-4ded-8483-4fc50bbcb7a5"
+Parent: "dee24f38-c6b7-4ba9-a79e-bc9376ba00c7"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_footerSocialItems/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200217T113445Z

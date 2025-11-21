@@ -1,0 +1,76 @@
+﻿@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings
+
+@if (!Sitecore.Context.User.IsAuthenticated && Sitecore.Context.PageMode.IsNormal)
+{
+    <div class="no-access">
+        <span class="icon-view"></span>
+        <h3>
+            @DictionaryHelper.Dictionary("/AccessError", "You don't have access to this page. Please login to continue.")
+        </h3>
+    </div>
+}
+else
+{
+<div class="saved--items" sc-test="saved-favorites-list-component">
+    <input type="hidden" class="type-development" value="@Constants.SavedFavoritePropertiesTypes.Development">
+    <input type="hidden" class="type-phase" value="@Constants.SavedFavoritePropertiesTypes.Phase">
+    <input type="hidden" class="type-property" value="@Constants.SavedFavoritePropertiesTypes.Property">
+    <input type="hidden" class="no-saved-item" value="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/NoSavedItems", "You have not saved any Developments/Phases or Properties")">
+
+    <input type="hidden" class="no-dev-item" value="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/Developments/NoSavedDevelopments", "You have not saved any Developments")">
+    <input type="hidden" class="no-prop-item" value="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/Properties/NoSavedProperties", "You have not saved any Properties")">
+    <input type="hidden" class="no-phase-item" value="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/Phases/NoSavedPhases", "You have not saved any Phases")">
+
+    <input type="hidden" class="loading-message" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="error-message" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "The data your requested could not be loaded. Please refresh the page or try again later.")">
+
+    <div class="tab-component themeable">
+        <div class="tab-item-link">
+            <button class="tablinks" data-id="savedDev"
+                    title="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/Developments/SavedDevelopments", "Saved developments")">
+                @DictionaryHelper.Dictionary("/SavedFavoriteProperties/Developments/SavedDevelopments", "Saved developments")
+            </button>
+            <button class="tablinks" data-id="savedPhase"
+                    title="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/Phases/SavedPhases", "Saved phases")">
+                @DictionaryHelper.Dictionary("/SavedFavoriteProperties/Phases/SavedPhases", "Saved phases")
+            </button>
+            <button class="tablinks" data-id="savedProp"
+                    title="@DictionaryHelper.Dictionary("/SavedFavoriteProperties/Properties/SavedProperties", "Saved properties")">
+                @DictionaryHelper.Dictionary("/SavedFavoriteProperties/Properties/SavedProperties", "Saved properties")
+            </button>
+        </div>
+        <div class="tab-content-wrapper">
+            <div data-id="savedDev" class="tab-item-content active">
+                <header>
+                    <h1>
+                        @DictionaryHelper.Dictionary("/SavedFavoriteProperties/Developments/SavedDevelopmentsTitle", "List of saved developments")
+                    </h1>
+                </header>
+                <div class="table-wrapper">
+                </div>
+            </div>
+
+            <div data-id="savedProp" class="tab-item-content">
+                <header>
+                    <h1>
+                        @DictionaryHelper.Dictionary("/SavedFavoriteProperties/Properties/SavedPropertiesTitle", "List of saved properties")
+                    </h1>
+                </header>
+                <div class="table-wrapper">
+                </div>
+            </div>
+
+            <div data-id="savedPhase" class="tab-item-content">
+                <header>
+                    <h1>
+                        @DictionaryHelper.Dictionary("/SavedFavoriteProperties/Phases/SavedPhasesTitle", "List of saved phases")
+                    </h1>
+                </header>
+                <div class="table-wrapper">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+}

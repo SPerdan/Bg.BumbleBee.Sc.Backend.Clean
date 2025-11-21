@@ -1,0 +1,135 @@
+﻿@using BG.Feature.PageContent;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using BG.Feature.PageContent.Models
+@using Sitecore.Mvc
+
+@model IEnumerable<Sitecore.Data.Items.Item>
+
+@{
+    var hideImageCarousel = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ImageCarouselSettings.Fields.HideImageCarouselControlsFieldName, false);
+
+    var result = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ImageCarouselSettings.Fields.ImageCarouselScrollingIntervalFieldName, false);
+    int imageCarouselScrollingInterval = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out imageCarouselScrollingInterval) ? 0 : imageCarouselScrollingInterval;
+    var styleNoneForImageControls = "";
+}
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+<div class="overlap-container">
+    @{
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            if (!Model.Any())
+            {
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            }
+            else
+            {
+                <div sc-test="image-carousel-component" class="image-carousel-component themeable @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Theme.Fields.Theme_FieldName)">
+                    <ul class="controls" aria-label="Carousel Navigation">
+                        <li class="prev icon-chevron-right" data-controls="prev" title="@DictionaryHelper.Dictionary("/Previous", "Previous")">
+                        </li>
+                        <li class="next icon-chevron-left" data-controls="next" title="@DictionaryHelper.Dictionary("/Next", "Next")">
+                        </li>
+                    </ul>
+
+                    <div class="main-slider-wrapper" tabindex="0" aria-label="@DictionaryHelper.Dictionary("/NewPropertiesOfBerkeleyDevelopments", "new properties of Berkeley developments")" role="img">
+                        @if (Model.Any())
+                        {
+                            <div>
+                                @Html.Partial("~/Views/Feature/PageContent/CarouselImage.cshtml", new CarouselModel { Item = Model.First() })
+                            </div>
+
+                            foreach (var image in Model.Skip(1))
+                            {
+                                <div>
+                                    @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), image)
+                                </div>
+                            }
+                        }
+                    </div>
+
+                    <div class="experience-editor-placeholder-wrapper">
+                        @if (ItemExtensions.IsMyHomePlusItem(Sitecore.Context.Item))
+                        {
+                            @Html.Sitecore().Placeholder("mhpImageCarouselOverlay")
+                        }
+                        else
+                        {
+                            @Html.Sitecore().Placeholder("phImageCarouselOverlay")
+                        }
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            if (Model.Any())
+            {
+                <div sc-test="image-carousel-component" class="image-carousel-component themeable @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Theme.Fields.Theme_FieldName)" @SiteHtmlHelper.ConditionalClass(hideImageCarousel == "1", "data-slider-mode=gallery data-transition-duration=" + imageCarouselScrollingInterval)>
+
+                    @if (hideImageCarousel == "1")
+                    {
+                        styleNoneForImageControls = "style=display:none;";
+                    }
+                    <ul class="controls" aria-label="Carousel Navigation">
+                        <li class="prev icon-chevron-right" data-controls="prev" @styleNoneForImageControls title="@DictionaryHelper.Dictionary("/Previous", "Previous")">
+                        </li>
+                        <li class="next icon-chevron-left" data-controls="next" @styleNoneForImageControls title="@DictionaryHelper.Dictionary("/Next", "Next")">
+                        </li>
+                    </ul>
+
+                    @if (hideImageCarousel == "1")
+                    {
+                        <button type="button" class="slide-down icon-chevron-right" title="@DictionaryHelper.Dictionary("/ImageCarousel/ScrollTitle", "Click or tap to view more information about this development.")"></button>
+                        <div class="main-slider-wrapper" tabindex="0" aria-label="@DictionaryHelper.Dictionary("/NewPropertiesOfBerkeleyDevelopments", "new properties of Berkeley developments")" role="img">
+                            @{
+                                <div>
+                                    @Html.Partial("~/Views/Feature/PageContent/CarouselImage.cshtml", new CarouselModel { Item = Model.First(), IsEager = true })
+                                </div>
+                                foreach (var image in Model.Skip(1))
+                                {
+                                    if (!string.IsNullOrWhiteSpace(image.Fields[Templates.ImageCarouselSlide.Fields.Image].ToString()))
+                                    {
+                                        <div>
+                                            @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), image, new { @loading = "lazy" })
+                                        </div>
+                                    }
+                                }
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="main-slider-wrapper" tabindex="0" aria-label="@DictionaryHelper.Dictionary("/NewPropertiesOfBerkeleyDevelopments", "new properties of Berkeley developments")" role="img">
+                            @{
+                                @Html.Partial("~/Views/Feature/PageContent/CarouselImage.cshtml", new CarouselModel { Item = Model.First(), IsEager = true })
+        
+                                foreach (var image in Model.Skip(1))
+                                {
+                                    if (!string.IsNullOrWhiteSpace(image.Fields[Templates.ImageCarouselSlide.Fields.Image].ToString()))
+                                    {
+                                        @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), image, new { @loading = "lazy" })
+                                    }
+                                }
+                            }
+                        </div>
+                    }
+
+                    @if (ItemExtensions.IsMyHomePlusItem(Sitecore.Context.Item))
+                    {
+                        @Html.Sitecore().Placeholder("mhpImageCarouselOverlay")
+                    }
+                    else
+                    {
+                        @Html.Sitecore().Placeholder("phImageCarouselOverlay")
+                    }
+                </div>
+            }
+        }
+    }
+
+    @Html.Sitecore().Placeholder("phDevelopmentsSearchBar")
+</div>
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

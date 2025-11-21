@@ -1,0 +1,14 @@
+﻿---
+ID: "667e5a93-1fb8-4859-af96-f552bcdb74b7"
+Parent: "f6e7e085-378b-433d-b955-ce4acdbe6bba"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/Pagination
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220926T122123Z

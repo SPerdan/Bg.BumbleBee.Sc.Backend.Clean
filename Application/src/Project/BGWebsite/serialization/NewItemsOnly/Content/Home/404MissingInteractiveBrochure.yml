@@ -1,0 +1,47 @@
+﻿---
+ID: "5166ab1e-4e99-431e-89f1-533f84711d21"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "2f82e494-a50d-4104-a762-e131247babc5"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/404MissingInteractiveBrochure
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230213T111205Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link text="Berkeley Home page" anchor="" linktype="internal" class="" title="Berkeley Home page" target="" querystring="" id="{471F7567-62B0-414E-BF98-E3AB009B12BA}" />
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Interactive Brochure Unavailable
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{162DC498-4B98-4A9D-81C6-57EE1DC73982}" alt="Berkeley Group Logo" height="" width="" hspace="" vspace="" />
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: "404 - Interactive Brochure Unavailable"
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <p>Sorry, the Interactive Brochure cannot be retrieved.</p>
+        <p>
+        The Interactive Brochure you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+        <p>Please close this browser window.</p>
+        <p>- 404</p>

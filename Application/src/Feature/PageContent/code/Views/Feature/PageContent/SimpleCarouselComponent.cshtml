@@ -1,0 +1,48 @@
+﻿@using BG.Feature.PageContent;
+@using BG.Foundation.BumbleBeeScSettings
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Items
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var defaultItemsToBeDisplayed = Sitecore.Configuration.Settings.GetSetting(BG.Foundation.BumbleBeeScSettings.Constants.DefaultValues.DefaultItemsToBeDisplayed);
+
+    var itemsToBeDisplayedResult = RenderingParametersHelper.GetItemsToBeDisplayed(defaultItemsToBeDisplayed);
+
+    var defaultItemsToBeSlideby = Sitecore.Configuration.Settings.GetSetting(BG.Foundation.BumbleBeeScSettings.Constants.DefaultValues.DefaultItemsToBeSlideby);
+
+    var itemsToBeSlidebyResult = RenderingParametersHelper.GetItemsToBeSlideby(defaultItemsToBeSlideby);
+
+    var anchorValue = RenderingParametersHelper.GetAnchorValue();
+}
+
+<div sc-test="simple-carousel-component">
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    <div class="simple-slider-component themeable"
+         data-items-to-be-displayed="@itemsToBeDisplayedResult"
+         data-items-to-be-slideby="@itemsToBeSlidebyResult">
+        <ul class="controls" aria-label="thumbnail Navigation" tabindex="-1">
+            <li class="prev icon-chevron-right" data-controls="prev" title="@DictionaryHelper.Dictionary("/Previous", "Previous")">
+            </li>
+            <li class="next icon-chevron-left" data-controls="next" title="@DictionaryHelper.Dictionary("/Next", "Next")">
+            </li>
+        </ul>
+        <div class="simple-slider-wrapper">
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+            @Html.Sitecore().DynamicPlaceholder("phSimpleCarousel")
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+        </div>
+    </div>
+</div>

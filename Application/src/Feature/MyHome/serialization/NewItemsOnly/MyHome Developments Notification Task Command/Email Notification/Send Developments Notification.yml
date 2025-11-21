@@ -1,0 +1,31 @@
+﻿---
+ID: "509ebff2-ccdd-40ae-905c-4269e2004561"
+Parent: "fe9207a0-16b0-4d85-abfa-a2206b2e212a"
+Template: "8aa58400-53c1-4a5c-8b53-5f643d453200"
+Path: /sitecore/system/Tasks/Commands/Email Notification/Send Developments Notification
+DB: master
+SharedFields:
+- ID: "4bc75539-d5c4-487b-af35-ff13d62bd286"
+  Hint: Method
+  Value: Execute
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: BG.Feature.Developments.Infrastructure.SchedulerJobs.SendNotificationEmail, BG.Feature.Developments
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210113T230813Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "96d27092-3e84-4fa7-84b5-487f33a10d63"
+      Hint: TimeframeStart
+      Value: "05:58"
+    - ID: "d69517eb-1fc7-4ad4-bf8d-8d12469fb436"
+      Hint: TimeframeEnd
+      Value: "06:58"

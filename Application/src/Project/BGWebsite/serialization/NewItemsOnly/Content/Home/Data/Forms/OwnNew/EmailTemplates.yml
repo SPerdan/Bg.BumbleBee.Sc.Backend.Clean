@@ -1,0 +1,29 @@
+﻿---
+ID: "fe7abe82-b6f8-4d21-8909-716181159da6"
+Parent: "5da82693-64f1-46f3-9b74-ab420d335308"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Forms/OwnNew/EmailTemplates
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {D8EAF13A-45EF-4ED0-9143-CE0B8CC7FF13}
+    {6D538FA6-F7FD-4135-97D8-683208F31F12}
+    {A87A00B1-E6DB-45AB-8B54-636FEC3B5523}
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 150
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250130T151952Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

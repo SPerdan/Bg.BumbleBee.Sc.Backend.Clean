@@ -1,0 +1,9 @@
+﻿@model BG.Foundation.Utilities.Models.RenderingErrorModel
+
+@if (Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <div>
+        <h4>@Model.Title</h4>
+        <p>@Model.Description</p>
+    </div>
+}

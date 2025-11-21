@@ -1,0 +1,22 @@
+﻿---
+ID: "1553340a-5198-450e-bf14-8f9b8d154b79"
+Parent: "81748153-7100-4c60-8a09-29c1109128e8"
+Template: "81748153-7100-4c60-8a09-29c1109128e8"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Filter Expressions/Numeric Condition Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.NumericConditionExpressionConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160324T170351Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,14 @@
+﻿---
+ID: "4ca159ac-d598-430f-9e7f-68a277200982"
+Parent: "5acdfe5f-4368-4388-8dc3-9c1862091ce4"
+Template: "5acdfe5f-4368-4388-8dc3-9c1862091ce4"
+Path: /sitecore/templates/Feature/NewsAndInsights/RelatedArticlesParametersSettings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T143512Z

@@ -1,0 +1,25 @@
+﻿---
+ID: "a4777ad8-3963-49df-8ace-305ebc93bdf5"
+Parent: "7fb2e35d-6a08-431c-ac92-2540aa1127a1"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/QuickAccessMenu/ColorSettings
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {B8F75FD5-9EF6-4FA7-97BC-567477CF955D}
+    {D7958FC8-2BD5-4660-BB16-6A60B3008897}
+    {8CA06D6A-B353-44E8-BC31-B528C7306971}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{56C952AD-E8ED-4E24-B5E5-09DBC59E4DAD}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T154759Z

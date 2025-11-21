@@ -1,0 +1,51 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Links
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var buttonLvlValue = RenderingParametersHelper.GetValue(Templates.ButtonsSettingsParameterRendering.Fields.ButtonsLevel_FieldName);
+    var buttonClass = !string.IsNullOrWhiteSpace(buttonLvlValue) ? buttonLvlValue : "button--tertiary";
+
+    var latitude = Model.Item != null ? Model.Item[Templates.GetDirections.Fields.Latitude] : string.Empty;
+    var longitude = Model.Item != null ? Model.Item[Templates.GetDirections.Fields.Longitude] : string.Empty;
+    var location = Model.Item != null ? Model.Item[Templates.GetDirections.Fields.Location] : string.Empty;
+    LinkField mapUrl = Model.Item != null ? Model.Item.Fields[Templates.GetDirections.Fields.MapUrl] : null;
+    var mapSrc = string.Format("{0}?cp={1}~{2}&lvl=15&rtp=~adr.{3}", mapUrl != null ? mapUrl.Url : string.Empty, latitude, longitude, location);
+}
+
+@if (Model.Item != null)
+{
+    <div sc-test="get-directions" class="@SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper")">
+        @if (Sitecore.Context.PageMode.IsExperienceEditor && string.IsNullOrEmpty(mapUrl.Url))
+        {
+            <div class="maps-directions">
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            </div>
+        }
+        else
+        {
+
+    <div class="maps-directions">
+        @Html.Partial("~/Views/Foundation/Common/BingMapWrapper.cshtml", Model.Item)
+        <br>
+       
+        @if (!String.IsNullOrEmpty(mapUrl.Target))
+        {
+            <a id="getDirectionLink" href="@mapSrc" class="button @buttonClass" target="@mapUrl.Target" title="@mapUrl.Title">@mapUrl.Text</a>
+        }
+        else
+        {
+            <a id="getDirectionLink" href="@mapSrc" class="button @buttonClass" title="@mapUrl.Title">@mapUrl.Text</a>
+        }        
+
+    </div>
+
+        }
+    </div>
+}

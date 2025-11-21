@@ -1,0 +1,19 @@
+﻿---
+ID: "241abfb5-8ae0-4f3f-84cf-a2a3a3aa2b29"
+Parent: "e1a6de0e-e4bb-4ee9-a27d-9b4bf5709883"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHome/DashboardMenu
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{2DC6C15C-7F13-4F20-ABD9-FB296AB6EEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T130237Z

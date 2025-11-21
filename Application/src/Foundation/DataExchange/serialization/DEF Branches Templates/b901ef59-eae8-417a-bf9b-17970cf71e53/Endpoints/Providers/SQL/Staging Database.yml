@@ -1,0 +1,21 @@
+﻿---
+ID: "46446607-ed44-44f9-b281-f633527e5b18"
+Parent: "1cb4324a-7a7d-464f-a19c-8e2baab2833d"
+Template: "6e82ca2b-903b-49bb-a8a2-13c4d83afe7d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Endpoints/Providers/SQL/Staging Database
+DB: master
+SharedFields:
+- ID: "500e0aad-2824-41f3-a67d-eed36f4c9e11"
+  Hint: ConnectionStringName
+  Value: Sitecore.DataExchange.Staging
+- ID: "c1134bc3-f1b0-4d66-820b-7cf19c9894eb"
+  Hint: DatabaseType
+  Value: "{657A457E-5FFA-49AC-B2EB-39E6E1903B3D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T150605Z

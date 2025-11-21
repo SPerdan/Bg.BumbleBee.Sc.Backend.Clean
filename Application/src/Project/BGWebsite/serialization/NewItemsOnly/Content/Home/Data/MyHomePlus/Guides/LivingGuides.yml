@@ -1,0 +1,21 @@
+﻿---
+ID: "761e2320-2fc9-4a1e-9dae-65c179e4c722"
+Parent: "23f2a5a9-41f6-476b-b5fc-0f794ac5fffb"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/Guides/LivingGuides
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A87A00B1-E6DB-45AB-8B54-636FEC3B5523}
+    {933F3C2B-2F32-4CB1-B749-B8CD3400164F}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210527T072406Z

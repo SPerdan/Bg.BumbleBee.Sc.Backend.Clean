@@ -1,0 +1,14 @@
+﻿---
+ID: "bb5289ec-6244-413d-a708-85daa94cbf05"
+Parent: "22e8539f-a67f-4cbc-876d-b5ac5782b0fb"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_footerStraplineItems/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200217T122438Z

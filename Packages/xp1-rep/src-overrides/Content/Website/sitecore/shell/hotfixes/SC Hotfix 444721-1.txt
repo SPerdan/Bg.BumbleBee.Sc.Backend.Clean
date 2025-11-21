@@ -1,0 +1,2 @@
+355209 An exception is thrown when SolrCloud uses private network
+389225 Index Manager hangs and throw exception when using SolrCloud and Sitecore cannot access the single nodes

@@ -1,0 +1,80 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Links;
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+
+    var settingsValue = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.SubmenuSettings.Fields.LinkMenuItem_FieldName, false);
+    Item SubmenuItem = !string.IsNullOrEmpty(settingsValue) ? Sitecore.Context.Database.GetItem(new ID(settingsValue)) : null;
+    var anchorValue = (SubmenuItem != null && SubmenuItem.Fields[BG.Foundation.BaseTemplates.Templates.SimpleMenuItem.Fields.Label] != null) ? SubmenuItem.Fields[BG.Foundation.BaseTemplates.Templates.SimpleMenuItem.Fields.Label].Value : string.Empty;
+
+    var typeOfDevelopments = @RenderingParametersHelper.GetValue(Templates.ComponentType.Fields.TypeOfItems_FieldName, true);
+    var typeOfDevelopmentsListValue = string.IsNullOrWhiteSpace(typeOfDevelopments) ? Constants.DevelopmentsListStatus.Default : typeOfDevelopments;
+
+    var itemsPerPage = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfPropertiesPerPageValue = string.IsNullOrWhiteSpace(itemsPerPage) || !int.TryParse(itemsPerPage, out noOfPropertiesPerPageValue) ? 10 : noOfPropertiesPerPageValue;
+
+    var county = Sitecore.Context.Item.TemplateID == Templates.Pages.DevelopmentCountyPage.ID ? Sitecore.Context.Item.Name.Replace(" ", string.Empty) : "";
+    var city = Sitecore.Context.Item.TemplateID == Templates.Pages.DevelopmentCityPage.ID ? Sitecore.Context.Item.Name.Replace(" ", string.Empty) : "";
+
+    Item developmentsItem = Sitecore.Context.Database.GetItem(Templates.Pages.DevelopmentsPage.ID);
+
+    var preloadDevelopmentsCountItem = Sitecore.Mvc.Presentation.RenderingContext.CurrentOrNull.Rendering.Item;
+    var result = preloadDevelopmentsCountItem.Fields[Templates.PreloadDevelopments.PreloadCount.Fields.PreloadDevelopmentsCountValue] != null ? preloadDevelopmentsCountItem.Fields[Templates.PreloadDevelopments.PreloadCount.Fields.PreloadDevelopmentsCountValue].Value : string.Empty;
+    int preloadDevelopmentsCount = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out preloadDevelopmentsCount) ? 0 : preloadDevelopmentsCount;
+
+    var availabilityFilter = BG.Feature.Developments.Utils.Helper.GetAvailabilityFilter();
+    var pricingFilter = BG.Feature.Developments.Utils.Helper.GetPricingFilter();
+}
+
+@{
+    // If nothing returned from preload, set preloadDevelopmentsCount = 0, force XHR call full load
+    var devsHTML = new HtmlString(string.Empty);
+    if (preloadDevelopmentsCount > 0)
+    {
+        devsHTML = Html.Sitecore().Controller("PreloadDevelopments", "PreloadDevelopments");
+        if (devsHTML == null || string.IsNullOrEmpty(devsHTML.ToString()))
+        {
+            preloadDevelopmentsCount = 0;
+        }
+    }
+}
+
+<div sc-test="developments-list-component" class="main-container">
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+    <input type="hidden" class="county" value="@county">
+    <input type="hidden" class="city" value="@city">
+    <input type="hidden" class="development-status" value="@typeOfDevelopmentsListValue">
+    <input type="hidden" class="num-per-page" value="@noOfPropertiesPerPageValue">
+    <input type="hidden" class="no-developments" value="@string.Format(DictionaryHelper.Dictionary("/DevelopmentsListNoDevelopments", "<p>We do not currently have any active developments in this location. You can browse all our available <a class='link--default' href='{0}' title='{1}'>{1}</a>.</p>"), LinkManager.GetItemUrl(developmentsItem), developmentsItem.Fields[Templates.Pages.DevelopmentsPage.Fields.PageTitle].Value.ToLower() + " here")">
+    <input type="hidden" class="num-preload" value="@preloadDevelopmentsCount">
+    <input type="hidden" class="availability-filter" value="@availabilityFilter">
+    <input type="hidden" class="price-range-filter" value="@pricingFilter">
+
+    <ul class="development-list">
+        @if (preloadDevelopmentsCount > 0)
+        {
+            @devsHTML
+        }
+    </ul>
+
+</div>

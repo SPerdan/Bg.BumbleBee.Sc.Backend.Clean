@@ -1,0 +1,35 @@
+﻿---
+ID: "c591fdde-7d88-445b-addc-fa4c5b10b782"
+Parent: "bff07f29-91ca-47b4-aafc-28d20a648438"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/Forms/GDPR form/Page/Rich Text
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{05CA0543-8E65-4964-98D4-FFC435B144EC}"
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: |
+    <div class="thank-you--message">
+                <a href="javascript:void(0);" class="close--button">X</a>
+                Thank you for submitting your details.
+            </div>
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: D32DBD3057204FCDA8373077E0BCBCF5
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210707T074057Z

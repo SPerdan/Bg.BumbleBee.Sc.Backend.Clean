@@ -1,0 +1,14 @@
+﻿---
+ID: "f6b6b158-fc37-4333-99ed-4cd257f48fe5"
+Parent: "95e41c71-c17d-4013-85b3-66441ac6bc35"
+Template: "8803f0e1-48d2-414c-9d5c-17606fba77e7"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Pipeline Batch Modes
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170825T164231Z

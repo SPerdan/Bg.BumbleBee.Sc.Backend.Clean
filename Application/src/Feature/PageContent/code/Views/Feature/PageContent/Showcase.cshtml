@@ -1,0 +1,71 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+
+@model BG.Feature.PageContent.Models.ShowcaseModel
+
+@{
+
+ var hasTitle = !string.IsNullOrWhiteSpace(Model.Title) ? true : false;
+
+}
+
+@if (Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    if (!hasTitle)
+    {
+        <div>
+            <strong>
+                @DictionaryHelper.Dictionary("/InvalidSelection", "Please select a valid source item for your component.")
+            </strong>
+            @Html.Sitecore().Field(Templates.Showcase.Fields.Image.ToString(),
+                                 Model.RenderingItem,
+                                 new { @class = "img--responsive" })
+        </div>
+    }
+    else
+    {
+        <div class="media-and-overlay" sc-test="showcase-component">
+            <div class="media">
+                <a href="@Model.Link" title="@Model.Title">
+                    @Html.Sitecore().Field(Templates.Showcase.Fields.Image.ToString(),
+                                    Model.RenderingItem,
+                                    new { @class = "img--responsive" })
+                    <div class="overlay">
+                        <div class="title">@Model.Title</div>
+                        <div class="subtitle">@Model.Date</div>
+                    </div>
+                </a>
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.Type))
+            {
+                <div class="media-tag">@Model.Type</div>
+            }
+        </div>
+    }
+}
+else
+{
+    <div class="media-and-overlay" sc-test="showcase-component">
+        <div class="media">
+            <a href="@Model.Link" title="@Model.Title">
+                @Html.Sitecore().Field(Templates.Showcase.Fields.Image.ToString(),
+                                Model.RenderingItem,
+                                new { @class = "img--responsive" })
+
+                @if (!string.IsNullOrEmpty(Model.Title))
+                {
+                    <div class="overlay">
+                        <div class="title">@Model.Title</div>
+                        <div class="subtitle">@Model.Date</div>
+                    </div>
+                }
+            </a>
+        </div>
+        @if (!string.IsNullOrEmpty(Model.Type))
+        {
+            <div class="media-tag">@Model.Type</div>
+        }
+    </div>
+}

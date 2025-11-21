@@ -1,0 +1,17 @@
+﻿---
+ID: "e55ed83b-4914-4214-9e2b-42c7a9ab760f"
+Parent: "4a4b923f-cfa6-47a6-b0ae-829b38492c8f"
+Template: "241a575b-7bb0-42c8-96f5-d6b24e3c9778"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/TravelTimelineData/TravelTypesIcons/CableCarIcon
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20230602T080110:638212896700570096Z"
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{20CAD5DE-1EE4-4C28-923E-182491DD7F1B}" />

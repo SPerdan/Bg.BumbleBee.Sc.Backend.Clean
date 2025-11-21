@@ -1,0 +1,24 @@
+﻿---
+ID: "f8c861e0-2309-4ddb-b476-2808d7027422"
+Parent: "a5a482e2-660d-452e-867a-1cc869b789db"
+Template: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Read Activities from Dynamics Pipeline/Iterate Dynamics Activities and Run Pipelines
+DB: master
+SharedFields:
+- ID: "585fe5a4-68d8-4c1e-8056-635f3d73d723"
+  Hint: Pipelines
+  Type: Treelist
+  Value: |
+    {888AEEAB-3CC3-44B2-A165-F1277AB5347A}
+    {353B4413-442E-4EAC-B448-6DFA8800A89E}
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 650
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171009T220607Z

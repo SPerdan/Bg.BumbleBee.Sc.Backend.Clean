@@ -1,0 +1,18 @@
+﻿---
+ID: "7140c9a9-bf3c-4a5d-b796-c6cc0a9c700b"
+Parent: "22c4811c-f276-4d89-a4a7-c286b0c9a3a7"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/QuickMenuSettings/ButtonTypes
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200803T074849Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,17 @@
+﻿---
+ID: "f1315186-22a4-4f96-b37f-b8ea6ccc84c0"
+Parent: "5e83cf34-ff90-4907-83e9-b3c31072db4e"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/DisplaySizeSettings/SharePrice/DefaultWidth
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211019T084432Z
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: 100%

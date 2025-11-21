@@ -1,0 +1,18 @@
+﻿---
+ID: "0268571d-8ea2-41e6-9bf7-6f493e3a59b4"
+Parent: "7664fbaf-eab6-4314-932b-692f0b2b7ce1"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Submit Marketing Definition Pipeline Step/Locations
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170328T132940Z

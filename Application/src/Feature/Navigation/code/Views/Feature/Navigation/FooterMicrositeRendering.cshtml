@@ -1,0 +1,38 @@
+﻿@using BG.Feature.Navigation;
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+@using Sitecore.Links;
+
+@model Sitecore.Data.Items.Item
+
+@if (Model != null)
+{
+    <section class="footer-main" sc-test="footer">
+        <div class="container">
+            <div class="footer-component--inner ">
+                <div class="footer-top-wrapper">
+                    <section>
+                        @Html.Partial("~/Views/Feature/Navigation/FooterLinksAndCopyright.cshtml", Model)
+                    </section>
+                    <div class="footer-social-links">
+                        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                        @Html.Sitecore().Placeholder("phFooterSocialLinks")
+                        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+                    </div>
+                </div>
+                <div class="footer-bottom-wrapper">
+                    <div class="footer-logo-section">
+                        @Html.Partial("~/Views/Feature/Navigation/FooterLogos.cshtml", Model)
+                    </div>
+                    <div class="footer-brand-logo">
+                        @Html.Sitecore().BeginField(Templates.FooterSettings.Fields.Link.ToString(), Model, new { haschildren = true })
+                        @Html.Sitecore().Field(Templates.FooterSettings.Fields.Image.ToString(), Model, new { @class = "img--responsive berkeley-group-svg" })
+                        @Html.Sitecore().EndField()
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+}

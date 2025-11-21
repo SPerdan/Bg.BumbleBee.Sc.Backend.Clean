@@ -1,0 +1,36 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model Sitecore.Data.Items.Item
+
+@{
+    ImageField cardImage = Model.Fields[Templates.ContactCard.Fields.Image];
+}
+<div class="grid meet-the-team-card">
+    <div class="col-3 col-sm column1">
+        @if (cardImage != null && cardImage.MediaItem != null)
+        {
+            @Html.Sitecore().Field(Templates.ContactCard.Fields.Image.ToString(), Model, new
+            {
+                mediasubtype = "image1",
+                autosize = "false",
+                sizes = "(max-width: 575px) 100vw, (max-width: 767px) 135px, (max-width: 991px) 180px, (max-width: 1199px) 240px, 285px",
+                mediatype = "image",
+                mediaid = "10416",
+                @class = "cdn-image-load page-image img-fluid",
+                subfolder = ""
+            })
+        }
+
+    </div>
+    <div class="col-4 col-sm column2">
+        <h3>@Html.Sitecore().Field(Templates.ContactCard.Fields.SecondColumnTitle.ToString(), Model)</h3>
+        <div>@Html.Sitecore().Field(Templates.ContactCard.Fields.SecondColumn.ToString(), Model)</div>
+    </div>
+    <div class="col-5 col-sm column3">
+        <h4>@Html.Sitecore().Field(Templates.ContactCard.Fields.ThirdColumnTitle.ToString(), Model)</h4>
+        <div>@Html.Sitecore().Field(Templates.ContactCard.Fields.ThirdColumn.ToString(), Model)</div>
+    </div>
+</div>

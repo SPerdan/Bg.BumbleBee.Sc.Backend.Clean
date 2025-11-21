@@ -1,0 +1,18 @@
+﻿---
+ID: "924abac7-9201-4f3b-83d2-5c73e0971bb4"
+Parent: "4e7a0a27-1159-49a6-8410-ff742784ca7b"
+Template: "4e7a0a27-1159-49a6-8410-ff742784ca7b"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Static Method Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.StaticMethodValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170625T193133Z

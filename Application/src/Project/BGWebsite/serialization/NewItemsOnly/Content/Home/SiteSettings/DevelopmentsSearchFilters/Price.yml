@@ -1,0 +1,19 @@
+﻿---
+ID: "e6733bf2-3f8a-480f-a11d-28903bd1a2e4"
+Parent: "e9e62de1-6059-4555-92d2-231fb8569e6f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/DevelopmentsSearchFilters/Price
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{48F9D03D-8305-43B2-BD90-64A91A00C5AB}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200728T112045Z

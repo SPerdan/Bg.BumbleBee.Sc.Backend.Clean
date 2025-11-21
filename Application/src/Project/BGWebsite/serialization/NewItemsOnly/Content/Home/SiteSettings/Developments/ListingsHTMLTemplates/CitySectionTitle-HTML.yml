@@ -1,0 +1,22 @@
+﻿---
+ID: "7a8045b0-e0c2-4275-9359-02d7383a74dc"
+Parent: "2ca1706b-87cf-4c72-96be-2828f2eb8914"
+Template: "fc9e9a2c-32e6-44e9-815f-df1e4575f262"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Developments/ListingsHTMLTemplates/CitySectionTitle-HTML"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240617T061028Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "e12e7b47-8ac4-48cb-b7ac-ce76e14f42be"
+      Hint: Text Content
+      Value: |
+        <h2 class="city-title"><a href="{{city-name-href-link}}" title="{{city-name}}">{{city-name}}</a></h2>

@@ -1,0 +1,32 @@
+﻿---
+ID: "ef30cc04-dd8e-4121-9012-5ef5443d570d"
+Parent: "1ce2edc5-ec66-469b-8697-9e4985cc65cd"
+Template: "1ce2edc5-ec66-469b-8697-9e4985cc65cd"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Endpoints/xConnect Client Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Client.XConnectClientEndpointConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "82e7ad83-b16e-453c-858b-0a0161f9204b"
+  Hint: CollectionServiceConnectionStringName
+  Value: 
+- ID: "98191705-4b79-4a31-a412-12e2effa358c"
+  Hint: TroubleshooterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Troubleshooters.TestXConnectClientEndpointConnection, Sitecore.DataExchange.Providers.XConnect
+- ID: "f8b11c54-dbd3-4502-805b-9fa57cc3e9ed"
+  Hint: UseCollectionServiceSettingsForAllServices
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170222T100207Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

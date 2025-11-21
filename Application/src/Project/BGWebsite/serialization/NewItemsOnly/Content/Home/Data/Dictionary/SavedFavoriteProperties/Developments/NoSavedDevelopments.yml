@@ -1,0 +1,22 @@
+﻿---
+ID: "a9f604d8-88f9-422a-a558-a012e0a74d25"
+Parent: "9d85d3b5-13e8-47d1-95be-453ea0d89dbf"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/SavedFavoriteProperties/Developments/NoSavedDevelopments
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: NoSavedDevelopments
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: You have not saved any Developments
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201214T173436Z

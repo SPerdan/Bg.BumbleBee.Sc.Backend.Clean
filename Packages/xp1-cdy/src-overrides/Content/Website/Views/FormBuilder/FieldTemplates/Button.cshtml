@@ -1,0 +1,35 @@
+﻿@using Sitecore.ExperienceForms.Mvc.Constants
+@using BG.Foundation.Forms.Utils
+
+@model Sitecore.ExperienceForms.Mvc.Models.Fields.ButtonViewModel
+
+@{
+    var cssClass = Model.CssClass;
+    if (Model.NavigationStep < 0)
+    {
+        var classes = Model.CssClass.Split(' ');
+        if (!classes.Contains("cancel", StringComparer.OrdinalIgnoreCase))
+        {
+            if (!string.IsNullOrEmpty(Model.CssClass))
+            {
+                cssClass += " ";
+            }
+
+            cssClass += "cancel";
+        }
+    }
+}
+
+<input value="@Html.DisplayTextFor(t => Model.Title)" type="submit" class="@cssClass SitecoreFormsSubmit" name="@Html.Name(Model.ItemId)" data-sc-field-key="@Model.ConditionSettings.FieldKey" title="@Model.Title">
+@Html.Hidden(AttributeNames.NavigationButtons, Model.ItemId)
+@Html.Hidden(Model.ItemId, Model.NavigationStep)
+
+@if (Sitecore.Context.Site.Name != "shell" && !Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    var formId = FormUtil.GetFormId(Model.ItemId);
+    <script>
+        $(document).ready(function() {
+            $("form[data-sc-fxb='@formId']").preventDoubleSubmission();
+        });
+    </script>
+}

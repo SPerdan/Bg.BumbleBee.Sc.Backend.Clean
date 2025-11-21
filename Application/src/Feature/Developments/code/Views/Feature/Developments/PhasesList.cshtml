@@ -1,0 +1,53 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Items
+
+@model IEnumerable<BG.Feature.Developments.Models.Phase>
+
+@{
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+}
+<div sc-test="phases-list-component" class="list-content-wrapper">
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    <div class="phase-list-container">
+        @foreach (var phase in Model)
+        {
+            <div class="list-content-card themeable">
+                @if (phase.Image != null)
+                {
+                    <div class="media-content">
+                        <img src="@MediaItemHelper.GetMediaUrl(phase.Image.MediaItem)" width="@phase.Image.Width" loading="lazy"
+                             alt="@phase.Image.Alt">
+                    </div>
+                }
+                <div class="info-content">
+                    <h3 class="title"><a href="@phase.PageUrl">@phase.Title</a></h3>
+                    @if (!string.IsNullOrWhiteSpace(phase.PriceRange))
+                    {
+                        <span class="sub-title">
+                            @phase.PriceRange
+                        </span>
+                    }
+                    <div class="description">
+                        @Html.Raw(@phase.Description)
+                    </div>
+                    @if (phase.Available == "1")
+                    {
+                        <p>
+                            <a href="@phase.PageUrl" class="button-white">@DictionaryHelper.Dictionary("/ViewPhase", "View phase")</a>
+                        </p>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</div>

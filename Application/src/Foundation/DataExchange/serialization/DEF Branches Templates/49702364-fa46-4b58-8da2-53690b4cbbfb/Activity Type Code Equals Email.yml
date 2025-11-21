@@ -1,0 +1,24 @@
+﻿---
+ID: "d129bd32-cda7-4b2f-9acc-480ba256b8f4"
+Parent: "49702364-fa46-4b58-8da2-53690b4cbbfb"
+Template: "aa9a6acd-28c4-45b0-bc60-347b582d2ea5"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/XObject Mapping Settings/XObject Mapping Conditions/Activity Type Code Equals Email
+DB: master
+SharedFields:
+- ID: "4cd85818-ed0b-4eb3-8ce8-1987e9dec91c"
+  Hint: ConstantValue
+  Value: email
+- ID: "75093530-901f-4531-ae60-64cb5f0d6b0d"
+  Hint: ConstantValueType
+  Value: "{8B04E686-C0C0-4D36-9E3C-8F7F7F90AF17}"
+- ID: "c7560143-83ba-437a-b1aa-d4555f973111"
+  Hint: SourceValueAccessor
+  Value: "{4113EA10-945F-4FE5-AAC8-9D7C1E228D4A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T131302Z

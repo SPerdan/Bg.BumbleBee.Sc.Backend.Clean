@@ -1,0 +1,18 @@
+﻿---
+ID: "26ee57e3-44ac-4527-9791-4fd7a4cb736f"
+Parent: "45df2028-463e-485a-b8a1-482367ffa614"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Verification/Property Serialization Rules/Exclude Properties By Name Rule/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T101926Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "0f818758-6d04-452f-927c-59f211b5e771"
+Parent: "3d292fc5-9e67-4385-8e23-e888196be51d"
+Template: "47cb2807-a88c-48c9-9c9e-352e6c630610"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Read Contacts from xConnect Pipeline/Submit Remaining Operations in xConnect Batch
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 450
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171026T223830Z

@@ -1,0 +1,43 @@
+﻿---
+ID: "4ad0cf95-c942-47da-983c-2ad096fd698c"
+Parent: "d3e330dc-c0f7-4d9c-b029-d8773a7f5a91"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/Developments/Developments/SearchResults/pushpin-hover"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/4AD0CF95C94247DA983C2AD096FD698C.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 27
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "f0271c63-1728-4469-a6c3-9a6b6283b905"
+  Value: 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
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 1686
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/png
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: png
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 27 x 35
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 35
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201005T090834Z
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: hover pin

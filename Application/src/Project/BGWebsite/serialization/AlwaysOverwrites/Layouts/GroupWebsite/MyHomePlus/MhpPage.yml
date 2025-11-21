@@ -1,0 +1,18 @@
+﻿---
+ID: "b20890f7-1808-454c-b3f4-c8475814fe9f"
+Parent: "fb539c0a-664f-4f6b-ba45-b86f895a77a5"
+Template: "3a45a723-64ee-4919-9d41-02fd40fd1466"
+Path: /sitecore/layout/Layouts/Project/GroupWebsite/MyHomePlus/MhpPage
+DB: master
+SharedFields:
+- ID: "a036b2bc-ba04-44f6-a75f-bae6cd242abf"
+  Hint: Path
+  Value: /Views/Project/GroupWebsite/MyHomePlus/MhpPage.cshtml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210301T125600Z

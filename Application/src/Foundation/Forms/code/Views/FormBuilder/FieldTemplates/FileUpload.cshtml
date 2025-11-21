@@ -1,0 +1,61 @@
+﻿@using System.Web.Mvc
+@using System.Web.Mvc.Html
+@using BG.Foundation.Dictionary.Helpers;
+@using Sitecore.ExperienceForms.Mvc.Html
+@model BG.Foundation.Forms.CustomFields.FileUpload
+
+@{
+    var dictionaryExtension = new DictionaryExtensions();
+}
+<div class="uploadfile-wrapper">
+    @if (!string.IsNullOrEmpty(Model.FileName))
+    {
+        <div class="already-uploaded">
+            <label>@dictionaryExtension.Dictionary("/Sitecore Forms Custom Fields/AlreadyUploadedFile", "Already uploaded file")</label>
+            <input type="text" id="@Html.IdFor(m => Model.FileName)"
+                   name="@Html.NameFor(m => Model.FileName)" value="@Model.FileName" readonly>
+        </div>
+        <input type="hidden" value="@Model.Value" id="@Html.IdFor(m => Model.Value)" name="@Html.NameFor(m => Model.Value)">
+    }
+
+    <input id="@Html.IdFor(m => Model.File)"
+           name="@Html.NameFor(m => Model.File)"
+           class=""
+           type="file"
+           value="@Model.Value"
+           data-sc-tracking="@Model.IsTrackingEnabled"
+           data-sc-field-name="@Model.Name"
+           aria-label="File browser"
+           @Html.GenerateUnobtrusiveValidationAttributes(m => Model.Value)>
+
+    <button type="button" class="button button-icon--simple hidden" data-id="@Html.IdFor(m => Model.File)" title="Remove file"><span class="icon-cross"></span></button>
+    <script>
+    $('#@Html.IdFor(m => Model.File)').click(function(e) {
+        $(this).val('');
+        $(this).siblings('.field-validation-error').empty();
+        $('button[data-id=@Html.IdFor(m => Model.File)]').addClass('hidden');
+    });
+    $('#@Html.IdFor(m => Model.File)').change(function(e) {
+        let fileSelected = false;
+        if (e.target.files.length) {
+            let fileName = e.target.files[0].name;
+            if (fileName && fileName.length > 0) {
+                fileSelected = true;
+            }
+        }
+        if (fileSelected) {
+            $('button[data-id=@Html.IdFor(m => Model.File)]').removeClass('hidden');
+        } else {
+            $('button[data-id=@Html.IdFor(m => Model.File)]').addClass('hidden');
+        }
+    });
+    $('button[data-id=@Html.IdFor(m => Model.File)').click(function(e) {
+        $('#@Html.IdFor(m => Model.File)').val('');
+        $(this).addClass('hidden');
+        $(this).siblings('.field-validation-error').empty();
+        e.preventDefault();
+    });
+    </script>
+
+    @Html.ValidationMessageFor(m => Model.File)
+</div>

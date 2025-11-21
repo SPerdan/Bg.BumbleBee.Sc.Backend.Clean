@@ -1,0 +1,22 @@
+﻿---
+ID: "92e48b75-7cf6-4d04-950c-5c18bc195104"
+Parent: "8efb9a01-b94d-4f00-861f-c23897691863"
+Template: "8efb9a01-b94d-4f00-861f-c23897691863"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Steps/Base Pipeline Steps/Base Read Objects from Endpoint Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.PipelineSteps.BaseReadObjectsFromEndpointStepConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170329T131415Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

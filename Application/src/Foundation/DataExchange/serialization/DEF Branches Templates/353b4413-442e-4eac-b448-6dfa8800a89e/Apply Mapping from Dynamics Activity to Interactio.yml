@@ -1,0 +1,21 @@
+﻿---
+ID: "6e87381e-b51d-4582-ac6e-a36e6123b6b8"
+Parent: "353b4413-442e-4eac-b448-6dfa8800a89e"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Process Single Activity from Dynamics Pipeline/Apply Mapping from Dynamics Activity to Interaction Model
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+- ID: "cb970e4d-aa7c-4ad1-8984-59bf01163d08"
+  Hint: MappingSet
+  Value: "{18D060A0-12B2-48C9-828D-1F930B6B35D2}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T145210Z

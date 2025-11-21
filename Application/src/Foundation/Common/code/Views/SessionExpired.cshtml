@@ -1,0 +1,17 @@
+﻿@using BG.Foundation.Common
+@using BG.Foundation.BaseTemplates
+@using BG.Foundation.BumbleBeeScSettings
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Analytics.Extensions
+@using Sitecore.Web.UI.XslControls
+
+    <div class="main-container">
+        <div class="error-component themeable">
+            <div class="page-wrapper">
+                <h1>@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.SingleText.ToString(), Model.Item)</h1>
+                @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.RichText.ToString(), Model.Item)
+            </div>
+        </div>
+    </div>
+

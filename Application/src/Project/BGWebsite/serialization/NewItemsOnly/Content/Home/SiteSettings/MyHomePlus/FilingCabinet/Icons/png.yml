@@ -1,0 +1,18 @@
+﻿---
+ID: "c803f5d9-6458-4833-946c-b34a4aa0e7f9"
+Parent: "f0ff4644-462f-49e0-9e7b-c414070004ae"
+Template: "66248ae2-9a19-4efc-9365-87c56b555b32"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/FilingCabinet/Icons/png
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210513T071330Z
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{705944DF-34F2-4815-9942-72FF79B8A2D8}" />

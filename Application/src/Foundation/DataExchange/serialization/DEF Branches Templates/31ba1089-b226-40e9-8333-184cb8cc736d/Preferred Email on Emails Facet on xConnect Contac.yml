@@ -1,0 +1,25 @@
+﻿---
+ID: "b02aaa8f-5a53-442b-866e-6eabd6fc2e41"
+Parent: "31ba1089-b226-40e9-8333-184cb8cc736d"
+Template: "f8ab8cb2-cf29-4c4f-9e30-c4d200e7af4f"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Contact Email Addresses Facet/Preferred Email on Emails Facet on xConnect Contact
+DB: master
+SharedFields:
+- ID: "cf5ccc8a-af4d-4ac3-9f69-1e0aea9bf9e1"
+  Hint: FacetProperty
+  Value: "{2B49EF03-E464-B9FC-8BB1-E35F8355EC47}"
+- ID: "f4d8aad4-9bed-42af-bc6f-c76b07c43d19"
+  Hint: MappingSet
+  Value: "{215DD728-E6EE-4C09-8036-B27BAFB1612C}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T213758Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

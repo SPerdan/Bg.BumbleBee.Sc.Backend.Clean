@@ -1,0 +1,28 @@
+﻿---
+ID: "d0f2912b-31a9-40b8-bdc7-4e3bf09cb493"
+Parent: "53e23959-390e-4aaf-a7d6-f97c5a7eca89"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusUpgradesPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/arrow_up.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {0ABC1687-C34A-4588-B2FA-42E2F623DBA7}
+    {E154785F-8D22-4B98-B000-9F9B7B6D0138}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{EB1348D5-3C66-4C75-A253-06F97C32DEA3}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210629T195941Z

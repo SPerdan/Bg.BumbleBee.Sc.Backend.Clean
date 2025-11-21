@@ -1,0 +1,43 @@
+﻿---
+ID: "471b80e6-9387-4d30-a3a7-a6a65359acbc"
+Parent: "96c987e3-be1d-4ff6-9d0b-da5c14884a80"
+Template: "9a983c67-60e0-48b7-809c-67c2ccd3b7b1"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/TopNavigationIcons/MyHomePlus
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Apps/32x32/Account.png
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: My Account
+    - ID: "0c86f143-7da5-4ad5-958e-ae8a02251bea"
+      Hint: Mhp Secondary Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{0CFED133-7B4C-4289-AAFC-3D3059B9843C}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200401T072257Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "8c4ed250-d2c4-4f5b-8455-4897c5ba51d2"
+      Hint: Title
+      Value: Sign In to Your Account
+    - ID: "8ecd8deb-3ba6-46b7-9bdb-6250d6ca7261"
+      Hint: Icon
+      Value: "{A227C323-4F0D-4EFF-8216-1C5AC14B6BDD}"
+    - ID: "d2b22229-39a5-42ea-bf99-3071b388c794"
+      Hint: Default Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{F97EF05A-4EBB-47D7-A381-88BA4A1072F6}" />
+    - ID: "f426cd74-1841-4e9c-a408-53abb14f3c47"
+      Hint: Secondary Link
+      Value: |
+        <link text="Dashboard" anchor="" linktype="internal" class="" title="Dashboard"  querystring="" id="{7F36AB52-D880-4760-8547-E75C3467AAE4}" />

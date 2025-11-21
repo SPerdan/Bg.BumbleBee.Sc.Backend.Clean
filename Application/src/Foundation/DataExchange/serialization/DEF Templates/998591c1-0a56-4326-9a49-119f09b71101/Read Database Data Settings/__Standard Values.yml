@@ -1,0 +1,14 @@
+﻿---
+ID: "a00968be-b60a-4761-b29f-f20e218c6517"
+Parent: "49842ce5-9e37-4fa4-a3e6-6182076f2451"
+Template: "49842ce5-9e37-4fa4-a3e6-6182076f2451"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Base Templates/Read Database Data Settings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170902T225114Z

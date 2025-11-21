@@ -1,0 +1,110 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Items
+@using Sitecore.Resources.Media
+
+@model BG.Feature.Developments.Models.PropertyFeatureArticle
+
+@if (Model.FeatureArticle != null)
+{
+    var DisplayMediaRight = ((CheckboxField)Model.FeatureArticle.Fields[Templates.PlotcodeFeatureArticle.Fields.DisplayMediaRight]).Checked;
+    LinkField media = Model.FeatureArticle != null ? Model.FeatureArticle.Fields[Templates.PlotcodeFeatureArticle.Fields.Media] : null;
+    ImageField thumbnail = Model.FeatureArticle != null ? Model.FeatureArticle.Fields[Templates.PlotcodeFeatureArticle.Fields.Thumbnail] : null;
+    LinkField videoSubtitle = Model.FeatureArticle != null ? Model.FeatureArticle.Fields[Templates.PlotcodeFeatureArticle.Fields.VideoSubtitle] : null;
+    bool isMedia = (media != null && (!ID.IsNullOrEmpty(media.TargetID) || !string.IsNullOrWhiteSpace(media.Url)));
+
+    if (DisplayMediaRight)
+    {
+        <div class="main-container">
+            <div class="grid " sc-test="2-Column-7-5">
+                <div class="col col-7 col-lg">
+                    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+                        <h2>
+                            @Html.Sitecore().Field(Templates.PlotcodeFeatureArticle.Fields.Heading.ToString(), Model.FeatureArticle)
+                        </h2>
+                        <div>
+                            @Html.Sitecore().Field(Templates.PlotcodeFeatureArticle.Fields.ArticleText.ToString(), Model.FeatureArticle)
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-5 col-lg">
+                    @if (isMedia)
+                    {
+                        if (media.IsMediaLink)
+                        {
+                            <video class="page-movie" controls="controls" preload="none" poster="@MediaItemHelper.GetMediaUrl(thumbnail.MediaItem)" width="100%" height="100%" tabindex="0">
+                                <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/webm">
+                                <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/mp4">
+                                <track src="@MediaItemHelper.GetMediaUrl(videoSubtitle.TargetItem)" kind="descriptions" srclang="en" label="English">
+                                <p>@DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.")</p>
+                            </video>
+                        }
+                        else
+                        {
+                            <div class="iframe-wrap">
+                                <iframe sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox" width="560" height="315" src="@media.Url" title="@media.Title" loading="lazy" allow="fullscreen">
+                                </iframe>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div sc-test="simple-content-card-component" class="description-callout-item themeable">
+                            @Html.Sitecore().Field(Templates.PlotcodeFeatureArticle.Fields.ArticleImage.ToString(), Model.FeatureArticle)
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="main-container">
+            <div class="grid " sc-test="2-Column-5-7">
+                <div class="col col-5 col-lg">
+                    @if (isMedia)
+                    {
+                        if (media.IsMediaLink)
+                        {
+                            <video class="page-movie" controls="controls" preload="none" poster="@MediaItemHelper.GetMediaUrl(thumbnail.MediaItem)" width="100%" height="100%" tabindex="0">
+                                <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/webm">
+                                <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/mp4">
+                                <track src="@MediaItemHelper.GetMediaUrl(videoSubtitle.TargetItem)" kind="descriptions" srclang="en" label="English">
+                                <p>@DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.")</p>
+                            </video>
+                        }
+                        else
+                        {
+                            <div class="iframe-wrap">
+                                <iframe sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox" width="560" height="315" src="@media.Url" title="@media.Title" loading="lazy" allow="fullscreen">
+                                </iframe>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div sc-test="simple-content-card-component" class="description-callout-item themeable">
+                            @Html.Sitecore().Field(Templates.PlotcodeFeatureArticle.Fields.ArticleImage.ToString(), Model.FeatureArticle)
+                        </div>
+                    }
+                </div>
+                <div class="col col-7 col-lg">
+                    <div sc-test="paragraph-component" class="simple-callout-component themeable">
+                        <h2>
+                            @Html.Sitecore().Field(Templates.PlotcodeFeatureArticle.Fields.Heading.ToString(), Model.FeatureArticle)
+                        </h2>
+                        <div>
+                            @Html.Sitecore().Field(Templates.PlotcodeFeatureArticle.Fields.ArticleText.ToString(), Model.FeatureArticle)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+}

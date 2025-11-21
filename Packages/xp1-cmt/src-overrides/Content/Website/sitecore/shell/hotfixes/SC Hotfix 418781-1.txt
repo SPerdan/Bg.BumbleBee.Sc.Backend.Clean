@@ -1,0 +1,1 @@
+177874 Wrong Solr query when it contains spaces

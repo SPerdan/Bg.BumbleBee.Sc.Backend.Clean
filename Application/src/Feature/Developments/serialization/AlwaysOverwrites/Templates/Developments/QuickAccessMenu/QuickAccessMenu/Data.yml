@@ -1,0 +1,14 @@
+﻿---
+ID: "fb45490e-384e-43ff-b1f6-9ead1777ba89"
+Parent: "d8b78337-f41b-452c-ad4c-b87acd60964b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/QuickAccessMenu/QuickAccessMenu/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T154140Z

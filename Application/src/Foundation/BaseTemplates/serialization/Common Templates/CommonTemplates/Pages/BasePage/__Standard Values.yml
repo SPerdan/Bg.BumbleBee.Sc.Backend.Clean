@@ -1,0 +1,130 @@
+﻿---
+ID: "92c2ab19-e9dd-47df-b6ea-aa79440d47aa"
+Parent: "76fa0d8e-5e4b-4e77-b2fb-e134d6d09751"
+Template: "76fa0d8e-5e4b-4e77-b2fb-e134d6d09751"
+Path: /sitecore/templates/Foundation/CommonTemplates/Pages/BasePage/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: 
+- ID: "55fc026e-8f0c-4974-84ed-125b9faa54cc"
+  Hint: IncludeInSearchResultsAndSitemap
+  Type: Checkbox
+  Value: 1
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{D37B84B8-3FD5-4293-AF4C-1CB9D1F1FC0E}">
+        <p
+          uid="{21694131-D481-4874-AE1A-2B580EC4BB4F}"
+          key="phHeader"
+          md="{C15E521A-E03C-4ECF-937F-261D263C8BA7}" />
+        <p
+          uid="{F2AD42D7-3A33-45AD-BAB9-BC6FF4642B0A}"
+          key="phFooter"
+          md="{278EDA83-81E1-4C15-92AE-73797EE37DA9}" />
+        <p
+          uid="{39D94519-56CA-4A07-A3B9-29034EF1650A}"
+          key="phMain"
+          md="{46FD960D-EEAF-45BC-BA4E-10C57DA7ED2B}" />
+        <r
+          ds=""
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="phHeader"
+          uid="{AD56C587-255C-4706-B0DF-9FA950AF1E46}" />
+        <r
+          ds=""
+          id="{4D51552D-E9FC-4D3A-8DF3-BCCB5C1E3EBE}"
+          par=""
+          ph="phFooter"
+          uid="{654873E4-2125-4150-AABC-5560545B0D9D}" />
+        <r
+          ds=""
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          par=""
+          ph="/phFooter/phFooterNavigation"
+          uid="{5546B3E3-2C0E-4D51-87A0-B05A870870DD}" />
+        <r
+          ds=""
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          ph="/phHeader/phLogo"
+          uid="{647F34BB-1566-4C2D-8248-B3A50A6B5AB9}" />
+        <r
+          id="{5A6C1D49-962E-4BD6-AE5C-324933D3FE73}"
+          ph="phMain"
+          uid="{1BAEB1CE-1539-498F-B86B-400C65106E10}" />
+        <r
+          ds=""
+          id="{F8D39080-FBDB-4E2D-B5C9-83618F6F3136}"
+          par=""
+          ph="/phHeader/phMyHome"
+          uid="{E9E16A4C-45D4-4A28-8F40-F233A30DFCB6}" />
+        <r
+          ds=""
+          id="{BE63AB9B-1AB4-4269-8172-33FAF4084725}"
+          par=""
+          ph="/phHeader/phMyHome"
+          uid="{C2242245-4FA4-49C8-9303-C713F83896F5}" />
+        <r
+          id="{AECF74BC-F742-4A11-8A54-0B894606D5DA}"
+          ph=""
+          uid="{6F7208F2-E868-4768-97D3-FBE9313AD64F}" />
+      </d>
+    </r>
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <p
+              uid="{D7502030-BFC8-4871-85EB-AC825763245B}"
+              p:after="p[@uid='{39D94519-56CA-4A07-A3B9-29034EF1650A}']"
+              s:key="/phMain/phCentered"
+              s:md="{A9CDD92B-926C-41B0-96AA-A87B7B8D8F61}" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200214T084119Z
+    - ID: "492806f0-e0d8-4ca4-a061-e3aa452523e8"
+      Hint: Change Frequency
+      Value: weekly
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "66edd00b-b1eb-4daa-b288-5e0ca1643018"
+      Hint: Preload Developments Count
+      Value: 2
+    - ID: "7f3002b0-d3e5-4bce-bf9d-9e56f0ab2925"
+      Hint: Priority
+      Value: 0.8
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: $name
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1

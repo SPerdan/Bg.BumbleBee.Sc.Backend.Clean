@@ -1,0 +1,25 @@
+﻿---
+ID: "b84f509e-0cb6-468d-9f8f-37af1ca0ed00"
+Parent: "e24c748f-7b97-4fa7-9593-ea0704786095"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/Phase
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {019A1AAE-199D-45A7-93B4-6514040D3A75}
+    {5DA4F352-CC68-471F-91B3-5761A3788AC9}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T134101Z

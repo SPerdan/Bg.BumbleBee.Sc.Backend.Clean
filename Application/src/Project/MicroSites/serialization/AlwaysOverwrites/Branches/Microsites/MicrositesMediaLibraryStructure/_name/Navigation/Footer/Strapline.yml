@@ -1,0 +1,14 @@
+﻿---
+ID: "9e24fe3b-c916-4460-a325-09cd527e7305"
+Parent: "865f2c18-256f-49cb-ae77-aeab9cb79f87"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/templates/Branches/Project/Microsites/MicrositesMediaLibraryStructure/$name/Navigation/Footer/Strapline
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210525T101230Z

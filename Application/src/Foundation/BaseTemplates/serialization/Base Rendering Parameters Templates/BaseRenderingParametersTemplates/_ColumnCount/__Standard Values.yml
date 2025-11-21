@@ -1,0 +1,18 @@
+﻿---
+ID: "02ea4af5-bba9-4ea9-a50b-f77f5ae96f99"
+Parent: "eff813fe-f2bd-4ce5-82b4-80670af33591"
+Template: "eff813fe-f2bd-4ce5-82b4-80670af33591"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ColumnCount/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230914T074127Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

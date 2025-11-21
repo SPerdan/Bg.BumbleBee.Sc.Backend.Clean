@@ -1,0 +1,23 @@
+﻿---
+ID: "62efe7be-9055-4398-97c5-512c60bbdc67"
+Parent: "2206a78b-f9f1-4716-81db-c983a481bb29"
+Template: "2206a78b-f9f1-4716-81db-c983a481bb29"
+Path: /sitecore/templates/Foundation/CommonTemplates/CallTracking/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210426T093830Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

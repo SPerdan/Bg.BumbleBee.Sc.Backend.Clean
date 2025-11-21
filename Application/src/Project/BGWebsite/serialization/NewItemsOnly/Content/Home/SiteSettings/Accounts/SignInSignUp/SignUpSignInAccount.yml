@@ -1,0 +1,35 @@
+﻿---
+ID: "5586df75-3c96-4513-bdd5-ddf81740b801"
+Parent: "12911255-80f9-4dc9-aca1-edeac8e8febd"
+Template: "69d76efe-6da4-40d4-bc0a-a80bd6132804"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Accounts/SignInSignUp/SignUpSignInAccount
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200617T133023Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "65011707-ac53-4c12-ac4e-7e071678a6cd"
+      Hint: SignInDescription
+      Value: |
+        Just sign in if you have a MyHome account or click "Create account" and fill in a few details to access your exclusive area.
+    - ID: "6680f0f7-3c1a-4efe-ba3e-498aec8376b0"
+      Hint: CreateAccountDescription
+      Value: "Complete the form below to gain access to MyHome - a personalised and exclusive area of the site that provides you with a number of great features. Save properties and searches, create alerts and use our handy mortgage calculator."
+    - ID: "81ecaca8-3379-42ec-b10d-c584bdf496ae"
+      Hint: CreateAccountTitle
+      Value: Create your account today
+    - ID: "ca76925c-ca9f-4044-a130-1f53d25c319b"
+      Hint: SignInTitle
+      Value: Sign in to your account

@@ -1,0 +1,24 @@
+﻿---
+ID: "590aac05-db3e-44a4-b5b1-ecacebad5b6c"
+Parent: "b885ba95-f0c3-44d3-b334-b9e59de459fe"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/CommonTemplates/Tasks/SpecificTimeframeEmailCommand
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: People/32x32/clock_stop.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {8AA58400-53C1-4A5C-8B53-5F643D453200}
+    {D8EAF13A-45EF-4ED0-9143-CE0B8CC7FF13}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210113T225550Z

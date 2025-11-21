@@ -1,0 +1,14 @@
+﻿---
+ID: "7a99fc32-3fe8-4e2e-9104-97d068bfbe7e"
+Parent: "851c3827-f278-4335-81c1-366ef59002aa"
+Template: "65f5ec7c-69fa-418f-9679-fc5fdb94b01a"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Empty Data Exchange Tenant Branch/$name/Data Access/Value Readers/Providers
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160508T002046Z

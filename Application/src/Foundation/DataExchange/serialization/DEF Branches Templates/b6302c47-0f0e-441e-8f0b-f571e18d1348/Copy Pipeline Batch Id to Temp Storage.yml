@@ -1,0 +1,21 @@
+﻿---
+ID: "e7246bff-ee21-4486-a956-2926cffa96bf"
+Parent: "b6302c47-0f0e-441e-8f0b-f571e18d1348"
+Template: "96cdea81-9ce3-4da0-9350-a0279cad068c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Add Single Marketing List Membership to Staging Database Pipeline/Copy Pipeline Batch Id to Temp Storage
+DB: master
+SharedFields:
+- ID: "443b4e0a-bab3-4f0f-8bdb-61f93760b274"
+  Hint: TargetObjectLocation
+  Value: "{252FC7D6-BF86-445F-A952-7B9268A47FDA}"
+- ID: "88fbde6e-abaa-430e-bcc2-98b51421bb3f"
+  Hint: SourceObjectLocation
+  Value: "{9BBBED78-4E89-49B9-B3D9-2205D6C118BE}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T105841Z

@@ -1,0 +1,87 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+
+@model  BG.Feature.Developments.Models.DevelopmentsSearchBar
+
+@{
+    var containerId = string.Empty;
+    var searchBoxId = string.Empty;
+
+    if (Sitecore.Mvc.Presentation.RenderingContext.CurrentOrNull != null)
+    {
+        if (Sitecore.Mvc.Presentation.RenderingContext.CurrentOrNull.Rendering.Placeholder == Constants.PlaceholderKeys.NavigationSearchBar || Model.IsMegaMenu)
+        {
+            containerId = Constants.HtmlIds.NavigationSearchBoxContainer;
+            searchBoxId = Constants.HtmlIds.NavigationSearchBox;
+        }
+        else
+        {
+            containerId = Constants.HtmlIds.SearchBoxContainer;
+            searchBoxId = Constants.HtmlIds.SearchBox;
+        }
+    }
+}
+
+@if (Model != null)
+{
+    <div class="search-bar" sc-test="developments-search-bar">
+        @using (Html.BeginForm("DevelopmentsList", "DevelopmentsSearchPage", FormMethod.Get))
+        {
+            <input type="hidden" value="false" name="isUpdate">
+
+            <span class="search-bar-title">
+                @Html.Sitecore().Field(Templates.DevelopmentsSearchBar.Fields.Title.ToString(), Model.SearchBarItem)
+            </span>
+            <div class="form-flex-row">
+                <div id="@containerId" class="form-group form-group-icon--left search-bar--search">
+                    <label for="@searchBoxId"><span class="visuallyhidden">@DictionaryHelper.Dictionary("/DevelopmentsSearchBarEnterLocation", "Search")</span></label>
+                    <input id="@searchBoxId" type="text" name="location" placeholder="@DictionaryHelper.Dictionary("/DevelopmentsSearchBarEnterLocation", "Search")" class="form-field autocomplete--field" autocomplete="off">
+                    <span class="icon-location"></span>
+                </div>
+                @{
+                    if (Model.Prices != null && Model.Prices.Any())
+                    {
+                        <div class="form-group form-group-icon--left search-bar--price">
+                            <select class="form-field" name="price" aria-label="@DictionaryHelper.Dictionary("/DevelopmentsSearchPriceTitle", "Property price")">
+                                @foreach (var price in Model.Prices)
+                                {
+                                    var isSelected = price.Fields[Templates.SearchBarFilterSettings.Fields.SettingSelected.ToString()].Value.Equals("1") ? "selected=selected" : "";
+                                    <option value="@price.Fields[Templates.SearchBarFilterSettings.Fields.SettingValue.ToString()].Value" @isSelected>
+                                        @price.Fields[Templates.SearchBarFilterSettings.Fields.SettingText.ToString()].Value
+                                    </option>
+                                }
+                            </select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                            <span class="icon-pound"></span>
+                        </div>
+                    }
+
+                    if (Model.Bedrooms != null && Model.Bedrooms.Any())
+                    {
+                        <div class="form-group form-group-icon--left search-bar--bedrooms">
+                            <select class="form-field" name="bedrooms" aria-label="@DictionaryHelper.Dictionary("/DevelopmentsSearchBedroomsTitle", "Number of bedrooms")">
+                                @foreach (var bedroom in Model.Bedrooms)
+                                {
+                                    var isSelected = bedroom.Fields[Templates.SearchBarFilterSettings.Fields.SettingSelected.ToString()].Value.Equals("1") ? "selected=selected" : "";
+                                    <option value="@bedroom.Fields[Templates.SearchBarFilterSettings.Fields.SettingValue.ToString()].Value" @isSelected>
+                                        @bedroom.Fields[Templates.SearchBarFilterSettings.Fields.SettingText.ToString()].Value
+                                    </option>
+                                }
+                            </select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                            <span class="icon-bed"></span>
+                        </div>
+                    }
+                }
+
+                <button class="button button--primary button-icon--right update--button" type="button"
+                        title="@DictionaryHelper.Dictionary("/DevelopmentsSearchBarButton", "Search")" aria-disabled="true">
+                    <span class="icon-search button-icon"></span>@DictionaryHelper.Dictionary("/DevelopmentsSearchBarButton", "Search")
+                </button>
+            </div>
+        }
+
+    </div>
+}

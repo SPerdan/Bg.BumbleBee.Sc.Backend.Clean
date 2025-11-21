@@ -1,0 +1,22 @@
+﻿---
+ID: "9cfd3c2d-4621-40d8-ae3e-756ebac664e4"
+Parent: "1cdcb31b-877a-466a-bfb9-dec25a52e850"
+Template: "1cdcb31b-877a-466a-bfb9-dec25a52e850"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Mappings Applied Action Rules/Has Facets Rule/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.MappingsAppliedActionRules.HasFacetsRuleConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171026T203831Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

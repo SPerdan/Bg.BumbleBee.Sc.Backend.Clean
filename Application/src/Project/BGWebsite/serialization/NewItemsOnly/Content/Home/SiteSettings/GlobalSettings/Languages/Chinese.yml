@@ -1,0 +1,25 @@
+﻿---
+ID: "fc4f40e3-0ee1-4970-a80a-b6ecec8d6bec"
+Parent: "b838ffb7-b008-471c-beb3-85aa2ad22710"
+Template: "9714fe63-7786-4c95-b1b7-113cb125bf5f"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/Languages/Chinese
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210422T140036Z
+    - ID: "3f76b937-364b-40b1-820d-391a15ec0b9e"
+      Hint: Language
+      Value: "zh-CN"
+    - ID: "45e6b586-f47c-402c-9b4f-27b6addc34a7"
+      Hint: Flag
+      Value: |
+        <image mediaid="{86706477-4E62-4980-8F41-3819E7D37CA3}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

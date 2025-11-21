@@ -1,0 +1,21 @@
+﻿---
+ID: "4a5d0469-f1b2-49cf-ba38-b3e1a56fa96c"
+Parent: "9b620c0d-7f14-4208-bff2-fb0c457d992e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/CommonTemplates/CallTracking/Call Tracking/Phone Number
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T123536Z

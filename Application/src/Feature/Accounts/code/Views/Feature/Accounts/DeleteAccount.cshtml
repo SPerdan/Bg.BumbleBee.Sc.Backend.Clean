@@ -1,0 +1,47 @@
+﻿@using Sitecore.Mvc
+@using BG.Feature.Accounts
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+@using BG.Foundation.BaseTemplates
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var currentDataSource = Sitecore.Mvc.Presentation.RenderingContext.CurrentOrNull.Rendering.Item;
+
+    if (currentDataSource == null)
+    {
+        return;
+    }
+    var title = currentDataSource.Fields[BG.Foundation.BaseTemplates.Templates.Base.Title].Value;
+}
+
+<div class="grid delete-account" sc-test="deleteAccount">
+    @if (Sitecore.Context.PageMode.IsExperienceEditor && string.IsNullOrWhiteSpace(title))
+    {
+        @DictionaryHelper.Dictionary("/EmptyComponentWithoutList", "Oops! This component seems to be empty. Please fill in the fields in order to render the component.")
+    }
+    else
+    {
+        <div class="col col-12 col-lg">
+            <h3>@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.Title.ToString(), Model)</h3>
+            @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.RichText.ToString(), Model)
+        </div>
+        <div class="col col-12 col-lg">
+            @if (!Sitecore.Context.PageMode.IsNormal)
+            {
+                <a class="button button--primary">
+                    @DictionaryHelper.Dictionary("/DeleteAccount", "Delete account")
+                </a>
+            }
+            else
+            {
+                <a href="@Url.Action("DeleteAccount", "Account")" class="button button--primary"
+                   title=" @DictionaryHelper.Dictionary("/DeleteAccount", "Delete account")">
+                    @DictionaryHelper.Dictionary("/DeleteAccount", "Delete account")
+                </a>
+            }
+        </div>
+    }
+</div>

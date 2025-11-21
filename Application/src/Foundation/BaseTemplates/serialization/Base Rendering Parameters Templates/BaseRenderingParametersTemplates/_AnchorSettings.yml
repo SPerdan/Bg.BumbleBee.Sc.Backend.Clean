@@ -1,0 +1,19 @@
+﻿---
+ID: "fcca91d2-193c-40b3-967d-a3bd3eef6c27"
+Parent: "1f1bec65-6892-4fee-ad9e-8b8a3470787c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_AnchorSettings
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{8CA06D6A-B353-44E8-BC31-B528C7306971}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210721T111832Z

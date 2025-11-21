@@ -1,0 +1,26 @@
+﻿@using Sitecore.Mvc
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Mvc
+@using BG.Foundation.Dictionary.Helpers
+
+@model BG.Feature.Developments.Models.OwnNewFormModel
+
+<div class="own-new-rate-content-component main-container themeable" id="collapsible-own-new-rate-form">
+    <div class="grid " sc-test="2-Column-4-8">
+        <div class="col col-4 col-lg">
+           <img class="img--responsive" src="@MediaItemHelper.GetMediaUrl(Model.Image.MediaItem)" alt="@Model.Image.Alt" width="290" height="290">
+        </div>
+        <div class="col col-8 col-lg col-align-middle js-message-panel">
+            <h2>@Model.Header</h2>
+            <p>@Html.Raw(@Model.Description)</p>
+            <button aria-disabled="false" type="button" class="own-new-rate-button button-white" aria-expanded="false" aria-controls="own-new-rate-collapsible-content">@DictionaryHelper.Dictionary("/OwnNewFormButtonText", "Get My Rate Reducer Quote")</button>            
+        </div>
+    </div>
+    <div class="own-new-rate-wrapper" id="own-new-rate-collapsible-content">
+        <div class="grid">
+            <div class="col col-1"></div>
+            <div class="col col-10">@Html.Sitecore().Rendering(Model.FormRenderingId, new { DataSource = Model.FormDataSourceId })</div>
+            <div class="col col-1"></div>
+        </div>
+    </div>
+</div>

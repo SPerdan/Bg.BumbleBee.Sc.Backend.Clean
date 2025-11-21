@@ -1,0 +1,23 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Links
+
+@model IEnumerable<BG.Foundation.Common.Models.LanguageModel>
+
+@if (Model != null && Model.Any())
+{
+    <div class="language-selector-component" sc-test="language-selector-component">
+        @{
+            var url = HttpContext.Current.Request.Url;
+
+            foreach (var lang in Model)
+            {
+                var language = lang.LanguageItem != null ? lang.LanguageItem.Name : string.Empty;
+
+                <a href="@Url.Action("ChangeContextLanguage", "LanguageSwitcher", new {url, language})" class="button flag-item mr-6 @SiteHtmlHelper.ConditionalClass(lang.IsActive, "selected")" title="@lang.Name">
+                    <img src="@lang.FlagIcon.Path" alt="@lang.FlagIcon.Alt">
+                </a>
+            }
+        }
+    </div>
+}

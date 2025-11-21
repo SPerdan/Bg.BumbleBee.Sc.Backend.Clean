@@ -1,0 +1,27 @@
+﻿---
+ID: "0345c742-f47d-4d95-9466-7377f5a16628"
+Parent: "f3d7bba5-265c-41ed-aa3f-f0f992c88378"
+Template: "f3d7bba5-265c-41ed-aa3f-f0f992c88378"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Settings/Logging Levels Root/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{B7596B3B-7CA5-42C6-B2C2-404CE88A3CCE}"
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160606T130627Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

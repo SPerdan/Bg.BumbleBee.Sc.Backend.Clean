@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="Master Connection String" value="#{config-connectionstrings-master}#" />
+  <setParameter name="Core Connection String" value="#{config-connectionstrings-core}#" />
+  <setParameter name="Security Connection String" value="#{config-connectionstrings-security}#" />
+  <setParameter name="Reporting Connection String" value="#{config-connectionstrings-reporting}#" />
+  <setParameter name="Reporting Service Api Key" value="#{config-connectionstrings-reporting-apikey}#" />
+  <setParameter name="Application Insights Instrumentation Key" value="#{config-connectionstrings-appinsights-instrumentationkey}#" />
+  <setParameter name="Application Insights Role" value="Reporting" />
+  <setParameter name="Store Sitecore Counters In Application Insights" value="#{config-appsettings-store-counters-application-insights}#" />
+  <setParameter name="Use Application Insights" value="#{config-appsettings-use-application-insights}#" />
+  <setParameter name="Application Default HostName" value="#{config-sitecore-default-hostname}#" />
+  <setParameter name="License Xml" value="LicenseContent" />
+</parameters>

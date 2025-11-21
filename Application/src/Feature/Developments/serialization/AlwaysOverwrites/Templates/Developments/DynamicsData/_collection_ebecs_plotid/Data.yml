@@ -1,0 +1,14 @@
+﻿---
+ID: "901ad71d-62e7-4f9e-8528-16e81f1f974e"
+Parent: "56d4fc7e-694b-4d25-b02f-35bb038ee5ca"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/_collection_ebecs_plotid/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200626T112519Z

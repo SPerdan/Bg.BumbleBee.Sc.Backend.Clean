@@ -1,0 +1,22 @@
+﻿---
+ID: "569cf19f-b3ee-4dec-ad80-a176ae53144c"
+Parent: "1589487c-27d8-4682-b744-7b3f70fe3f9f"
+Template: "0de319d9-125c-42f3-b330-05c30d1b42d3"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Tenant Settings/Providers/Dynamics
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{6D4DE2C6-D5E7-4F81-8900-050C4F6B2E6E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220209T112823Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

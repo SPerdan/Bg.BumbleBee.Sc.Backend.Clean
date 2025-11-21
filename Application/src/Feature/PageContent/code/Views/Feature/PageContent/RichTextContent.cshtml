@@ -1,0 +1,15 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var backColor = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.BackgroundAndTextColorSettings.Fields.BackgroundColor_FieldName, false);
+    var alignment = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Alignment.Fields.Alignment_FieldName);
+}
+
+<div class="rich-text themeable @SiteHtmlHelper.ConditionalClass(string.IsNullOrWhiteSpace(backColor),"no-padding") @alignment" sc-test="rich-text-content" style="background-color: @backColor">
+    @Html.Sitecore().Field(Templates.RichtTextContent.Fields.Text.ToString(), Model)
+</div>

@@ -1,0 +1,17 @@
+﻿---
+ID: "8d6ff905-87d7-4258-aedf-10e69fc6ad84"
+Parent: "4a4b923f-cfa6-47a6-b0ae-829b38492c8f"
+Template: "241a575b-7bb0-42c8-96f5-d6b24e3c9778"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/TravelTimelineData/TravelTypesIcons/TramIcon
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20230602T080135:638212896959979471Z"
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{065BD17F-3BB6-4450-A552-64966DA8903C}" />

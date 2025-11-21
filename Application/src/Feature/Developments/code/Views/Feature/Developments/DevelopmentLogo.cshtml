@@ -1,0 +1,37 @@
+﻿@using BG.Feature.Developments
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model BG.Feature.Developments.Models.DevelopmentLogo
+
+@if (Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <div class="logo-overlay container" sc-test="developments-logo">
+        @if (Model.IsEditable)
+        {
+            @Html.Sitecore().Field(Templates.DevelopmentLogo.Fields.DevelopmentLogo.ToString(), Model.CurrentItem)
+        }
+        else
+        {
+            <a href="@Model.Link" title="@Model.LinkTitle">
+                @Html.Sitecore().Field(Templates.DevelopmentLogo.Fields.DevelopmentLogo.ToString(), Model.CurrentItem, new { DisableWebEdit = true })
+            </a>
+        }
+    </div>
+}
+else if (!string.IsNullOrEmpty(Model.Image))
+{
+    <div class="logo-overlay container" sc-test="developments-logo">
+        @if (Model.IsEditable)
+        {
+            @Html.Sitecore().Field(Templates.DevelopmentLogo.Fields.DevelopmentLogo.ToString(), Model.CurrentItem)
+        }
+        else
+        {
+            <a href="@Model.Link" title="@Model.LinkTitle">
+                @Html.Sitecore().Field(Templates.DevelopmentLogo.Fields.DevelopmentLogo.ToString(), Model.CurrentItem)
+            </a>
+        }
+    </div>
+}

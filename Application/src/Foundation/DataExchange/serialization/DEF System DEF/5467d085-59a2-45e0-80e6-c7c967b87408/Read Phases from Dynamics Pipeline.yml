@@ -1,0 +1,18 @@
+﻿---
+ID: "bed9b619-2a37-4d7d-b2f3-db0e31d5a815"
+Parent: "5467d085-59a2-45e0-80e6-c7c967b87408"
+Template: "2dc9c843-b841-483c-bb9b-ae0c9386404c"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics Phases to Sitecore Sync Pipeline/Read Phases from Dynamics Pipeline
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125710Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

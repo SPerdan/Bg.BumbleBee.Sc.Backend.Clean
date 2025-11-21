@@ -1,0 +1,19 @@
+﻿---
+ID: "ce3ea346-a3c5-4a35-9b43-c2460620e883"
+Parent: "679a4303-cdd3-4cf8-bfa8-3cc3ad929d76"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/Data/PageContent/SimpleContentCardsList
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{FA9409FD-B06F-406F-91A8-EFB1C8E37992}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200413T064847Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "d7dc7b0e-8258-419a-bad0-b9c149b02f47"
+Parent: "1f51b1e6-1f55-40f7-a4f1-e37032efbe10"
+Template: "3ed5e8a1-c091-4efe-8000-69e753399786"
+Path: /sitecore/templates/Branches/System/Site branches/Site attribute/$name
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20150528T003438Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

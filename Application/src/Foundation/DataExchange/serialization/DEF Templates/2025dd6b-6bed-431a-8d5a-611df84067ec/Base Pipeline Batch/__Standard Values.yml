@@ -1,0 +1,25 @@
+﻿---
+ID: "3dcd28c9-3a60-40c2-8872-ccc923f11af7"
+Parent: "708d9fcc-67b2-40d5-860a-1cfe13545db5"
+Template: "708d9fcc-67b2-40d5-860a-1cfe13545db5"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Batches/Base Templates/Base Pipeline Batch/__Standard Values
+DB: master
+SharedFields:
+- ID: "0c894aab-962b-4a84-b923-cb24b05e60d2"
+  Hint: __Ribbon
+  Value: "{3F3E933E-DF5C-4347-98E2-C1B7A80E37EE}"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Processors.PipelineBatches.ItemBasedPipelineBatchProcessor, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170706T153327Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

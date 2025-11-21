@@ -1,0 +1,14 @@
+﻿---
+ID: "707a64ad-91ca-47d7-a82b-cd2fb604b76b"
+Parent: "5120ae57-c79c-4e06-80e0-d17eeb4621a3"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/templates/Branches/Project/Microsites/MicrositesMediaLibraryStructure/$name/TimelineCards
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210607T132729Z

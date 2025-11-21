@@ -1,0 +1,33 @@
+﻿---
+ID: "5095608f-9778-4e3f-aded-984d317feefc"
+Parent: "97c17ba7-b985-4cec-9ee8-716de27fbf58"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Settings/Verification Log
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/16x16/notebook.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {F846358A-464B-4097-AEEB-E197150DF2D1}
+    {505BEA68-33CE-4A82-9437-4C6CAFBFB1C5}
+    {799DBE60-5068-4C12-8410-1B29E7C6B3A0}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{7CCAC2B4-0A66-44B5-9528-AF29CAE17E0D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170718T133258Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

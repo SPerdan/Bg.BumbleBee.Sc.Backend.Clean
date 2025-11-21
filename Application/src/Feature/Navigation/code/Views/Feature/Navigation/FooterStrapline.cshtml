@@ -1,0 +1,35 @@
+﻿@using Sitecore.Mvc;
+@using Sitecore.Data.Fields;
+@using Sitecore.Links;
+@using BG.Feature.Navigation;
+
+@model Sitecore.Data.Items.Item
+
+<section class="footer-brands">
+    <div class="container">
+        <div class="footer-component--inner footer-brands--inner">
+            <aside>
+                <div class="footer-logo--wrap">
+                    @Html.Sitecore().BeginField(Templates.FooterSettings.Fields.Link.ToString(), Model, new { haschildren = true })
+                    @Html.Sitecore().Field(Templates.FooterSettings.Fields.Image.ToString(), Model, new { @class = "img--responsive berkeley-group-svg" })
+                    @Html.Sitecore().EndField()
+                </div>
+            </aside>
+            <section>
+                <ul class="footer-brands--list">
+                    @foreach (var brand in ((MultilistField)Model.Fields[Templates.FooterSettings.Fields.StraplineItems]).GetItems())
+                    {
+                        <text>
+                            <li>
+                                @Html.Sitecore().BeginField(Templates.LogoItem.Fields.Link.ToString(), brand, new { haschildren = true })
+                                @Html.Sitecore().Field(Templates.LogoItem.Fields.Image.ToString(), brand, new { @class = "img--responsive " + (Sitecore.Context.PageMode.IsExperienceEditor ? "" : "img--greyscale") })
+                                @Html.Sitecore().Field(Templates.LogoItem.Fields.HoverImage.ToString(), brand, new { @class = "img--responsive " + (Sitecore.Context.PageMode.IsExperienceEditor ? "" : "img--colored") })
+                                @Html.Sitecore().EndField()
+                            </li>
+                        </text>
+                    }
+                </ul>
+            </section>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,18 @@
+﻿---
+ID: "d0ef4215-dba6-4561-9dd9-be7667a42508"
+Parent: "200ce6e1-27d8-499a-8eb1-f469db9fe2c0"
+Template: "200ce6e1-27d8-499a-8eb1-f469db9fe2c0"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Readers/Int to Contact Identifier Type Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.Readers.IntToContactIdentifierValueReaderConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170712T070255Z

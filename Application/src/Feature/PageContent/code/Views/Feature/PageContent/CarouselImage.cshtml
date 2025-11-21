@@ -1,0 +1,83 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions;
+@using BG.Foundation.Dictionary.Helpers;
+@using BG.Feature.PageContent;
+@using BG.Feature.PageContent.Helpers;
+
+@model BG.Feature.PageContent.Models.CarouselModel
+@{
+    // Required item declarations for Caption.
+    Sitecore.Data.Items.Item findOutMoreIconItem = null;
+    // Boolean. Value read from carousel image. For the caption to be displayed this must be true and the following required fields must have a value.
+    bool showCaption = PageContentHelper.ShowCaption(Model.Item, Templates.ImageCarouselSlide.Fields.ShowCaption);
+    string captionText = string.Empty;
+    string captionLink = string.Empty;
+    string findOutMoreText = string.Empty;
+    string iconImagePath = string.Empty;
+    // Optional Values
+    string titleText = string.Empty;
+    string anchorTitle = string.Empty;
+    string altText = string.Empty;
+
+    if (showCaption)
+    {
+        // Get remaining required items for the hero caption.       
+        captionText = PageContentHelper.GetCaptionText(Model.Item, Templates.ImageCarouselSlide.Fields.CaptionText);
+        captionLink = PageContentHelper.GetLinkUrl(Model.Item, Templates.ImageCarouselSlide.Fields.Link);
+        findOutMoreText = PageContentHelper.GetFindOutMoreText();
+        findOutMoreIconItem = ItemExtensions.GetItemByPath(BG.Feature.PageContent.Constants.ImageCarousel.FindOutMoreIcon);
+        if (findOutMoreIconItem != null)
+        {
+            iconImagePath = PageContentHelper.GetIconImage(findOutMoreIconItem, Templates.ImageCarousel.Fields.FindOutMoreIconImage);
+        }
+
+        // If any of the required items are missing then set show caption to false so default image is displayed.
+        if (string.IsNullOrWhiteSpace(captionText) || string.IsNullOrWhiteSpace(captionLink) ||
+            string.IsNullOrWhiteSpace(iconImagePath))
+        {
+            showCaption = false;
+        }
+        else
+        {
+            titleText = DictionaryHelper.Dictionary(string.Format("{0}/TitleText", Constants.ImageCarouselCaptionButtonDictionaryKey), "Find out more about this development");
+            anchorTitle = DictionaryHelper.Dictionary(string.Format("{0}/AnchorTitle", Constants.ImageCarouselCaptionButtonDictionaryKey), "More information about this development");
+            altText = PageContentHelper.GetImageAltText(findOutMoreIconItem, Templates.ImageCarousel.Fields.FindOutMoreIconImage);
+        }
+    }
+
+    if (showCaption)
+    {
+        <div class="hero-caption-container">
+            @{
+                if (Model.IsEager)
+                {
+                    @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), Model.Item, new { @fetchpriority = "high", @loading = "eager" });
+                }
+                else
+                {
+                    @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), Model.Item, new { @loading = "lazy" });
+                }
+            }
+            <div sc-test="hero-caption-component" class="hero-caption-component">
+                <p class="hero-caption-text">
+                    <a href="@captionLink" title="@anchorTitle">
+                        <span>@captionText</span>
+                        <span>-</span>
+                        <span>@findOutMoreText</span>
+                    </a>
+                </p>
+                <button class="hero-caption-button" title="@titleText" type="button"><img src="@iconImagePath" alt="@altText"></button>
+            </div>
+        </div>
+    }
+    else
+    {
+        if (Model.IsEager)
+        {
+            @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), Model.Item, new { @fetchpriority = "high", @loading = "eager" });
+        }
+        else
+        {
+            @Html.Sitecore().Field(Templates.ImageCarouselSlide.Fields.Image.ToString(), Model.Item, new { @loading = "lazy" });
+        }
+    }
+}

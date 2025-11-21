@@ -1,0 +1,21 @@
+﻿---
+ID: "fe5d988b-0459-40e0-bbcb-d1bf214966cc"
+Parent: "4119d201-1f52-4cc9-a376-395806f3ce77"
+Template: "d8e11f94-a14f-44e1-9fd8-eabcd6f29279"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/ShareSocialItems/facebook
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200511T174826Z
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: facebook
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{F77E1366-EDFB-4E6A-9ADC-6BC75E38A228}" />

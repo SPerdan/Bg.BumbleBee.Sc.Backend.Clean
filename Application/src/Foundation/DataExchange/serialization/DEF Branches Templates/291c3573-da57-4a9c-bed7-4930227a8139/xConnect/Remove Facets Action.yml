@@ -1,0 +1,19 @@
+﻿---
+ID: "9aa676d4-71b5-4bc4-92b9-9799f89b2009"
+Parent: "3edff00d-0a38-49bb-bf1f-077f3ee3efed"
+Template: "f93da0e0-2c57-405a-ae1c-8216e51e021a"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Mappings Applied Actions/Providers/xConnect/Remove Facets Action
+DB: master
+SharedFields:
+- ID: "8f21b36c-f5fd-440f-8ee2-16533f43d48d"
+  Hint: Rules
+  Type: Treelist
+  Value: "{181F4BB7-4089-4F49-982D-F7983A864A56}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171026T223933Z

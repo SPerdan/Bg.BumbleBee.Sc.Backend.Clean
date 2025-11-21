@@ -1,0 +1,18 @@
+﻿---
+ID: "ce4c49c2-2772-42c8-9deb-290c858f2a8f"
+Parent: "efa4b462-dd6b-43ac-ad83-4c0dcd90a92d"
+Template: "efa4b462-dd6b-43ac-ad83-4c0dcd90a92d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Settings/Pipeline Context Storage Location/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160509T144341Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,22 @@
+﻿---
+ID: "e8beec11-8f5b-4ff9-bab3-9f5d00658635"
+Parent: "13303c94-a0c4-453d-9bb0-695be0ad65b4"
+Template: "13303c94-a0c4-453d-9bb0-695be0ad65b4"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Data Access/Value Accessors/Database Data Column Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.DataAccess.ValueAccessors.DataColumnValueAccessorConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "506bad49-3da6-474c-acb5-7bcb509bfbd7"
+  Hint: Enabled
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170902T165816Z

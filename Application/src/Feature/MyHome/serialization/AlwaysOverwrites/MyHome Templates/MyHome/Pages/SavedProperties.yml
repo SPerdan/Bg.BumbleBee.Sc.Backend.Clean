@@ -1,0 +1,28 @@
+﻿---
+ID: "3f141a0c-24b2-42e2-98e6-19ed4553b49c"
+Parent: "cde23d0c-b7c1-4d40-96b0-d5a7c0a1b812"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MyHome/Pages/SavedProperties
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Network/32x32/mail_server_ok.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {0AFBCC6D-03E4-49B7-AF37-E3C14490B840}
+    {76FA0D8E-5E4B-4E77-B2FB-E134D6D09751}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{38D8DEE2-FB4E-48D5-AB79-3594683603C5}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T132610Z

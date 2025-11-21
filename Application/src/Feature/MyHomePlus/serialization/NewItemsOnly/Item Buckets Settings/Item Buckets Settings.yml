@@ -1,0 +1,51 @@
+﻿---
+ID: "376da354-62fb-4066-ade3-439419eae7a8"
+Parent: "877091a7-131e-40d2-bdc6-5534284c5d03"
+Template: "9f6e14e6-c593-410b-a57e-21f6b5a413ad"
+Path: /sitecore/system/Settings/Buckets/Item Buckets Settings
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/32x32/gear.png
+- ID: "37ac831a-7cb4-4962-aebd-a269649e5d35"
+  Hint: Tag Parent
+  Value: "{154D56CC-0DE2-43C7-BBC0-A25BD7FFD901}"
+- ID: "5a81d794-7364-4cc5-8aa9-a921d5dda4af"
+  Hint: Opening Search Results
+  Value: New Tab
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20111026T113900Z
+    - ID: "4b5d1cb7-e617-4cd0-a7e8-cc8a9fd80688"
+      Hint: Rule
+      Type: Rules
+      Value: |
+        <ruleset>
+          <rule
+            uid="{EB5489AB-1984-4738-BAED-9984066E3744}">
+            <conditions>
+              <condition
+                id="{4A505FF0-50A8-4B84-84CF-0CAD8EF3D695}"
+                uid="E861A2ABFD934B8B8683BCEE5A80D061"
+                templateid="{D4095036-62DD-4BDF-A986-A404FE276C3E}" />
+            </conditions>
+            <actions>
+              <action
+                id="{09326B1E-2314-4F12-8EE9-D9C3B878AE38}"
+                uid="C703FEDF40BB41EDA62C613E80467862" />
+            </actions>
+          </rule>
+        </ruleset>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,34 @@
+﻿@using BG.Feature.NewsAndInsights
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model  IEnumerable<BG.Feature.NewsAndInsights.Models.RelatedLatestNewsItem>
+
+@if (!Model.Any())
+{
+    if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+    }
+}
+else
+{
+    <div sc-test="related-latest-news-component" class="related-articles-component">
+        <div class="font--heading-2">@DictionaryHelper.Dictionary("/NewsAndInsights/Related News", "Related")</div>
+
+        @foreach (var relatedLatestNewsItem in Model)
+        {
+            <div class="related-articles-wrapper">
+                <div class="related-article-item">
+                    <span class="related-item-title">@relatedLatestNewsItem.Title</span>
+                    <span class="related-item-date">@relatedLatestNewsItem.Date</span>
+                </div>
+                <a href="@relatedLatestNewsItem.LinkHref" class="button  button--link" title="@DictionaryHelper.Dictionary("/ReadMore", "Read More")">
+                    @DictionaryHelper.Dictionary("/ReadMore", "Read More")
+                </a>
+            </div>
+        }
+    </div>
+}

@@ -1,0 +1,22 @@
+﻿---
+ID: "84e08001-bb61-4d62-84d5-713a9be24303"
+Parent: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/templates/System/Forms/Fields/Custom Fields/Rich text field/__Standard Values
+DB: master
+SharedFields:
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200929T122958Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

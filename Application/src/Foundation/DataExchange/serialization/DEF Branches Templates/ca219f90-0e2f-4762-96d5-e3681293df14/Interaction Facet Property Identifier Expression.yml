@@ -1,0 +1,22 @@
+﻿---
+ID: "12090a32-0fe4-44e8-8da6-bdc1e2ca4266"
+Parent: "ca219f90-0e2f-4762-96d5-e3681293df14"
+Template: "ba53e604-82f3-4652-9207-a4602d554280"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Filter Expressions/Interaction Filter Expressions/Interaction Facet Property Identifier Expression
+DB: master
+SharedFields:
+- ID: "70711767-743d-4000-a0d6-473759c214b3"
+  Hint: FacetProperty
+  Value: "{2064C5C5-453E-E56F-9510-E4BC0773551D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T144158Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

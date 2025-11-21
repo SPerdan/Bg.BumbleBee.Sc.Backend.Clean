@@ -1,0 +1,18 @@
+﻿---
+ID: "3a7e7c7f-099d-4cba-b6df-0dedb4a134ed"
+Parent: "63778782-73ff-4019-a575-6d1334890717"
+Template: "63778782-73ff-4019-a575-6d1334890717"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Folders/SQL Value Readers Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170826T211527Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Anonymous

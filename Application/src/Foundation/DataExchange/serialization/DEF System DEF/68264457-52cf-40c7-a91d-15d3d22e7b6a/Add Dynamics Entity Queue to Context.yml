@@ -1,0 +1,28 @@
+﻿---
+ID: "7c4ae22c-e79f-4815-a6db-5e35cc2c5a00"
+Parent: "68264457-52cf-40c7-a91d-15d3d22e7b6a"
+Template: "b0a292bb-4fc9-4a9b-ad71-7f85414c38ab"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Sitecore Developments to Dynamics Sync Pipeline/Read Developments from Sitecore Pipeline/Add Dynamics Entity Queue to Context
+DB: master
+SharedFields:
+- ID: "09e015fb-6100-4591-9995-cfd084093c4e"
+  Hint: EndpointTo
+  Value: "{8BAE29AF-A0EB-43FA-9739-6216F9C91F8D}"
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+- ID: "762d4828-feba-41d3-b207-7e894615cd6a"
+  Hint: MinimumBatchSize
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200514T213243Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

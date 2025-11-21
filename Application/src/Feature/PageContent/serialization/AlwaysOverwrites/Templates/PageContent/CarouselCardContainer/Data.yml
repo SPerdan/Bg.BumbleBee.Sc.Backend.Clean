@@ -1,0 +1,14 @@
+﻿---
+ID: "26d216b8-148d-47b9-989f-e69cfe643898"
+Parent: "02c42ac5-c3ee-4f5f-a8ad-77df47f96979"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/CarouselCardContainer/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200303T084210Z

@@ -1,0 +1,26 @@
+﻿---
+ID: "e49d2bfd-9bb2-44e0-8fa8-a2587f084918"
+Parent: "fba20c41-dfe9-438e-af2b-9fe815f3c14c"
+Template: "fba20c41-dfe9-438e-af2b-9fe815f3c14c"
+Path: /sitecore/templates/Feature/PageContent/Gallery/Items/TwoImagesRows/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210707T082515Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

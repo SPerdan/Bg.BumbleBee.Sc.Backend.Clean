@@ -1,0 +1,73 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Items
+@using Sitecore.Data.Fields
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var field = Model.Item != null ? (MultilistField)Model.Item.Fields[Templates.ShareSocialIcons.Fields.Icons] : null;
+    var shareItems = field != null ? field.GetItems() : new Item[0];
+}
+
+@if (Model.Item != null)
+{
+    if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        if (!shareItems.Any())
+        {
+            @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+        }
+        else
+        {
+            <div sc-test="share-component" class="main-container">
+                <div class="social-share-component">
+                    @foreach (var shareItem in shareItems)
+                    {
+                        ImageField shareLogo = shareItem.Fields[Templates.SimpleIconItem.Fields.Icon];
+                        var shareLogoTitle = shareItem.Fields[Templates.SimpleIconItem.Fields.Title];
+
+                        var shareLogoUrl = string.Empty;
+                        var shareLogoAlt = string.Empty;
+                        if (shareLogo != null)
+                        {
+                            shareLogoUrl = @MediaItemHelper.GetMediaUrl(shareLogo.MediaItem);
+                            shareLogoAlt = shareLogo.Alt;
+                        }
+                        <button type="button" class="@shareLogoTitle simple-social-share" data-type="@shareLogoTitle" title="@shareLogoTitle">
+                            <img src="@shareLogoUrl" alt="@shareLogoAlt">
+                        </button>
+                    }
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        if (shareItems.Any())
+        {
+            <div sc-test="share-component" class="main-container">
+                <div class="social-share-component" id="socialShare">
+                    @foreach (var shareItem in shareItems)
+                    {
+                        ImageField shareLogo = shareItem.Fields[Templates.SimpleIconItem.Fields.Icon];
+                        var shareLogoTitle = shareItem.Fields[Templates.SimpleIconItem.Fields.Title];
+
+                        var shareLogoUrl = string.Empty;
+                        var shareLogoAlt = string.Empty;
+
+                        if (shareLogo != null)
+                        {
+                            shareLogoUrl = @MediaItemHelper.GetMediaUrl(shareLogo.MediaItem);
+                            shareLogoAlt = shareLogo.Alt;
+                        }
+                        <button type="button" class="@shareLogoTitle simple-social-share" data-type="@shareLogoTitle" title="@shareLogoTitle">
+                            <img src="@shareLogoUrl" alt="@shareLogoAlt">
+                        </button>
+                    }
+                </div>
+            </div>
+        }
+    }
+}

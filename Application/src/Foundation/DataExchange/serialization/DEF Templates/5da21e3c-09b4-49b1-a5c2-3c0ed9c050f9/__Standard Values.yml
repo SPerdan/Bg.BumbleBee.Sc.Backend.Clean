@@ -1,0 +1,18 @@
+﻿---
+ID: "134603cf-68a5-45e0-959e-b2956a33dc4d"
+Parent: "5da21e3c-09b4-49b1-a5c2-3c0ed9c050f9"
+Template: "5da21e3c-09b4-49b1-a5c2-3c0ed9c050f9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/XObject Mapping Conditions/Base Templates/Base XObject Mapping Condition/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170624T160654Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

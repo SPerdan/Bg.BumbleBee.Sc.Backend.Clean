@@ -1,0 +1,19 @@
+﻿---
+ID: "30bca75d-fd05-40f3-9bf6-4e357921abcd"
+Parent: "9f64579f-f32d-4050-92c3-f9243051ceea"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/CommonTemplates/Metadata/Metadata
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: "{1930BBEB-7805-471A-A3BE-4858AC7CF696}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200422T095116Z

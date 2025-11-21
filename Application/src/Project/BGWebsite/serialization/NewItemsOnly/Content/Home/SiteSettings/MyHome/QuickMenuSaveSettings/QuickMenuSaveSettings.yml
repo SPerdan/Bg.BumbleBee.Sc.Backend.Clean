@@ -1,0 +1,24 @@
+﻿---
+ID: "747d42d7-d556-4f45-8e41-fdb0bcc40c04"
+Parent: "528401f4-5711-4b1d-833f-a45194ae8913"
+Template: "2f91510e-5a40-404f-bd1b-0b84c606c72d"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHome/QuickMenuSaveSettings/QuickMenuSaveSettings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200805T145645Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "9625fd49-6296-4aac-8b8d-8a7bb8c7fced"
+      Hint: Redirect after save
+      Value: "{B97D3E54-1F83-4EAF-8E78-7F3D90D4FE6F}"
+    - ID: "997c9c7f-f0c1-4922-b4f4-5b6872d042f1"
+      Hint: Redirect to sign in
+      Value: "{F97EF05A-4EBB-47D7-A381-88BA4A1072F6}"

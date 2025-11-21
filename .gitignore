@@ -1,0 +1,18 @@
+.vs
+.vscode
+.sonarqube
+package-lock.json
+node_modules
+Application\lib\license.xml
+.DS_Store.DS_Store
+.DS_Store
+Packages/xp*/*.scwdp.zip
+*.scwdp.zip# Sitecore base packages - too big for GitHub
+Packages/**/*.scwdp.zip
+# Large media files
+**/*.webm
+**/*optimized.yml # tiste 183 MB yml datoteke
+
+# === ČISTO ZA TESTIRANJE ===
+Packages/**/*.scwdp.zip
+**/serialization/**/Media Library/**/*.yml

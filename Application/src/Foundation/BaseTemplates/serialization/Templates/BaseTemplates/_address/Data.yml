@@ -1,0 +1,14 @@
+﻿---
+ID: "5a5f8616-ec7c-47c9-bdca-2f72e0bb2192"
+Parent: "cce44482-2583-450b-bfc6-7cfdc3f637b8"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_address/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200622T092352Z

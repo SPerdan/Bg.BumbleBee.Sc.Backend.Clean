@@ -1,0 +1,93 @@
+﻿---
+ID: "11ce09ff-e74c-4d0e-b9b0-444246838d2c"
+Parent: "0abc1687-c34a-4588-b2fa-42e2f623dba7"
+Template: "0abc1687-c34a-4588-b2fa-42e2f623dba7"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusUpgrades/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1f052bf1-fae1-439f-8285-9002040afc23"
+      Hint: Select Options Text
+      Value: "Please select one or more of the upgrade options listed below:"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210716T095533Z
+    - ID: "3d82a4f0-8c4c-4dde-8827-674ae757675c"
+      Hint: Title
+      Value: Optional Upgrades
+    - ID: "4960def8-1910-4b89-85ed-7f579c1be873"
+      Hint: Description
+      Value: |
+        <h3>Thank you for making your selections</h3>
+                                <p><strong>Once you have pressed confirm you will not be able to choose a different option.</strong></p>
+                                <p>If you would like to make any amendments to the selections made, please use the save draft button before making your final submissions. If you are happy with your selections, please click 'submit selections' below so the form is sent across to us.</p>
+                                <p>If you have any questions or require any help with the selection process please do not hesitate to contact us.</p>
+                                <p>
+                                    We hope you have enjoyed using the Upgrades selection process.
+                                    Please keep visiting your property page so that you can stay in touch with the progress your development is making!
+                                </p>
+    - ID: "5201052a-673f-409a-bcfe-fd376792db9f"
+      Hint: Description
+      Value: |
+        <h1>Thank you</h1>
+        <p>Thank you for submitting your 'Upgrades'. A summary of your selection has been sent to you by email to your designated email address. A copy is also saved for reference in your <a href="{{MhpPropertyLink}}" title="Property">Filing Cabinet</a>.</p>
+        <p>Useful links:</p>
+        <ul>
+            <li>
+            <a href="/my-home/Developments" title="Developments">Developments</a>
+            </li>
+            <li>
+            <a href="{{MhpDevelopmentLink}}" title="My development">My Development</a>
+            </li>
+            <li>
+            <a href="{{MhpPropertyLink}}" title="Property">My Filing Cabinet</a>
+            </li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "73968f67-3a26-4801-bcca-7fcbcc425489"
+      Hint: Description
+      Value: |
+        <p>
+        At Berkeley we understand that buying a new property is a new and exciting time and we want all of our customers to be involved as much as possible in the process. The Choices &amp; Options service that Berkeley provides enables you to personalise your new apartment by making various selections from options carefully selected by our interior specialists.
+        </p>
+    - ID: "b2166dc5-80b1-490e-96dc-69bfcecbe593"
+      Hint: CSS
+      Value: |
+        <link rel="preload" as="style" href="/Assets/css/bundle-options.min.css?v={assetVersion}" />
+        <link rel="stylesheet" href="/Assets/css/bundle-options.min.css?v={assetVersion}" />
+    - ID: "c2afba19-02fe-4335-bc0c-b3472443d3ee"
+      Hint: Image
+      Value: |
+        <image mediaid="{A9C7530F-6CDC-4EF9-8DDF-61A4B3C9CC8B}" />
+    - ID: "d071ca3c-e581-4bd7-b2e1-0aa5290d0af2"
+      Hint: No selection text
+      Value: |
+        <h3>Please select at least one upgrade option</h3>
+         <p>You haven't selected any of the suggested upgrade options or requested any others.</p>
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script src="/Assets/scripts/bundle-vendors-options-min.js?v={assetVersion}"></script>
+    - ID: "edc544f4-209a-4074-a83b-d2ffbe2872a4"
+      Hint: Description
+      Value: |
+        <p>Berkeley prides itself in the high level of standard specification that you have selected from, however if you would like us to provide you with a personalised quotation for one or more of the extras below please select from the items available.</p>
+        <p>A summary of your selected choices will be emailed to you and should you wish to contact our sales representative to visit the showroom, to confirm your choices, please do not hesitate to call us.</p>
+        <p><strong>Once you submit your choices, we will be in touch to discuss pricing.</strong></p>
+    - ID: "f05af68f-4a47-483d-b37d-f7d1e29e91a3"
+      Hint: Selected Options Text
+      Value: "You have selected the following upgrade options listed below:"
+    - ID: "f66fbb87-12cd-4946-a449-1c6e2a2bd3f7"
+      Hint: Title
+      Value: Select your upgrades

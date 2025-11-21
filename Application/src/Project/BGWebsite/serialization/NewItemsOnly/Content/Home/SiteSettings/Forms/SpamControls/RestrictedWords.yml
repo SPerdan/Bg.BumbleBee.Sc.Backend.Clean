@@ -1,0 +1,21 @@
+﻿---
+ID: "efb87c73-dd33-4436-b41b-8a7451f4aecb"
+Parent: "4ef57f01-19d0-4d17-b408-23973e6a8d5b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/SpamControls/RestrictedWords
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A87A00B1-E6DB-45AB-8B54-636FEC3B5523}
+    {A2C09F0A-F871-4822-985A-940D35AF4255}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230314T121339Z

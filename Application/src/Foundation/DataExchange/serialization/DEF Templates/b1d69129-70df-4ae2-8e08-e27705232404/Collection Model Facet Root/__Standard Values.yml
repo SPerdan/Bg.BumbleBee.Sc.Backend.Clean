@@ -1,0 +1,18 @@
+﻿---
+ID: "8b313959-f810-4e4f-b97f-dadc0ad8287e"
+Parent: "d30bc1aa-abfe-4e8f-b16b-c5dbc6fdf91c"
+Template: "d30bc1aa-abfe-4e8f-b16b-c5dbc6fdf91c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/Collection Model Facet Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170514T224128Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

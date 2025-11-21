@@ -1,0 +1,25 @@
+﻿---
+ID: "851d241e-a26a-4984-b3f8-14af748a2d4c"
+Parent: "0720d126-f174-4818-bd93-f102d034e0ad"
+Template: "5ac7621e-9f18-4569-bcec-f5bf8ba1f4d7"
+Path: /sitecore/Forms/SendEmail/Page/Date
+DB: master
+SharedFields:
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 417BF834C0CE4722BCC2FB0E578A5370
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T032810Z
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: Date

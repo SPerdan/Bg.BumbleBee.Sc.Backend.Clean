@@ -1,0 +1,14 @@
+﻿---
+ID: "93584ce8-42f5-4ad6-8f75-b1e216d813a9"
+Parent: "87f0f8ba-9eab-4dbb-b474-4fc9c2cddd0b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Navigation/FooterSettings/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200514T145743Z

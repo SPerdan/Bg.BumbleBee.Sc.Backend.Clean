@@ -1,0 +1,14 @@
+﻿---
+ID: "0afc8ba0-1ff7-4ea5-8d85-d40899c2ce34"
+Parent: "a8b1b9cf-dc74-4f15-a65d-2f43b68154f2"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/System/Forms/Fields/Custom Fields/CheckboxListRequestBrosure/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160927T091715Z

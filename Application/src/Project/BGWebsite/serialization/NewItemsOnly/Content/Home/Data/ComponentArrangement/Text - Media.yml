@@ -1,0 +1,21 @@
+﻿---
+ID: "ddd90560-35d1-4993-80b4-d85cd893b795"
+Parent: "f3656c8f-fb05-4963-8577-bd467c8f22c6"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/Data/ComponentArrangement/Text - Media"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200302T155503Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: reverse

@@ -1,0 +1,19 @@
+﻿---
+ID: "8cfa8657-8360-4252-8bd8-4ae10fedd05c"
+Parent: "665a8968-375d-4032-8850-2f21c8208672"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/NavigationData/FooterData/StraplineItems
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{55BA870A-FCD3-46D3-866C-1BA9610900AF}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200217T113847Z

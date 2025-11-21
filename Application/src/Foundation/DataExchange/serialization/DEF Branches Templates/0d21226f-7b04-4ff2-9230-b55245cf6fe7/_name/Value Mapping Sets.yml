@@ -1,0 +1,14 @@
+﻿---
+ID: "28ccbf42-6527-4923-a092-4afbdb3b1b16"
+Parent: "3921635f-ae3f-445c-a7de-5ae5f80590c3"
+Template: "00dca38d-89ac-42c4-9e24-fe19eb81bc36"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Empty Data Exchange Tenant Branch/$name/Value Mapping Sets
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160508T001427Z

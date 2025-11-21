@@ -1,0 +1,18 @@
+﻿---
+ID: "942b2925-4e5e-49f2-8766-72418e2a0d17"
+Parent: "a4d3f3d1-c5ba-4544-836b-9fbf89d6d63b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Conditions/Has Facet Expression/Condition Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171122T163348Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

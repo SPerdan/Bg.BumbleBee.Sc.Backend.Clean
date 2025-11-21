@@ -1,0 +1,35 @@
+﻿---
+ID: "1c455a36-7662-440a-9b6d-58dc2cda007a"
+Parent: "dfc99115-b3e7-4fcd-9ba8-ee0af4acabf9"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/System/Forms/Fields/Custom Fields/CheckboxRequestBrochure
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/checkbox_selected.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {84ED565A-BEC9-46D4-9603-6E0516580832}
+    {5CD380B6-BD27-45C0-BCEB-47CBBD5360E0}
+    {923F0E49-35C0-46E6-9D0B-CE33F968EA1A}
+    {84C2BF14-97EA-4959-A555-70D434F30554}
+    {0EDD0CBA-AE94-45C0-9A1D-A214B55036BF}
+    {50938E2F-E169-47C4-975A-3A97BC945538}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{42324E03-56E0-4098-8C3A-A652E2A9798E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170627T091116Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

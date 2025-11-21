@@ -1,0 +1,14 @@
+﻿---
+ID: "ecf4c3f6-d119-47e8-922f-e37e5bf334d0"
+Parent: "bc9a188f-6e3d-4efa-83d8-afc2b6efbc2a"
+Template: "f5c1b1bc-3175-45a7-a87e-8344cb3fa04d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/Reference Data Model Types
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T174213Z

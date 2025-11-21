@@ -1,0 +1,22 @@
+﻿---
+ID: "22a2ea3a-e24b-47f1-900c-4e08789493cc"
+Parent: "86d8e21f-28bc-4fc9-baa5-16700deb9acb"
+Template: "7fd08303-146f-4628-9d82-2f131d0c913d"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/PropertyFloorPlan/PropertyFloorPlan
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201014T100321Z
+    - ID: "2b5e77a1-da49-48c3-b71d-41ce954ecab9"
+      Hint: Icon zoom
+      Value: |
+        <image mediaid="{38FB0F58-6A96-4E74-B1BE-D491942FE695}" ></image>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

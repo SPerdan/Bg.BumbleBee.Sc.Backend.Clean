@@ -1,0 +1,18 @@
+﻿---
+ID: "7e5c7f8f-76f1-49c7-a00f-ccb2b3bf2cef"
+Parent: "03639ab3-5c4b-45e3-ae4e-a41ef33f3e06"
+Template: "03639ab3-5c4b-45e3-ae4e-a41ef33f3e06"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Collection To String Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.CollectionToStringValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170629T231733Z

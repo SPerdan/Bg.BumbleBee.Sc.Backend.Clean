@@ -1,0 +1,731 @@
+resources:
+  - repo: self
+
+name: $(build-phase).$(build-milestone).$(build-sprint)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - develop
+      - release/*
+  paths:
+    exclude:
+      - AzureDevOps/*
+
+pr: # will trigger on PR
+  branches:
+    include: [develop] # branch names which will trigger a build
+
+pool:
+  name: Azure Pipelines
+  vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+
+variables:
+  - group: BuildVersion
+
+parameters:
+  - name: pipelineTaskExecution
+    displayName: Pipeline Task Execution
+    default: "quick"
+    values:
+      - "all"
+      - "db"
+      - "apps"
+      - "quick"
+      - "unicorn"
+  - name: automationTestsBranch
+    displayName: Automation Tests Branch
+    type: string
+    default: "master"
+
+stages:
+  - stage: Build
+    jobs:
+      - job: Job_1
+        displayName: Generate Build parameters
+        pool:
+          name: Azure Pipelines
+          vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+        condition: not(eq(variables['Build.Reason'], 'PullRequest'))
+        steps:
+
+          - powershell: |
+              $topologyMatrix = ''
+              ### Create an array from Sitecore.Topology variable by splitting it at non-word characters:
+              $sitecoreTopologies = $Env:SITECORE_TOPOLOGY -split "\W+" -match "\w"
+              Write-Host "Sitecore topologies array:"
+              foreach($t in $sitecoreTopologies)
+              {
+                Write-Host $($t)
+              }
+              if ($sitecoreTopologies -Contains "xpsingle")
+              {
+                $topologyMatrix += "'xpsingle':{'Sitecore.Topology':'xpsingle','Package.Topology.Items':'\'xp0-single\', \'xp0-xconnect\''}"
+              }
+              if ($sitecoreTopologies -Contains "xpscaled")
+              {
+                if ($topologyMatrix)
+                {
+                  $topologyMatrix += ','
+                }
+                $topologyMatrix += "'xpscaled':{'Sitecore.Topology':'xpscaled','Package.Topology.Items':'\'xp1-cdy\', \'xp1-cmt\', \'xp1-prc\', \'xp1-rep\', \'xp1-xcc\', \'xp1-xcr\', \'xp1-xcs\', \'xp1-mao\', \'xp1-mar\''}"
+              }
+              if ($topologyMatrix)
+              {
+                $topologyMatrix = "{" + $topologyMatrix + "}"
+              }
+              Write-Host "TopologyMatrix.IdentifiedPackages output variable set: $($topologyMatrix)"
+              Write-Host "##vso[task.setVariable variable=IdentifiedPackages;isOutput=true]$($topologyMatrix)"
+            name: TopologyMatrix
+
+          - powershell: |
+              $tfsUrl = $Env:SYSTEM_TEAMFOUNDATIONCOLLECTIONURI + $Env:SYSTEM_TEAMPROJECT
+              $buildDefinitionName = $Env:BUILD_DEFINITIONNAME
+              $buildDefinitionId = $Env:SYSTEM_DEFINITIONID
+              $branchName = $Env:BUILD_SOURCEBRANCH
+              $tfsGetLatestCompletedBuildUrl = $tfsUrl + '/_apis/build/builds?definitions=' + $buildDefinitionId + '&branchName=' + $branchName + '&statusFilter=completed&resultFilter=succeeded&$top=1&api-version=2.0'
+              Write-Host "Looking for last successful build of build definition: $($buildDefinitionName) (id: $($buildDefinitionId))"
+              Write-Host " using URL: $($tfsGetLatestCompletedBuildUrl)"
+              $builds = Invoke-RestMethod -Uri $tfsGetLatestCompletedBuildUrl -Headers @{ Authorization = "Bearer $env:SYSTEM_ACCESSTOKEN" }
+              $buildId = ($builds.value).id;
+              $commitId = ($builds.value).sourceVersion;
+              if ($buildId)
+              {
+                Write-Host "Last successful build found. Build ID: $($buildId)"
+                Write-Host "Commit ID of last build: $($commitId)"
+                Write-Host "##vso[task.setVariable variable=FindLastBuild.BuildId]$($buildId)"
+                Write-Host "##vso[task.setVariable variable=FindLastBuild.CommitId]$($commitId)"
+              }
+            env:
+              SYSTEM_ACCESSTOKEN: $(system.accesstoken)
+            name: FindLastBuild
+            displayName: "Find last successful build"
+
+          - powershell: |
+              ## Detect paths changed, build only that area which covers the change, download the rest.
+              $changedPaths = @()
+              $files = ""
+              $lastBuildCommit = $env:FINDLASTBUILD_COMMITID
+              $thisBuildCommit = $env:BUILD_SOURCEVERSION
+              $buildReason = $env:BUILD_REASON
+              if ($buildReason -ne 'PullRequest')
+              {
+                Write-Host "Looking for differences between commits: $($lastBuildCommit) - $($thisBuildCommit)"
+                $files = $(git diff $lastBuildCommit $thisBuildCommit --name-only)
+                if ($files -ne "")
+                {
+                  $temp=$files -split ' '
+                  $count=$temp.Length
+                  echo "Total changed $count files"
+                  for ($i=0; $i -lt $temp.Length; $i++)
+                  {
+                    $name=$temp[$i]
+                    echo "Changed: $name file"
+                    if (($changedPaths -notcontains 'Deploy') -and ($name.StartsWith('Deploy/')))
+                    {
+                      $changedPaths += 'Deploy'
+                    }
+                    if (($changedPaths -notcontains 'Packages') -and ($name.StartsWith('Packages/')))
+                    {
+                      $changedPaths += 'Packages'
+                    }
+                    if (($changedPaths -notcontains 'Application') -and ($name.StartsWith('Application/')))
+                    {
+                      $changedPaths += 'Application'
+                    }
+                  }
+                }
+              }
+              else
+              {
+                Write-Host "Code change detection is skipped for PullRequests."
+              }
+              Write-Host "Code change detection is finished. Changed paths: $($changedPaths)"
+              Write-Host "##vso[task.setVariable variable=FindCodeChanges.ChangedPaths]$($changedPaths)"
+            env:
+              SYSTEM_ACCESSTOKEN: $(system.accesstoken)
+            name: FindCodeChanges
+            displayName: "Find code changes"
+
+          - powershell: |
+              $artifactNames = ''
+              $rebuildAreas = ''
+              $lastSuccessfulBuildWithArtifacts = '0'
+              Write-Host "Setting rebuild parameters using"
+              Write-Host " - FINDLASTBUILD_BUILDID: $($env:FINDLASTBUILD_BUILDID)"
+              Write-Host " - FINDCODECHANGES_CHANGEDPATHS: $($env:FINDCODECHANGES_CHANGEDPATHS)"
+              if ($env:FINDLASTBUILD_BUILDID -and $env:FINDCODECHANGES_CHANGEDPATHS)
+              {
+                $buildId = $env:FINDLASTBUILD_BUILDID
+                $changedPaths = $env:FINDCODECHANGES_CHANGEDPATHS -split "\W+" -match "\w"
+                if (($changedPaths -contains 'Deploy') -or ($changedPaths -contains 'Packages'))
+                {
+                  $rebuildAreas = 'DeployAndPackages'
+                }
+                if ($changedPaths -contains 'Application')
+                {
+                  if ($rebuildAreas)
+                  {
+                    $rebuildAreas +=','
+                  }
+                  $rebuildAreas += 'Application'
+                }
+                $tfsUrl = $Env:SYSTEM_TEAMFOUNDATIONCOLLECTIONURI + $Env:SYSTEM_TEAMPROJECT
+                $tfsLastBuildArtifactsUrl = $tfsUrl + '/_apis/build/builds/' + $buildId + '/artifacts?api-version=5.1'
+                Write-Host "Looking for artifacts of build $($buildId)"
+                Write-Host " using URL: $($tfsLastBuildArtifactsUrl)"
+                $artifacts = Invoke-RestMethod -Uri $tfsLastBuildArtifactsUrl -Headers @{ Authorization = "Bearer $env:SYSTEM_ACCESSTOKEN" }
+                $artifactCount = $artifacts.count;
+                $artifactValues = $artifacts.value;
+                if ([int]$artifactCount -gt 0)
+                {
+                  Write-Host "Number of artifacts found: $($artifactCount)"
+                  $lastSuccessfulBuildWithArtifacts = $buildId
+                  foreach($artifactValue in $artifactValues)
+                  {
+                    if ((-not($artifactValue.name.StartsWith('Release')) -and -not($rebuildAreas -match 'DeployAndPackages')) -or (($artifactValue.name.StartsWith('Release')) -and -not($rebuildAreas -match 'Application')))
+                    {
+                      Write-Host "Artifact added to the download list: $($artifactValue.name)"
+                      ### Expected output: 'databases.xpscaled':{'Artifact.Name':'databases.xpscaled'}
+                      $newElem = "'" + $artifactValue.name + "':{'Artifact.Name':'"+ $artifactValue.name +"'}"
+                      if ($artifactNames)
+                      {
+                        $artifactNames += ','
+                      }
+                      $artifactNames += $newElem
+                    }
+                    else
+                    {
+                      Write-Host "Artifact excluded from the download list: $($artifactValue.name)"
+                    }
+                  }
+                  if ($artifactNames)
+                  {
+                    $artifactNames = '{' + $artifactNames + '}'
+                  }
+                }
+                else
+                {
+                  Write-Host "No artifacts found."
+                  $rebuildAreas = 'DeployAndPackages,Application'
+                }
+              }
+              else
+              {
+                Write-Host "No last successful build found."
+                $rebuildAreas = 'DeployAndPackages,Application'
+              }
+              Write-Host "SetRebuildParameters.RebuildAreas output variable set: $($rebuildAreas)"
+              Write-Host "##vso[task.setvariable variable=RebuildAreas;isOutput=true]$($rebuildAreas)"
+              Write-Host "SetRebuildParameters.LastBuildId output variable set: $($lastSuccessfulBuildWithArtifacts)"
+              Write-Host "##vso[task.setvariable variable=LastBuildId;isOutput=true]$($lastSuccessfulBuildWithArtifacts)"
+              Write-Host "SetRebuildParameters.ArtifactNames output variable set: $($artifactNames)"
+              Write-Host "##vso[task.setVariable variable=ArtifactNames;isOutput=true]$($artifactNames)"
+
+            env:
+              SYSTEM_ACCESSTOKEN: $(system.accesstoken)
+            name: SetRebuildParameters
+            displayName: "Set rebuild parameters"
+
+      - job: Job_2
+        displayName: Download and Publish previous Artifact
+        dependsOn:
+          - Job_1
+        variables:
+          # map the output variable from Job_1 into this job
+          RebuildParameters.LastBuildId: $[dependencies.Job_1.outputs['SetRebuildParameters.LastBuildId']]
+          DownloadedArtifacts.ArtifactNames: $[dependencies.Job_1.outputs['SetRebuildParameters.ArtifactNames']]
+        strategy:
+          matrix: $[ dependencies.Job_1.outputs['SetRebuildParameters.ArtifactNames'] ]
+          maxParallel: 9
+        condition: ne(dependencies.Job_1.outputs['SetRebuildParameters.ArtifactNames'],'')
+        steps:
+          - checkout: none
+          - powershell: |
+              Write-Host "Artifact.Name variable value: $(Artifact.Name)"
+            displayName: "Test Downloaded Artifacts"
+
+          - task: DownloadPipelineArtifact@2
+            inputs:
+              buildType: "specific"
+              project: "$(System.TeamProjectId)"
+              definition: "$(System.DefinitionId)"
+              buildVersionToDownload: "specific"
+              artifactName: "$(Artifact.Name)"
+              pipelineId: "$(RebuildParameters.LastBuildId)"
+              targetPath: "$(Build.ArtifactStagingDirectory)/$(Artifact.Name)"
+
+          - script: dir
+            workingDirectory: $(Build.ArtifactStagingDirectory)
+            displayName: List contents of a folder
+
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)/$(Artifact.Name)"
+              artifact: "$(Artifact.Name)"
+            condition: not(eq(variables['Build.Reason'], 'PullRequest'))
+
+      - job: Job_3
+        displayName: Deploy Scripts
+        dependsOn: Job_1
+        pool:
+          name: Azure Pipelines
+          vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+        condition: and(contains(dependencies.Job_1.outputs['SetRebuildParameters.RebuildAreas'],'DeployAndPackages'), not(eq(variables['Build.Reason'], 'PullRequest')))
+        steps:
+          - task: CopyFiles@2
+            displayName: "Copy automated deployment files (ARM templates, scripts, rules)"
+            inputs:
+              SourceFolder: "$(Build.SourcesDirectory)/Deploy/"
+              Contents: '**\*'
+              TargetFolder: "$(Build.ArtifactStagingDirectory)"
+
+          - task: CopyFiles@2
+            displayName: "Copy custom packaging scripts"
+            inputs:
+              SourceFolder: "$(Build.SourcesDirectory)/Packages/scripts"
+              Contents: |
+                Build-*.ps1
+                *.dll
+              TargetFolder: "$(Build.ArtifactStagingDirectory)/scripts/Packages"
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)"
+              artifact: deploy
+            condition: not(eq(variables['Build.Reason'], 'PullRequest'))
+
+      - job: Job_4
+        displayName: Databases [Sitecore 9.* XP Topology]
+        dependsOn: Job_1
+        pool:
+          name: Azure Pipelines
+          vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+        strategy:
+          matrix: $[ dependencies.Job_1.outputs['TopologyMatrix.IdentifiedPackages'] ]
+          maxParallel: 9
+        condition: and(contains(dependencies.Job_1.outputs['SetRebuildParameters.RebuildAreas'],'DeployAndPackages'), not(eq(variables['Build.Reason'], 'PullRequest')))
+        steps:
+          - task: PowerShell@2
+            displayName: "Extract database files from packages"
+            inputs:
+              targetType: filePath
+              filePath: "./Packages/build/Build.ps1"
+              arguments: "-Path '$(Build.ArtifactStagingDirectory)' -Topology $(Package.Topology.Items) -PackageVersion '$(Sitecore.Version)' -PackageRevision '$(Sitecore.Revision)' -IdentityPackageVersion '$(Sitecore.Identity.Version)' -IdentityPackageRevision '$(Sitecore.Identity.Revision)' -NoDbSql:('$(Package.DbSql)' -eq 'false') -NoBaselineCheck:('$(Package.BaselineCheck)' -eq 'false') -Build -Databases -IdentityPackage -ErrorAction Stop"
+              failOnStderr: true
+
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)/databases.$(Sitecore.Topology)"
+              artifact: "databases.$(Sitecore.Topology)"
+            condition: not(eq(variables['Build.Reason'], 'PullRequest'))
+
+      - job: Job_5
+        displayName: Packages [Sitecore 9.* XP Topology]
+        dependsOn: Job_1
+        pool:
+          name: Azure Pipelines
+          vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+        strategy:
+          matrix: $[ dependencies.Job_1.outputs['TopologyMatrix.IdentifiedPackages'] ]
+          maxParallel: 8
+        condition: and(contains(dependencies.Job_1.outputs['SetRebuildParameters.RebuildAreas'],'DeployAndPackages'), not(eq(variables['Build.Reason'], 'PullRequest')))
+        steps:
+          - task: PowerShell@2
+            displayName: "Create custom package files"
+            inputs:
+              targetType: filePath
+              filePath: "./Packages/build/Build.ps1"
+              arguments: "-Path '$(Build.ArtifactStagingDirectory)' -Topology $(Package.Topology.Items) -PackageVersion '$(Sitecore.Version)' -PackageRevision '$(Sitecore.Revision)' -IdentityPackageVersion '$(Sitecore.Identity.Version)' -IdentityPackageRevision '$(Sitecore.Identity.Revision)' -NoDbSql:('$(Package.DbSql)' -eq 'false') -NoBaselineCheck:('$(Package.BaselineCheck)' -eq 'false') -Build -WebApps -IdentityPackage -ErrorAction Stop"
+              failOnStderr: true
+
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)/packages.$(Sitecore.Topology)"
+              artifact: "packages.$(Sitecore.Topology)"
+            condition: not(eq(variables['Build.Reason'], 'PullRequest'))
+
+      - job: Job_6
+        displayName: Packages [Identity Server]
+        dependsOn: Job_1
+        pool:
+          name: Azure Pipelines
+          vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+        condition: and(contains(dependencies.Job_1.outputs['SetRebuildParameters.RebuildAreas'],'DeployAndPackages'), not(eq(variables['Build.Reason'], 'PullRequest')))
+        steps:
+          - task: PowerShell@2
+            displayName: "Create custom package files "
+            inputs:
+              targetType: filePath
+              filePath: "./Packages/build/Build.ps1"
+              arguments: "-Path '$(Build.ArtifactStagingDirectory)' -Topology 'ids' -PackageVersion '$(Sitecore.Version)' -PackageRevision '$(Sitecore.Revision)' -IdentityPackageVersion '$(Sitecore.Identity.Version)' -IdentityPackageRevision '$(Sitecore.Identity.Revision)' -NoDbSql:('$(Package.DbSql)' -eq 'false') -NoBaselineCheck:('$(Package.BaselineCheck)' -eq 'false') -Build -WebApps -IdentityPackage -ErrorAction Stop"
+              failOnStderr: true
+
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)/packages.ids"
+              artifact: packages.ids
+            condition: not(eq(variables['Build.Reason'], 'PullRequest'))
+
+      - job: Job_7
+        displayName: Compile & Publish
+        dependsOn: Job_1
+        pool:
+          name: Azure Pipelines
+          vmImage: "windows-2022" # Use the Windows Server 2022 image changed by S.Perdan on 2025-07-02
+          demands: DotNetFramework
+        condition: or(contains(dependencies.Job_1.outputs['SetRebuildParameters.RebuildAreas'],'Application'), eq(variables['Build.Reason'], 'PullRequest'))
+        steps:
+
+          - task: DownloadPipelineArtifact@2
+            displayName: "Get latest assets from Design System"
+            condition: and(succeeded(), startsWith(variables['Build.SourceBranch'], 'refs/heads/release/'))
+            inputs:
+              buildType: 'specific'
+              project: 'c6c8a298-a2e5-43de-9bc0-0d0a15f2eadc'
+              definition: '18'
+              buildVersionToDownload: 'latestFromBranch'
+              branchName: 'refs/heads/test'
+              allowPartiallySucceededBuilds: true
+              allowFailedBuilds: true
+              artifactName: 'Minified-Assets'
+              targetPath: $(Agent.TempDirectory)/ds
+
+          - task: DownloadPipelineArtifact@2
+            displayName: "Get latest assets from Design System"
+            condition: and(succeeded(), not(startsWith(variables['Build.SourceBranch'], 'refs/heads/release/')))
+            inputs:
+              buildType: 'specific'
+              project: 'c6c8a298-a2e5-43de-9bc0-0d0a15f2eadc'
+              definition: '18'
+              buildVersionToDownload: 'latestFromBranch'
+              branchName: 'refs/heads/develop'
+              allowPartiallySucceededBuilds: true
+              allowFailedBuilds: true
+              artifactName: 'Minified-Assets'
+              targetPath: $(Agent.TempDirectory)/ds
+
+          - task: CopyFiles@2
+            displayName: Copy CSS
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\css
+              Contents: '**\*'
+              TargetFolder: $(Build.SourcesDirectory)\Application\src\Project\BGWebsite\code\Assets\css
+
+          - task: CopyFiles@2
+            displayName: Copy CSS Microsites
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\css
+              Contents: |
+                bundle-microsites-vendors.min.css
+                stylesMicrosites.min.css
+                stylesMicrosites.min.css.map
+              TargetFolder: $(Build.SourcesDirectory)\Application\src\Project\MicroSites\code\Assets\css
+
+          - task: CopyFiles@2
+            displayName: Copy Scripts
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\scripts
+              Contents: '**\*'
+              TargetFolder: $(Build.SourcesDirectory)\Application\src\Project\BGWebsite\code\Assets\scripts
+
+          - task: CopyFiles@2
+            displayName: Copy Custom Boundaries
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\boundaries
+              Contents: '**\*'
+              TargetFolder: $(Build.SourcesDirectory)\Application\src\Project\BGWebsite\code\Assets\boundaries
+
+          - task: CopyFiles@2
+            displayName: Copy Scripts Microsites
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\scripts
+              Contents: |
+                bundle-microsites-vendors-min.js
+                bundle-microsites-min.js
+                bundle-microsites-min.js.map
+              TargetFolder: $(Build.SourcesDirectory)\Application\src\Project\MicroSites\code\Assets\Scripts
+
+          - task: CopyFiles@2
+            displayName: Copy Forms Script
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\scripts
+              Contents: |
+                webforms.min.js
+                form.validate.min.js
+              TargetFolder: "$(Build.SourcesDirectory)/Application/src/Foundation/Forms/code/sitecore modules/Web/ExperienceForms/scripts"
+
+          - task: CopyFiles@2
+            displayName: Copy Source Sans 3 Variable Fontset and Icon Fonts
+            inputs:
+              OverWrite: true
+              SourceFolder: $(Agent.TempDirectory)\ds\fonts
+              Contents: '**\*'
+              TargetFolder: "$(Build.SourcesDirectory)/Application/src/Foundation/Common/code/Assets/fonts"
+
+          - task: DownloadSecureFile@1
+            name: SitecoreLicense
+            displayName: "Download Sitecore License"
+            inputs:
+              secureFile: "licenseXPScaled.xml"
+
+          - pwsh: New-Item -ItemType Directory -Name lib -Path $(Build.SourcesDirectory)/Application/ -ErrorAction SilentlyContinue
+            displayName: Create Sitecore License directory
+
+          - pwsh: Copy-Item -Path $(Agent.TempDirectory)\licenseXPScaled.xml -Destination '$(Build.SourcesDirectory)\Application\lib\license.xml'
+            displayName: Copy Sitecore License file
+
+          - task: DeleteFiles@1
+            displayName: "Delete File: $(Build.SourcesDirectory)/Application/package-lock.json"
+            inputs:
+              SourceFolder: "$(Build.SourcesDirectory)/Application"
+              Contents: "package-lock.json"
+
+          - task: UseNode@1
+            displayName: "Use Node 10"
+
+          - task: Npm@1
+            displayName: "npm install"
+            inputs:
+              workingDir: "$(Build.SourcesDirectory)/Application"
+              verbose: true
+
+          - task: PowerShell@1
+            displayName: "package-lock.json"
+            inputs:
+              scriptType: inlineScript
+              arguments: '-Path ''$(Build.SourcesDirectory)\Application\package-lock.json'''
+              inlineScript: |
+                param ([string] $Path)
+                if ((-not [System.String]::IsNullOrEmpty($Path)) -and (Test-Path -Path $Path -PathType Leaf)) {
+                    Get-Content -Path $Path
+                }
+
+          - task: NuGetToolInstaller@1
+            inputs:
+              versionSpec:
+              checkLatest: true
+
+          - task: NuGetCommand@2
+            displayName: "NuGet restore"
+            inputs:
+              command: "restore"
+              restoreSolution: "Application/BG.BumbleBee.SC.sln"
+              feedsToUse: "config"
+              nugetConfigPath: "Application/nuget.config"
+              verbosityRestore: "Normal"
+
+          - task: Gulp@0
+            displayName: "gulp "
+            inputs:
+              gulpFile: "$(Build.SourcesDirectory)/Application/gulpfile-ci.js"
+              arguments: '--artifactDirectory "$(Build.ArtifactStagingDirectory)" --buildConfiguration "$(Build.Configuration)" --loglevel -LLLL'
+
+          - task: VSTest@2
+            displayName: "Run Unit Tests"
+            inputs:
+              testSelector: "testAssemblies"
+              testAssemblyVer2: |
+                **\*test*.dll
+                !**\*TestAdapter.dll
+                !**\obj\**
+              searchFolder: "$(System.DefaultWorkingDirectory)/Application"
+              codeCoverageEnabled: True
+              publishRunAttachments: true
+              runSettingsFile: "$(System.DefaultWorkingDirectory)/Application/CodeCoverage.runsettings"
+
+          - powershell: |
+              tree "$(Build.ArtifactStagingDirectory)"
+            displayName: Tree
+            enabled: false
+            condition: succeededOrFailed()
+
+          - task: PublishBuildArtifacts@1
+            displayName: "Publish Artifact: $(Build.Configuration)"
+            inputs:
+              ArtifactName: "$(Build.Configuration)"
+            enabled: false
+            condition: and(succeeded(), not(eq(variables['Build.Reason'], 'PullRequest')))
+
+          - task: PublishBuildArtifacts@1
+            displayName: "Publish Artifact: StyleCop Analysis"
+            inputs:
+              PathtoPublish: "$(Build.BinariesDirectory)"
+              ArtifactName: StyleCop
+            enabled: false
+
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact - $(Build.Configuration)"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)/$(Build.Configuration)"
+              artifact: $(Build.Configuration)
+            condition: and(succeeded(), not(eq(variables['Build.Reason'], 'PullRequest')))
+
+          - task: PublishPipelineArtifact@1
+            displayName: "Publish Pipeline Artifact - $(Build.Configuration)-XConnect"
+            inputs:
+              targetPath: "$(Build.ArtifactStagingDirectory)/$(Build.Configuration)-XConnect"
+              artifact: $(Build.Configuration)-XConnect
+            condition: and(succeeded(), not(eq(variables['Build.Reason'], 'PullRequest')))
+
+  - stage: DEV
+    dependsOn: Build
+    condition: and(not(eq(variables['Build.Reason'], 'PullRequest')), or(startsWith(variables['Build.SourceBranch'], 'refs/heads/hotfix/'), eq(variables['Build.SourceBranch'], 'refs/heads/develop')))
+    displayName: DEV
+    variables:
+      - group: sitecore-generic-bk-01
+      - group: sitecore-bk-DEV-01
+      - group: kv-uks-dev-bg-sc-01
+    jobs:
+      - template: templates/deploy.yaml
+        parameters:
+          pipelineTaskExecution: ${{ parameters.pipelineTaskExecution }}
+          environmentServiceConnection: sc-dev
+          envName: DEV
+          licenseName: licenseXPScaled.xml
+          xConnectAppIds:
+            - mao
+            - mar
+            - prc
+            - rep
+            - xcc
+            - xcr
+            - xcs
+          identityServiceAppId: ids
+          sitecoreAppIds:
+            - cmt
+            - cdy
+          certificateThumbprint: BC1DB2A68AD81F8EE7DC63FE9454660285B6779B
+
+  # - stage: TST
+  #   dependsOn: Build
+  #   condition: and(not(eq(variables['Build.Reason'], 'PullRequest')), or(startsWith(variables['Build.SourceBranch'], 'refs/heads/hotfix/'), eq(variables['Build.SourceBranch'], 'refs/heads/test'), startsWith(variables['Build.SourceBranch'], 'refs/heads/devops/')))
+  #   displayName: TST
+  #   variables:
+  #     - group: sitecore-generic-bk-01
+  #     - group: sitecore-bk-TST-01
+  #     - group: kv-uks-tst-bg-sc-01
+  #   jobs:
+  #     - template: templates/deploy.yaml
+  #       parameters:
+  #         pipelineTaskExecution: ${{ parameters.pipelineTaskExecution }}
+  #         environmentServiceConnection: sc-tst
+  #         envName: TST
+  #         licenseName: licenseXPScaled.xml
+  #         xConnectAppIds:
+  #           - mao
+  #           - mar
+  #           - prc
+  #           - rep
+  #           - xcc
+  #           - xcr
+  #           - xcs
+  #         identityServiceAppId: ids
+  #         sitecoreAppIds:
+  #           - cmt
+  #           - cdy
+  #         certificateThumbprint: 6AA28D77C2C11AD146988041C9624EE54E741988
+
+  - stage: UAT
+    dependsOn: Build
+    condition: and(not(eq(variables['Build.Reason'], 'PullRequest')), or(startsWith(variables['Build.SourceBranch'], 'refs/heads/hotfix/'), startsWith(variables['Build.SourceBranch'], 'refs/heads/release/'), eq(variables['Build.SourceBranch'], 'refs/heads/test')))
+    displayName: UAT
+    variables:
+      - group: sitecore-generic-bk-01
+      - group: sitecore-bk-UAT-01
+      - group: kv-uks-uat-bg-sc-01
+    jobs:
+      - template: templates/deploy.yaml
+        parameters:
+          pipelineTaskExecution: ${{ parameters.pipelineTaskExecution }}
+          environmentServiceConnection: sc-uat
+          envName: UAT
+          licenseName: licenseXPScaled.xml
+          xConnectAppIds:
+            - mao
+            - mar
+            - prc
+            - rep
+            - xcc
+            - xcr
+            - xcs
+          identityServiceAppId: ids
+          sitecoreAppIds:
+            - cmt
+            - cdy
+          certificateThumbprint: 580E98FBC6E7CF7F9DE54370C4CD7CE7B7A29450
+      - template: templates/automationTesting.yaml
+        parameters:
+          environmentServiceConnection: sc-uat
+          testFiltercriteria: SmokeSuite
+          automationTestsBranch: ${{ parameters.automationTestsBranch }}
+          reportRecipients: "DigitalDevelopmentTeam@berkeleygroup.co.uk;DigitalTesters@berkeleygroup.co.uk"
+
+  # - stage: OAT
+  #   dependsOn: UAT
+  #   condition: and(not(eq(variables['Build.Reason'], 'PullRequest')), or(startsWith(variables['Build.SourceBranch'], 'refs/heads/hotfix/'), startsWith(variables['Build.SourceBranch'], 'refs/heads/release/')))
+  #   displayName: OAT
+  #   variables:
+  #     - group: sitecore-generic-bk-01
+  #     - group: sitecore-bk-OAT-01
+  #     - group: kv-uks-oat-bg-sc-01
+  #   jobs:
+  #     - template: templates/deploy.yaml
+  #       parameters:
+  #         pipelineTaskExecution: ${{ parameters.pipelineTaskExecution }}
+  #         environmentServiceConnection: sc-oat
+  #         envName: OAT
+  #         licenseName: licenseXPScaled.xml
+  #         xConnectAppIds:
+  #           - mao
+  #           - mar
+  #           - prc
+  #           - rep
+  #           - xcc
+  #           - xcr
+  #           - xcs
+  #         identityServiceAppId: ids
+  #         sitecoreAppIds:
+  #           - cmt
+  #           - cdy
+  #         certificateThumbprint: 2855597544CC0F947C0C5A924B03953DF880E9CB
+
+  - stage: PRD
+    dependsOn: UAT
+    condition: and(not(eq(variables['Build.Reason'], 'PullRequest')), or(startsWith(variables['Build.SourceBranch'], 'refs/heads/hotfix/'), startsWith(variables['Build.SourceBranch'], 'refs/heads/release/')))
+    displayName: PRD
+    variables:
+      - group: sitecore-generic-bk-01
+      - group: sitecore-bk-PRD-01
+      - group: kv-uks-prd-bg-sc-01
+    jobs:
+      - template: templates/deploy.yaml
+        parameters:
+          pipelineTaskExecution: ${{ parameters.pipelineTaskExecution }}
+          environmentServiceConnection: sc-prd
+          envName: PRD
+          licenseName: licenseXPScaled.xml
+          xConnectAppIds:
+            - mao
+            - mar
+            - prc
+            - rep
+            - xcc
+            - xcr
+            - xcs
+          identityServiceAppId: ids
+          sitecoreAppIds:
+            - cmt
+            - cdy
+          certificateThumbprint: 94C8D49F1C253322458B61E9B511D1D65AB39928
+          

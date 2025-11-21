@@ -1,0 +1,65 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@model BG.Feature.PageContent.Models.SimpleContentCardModel
+
+@if (Model != null && Model.Item != null)
+{
+    LinkField linkField = Model.Item != null ? Model.Item.Fields[Templates.SimpleContentCard.Fields.Link] : null;
+    var linkSrc = linkField != null ? ItemExtensions.LinkFieldUrl(Model.Item, Templates.TextButtonCard.Fields.Link) : string.Empty;
+
+    var extendedCssClass = !string.IsNullOrEmpty(linkSrc) ? "extended" : "";
+
+    <div sc-test="simple-content-card-component" class="description-callout-item themeable @extendedCssClass">
+        @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Image.ToString(), Model.Item)
+
+        @{
+
+            if (!Sitecore.Context.PageMode.IsExperienceEditor)
+            {
+                if (!String.IsNullOrEmpty(Model.Title))
+                {
+                    if (!String.IsNullOrEmpty(Model.Alignment))
+                    {
+                        <h2 class="@RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Alignment.Fields.Alignment_FieldName)">
+                            @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Title.ToString(), Model.Item)
+                        </h2>
+                    }
+                    else
+                    {
+                        <h2>
+                            @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Title.ToString(), Model.Item)
+                        </h2>
+                    }
+                }
+
+                if (!String.IsNullOrEmpty(Model.Text))
+                {
+                    <div>
+                        @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Text.ToString(), Model.Item)
+                    </div>
+                }
+            }
+            else
+            {
+                <h2 class="@RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Alignment.Fields.Alignment_FieldName)">
+                    @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Title.ToString(), Model)
+                </h2>
+
+                <div>
+                    @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Text.ToString(), Model)
+                </div>
+            }
+        }
+
+        @if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            @Html.Sitecore().Field(Templates.SimpleContentCard.Fields.Link.ToString(), Model.Item)
+        }
+        else if (!string.IsNullOrEmpty(linkSrc))
+        {
+            <a href="@linkSrc" class="full--link" target="@linkField.Target" title="@linkField.Title"></a>
+        }
+    </div>
+}

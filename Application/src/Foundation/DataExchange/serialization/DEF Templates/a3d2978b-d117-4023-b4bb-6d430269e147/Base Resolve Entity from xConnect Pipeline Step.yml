@@ -1,0 +1,32 @@
+﻿---
+ID: "8a55b6fb-2bfa-4bb5-923d-cfd0a34fa7f5"
+Parent: "a3d2978b-d117-4023-b4bb-6d430269e147"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Base Templates/Base Resolve Entity from xConnect Pipeline Step
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/element.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {279D5594-DA4A-49F6-A4FF-2CF04EEFE84C}
+    {F464EBF7-A0F6-4EC4-8832-3169ADBF342C}
+    {5F2FB957-16C6-444B-96F5-2371E27D29C2}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{31F3B7B1-EEED-4E40-8A4E-169197183201}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170601T230658Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

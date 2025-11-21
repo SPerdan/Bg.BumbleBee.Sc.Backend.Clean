@@ -1,0 +1,108 @@
+﻿@using BG.Feature.MyHome
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+@using Sitecore.Data.Fields
+@using Sitecore.Links
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var currentDataSource = Sitecore.Mvc.Presentation.RenderingContext.CurrentOrNull.Rendering.Item;
+
+    if (currentDataSource == null)
+    {
+        return;
+    }
+
+    var firstTabName = currentDataSource.Fields[Templates.SavedSearchesAndSearchHistory.Fields.FirstTabName].Value;
+    var firstTabTitle = currentDataSource.Fields[Templates.SavedSearchesAndSearchHistory.Fields.FirstTabTitle].Value;
+    var secondTabName = currentDataSource.Fields[Templates.SavedSearchesAndSearchHistory.Fields.SecondTabName].Value;
+    var secondTabTitle = currentDataSource.Fields[Templates.SavedSearchesAndSearchHistory.Fields.SecondTabTitle].Value;
+
+    var searchResultsPageUrl = currentDataSource.LinkFieldUrl(Templates.SavedSearchesAndSearchHistory.Fields.SearchResultsPageUrl);
+
+}
+
+@if (!Sitecore.Context.PageMode.IsNormal)
+{
+    <div class="tab-component">
+        <div class="tab-item-link">
+            <button class="tablinks active" data-id="savedSearch" title="@firstTabName">@firstTabName</button>
+            <div data-id="savedSearch" class="tab-item-content active">
+                <div class="grid">
+                    <div class="col-6 col-sm">
+                        <header>
+                            <h1>@firstTabTitle</h1>
+                        </header>
+                    </div>
+                    <div class="col-6 col-sm">
+                        <h1> @DictionaryHelper.Dictionary("/SavedSearchesAndSearchHistory/NoSavedSearchesText", "You have no saved searches to display.")</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-item-link">
+            <button class="tablinks active" data-id="searchHistory" title="@secondTabName">@secondTabName</button>
+            <div data-id="searchHistory" class="tab-item-content active">
+                <div class="grid">
+                    <div class="col-6 col-sm">
+                        <header>
+                            <h1>@secondTabTitle</h1>
+                        </header>
+                    </div>
+                    <div class="col-6 col-sm">
+                        <h1> @DictionaryHelper.Dictionary("/SavedSearchesAndSearchHistory/NoSearchHistoryText", "You have no search history to display.")</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="saved--items" sc-test="searchHistory">
+        <div class="tab-component">
+            <div class="tab-item-link">
+                <button class="tablinks" data-id="savedSearch" title="@firstTabName">@firstTabName</button>
+                <button class="tablinks" data-id="searchHistory" title="@secondTabName">@secondTabName</button>
+            </div>
+            <div class="tab-content-wrapper">
+                <div data-id="savedSearch" class="tab-item-content">
+                    <header class="clear--all">
+                        <h1>@firstTabTitle</h1>
+                        <a href="javascript:void(0);" class="link--default clear-all--button"
+                           title="@DictionaryHelper.Dictionary("/TableActionsName/SavedSearchesAndSearchHistory/ClearAll", "Clear all")">
+                            @DictionaryHelper.Dictionary("/TableActionsName/SavedSearchesAndSearchHistory/ClearAll", "Clear all")
+                        </a>
+                    </header>
+                    <div class="table-wrapper">
+
+                    </div>
+                </div>
+
+                <div data-id="searchHistory" class="tab-item-content">
+                    <header class="clear--all">
+                        <h1>@secondTabTitle</h1>
+                        <a href="javascript:void(0);" class="link--default clear-all--button"
+                           title="@DictionaryHelper.Dictionary("/TableActionsName/SavedSearchesAndSearchHistory/ClearAll", "Clear all")">
+                            @DictionaryHelper.Dictionary("/TableActionsName/SavedSearchesAndSearchHistory/ClearAll", "Clear all")
+                        </a>
+                    </header>
+                    <div class="table-wrapper">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="feedback-message--wrap"></div>
+
+    <input type="hidden" id="searchUrl" value="@searchResultsPageUrl">
+    <input type="hidden" class="type-search-history" value="@Constants.SavedSearchesAndSearchHistory.SearchHistoryType">
+    <input type="hidden" class="type-saved-search" value="@Constants.SavedSearchesAndSearchHistory.SavedSearchType">
+
+    <input type="hidden" class="loading-message" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="error-message" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "The data your requested could not be loaded. Please refresh the page or try again later.")">
+}

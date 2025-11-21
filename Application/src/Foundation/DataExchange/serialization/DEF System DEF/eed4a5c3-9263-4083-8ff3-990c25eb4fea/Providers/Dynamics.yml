@@ -1,0 +1,18 @@
+﻿---
+ID: "fa7568cc-247e-4c11-a549-6b5491cf0455"
+Parent: "24acdff6-cbf8-41d9-a52c-f1d868b25afb"
+Template: "fa66e800-7575-436c-81c5-98a9899d52e6"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T124625Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

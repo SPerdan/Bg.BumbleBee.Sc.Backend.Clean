@@ -1,0 +1,18 @@
+﻿---
+ID: "a425a15e-dd67-4f3d-8035-7218f0458aaf"
+Parent: "75cc5ce4-8979-4008-9d3c-806477d57619"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/layout/Layouts/Data Exchange Framework SDK
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170406T195210Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

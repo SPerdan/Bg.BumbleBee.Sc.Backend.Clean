@@ -1,0 +1,27 @@
+﻿---
+ID: "060deefa-5192-4387-a3ee-022a6dac8c67"
+Parent: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Steps/Apply Mapping Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.ApplyMapping.ApplyMappingStepConverter, Sitecore.DataExchange
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.ApplyMapping.ApplyMappingStepProcessor, Sitecore.DataExchange
+- ID: "bfc7293c-4c0d-4fbd-862e-69c10d3b7095"
+  Hint: TargetObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "dc6ccab3-a90f-4f91-82a9-7d358b0039ff"
+  Hint: SourceObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160225T174337Z

@@ -1,0 +1,27 @@
+﻿---
+ID: "f52c08f8-b31e-4760-99dd-11fa90f80cac"
+Parent: "53e23959-390e-4aaf-a7d6-f97c5a7eca89"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusPropertyDetailsPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/dictionary.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {81393C51-DE16-4D1A-A40E-638ACCB82C1D}
+    {E154785F-8D22-4B98-B000-9F9B7B6D0138}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{5E21712C-30AE-4FB6-80CD-53B4786667C8}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210302T105906Z

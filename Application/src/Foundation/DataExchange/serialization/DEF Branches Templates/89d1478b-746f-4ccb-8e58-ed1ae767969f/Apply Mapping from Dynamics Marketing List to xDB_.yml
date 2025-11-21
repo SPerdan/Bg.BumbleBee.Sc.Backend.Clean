@@ -1,0 +1,21 @@
+﻿---
+ID: "b05bc1ba-8ab9-4833-a081-575a43e35552"
+Parent: "89d1478b-746f-4ccb-8e58-ed1ae767969f"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xDB Reference Data Sync Pipelines/Process Single Marketing List from Dynamics Pipeline/Apply Mapping from Dynamics Marketing List to xDB Reference
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+- ID: "cb970e4d-aa7c-4ad1-8984-59bf01163d08"
+  Hint: MappingSet
+  Value: "{09FC1ED1-622E-4B5D-AF48-BF7E4B4EEB45}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171227T084653Z

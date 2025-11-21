@@ -1,0 +1,35 @@
+﻿---
+ID: "51a37c32-cdd4-473b-88c4-e3bc17a021f5"
+Parent: "1f419311-74b0-4e73-b0f2-bc7065573ada"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/LocalAreas
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Network/32x32/earth_view.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {8E360ED5-E9A1-405D-A9E8-9CB8FA8E1DF7}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {20D72893-BA2D-4121-98BC-AB61AA64B7DA}
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "-50"
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{DF0A6E0B-0C5C-45E5-97D5-AF147F003346}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200521T191157Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

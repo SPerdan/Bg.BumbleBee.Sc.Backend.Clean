@@ -1,0 +1,27 @@
+﻿---
+ID: "262c59e3-b68c-4617-b001-7719f296985a"
+Parent: "86a5f63e-a5d6-4de6-8fab-f20987e2620a"
+Template: "86a5f63e-a5d6-4de6-8fab-f20987e2620a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Pipeline Steps/Read Dynamics Entities Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.ReadEntitiesStepConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.ReadEntitiesStepProcessor, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 550
+- ID: "e6c5c76c-4d8e-4ff2-81c8-578ef3a7bc8a"
+  Hint: PageSize
+  Value: 1000
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160514T164621Z

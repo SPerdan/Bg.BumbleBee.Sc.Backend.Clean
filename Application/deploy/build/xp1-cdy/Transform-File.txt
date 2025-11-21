@@ -1,0 +1,16 @@
+﻿# Format of file is <FileSpec> | <XDT>
+#   <FileSpec>   file specification from base folder of .zip file of XML configuration file
+#   <XDT>        file specification of XDT transformation file
+#
+# e.g. Content\Website\App_Config\Include\someconfig.config | transforms\someconfig.transforms.config
+#      - takes someconfig.config and applt XDT transformations as specified within someconfig.transforms.config.
+#
+# The following files exist in the package and need to be transformed
+#
+
+!SetParameters.xml | transforms\SetParameters(LicenseXml).transform.xml
+
+!SetParameters.xml | transforms\xp1-cdy\#webdeploy\SetParameters.transform.xml
+parameters.xml | transforms\xp1-cdy\#webdeploy\parameters.transform.xml
+
+# Content\Website\App_Config\Include\Foundation\BG.Foundation.ADB2C.config | transforms\xp0-single\App_Config\Include\Foundation\BG.Foundation.ADB2C.transform.config

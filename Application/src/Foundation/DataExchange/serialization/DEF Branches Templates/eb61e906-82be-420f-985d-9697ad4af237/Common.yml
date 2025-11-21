@@ -1,0 +1,18 @@
+﻿---
+ID: "4a0661a0-001c-4901-af04-39ff6105d6e9"
+Parent: "eb61e906-82be-420f-985d-9697ad4af237"
+Template: "6c3114da-a2ae-4560-a150-cd9694496d74"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Empty Data Exchange Tenant Branch/$name/Data Access/Mappings Applied Action Rules/Common
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170307T212150Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

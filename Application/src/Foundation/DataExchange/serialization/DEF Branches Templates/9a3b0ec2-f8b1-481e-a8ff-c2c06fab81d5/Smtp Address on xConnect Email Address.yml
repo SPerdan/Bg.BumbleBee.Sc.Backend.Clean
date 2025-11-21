@@ -1,0 +1,18 @@
+﻿---
+ID: "755ab343-4941-4496-aa32-9a953c80d51c"
+Parent: "9a3b0ec2-f8b1-481e-a8ff-c2c06fab81d5"
+Template: "41558098-804d-42d6-831c-7308c93eb69d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Contact Email Address/Smtp Address on xConnect Email Address
+DB: master
+SharedFields:
+- ID: "f4b2d427-d9e0-4066-86f1-5edc9435a26e"
+  Hint: PropertyName
+  Value: SmtpAddress
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T214924Z

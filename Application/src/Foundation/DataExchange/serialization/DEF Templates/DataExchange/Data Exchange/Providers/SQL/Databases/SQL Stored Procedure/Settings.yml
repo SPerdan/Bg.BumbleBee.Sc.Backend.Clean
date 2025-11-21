@@ -1,0 +1,18 @@
+﻿---
+ID: "b6b7e3e2-278a-4c80-b095-59ee3fc4337b"
+Parent: "4845cad2-bf20-4805-9cb5-29fe779c60ce"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Databases/SQL Stored Procedure/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170906T235758Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

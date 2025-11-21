@@ -1,0 +1,1 @@
+299874 LinkProvider.ResolveTargetSite(Item item) never resolves the site using the siteResolvingTable

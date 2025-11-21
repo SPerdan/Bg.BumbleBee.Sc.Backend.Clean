@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <parameter name="Unicorn Shared Secret" description="Unicorn Secret for Chap Authentication Provider" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Unicorn\.SharedSecret\.config$" match="/configuration/sitecore/unicorn/authenticationProvider[@type='Unicorn.ControlPanel.Security.ChapAuthenticationProvider, Unicorn']/SharedSecret/text()" />
+  </parameter>
+  <parameter name="Host Name" description="SiteDefinition Host Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site/@hostName" />
+  </parameter>
+  <parameter name="Host Name Preview" description="SiteDefinition Host Name Preview" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site[@name='BKWebsitePreview']/@hostName" />
+  </parameter>
+  <parameter name="Target Host Name" description="SiteDefinition Target Host Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site/@targetHostName" />
+  </parameter>
+  <parameter name="Culture Name" description="SiteDefinition Culture Default Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\SiteDefinition\.config$" match="/configuration/sitecore/sites/site/@culture" />
+  </parameter>
+  <parameter name="ADB2C Client Id" description="ADB2C Client Id" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_ClientId']/@value" />
+  </parameter>
+  <parameter name="ADB2C Tenant Name" description="ADB2C Tenant Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_Tenant']/@value" />
+  </parameter>
+  <parameter name="ADB2C SignIn PolicyId" description="ADB2C SignIn PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_SignInPolicyId']/@value" />
+  </parameter>
+  <parameter name="ADB2C SignUp PolicyId" description="ADB2C SignUp PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_SignUpPolicyId']/@value" />
+  </parameter>
+  <parameter name="ADB2C EditProfile PolicyId" description="ADB2C EditProfile PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_EditProfilePolicyId']/@value" />
+  </parameter>
+  <parameter name="ADB2C ResetPassword PolicyId" description="ADB2C ResetPassword PolicyId" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.ADB2C\.config$" match="/configuration/sitecore/settings/setting[@name='Berkeley_ResetPasswordPolicyId']/@value" />
+  </parameter>
+  <parameter name="Azure Search Service Name" description="Azure Search Service Name" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Foundation\\BG\.Foundation\.AzureSearch\.config$" match="/configuration/sitecore/settings/setting[@name='AzureSearchServiceName']/@value" />
+  </parameter>
+  <parameter name="Media Link Server Url" description="Media Link Server Url" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Include\\Project\\BG\.Project\.BGWebsite\.config$" match="/configuration/sitecore/settings/setting[@name='Media.MediaLinkServerUrl']/patch:attribute[@name='value']/text()" />
+  </parameter>
+</parameters>

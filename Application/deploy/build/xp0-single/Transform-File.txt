@@ -1,0 +1,29 @@
+﻿# Format of file is <FileSpec> | <XDT>
+#   <FileSpec>   file specification from base folder of .zip file of XML configuration file
+#   <XDT>        file specification of XDT transformation file
+#
+# e.g. Content\Website\App_Config\Include\someconfig.config | transforms\someconfig.transforms.config
+#      - takes someconfig.config and applt XDT transformations as specified within someconfig.transforms.config.
+#
+# The following files exist in the package and need to be transformed
+#
+
+!SetParameters.xml | transforms\SetParameters(LicenseXml).transform.xml
+
+!SetParameters.xml | transforms\xp0-single\#webdeploy\SetParameters.transform.xml
+parameters.xml | transforms\xp0-single\#webdeploy\parameters.transform.xml
+
+# enable Authentication logging & remove all AutoPublish publishing targets from Unicorn sync
+#Content\Website\App_Config\Include\Unicorn\Unicorn.UI.config | transforms\xp0-single\App_Config\Include\Unicorn\Unicorn.UI.transform.config
+#Content\Website\App_Config\Include\Unicorn\Unicorn.AutoPublish.config | transforms\xp0-single\App_Config\Include\Unicorn\Unicorn.AutoPublish.transform.config
+
+# DEV layers.config
+#Content\Website\App_Config\layers.config | transforms\xp0-single\App_Config\layers.transform.config
+
+#Content\Website\Web.config | transforms\xp0-single\Web(rewrite-rules).transform.config
+
+# add Error Page settings
+# Content\Website\App_Config\Environment\Project\Common.ErrorPages.config | transforms\xp0-single\App_Config\Environment\Project\Common.ErrorPages.transform.config
+
+Content\Website\App_Config\Include\Project\BG.Project.BGWebsite.config | transforms\xp0-single\App_Config\Include\Project\BG.Project.BGWebsite.transform.config
+# Content\Website\App_Config\Include\Foundation\BG.Foundation.ADB2C.config | transforms\xp0-single\App_Config\Include\Foundation\BG.Foundation.ADB2C.transform.config

@@ -1,0 +1,52 @@
+parameters:
+- name: environmentServiceConnection
+
+steps:
+- checkout: none
+
+- task: AzurePowerShell@5
+  displayName: Enable SQL Access (If disabled)
+  inputs:
+    azureSubscription: ${{ parameters.environmentServiceConnection }}
+    ScriptType: InlineScript
+    Inline: |
+      if ( Get-AzSqlServer -ServerName $(env-sql-name) )
+      {
+          Set-AzSqlServer -ServerName $(env-sql-name) -ResourceGroupName $(env-rg-name) -PublicNetworkAccess "Enabled"
+          Write-Host "Azure SQL Server with name $(env-sql-name) now has Public Access Enabled."
+          #!!!The ARM Template deployment gets stuck on SQL Server Deployment if this is not enabled.
+      }
+      else
+      {
+          Write-Host "Azure SQL Server with name $(env-sql-name) was not found."
+      }
+    azurePowerShellVersion: LatestVersion
+
+- task: DownloadPipelineArtifact@2
+  inputs:
+    artifact: Release
+    targetPath: $(Pipeline.Workspace)/Release
+
+- task: PowerShell@1
+  displayName: Create deployment matrix
+  inputs: 
+    scriptType: filePath
+    scriptName: $(Pipeline.Workspace)/Release/deploy/scripts/Deploy-SqlProcedures.ps1
+    arguments: -SQLServer $(env-sql-hostname) -MasterDatabaseName $(env-sqldb-master-name) -CoreDatabaseName $(env-sqldb-core-name) -WebDatabaseName $(env-sqldb-web-name) -AdminPassword $(sitecore-sqlserver-password) -AdminUsername $(sitecore-sqlserver-admin-username) -PathToSP "$(Pipeline.Workspace)/Release/deploy/sql"
+    workingFolder: $(Pipeline.Workspace)/Release/deploy
+
+- task: AzurePowerShell@4
+  displayName: Remove SQL Azure Services Access
+  inputs:
+    azureSubscription: ${{ parameters.environmentServiceConnection }}
+    ScriptType: InlineScript
+    Inline: |
+      $error.clear()
+      try { Get-AzSqlServerFirewallRule -ResourceGroupName $(env-rg-name) -ServerName $(env-sql-name) -FirewallRuleName AllowAllAzureIPs }
+      catch { "Error occured" }
+      if (!$error) {
+      Remove-AzSqlServerFirewallRule -FirewallRuleName AllowAllAzureIPs -ServerName $(env-sql-name) -ResourceGroupName $(env-rg-name)
+      }
+
+      Set-AzSqlServer -ServerName $(env-sql-name) -ResourceGroupName $(env-rg-name) -PublicNetworkAccess "Disabled"
+    azurePowerShellVersion: LatestVersion

@@ -1,0 +1,18 @@
+﻿---
+ID: "39d4a65d-0fb8-468f-ab26-f18ad3fb372d"
+Parent: "f5cbceba-2c51-4728-ae6d-b3a9b370e001"
+Template: "7944cc2f-f8ec-4f30-9146-bf021d6b6292"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Add Object to Batch Rules/Interaction Has Events
+DB: master
+SharedFields:
+- ID: "72be489f-4af8-4b35-b188-fb06351c176f"
+  Hint: Operator
+  Value: "{27682C54-571D-416D-B02C-FC7EE9D26C17}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T145613Z

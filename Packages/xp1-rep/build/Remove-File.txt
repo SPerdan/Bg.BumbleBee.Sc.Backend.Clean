@@ -1,0 +1,16 @@
+﻿# Format of file is <FileSpec>[\*]
+#   <FileSpec>   file specification from base folder of .zip file
+#
+# e.g. Content\Website\sitecore\admin   
+#      - deletes the folder and all its contents
+# e.g. Content\Website\sitecore\admin\* 
+#      - deletes the files inside the folder but not the subsequent folders and their files
+#
+# The following files exist in the package and need to be removed
+#
+
+# Sitecore Security Patch - KB1002925
+Content\Website\bin\Sitecore.Mvc.DeviceSimulator.dll
+
+# Sitecore Security Patch - KB1003018
+Content\Website\sitecore modules\Web\ExperienceExplorer\Dialogs\SelectUser.xaml.xml

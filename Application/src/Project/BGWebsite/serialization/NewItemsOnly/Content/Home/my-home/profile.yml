@@ -1,0 +1,101 @@
+﻿---
+ID: "6a802b8a-dc4e-482b-b84c-8907ba1d64df"
+Parent: "f97ef05a-4ebb-47d7-a381-88ba4a1072f6"
+Template: "c92f466a-e666-43a1-a980-8e206033b45d"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/profile"
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{7E1F47FC-1F0A-4D17-A5D6-DE1472BD2E18}"
+              p:after="p[@uid='{27757F0A-F7CE-4A8B-A3E5-508E4E975BB4}']"
+              s:ds="{F749575C-4A26-4220-A856-9A951EBC9E39}"
+              s:id="{BEF5BF8F-9386-4050-8D9E-FD9CB591E2EC}"
+              s:ph="/phMain/phCentered-{CE1F7D31-ADB8-4735-8605-E8C7A44D448B}-0" />
+            <r
+              uid="{0D718042-12A3-4926-82CB-B91F1E5B2F4E}"
+              p:after="r[@uid='{7E1F47FC-1F0A-4D17-A5D6-DE1472BD2E18}']"
+              s:ds="{3FF1592D-164B-4D04-A2FA-6860F8593896}"
+              s:id="{ADDFF1FA-2EAE-4338-9BB4-B63AB594E8E5}"
+              s:ph="/phMain/phCentered-{75CCF679-5D23-4C8F-8864-6E6EFFABB161}-0" />
+            <r
+              uid="{9DD25EF6-25AD-42C6-A8BB-2BD6855B1431}"
+              p:after="r[@uid='{0D718042-12A3-4926-82CB-B91F1E5B2F4E}']"
+              s:ds="{EFA74A8F-8F75-40C8-A207-FE37EF7A23A6}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{24D29A97-B0B4-4647-BB57-D7FAFF89CCC1}-0/phUserProfileContainer-{2C98D45B-9361-4A33-B1CF-2170B5904037}-1976190387/phColumn1-{AAED632B-B5C3-4F3A-A7BD-DA1FC25E46A9}-0" />
+            <r
+              uid="{87ECDE4D-B849-4D9A-9F19-737C55688334}"
+              p:after="r[@uid='{9DD25EF6-25AD-42C6-A8BB-2BD6855B1431}']"
+              s:ds="{DDE5D8C2-AF24-414E-8DE0-20F2EAB70F9B}"
+              s:id="{0C389C2C-AFD0-4ADC-934D-1AB88E764338}"
+              s:ph="/phMain/phCentered-{24D29A97-B0B4-4647-BB57-D7FAFF89CCC1}-0/phUserProfileContainer-{2C98D45B-9361-4A33-B1CF-2170B5904037}-1976190387/phColumn2-{AAED632B-B5C3-4F3A-A7BD-DA1FC25E46A9}-0" />
+            <r
+              uid="{AAED632B-B5C3-4F3A-A7BD-DA1FC25E46A9}"
+              p:after="r[@uid='{87ECDE4D-B849-4D9A-9F19-737C55688334}']"
+              s:id="{42309F84-4918-4F64-8FD4-CE3C7D9A8CD4}"
+              s:ph="/phMain/phCentered-{24D29A97-B0B4-4647-BB57-D7FAFF89CCC1}-0/phUserProfileContainer-{2C98D45B-9361-4A33-B1CF-2170B5904037}-1976190387" />
+            <r
+              uid="{2C98D45B-9361-4A33-B1CF-2170B5904037}"
+              p:after="r[@uid='{AAED632B-B5C3-4F3A-A7BD-DA1FC25E46A9}']"
+              s:id="{EE4983C5-566E-4A57-9F63-F3CB439E2BB1}"
+              s:ph="/phMain/phCentered-{24D29A97-B0B4-4647-BB57-D7FAFF89CCC1}-0" />
+            <r
+              uid="{83EA6E8E-E084-4D0A-9826-A4815B7AC1BF}"
+              p:after="r[@uid='{2C98D45B-9361-4A33-B1CF-2170B5904037}']"
+              s:ds="{F77A8B33-E038-4339-99B3-FFC389CF1FB3}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{26C64287-4610-40CA-990E-1414BB1CF1A4}-0" />
+            <r
+              uid="{26C64287-4610-40CA-990E-1414BB1CF1A4}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{24D29A97-B0B4-4647-BB57-D7FAFF89CCC1}"
+              p:after="r[@uid='{26C64287-4610-40CA-990E-1414BB1CF1A4}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{75CCF679-5D23-4C8F-8864-6E6EFFABB161}"
+              p:after="r[@uid='{24D29A97-B0B4-4647-BB57-D7FAFF89CCC1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{CE1F7D31-ADB8-4735-8605-E8C7A44D448B}"
+              p:after="r[@uid='{75CCF679-5D23-4C8F-8864-6E6EFFABB161}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Profile
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210317T101256Z
+    - ID: "47101b27-5597-40a3-91de-a464f03e60e7"
+      Hint: Menu Icon
+      Value: |
+        <image mediaid="{E217177D-11C1-4C2E-9C59-A6BE3BCF5B54}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\jamesp
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: Profile | Berkeley Group
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Profile

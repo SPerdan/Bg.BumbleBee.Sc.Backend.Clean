@@ -1,0 +1,14 @@
+﻿---
+ID: "79ff8667-84a3-49df-b65c-037e8e2b2651"
+Parent: "5363b480-f3c0-4d91-a1b3-eb2fe2dc385c"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/DisplaySizeSettings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210706T122820Z

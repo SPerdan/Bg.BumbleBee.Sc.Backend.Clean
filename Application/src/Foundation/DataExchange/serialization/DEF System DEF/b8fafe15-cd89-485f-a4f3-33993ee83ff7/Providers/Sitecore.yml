@@ -1,0 +1,18 @@
+﻿---
+ID: "3df8e94d-e1d6-43f5-a6b4-c1ec1b6cee00"
+Parent: "8bcc9a2a-9d69-4c3c-8a56-fd081ceb1b76"
+Template: "3a052f0d-203d-4b53-9c06-21ea5677dc30"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Readers/Providers/Sitecore
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200514T221711Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,665 @@
+﻿---
+ID: "d93c5eee-0285-4247-9dbc-ed78422da207"
+Parent: "cc97519f-0d9b-4392-b1de-3d111eb3dd72"
+Template: "94d756dc-bd5d-4a91-82c4-e274a71e257d"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Forms/Default/DynamicsErrorTemplate
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "057e1bd6-6553-4205-8702-f8ebaad46cde"
+      Hint: TheCustomerDidNotOrderBrochure
+      Value: The customer did not order any brochures.
+    - ID: "07e0929d-9256-4d20-ab9e-636a49ecb7e1"
+      Hint: PersonCommented
+      Value: "This person commented:"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240618T074308Z
+    - ID: "581a53a7-f396-4794-b291-9e37d6c7e8c1"
+      Hint: OptionNotSelected
+      Value: Option not selected
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <title>Onboarding</title>
+        <style type="text/css">
+            body {
+            margin: 0;
+            }
+            a {
+            text-decoration: none;
+            }
+            a:hover {
+            text-decoration: underline;
+            }
+        </style>
+        <table style="font-family:Arial, 'Sans-Serif';" width="600" cellspacing="0" cellpadding="0" align="center">
+            <tbody>
+                <tr>
+                    <td valign="top">
+                    <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px;" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td>
+                                DEFAULT DYNAMICS ERROR TEMPLATE<br />
+                                A customer has registered through the Berkeley Group Portal:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Customer Details</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px;" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td valign="top">Name:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{CustomerName}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Email Address:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top"><a style="color: #0070c1;" href="mailto:{{CustomerEmailAddressMailTo}}">{{CustomerEmailAddress}}</a></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Phone Number:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{CustomerPhoneNumber}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Address:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top">&nbsp;</td>
+                                            <td valign="top">{{FullAddress}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Message:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{Message}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                The customer has also selected from the following choices when registering:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Arrange a Viewing</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr style="{{hidesectionviewing}};">
+                                <td>
+                                The customer has also requested to arrange a viewing:</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                <table style="font-size: 16px; {{hidesectionviewing}};" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td valign="top">Visit Type:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top">&nbsp;</td>
+                                            <td valign="top"><span>{{VisitType}}</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Viewing date:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{ViewingDate}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Best time to call:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{ViewingCallbackTime}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr style="{{shownooptionselectedsectionviewing}};">
+                                <td>
+                                {{OptionNotSelected}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Request a Call</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr style="{{hidesectioncallback}};">
+                                <td>
+                                The customer has also requested for a call back:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px; {{hidesectioncallback}};" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Best time to call:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{CallbackTime}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr style="{{shownooptionselectedsectioncallback}};">
+                                <td>
+                                {{OptionNotSelected}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Order a Brochure</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                {{Brochures}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Recommend A Friend</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                {{RecommendAFriendEmail}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Marketing Preferences</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                The customer has updated their marketing preferences with the options below:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Email - {{ContactByEmailValue}}</td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Telephone - {{ContactByPhoneValue}}</td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Post - {{ContactByPostValue}}</td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Text Message - {{ContactByTextValue}}</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">URL the user was on when they submitted:</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                {{Url}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    - ID: "af9f0631-e068-4f57-8a67-ec50cbc3d22a"
+      Hint: RecommendAFriendNoEmail
+      Value: No referral email entered.
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: "digital-emails@berkeleygroup.co.uk"
+    - ID: "d87176ce-e398-426f-b2a5-c87caa23ac61"
+      Hint: To
+      Value: DigitalDevelopmentTeam@berkeleygroup.co.uk,StudioTeam@berkeleygroup.co.uk
+    - ID: "e20a35de-de31-468b-a000-3aa050d0ad58"
+      Hint: NoTrackingDetails
+      Value: No tracking detail captured
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Dynamics Error Default Template Subject
+  - Version: 2
+    Fields:
+    - ID: "057e1bd6-6553-4205-8702-f8ebaad46cde"
+      Hint: TheCustomerDidNotOrderBrochure
+      Value: The customer did not order any brochures.
+    - ID: "07e0929d-9256-4d20-ab9e-636a49ecb7e1"
+      Hint: PersonCommented
+      Value: "This person commented:"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250415T085147Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "581a53a7-f396-4794-b291-9e37d6c7e8c1"
+      Hint: OptionNotSelected
+      Value: Option not selected
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MatthewVaughan
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <title>Onboarding</title>
+        <style type="text/css">
+            body {
+            margin: 0;
+            }
+            a {
+            text-decoration: none;
+            }
+            a:hover {
+            text-decoration: underline;
+            }
+        </style>
+        <table style="font-family:Arial, 'Sans-Serif';" width="600" cellspacing="0" cellpadding="0" align="center">
+            <tbody>
+                <tr>
+                    <td valign="top">
+                    <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px;" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td>
+                                DEFAULT DYNAMICS ERROR TEMPLATE<br />
+                                A customer has registered through the Berkeley Group Portal:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Customer Details</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px;" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td valign="top">Name:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{CustomerName}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Email Address:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top"><a style="color: #0070c1;" href="mailto:{{CustomerEmailAddressMailTo}}">{{CustomerEmailAddress}}</a></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Phone Number:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{CustomerPhoneNumber}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Address:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top">&nbsp;</td>
+                                            <td valign="top">{{FullAddress}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Message:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{Message}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                The customer has also selected from the following choices when registering:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Arrange a Viewing</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr style="{{hidesectionviewing}};">
+                                <td>
+                                The customer has also requested to arrange a viewing:</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                <table style="font-size: 16px; {{hidesectionviewing}};" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td valign="top">Visit Type:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top">&nbsp;</td>
+                                            <td valign="top"><span>{{VisitType}}</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Viewing date:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{ViewingDate}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Best time to call:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{ViewingCallbackTime}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr style="{{shownooptionselectedsectionviewing}};">
+                                <td>
+                                {{OptionNotSelected}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Request a Call</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr style="{{hidesectioncallback}};">
+                                <td>
+                                The customer has also requested for a call back:
+                                </td>
+                            </tr>
+                            <tr style="{{shownooptionselectedsectioncallback}};">
+                                <td>
+                                {{OptionNotSelected}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Order a Brochure</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                {{Brochures}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Recommend A Friend</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                {{RecommendAFriendEmail}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Marketing Preferences</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                The customer has updated their marketing preferences with the options below:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Email - {{ContactByEmailValue}}</td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Telephone - {{ContactByPhoneValue}}</td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Post - {{ContactByPostValue}}</td>
+                            </tr>
+                            <tr>
+                                <td>&bull; Text Message - {{ContactByTextValue}}</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">URL the user was on when they submitted:</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                {{Url}}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    - ID: "af9f0631-e068-4f57-8a67-ec50cbc3d22a"
+      Hint: RecommendAFriendNoEmail
+      Value: No referral email entered.
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: "digital-emails@berkeleygroup.co.uk"
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20250415T085147Z
+    - ID: "d87176ce-e398-426f-b2a5-c87caa23ac61"
+      Hint: To
+      Value: DigitalDevelopmentTeam@berkeleygroup.co.uk
+    - ID: "e20a35de-de31-468b-a000-3aa050d0ad58"
+      Hint: NoTrackingDetails
+      Value: No tracking detail captured
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Dynamics Not reachable Default Template

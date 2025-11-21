@@ -1,0 +1,21 @@
+﻿---
+ID: "46fc337d-6fb6-432c-9e37-981c09b1ce26"
+Parent: "b6453e8f-7094-4092-9dbf-637cd47474ba"
+Template: "e72e52ed-fcc2-4e1d-8562-6165021f0d92"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Databases/Staging/Tables/Stage/Batch Id
+DB: master
+SharedFields:
+- ID: "0af2b297-01cd-4a28-9e05-fe56bdad3177"
+  Hint: ColumnName
+  Value: BatchId
+- ID: "dad080a5-782d-4c77-b8ba-a10568697564"
+  Hint: DataType
+  Value: "{75A8D251-2224-4F65-AFE9-BD1C6896078A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T154622Z

@@ -1,0 +1,22 @@
+﻿---
+ID: "8a8bd721-062f-4bf9-9614-0246e23b7a9d"
+Parent: "3cb5e253-7e6e-404b-b2b0-fa61026a7d5c"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MyHomePlus/NotConstructionProgressPage
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: NotConstructionProgressPage
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "Oops! Seems that the current page is not a Construction Progress page. This component will not be rendered on the website."
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210413T120455Z

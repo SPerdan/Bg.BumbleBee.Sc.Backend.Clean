@@ -1,0 +1,45 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+
+@{
+    var defaultItemsPerPage = int.Parse(Settings.GetSetting(Constants.SettingsItems.DefaultPropertiesPerPage));
+    var itemsPerPage = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfPropertiesPerPageValue = string.IsNullOrWhiteSpace(itemsPerPage) || !int.TryParse(itemsPerPage, out noOfPropertiesPerPageValue) ? defaultItemsPerPage : noOfPropertiesPerPageValue;
+}
+
+<div sc-test="mhp-development-properties-list-component" class="mhp-prop-list-component mt-11">
+    @if (!Sitecore.Context.PageMode.IsNormal)
+    {
+        <h2>
+            @DictionaryHelper.Dictionary("/Properties", "Properties - ")
+            @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.PageTitle.ToString(), Sitecore.Context.Item)
+        </h2>
+        <div>
+            @DictionaryHelper.Dictionary("/EmptyComponetInExperienceEditor", "This component will be displayed after you start navigating in the website.")
+        </div>
+    }
+    else
+    {
+        <div class="simple-callout-component themeable">
+            <h2>
+                @DictionaryHelper.Dictionary("/Properties", "Properties - ")
+                @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.PageTitle.ToString(), Sitecore.Context.Item)
+            </h2>
+        </div>
+        <div class="mhp-property-list-component alt-background" id="list-card-component">
+            <div class="table-wrapper">
+            </div>
+        </div>
+        <ul class="pagination--default" id="pagination-wrapper"></ul>
+        <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+        <input type="hidden" class="num-per-page" value="@noOfPropertiesPerPageValue">
+        <input type="hidden" class="data-source-page-id" value="@Sitecore.Context.Item.ID">
+
+        <div class="main-container rest-message—fail" id="error-msg"></div>
+    }
+</div>

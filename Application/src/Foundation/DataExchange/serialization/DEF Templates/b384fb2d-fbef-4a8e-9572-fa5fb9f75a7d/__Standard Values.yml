@@ -1,0 +1,21 @@
+﻿---
+ID: "f5342e3a-ef83-4706-86a0-cb2514667354"
+Parent: "b384fb2d-fbef-4a8e-9572-fa5fb9f75a7d"
+Template: "b384fb2d-fbef-4a8e-9572-fa5fb9f75a7d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Pipeline Steps/Update Sitecore Item Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sc.Converters.PipelineSteps.UpdateSitecoreItemStepConverter, Sitecore.DataExchange.Providers.Sc
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sc.Processors.PipelineSteps.UpdateSitecoreItemStepProcessor, Sitecore.DataExchange.Providers.Sc
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160413T180659Z

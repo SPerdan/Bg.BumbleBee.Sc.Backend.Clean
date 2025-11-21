@@ -1,0 +1,2 @@
+95828 External Link is not shown in case "Description" is not entered.
+96931 Document Builder does not respect language fallback settings when adding computed index fields

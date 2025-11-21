@@ -1,0 +1,14 @@
+﻿---
+ID: "ecb9746b-b1f3-4620-9be3-7744400be567"
+Parent: "9714fe63-7786-4c95-b1b7-113cb125bf5f"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/LanguageItem/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210422T134938Z

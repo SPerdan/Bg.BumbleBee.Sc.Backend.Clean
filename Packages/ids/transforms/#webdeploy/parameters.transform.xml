@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+    <!-- remove unwanted parameters -->
+    <parameter name="Database Server Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+    <parameter name="Core DB Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+    <parameter name="Core DB User Name" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+    <parameter name="Core DB User Password" xdt:Transform="Remove" xdt:Locator="Match(name)" />
+    <!-- amend scope for existing parameters -->
+    <parameter>
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='AllowedCorsOrigins']/parameterEntry[1])" />
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='ClientSecret']/parameterEntry[1])" />
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='SitecoreConnectionString']/parameterEntry[1])" />
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='PasswordRecoveryUrl']/parameterEntry[1])" />
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='CertificateThumbprint']/parameterEntry[1])" />
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='CertificateStoreLocation']/parameterEntry[1])" />
+        <parameterEntry kind="TextFile" scope="^Website\\config\\production\\Sitecore.IdentityServer.Host\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='CertificateStoreName']/parameterEntry[1])" />
+        <parameterEntry type="TextFile" scope="^Website\\sitecoreruntime\\license.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='License Xml']/parameterEntry[1])" />
+    </parameter>
+    <!-- add new parameters -->
+    <!-- Project: Application Warm Up -->
+    <parameter name="Application Default HostName" description="Application Default HostName" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.webServer/applicationInitialization/add[@initializationPage='/Default.aspx' and @hostName='localhost']/@hostName" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Client ID" description="Sitecore AD Integration Client ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClientId/text()" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Tenant ID" description="Sitecore AD Integration Tenant ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/TenantId/text()" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Content Editors Groups ID" description="Sitecore AD Integration Content Editors Groups ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation1/SourceClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Content Editors Role" description="Sitecore AD Integration Content Editors Role" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation1/NewClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Developers Groups ID" description="Sitecore AD Integration Developers Groups ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation2/SourceClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Developers Role" description="Sitecore AD Integration Developers Role" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation2/NewClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Admin Group ID" description="Sitecore AD Integration Admin Group ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureADUserToAdminUser/SourceClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Sales Manager Group ID" description="Sitecore AD Integration Sales Manager Group ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation3/SourceClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration Sales Manager Role" description="Sitecore AD Integration Sales Manager Role" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation3/NewClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration External Affairs Group ID" description="Sitecore AD Integration External Affairs Group ID" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation4/SourceClaims/Claim1/@value" />
+    </parameter>
+    <parameter name="Sitecore AD Integration External Affairs Role" description="Sitecore AD Integration External Affairs Role" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+        <parameterEntry type="XmlFile" scope="^Website\\sitecore\\Sitecore.Plugin.IdentityProvider.AzureAd\\Config\\Sitecore.Plugin.IdentityProvider.AzureAd\.xml$" match="/Settings/Sitecore/ExternalIdentityProviders/IdentityProviders/AzureAd[@type='Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders']/ClaimsTransformations/AzureGroupTransformation4/NewClaims/Claim1/@value" />
+    </parameter>
+</parameters>

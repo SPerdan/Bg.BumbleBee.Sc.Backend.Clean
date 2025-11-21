@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Content Import</title>
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="~/Content/bootstrap.min.css">
+
+    <!-- Optional theme -->
+    <link rel="stylesheet" href="~/Content/bootstrap-theme.min.css">
+    <style>
+        #uploadHolder {
+            display: none;
+        }
+        .loader {
+            display: block;
+            position: relative;
+            height: 12px;
+            width: 80%;
+            border: 1px solid #fff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .loader:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 0;
+            background: #FF9900;
+            animation: 6s prog ease-in infinite;
+        }
+        @@keyframes prog {
+            to {
+                width: 100%;
+            }
+        }
+    </style>
+
+    <!-- Latest compiled and minified JavaScript -->
+    <script src="~/Assets/scripts/bundle-vendors-options-min.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+
+</head>
+<body>
+    @RenderBody()
+
+    <script>
+        var submitBtnElem = document.getElementById("submitBtn");
+        var feedbackHolderElem = document.getElementById("feedbackHolder");
+        var uploadHolderElem = document.getElementById("uploadHolder");
+
+        if (submitBtnElem != null) {
+            submitBtnElem.addEventListener("click", uploadHolder);
+        }
+        function uploadHolder() {
+            if (feedbackHolderElem != null) {
+                feedbackHolderElem.style.display = "none";
+            }
+            if (uploadHolderElem != null) {
+                uploadHolderElem.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>

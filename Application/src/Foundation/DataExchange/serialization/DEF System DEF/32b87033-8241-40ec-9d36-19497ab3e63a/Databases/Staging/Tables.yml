@@ -1,0 +1,22 @@
+﻿---
+ID: "cb5bd89f-7520-4e88-aefb-f41c057b9878"
+Parent: "664e9b88-f161-422b-8f82-763fb5f28b52"
+Template: "8c26261b-377b-4dcf-a2c3-a6a1bfc15934"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Tenant Settings/Providers/SQL/Databases/Staging/Tables
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{ECFD249F-EEC9-41BB-91D1-C09E8D616EE1}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200515T104913Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

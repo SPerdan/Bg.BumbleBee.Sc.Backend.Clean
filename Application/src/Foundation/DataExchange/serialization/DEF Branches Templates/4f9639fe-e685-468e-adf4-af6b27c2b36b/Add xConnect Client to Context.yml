@@ -1,0 +1,24 @@
+﻿---
+ID: "f8e2a59a-2c7f-4974-90b8-3c4454893d7e"
+Parent: "4f9639fe-e685-468e-adf4-af6b27c2b36b"
+Template: "7f28d8e6-0ff0-463d-978f-8f3e13ee1b44"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Add xConnect Client to Context
+DB: master
+SharedFields:
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+- ID: "710d2e83-b83a-41c7-a170-6b6a7eac62e9"
+  Hint: Endpoint
+  Value: "{81FF75A0-D8A1-4279-A64B-BFE34ED50A86}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 700
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171020T143809Z

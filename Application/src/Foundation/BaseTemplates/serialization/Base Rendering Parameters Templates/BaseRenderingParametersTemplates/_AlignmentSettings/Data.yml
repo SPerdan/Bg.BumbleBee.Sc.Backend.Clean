@@ -1,0 +1,14 @@
+﻿---
+ID: "378f495c-0270-43b1-97c5-7e004eba1e09"
+Parent: "571f3146-b033-402d-8b20-5b5734058ea4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_AlignmentSettings/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200407T155707Z

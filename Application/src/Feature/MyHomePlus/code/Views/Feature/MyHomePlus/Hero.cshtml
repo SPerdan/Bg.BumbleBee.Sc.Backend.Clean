@@ -1,0 +1,35 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Foundation.BaseTemplates
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Presentation
+
+@model Sitecore.Data.Items.Item
+
+
+@{
+    var heroImage = Model.Fields[Templates.Base.SingleImage];
+}
+
+@if (!string.IsNullOrWhiteSpace(heroImage.Value) || Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    <div class="overlap-container">
+        <div sc-test="image-carousel-component" class="image-carousel-component themeable @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.Theme.Fields.Theme_FieldName)">
+            <div class="main-slider-wrapper" tabindex="0" aria-label="@DictionaryHelper.Dictionary("/NewPropertiesOfBerkeleyDevelopments", "new properties of Berkeley developments")" role="img">
+                @{
+                    <div>
+                        @Html.Sitecore().Field(Templates.Base.SingleImage.ToString(), Model)
+                    </div>
+                }
+            </div>
+            <div class="experience-editor-placeholder-wrapper">
+                @Html.Sitecore().ControllerRendering("MhpDevelopment", "GetDevelopmentLogo")
+                @Html.Sitecore().Placeholder("mhpImageCarouselOverlay")
+            </div>
+        </div>
+    </div>
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+}

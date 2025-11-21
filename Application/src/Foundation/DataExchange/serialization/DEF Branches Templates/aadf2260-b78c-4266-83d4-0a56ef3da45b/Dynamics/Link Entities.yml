@@ -1,0 +1,14 @@
+﻿---
+ID: "401437e6-faed-4c7e-8116-273a0d6a7b66"
+Parent: "6d4de2c6-d5e7-4f81-8900-050c4f6b2e6e"
+Template: "2c849b46-1552-47b1-aa6a-c775651753e4"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Branches/Dynamics Tenant Settings Root/Dynamics/Link Entities
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T150612Z

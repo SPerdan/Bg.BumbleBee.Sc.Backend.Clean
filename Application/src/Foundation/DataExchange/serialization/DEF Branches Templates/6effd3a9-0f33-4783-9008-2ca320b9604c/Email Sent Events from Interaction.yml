@@ -1,0 +1,18 @@
+﻿---
+ID: "0a742156-b8de-4835-b281-22db0fd22d9d"
+Parent: "6effd3a9-0f33-4783-9008-2ca320b9604c"
+Template: "1ef83476-cefc-435e-b3ad-f91e34a3f7f9"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessors/Providers/xConnect/Email Sent Events from Interaction
+DB: master
+SharedFields:
+- ID: "882c8958-801e-4212-8aa2-7531523ebe29"
+  Hint: Filter
+  Value: "{080EC937-664A-47FC-8C79-DCFFACDCD530}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171116T210602Z

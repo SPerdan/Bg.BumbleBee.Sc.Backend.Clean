@@ -1,0 +1,14 @@
+﻿---
+ID: "7e7df816-3b16-435e-a274-87ea499541d2"
+Parent: "ece328b4-d2d9-4024-bf86-b64114b33566"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/Pages/PropertyPage/Energy Efficiency Rating
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200916T095442Z

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Sitecore.IdentityServer.Host</name>
+    </assembly>
+    <members>
+        <member name="P:Sitecore.IdentityServer.Host.SitecoreIdentityServerOptions.DefaultCulture">
+            <summary>
+            Gets or sets the default request culture.
+            </summary>
+            <value>
+            The default request culture.
+            </value>
+        </member>
+        <member name="T:Sitecore.Program">
+            <summary>
+            Encapsulates entry logic for the Sitecore runtime.
+            </summary>
+        </member>
+        <member name="M:Sitecore.Program.Main(System.String[])">
+            <summary>
+            Entrypoint for the application.
+            </summary>
+            <param name="args">The arguments to be processed.</param>
+            <returns>The return result of the invoked command.</returns>
+        </member>
+    </members>
+</doc>

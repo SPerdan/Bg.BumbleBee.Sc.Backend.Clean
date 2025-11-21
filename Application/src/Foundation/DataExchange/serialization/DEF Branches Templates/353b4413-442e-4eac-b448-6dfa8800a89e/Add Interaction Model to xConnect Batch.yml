@@ -1,0 +1,31 @@
+﻿---
+ID: "dd1157a1-ba83-49f0-8e94-b02bad2521d2"
+Parent: "353b4413-442e-4eac-b448-6dfa8800a89e"
+Template: "e21f2c61-6ea5-41ca-8795-f5167bccfd46"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Activities to xConnect Sync Pipelines/Process Single Activity from Dynamics Pipeline/Add Interaction Model to xConnect Batch
+DB: master
+SharedFields:
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+- ID: "8fd77171-9ac2-4da8-b082-5045f4d4803c"
+  Hint: EntityModelLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "a12d2e66-f52a-43fb-a349-a40234e1e7d3"
+  Hint: AddEntityToBatchRules
+  Type: Treelist
+  Value: "{39D4A65D-0FB8-468F-AB26-F18AD3FB372D}"
+- ID: "b8a8463b-25fc-4790-a1ae-380a7d0d154d"
+  Hint: EntityType
+  Value: "{C2BC584F-39E5-140E-B537-4D6F321BCA9A}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T145338Z

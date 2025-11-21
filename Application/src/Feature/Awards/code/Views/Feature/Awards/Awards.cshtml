@@ -1,0 +1,63 @@
+﻿@using BG.Feature.Awards
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+
+@model  IEnumerable<BG.Feature.Awards.Models.AwardYear>
+
+@{
+    var disabledElement = Sitecore.Context.PageMode.IsExperienceEditor ? "disabled" : string.Empty;
+
+    var result = RenderingParametersHelper.GetValue(Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName);
+
+    int noOfItems = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out noOfItems) ? 6 : noOfItems;
+}
+
+<div sc-test="awards-component">
+    <input type="hidden" class="page-number" value="@noOfItems">
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+    <input type="hidden" class="years-nodata" value="@DictionaryHelper.Dictionary("/NoItemsFound", "No items found for the selected year.")">
+    <div class="awards-card-component--header">
+        <div class="awards-card-component--title">
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+            @Html.Sitecore().Placeholder("phPageTitle")
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+        </div> 
+
+        @{
+            if (Model != null && Model.Any())
+            {
+                <div class="awards-card-component--filter">
+                    <form action="">
+                        <div class="form-group">
+                            <select class="form-field" @disabledElement>
+                                @{
+                                    int yearResult;
+                                    foreach (var year in Model)
+                                    {
+                                        if (!int.TryParse(year.YearValue, out yearResult))
+                                        {
+                                            <option value="0">@year.YearValue</option>
+                                        }
+                                        else
+                                        {
+                                            <option value="@year.YearValue">@year.YearValue</option>
+                                        }
+                                    }
+                                }
+                            </select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                        </div>
+                    </form>
+                </div>
+            }
+        }
+
+    </div>
+
+    <div class="awards-card-component" id="list-card-component"></div>
+
+    <ul class="pagination--default" id="pagination-wrapper"></ul>
+</div>

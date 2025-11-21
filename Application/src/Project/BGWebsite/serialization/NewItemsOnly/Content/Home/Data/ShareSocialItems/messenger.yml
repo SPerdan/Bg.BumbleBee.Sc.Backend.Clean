@@ -1,0 +1,25 @@
+﻿---
+ID: "850381c0-17ae-4762-aedf-d936f6f64e92"
+Parent: "4119d201-1f52-4cc9-a376-395806f3ce77"
+Template: "d8e11f94-a14f-44e1-9fd8-eabcd6f29279"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/ShareSocialItems/messenger
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T111122Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: messenger
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{4A14CB0F-80AA-45E4-B1D0-EAAACCF5CCDF}" />

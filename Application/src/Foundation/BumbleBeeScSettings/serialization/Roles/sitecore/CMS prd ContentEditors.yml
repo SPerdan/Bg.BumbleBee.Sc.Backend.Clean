@@ -1,0 +1,14 @@
+﻿---
+Role: |
+  sitecore\CMS prd ContentEditors
+MemberOf:
+  Role: |
+    sitecore\CMS Write
+  Role: |
+    sitecore\Designer
+  Role: |
+    sitecore\Forms Editor
+  Role: |
+    sitecore\Author
+  Role: |
+    sitecore\Sitecore Client Publishing

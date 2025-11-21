@@ -1,0 +1,21 @@
+﻿---
+ID: "363d9094-0035-409b-a6c4-98a74d393e22"
+Parent: "eeb5f0eb-20ac-4900-ba15-34385d6552f0"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Foundation/CommonTemplates/Metadata/WebsiteMetadata/Google Tag Manager Settings/Google Tag No Script
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200423T085758Z

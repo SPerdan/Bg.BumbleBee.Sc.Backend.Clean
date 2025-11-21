@@ -1,0 +1,228 @@
+﻿@using BG.Feature.Developments
+@using BG.Feature.Developments.Controllers
+@using BG.Feature.Developments.Utils
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Feature.Developments.Extension
+@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Common.Helpers
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model BG.Feature.Developments.Models.QuickAccessMenu
+
+@{
+    string phoneNumber;
+    if (Sitecore.Context.Item.TemplateID == Templates.Pages.PropertyPage.ID)
+    {
+        phoneNumber = Helper.GetDevelopmentTelephoneNumber();
+    }
+    else
+    {
+        Sitecore.Context.Item.TryGetFieldValue(Templates.CallTracking.Fields.PhoneNumber, out phoneNumber);
+    }
+
+    var multiListField = Model != null && Model.CurrentRenderingItem != null ? (MultilistField)Model.CurrentRenderingItem.Fields[Templates.QuickAccessMenu.Fields.DesktopItems] : null;
+    var desktopItems = multiListField != null ? multiListField.GetItems().ToList() : new List<Sitecore.Data.Items.Item>();
+
+    var primaryColor = Model != null && Model.CurrentRenderingItem != null ? Model.CurrentRenderingItem.Fields[BG.Foundation.BaseTemplates.Templates.BaseTheme.Fields.Primary].Value.Trim() : null;
+    var secondaryColor = Model != null && Model.CurrentRenderingItem != null ? Model.CurrentRenderingItem.Fields[BG.Foundation.BaseTemplates.Templates.BaseTheme.Fields.Secondary].Value.Trim() : null;
+
+    var phoneItem = ItemExtensions.GetItemById(SitecoreItems.QuickAccessMenuMobileItemTypes.PhoneItem);
+    var phoneItemClass = phoneItem.Fields[SitecoreItems.QuickAccessMenuMobileItemTypes.Fields.CssClass] != null ? phoneItem.Fields[SitecoreItems.QuickAccessMenuMobileItemTypes.Fields.CssClass].Value : "";
+    var phoneItemHref = "tel:" + phoneNumber.CollapseSpaces();
+    var phIndex = 1;
+
+    var buttonItem = ItemExtensions.GetItemById(SitecoreItems.QuickAccessMenuItemTypes.ButtonItem);
+
+    var multiListFieldMobile = Model != null && Model.CurrentRenderingItem != null ? (MultilistField)Model.CurrentRenderingItem.Fields[Templates.QuickAccessMenu.Fields.MobileItems] : null;
+    var mobileItems = multiListFieldMobile != null ? multiListFieldMobile.GetItems().ToList() : new List<Sitecore.Data.Items.Item>();
+
+    var myHomePage = Sitecore.Context.Database.GetItem(Sitecore.Configuration.Settings.GetSetting(BG.Feature.MyHomePlus.Constants.SettingsItems.MyHomeItemPath));
+
+    var C360Available = ((CheckboxField)myHomePage.Fields[BG.Foundation.BaseTemplates.Templates.MyHomePage.Fields.C360Available]).Checked;
+    var HideCTAonDesktop = NavigationHelper.HideCTA(BG.Foundation.BaseTemplates.Templates.HideCTA.Fields.HideCTAonDesktop);
+    var HideCTAonMobile = NavigationHelper.HideCTA(BG.Foundation.BaseTemplates.Templates.HideCTA.Fields.HideCTAonMobile);
+    var disabledButtonTitle = DictionaryHelper.Dictionary("/Site Maintenance Messaging/SaveDevelopmentPhaseProperty", "Save development/phase/property of our website are currently unavailable. We apologise for the inconvenience whilst the site undergoes necessary maintenance.");
+
+}
+
+<div sc-test="quick-access-menu-component" class="quick-menu-component @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")">
+    @using (Html.BeginForm("SaveOrRemove", "QuickAccessMenu", FormMethod.Post))
+    {
+        <div class="quick-button-wrapper mobile-hidden">
+            @Html.AntiForgeryToken()
+            <div class="quick-btn-list" style="@(HideCTAonDesktop ? "display: none;" : "")">
+                @if (!desktopItems.Any())
+                {
+                    if (Sitecore.Context.PageMode.IsExperienceEditor)
+                    {
+                        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+                    }
+                }
+                else
+                {
+                    foreach (var item in desktopItems)
+                    {
+                        var buttonType = item.Fields[Templates.DesktopQuickAccessMenuItem.Fields.ButtonType];
+                        var buttonValue = item.Fields[Templates.DesktopQuickAccessMenuItem.Fields.ButtonValue].Value.ToLower();
+                        var buttonTitle = item.Fields[Templates.DesktopQuickAccessMenuItem.Fields.Text].Value;
+                        var visible = true;
+                        var removeColor = buttonValue.Equals(Constants.QuickMenuSaveSettings.RemoveAction) ? secondaryColor : primaryColor;
+
+                        if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                        {
+                            if (Model.IsEntrySaved)
+                            {
+                                if (buttonValue.Equals(Constants.QuickMenuSaveSettings.SaveAction))
+                                {
+                                    visible = false;
+                                }
+                            }
+                            else
+                            {
+                                if (buttonValue.Equals(Constants.QuickMenuSaveSettings.RemoveAction))
+                                {
+                                    visible = false;
+                                }
+                            }
+                        }
+
+                        if (buttonType != null && buttonItem != null && buttonType.Value == buttonItem.ID.ToString())
+                        {
+                            if (visible && C360Available)
+                            {
+                                var isPreviewCssClass = Sitecore.Context.PageMode.IsPreview ? "disabled-for-preview-mode" : string.Empty;
+
+                                <button id="saveToFavoritesFrmQAM"
+                                        style="--my-color-var: @removeColor; --my-active-link-var: @secondaryColor"
+                                        type="submit"
+                                        class="quick-menu-button @isPreviewCssClass"
+                                        title="@buttonTitle"
+                                        name="saveToFavorites"
+                                        value="@buttonValue">
+                                    @Html.Sitecore().Field(Templates.DesktopQuickAccessMenuItem.Fields.Image.ToString(), item)
+                                    <span>@Html.Sitecore().Field(Templates.DesktopQuickAccessMenuItem.Fields.Text.ToString(), item)</span>
+                                </button>
+                            }
+                        }
+                        else
+                        {
+                            if (string.IsNullOrWhiteSpace(item.Fields[Templates.DesktopQuickAccessMenuItem.Fields.Link].Value))
+                            {
+                                @Html.Sitecore().BeginField(Templates.DesktopQuickAccessMenuItem.Fields.Link.ToString(), item, new { haschildren = true, @class = "quick-menu-button", @style = "--my-color-var: " + primaryColor + "; --my-active-link-var: " + secondaryColor, href = "#" + item.Name })
+                            }
+                            else
+                            {
+                                @Html.Sitecore().BeginField(Templates.DesktopQuickAccessMenuItem.Fields.Link.ToString(), item, new { haschildren = true, @class = "quick-menu-button", @style = "--my-color-var: " + primaryColor + "; --my-active-link-var: " + secondaryColor })
+                            }
+                            @Html.Sitecore().Field(Templates.DesktopQuickAccessMenuItem.Fields.Image.ToString(), item)
+                            @Html.Sitecore().Field(Templates.DesktopQuickAccessMenuItem.Fields.Text.ToString(), item)
+                            @Html.Sitecore().EndField()
+                        }
+
+                    }
+                }
+            </div>
+
+            <input type="hidden" id="developmentId" value="@Model.DevelopmentId" name="developmentId">
+            <input type="hidden" id="phaseId" value="@Model.PhaseId" name="phaseId">
+            <input type="hidden" id="propertyId" value="@Model.PropertyId" name="propertyId">
+            <input type="hidden" id="savedFavoritesUrl" value="@Model.SavedFavoritesUrl" name="savedFavoritesUrl">
+            <input type="hidden" id="signInUrl" value="@Model.SignInUrl" name="signInUrl">
+
+        </div>
+        <div class="quick-anchor-wrapper desktop-hidden" style="--panel-background-var: @secondaryColor; @(HideCTAonMobile ? "display: none;" : "")">
+            @if (!mobileItems.Any())
+            {
+                if (Sitecore.Context.PageMode.IsExperienceEditor)
+                {
+                    @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+                }
+            }
+            else
+            {
+                <ul>
+                    @foreach (var item in mobileItems)
+                    {
+                        var buttonType = item.Fields[Templates.MobileQuickAccessMenuItem.Fields.ButtonType];
+                        var buttonValue = item.Fields[Templates.MobileQuickAccessMenuItem.Fields.ButtonValue].Value.ToLower();
+                        var buttonTitle = item.Fields[Templates.MobileQuickAccessMenuItem.Fields.DisplayName].Value;
+                        var visible = true;
+                        var removeCss = buttonValue.Equals(Constants.QuickMenuSaveSettings.RemoveAction) ? "remove" : "";
+                        if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                        {
+                            if (Model.IsEntrySaved)
+                            {
+                                if (buttonValue.Equals(Constants.QuickMenuSaveSettings.SaveAction))
+                                {
+                                    visible = false;
+                                }
+                            }
+                            else
+                            {
+                                if (buttonValue.Equals(Constants.QuickMenuSaveSettings.RemoveAction))
+                                {
+                                    visible = false;
+                                }
+                            }
+                        }
+
+                        if (buttonType != null && buttonItem != null && buttonType.Value == buttonItem.ID.ToString())
+                        {
+                            if (visible)
+                            {
+                                if (C360Available)
+                                {
+                                    var isPreviewCssClass = Sitecore.Context.PageMode.IsPreview ? "disabled-for-preview-mode" : string.Empty;
+                                    <li style="--my-color-var: @primaryColor;" class="@removeCss @isPreviewCssClass">
+                                        <button title="@buttonTitle"
+                                                type="submit"
+                                                name="saveToFavorites"
+                                                value="@buttonValue"
+                                                style="--my-color-var: @primaryColor;">
+                                            @Html.Sitecore().Field(Templates.MobileQuickAccessMenuItem.Fields.Image.ToString(), item)
+                                            <span>@Html.Sitecore().Field(Templates.MobileQuickAccessMenuItem.Fields.DisplayName.ToString(), item)</span>
+                                        </button>
+                                    </li>
+                                }
+                            }
+                        }
+                        else
+                        {
+                            var type = item.Fields[Templates.MobileQuickAccessMenuItem.Fields.Type];
+
+                            if (type != null && phoneItem != null && type.Value == phoneItem.ID.ToString())
+                            {
+                                var phoneItemCssClass = !Sitecore.Context.PageMode.IsExperienceEditor ? phoneItemClass : "";
+
+                                <li class="@phoneItemCssClass" style="--my-color-var: @primaryColor;">
+                                    @Html.Sitecore().BeginField(Templates.MobileQuickAccessMenuItem.Fields.Link.ToString(), item, new { haschildren = true, @style = "--my-color-var: " + primaryColor, href = @phoneItemHref })
+                                    @Html.Sitecore().Field(Templates.MobileQuickAccessMenuItem.Fields.Image.ToString(), item)
+                                    @Html.Sitecore().Field(Templates.MobileQuickAccessMenuItem.Fields.DisplayName.ToString(), item)
+                                    @Html.Sitecore().EndField()
+                                </li>
+                            }
+                            else
+                            {
+                                <li style="--my-color-var: @primaryColor;">
+                                    @if (string.IsNullOrWhiteSpace(item.Fields[Templates.MobileQuickAccessMenuItem.Fields.Link].Value))
+                                    {
+                                        @Html.Sitecore().BeginField(Templates.MobileQuickAccessMenuItem.Fields.Link.ToString(), item, new { haschildren = true, @style = "--my-color-var: " + primaryColor, href = "#" + item.Name })
+                                    }
+                                    else
+                                    {
+                                        @Html.Sitecore().BeginField(Templates.DesktopQuickAccessMenuItem.Fields.Link.ToString(), item, new { haschildren = true, @style = "--my-color-var: " + primaryColor })
+                                    }
+                                    @Html.Sitecore().Field(Templates.MobileQuickAccessMenuItem.Fields.Image.ToString(), item)
+                                    @Html.Sitecore().Field(Templates.MobileQuickAccessMenuItem.Fields.DisplayName.ToString(), item)
+                                    @Html.Sitecore().EndField()
+                                </li>
+                            }
+                        }
+                    }
+                </ul>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,14 @@
+﻿---
+ID: "b55c2619-4c88-4e0c-97fa-e341364e6c0f"
+Parent: "bc9a188f-6e3d-4efa-83d8-afc2b6efbc2a"
+Template: "5151cafa-c5e3-424f-8b1f-0b569d67c76f"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/Filter Expressions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T173121Z

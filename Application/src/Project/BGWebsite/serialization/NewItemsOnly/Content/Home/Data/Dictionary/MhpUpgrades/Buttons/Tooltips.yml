@@ -1,0 +1,18 @@
+﻿---
+ID: "99a5712e-e19a-4ae6-ae9a-e60c765bd282"
+Parent: "c6b45702-2425-4adb-be02-337a3bed5b1f"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MhpUpgrades/Buttons/Tooltips
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210629T081817Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

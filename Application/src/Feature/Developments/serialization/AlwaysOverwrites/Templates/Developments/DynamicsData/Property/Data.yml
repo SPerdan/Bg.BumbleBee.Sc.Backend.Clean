@@ -1,0 +1,18 @@
+﻿---
+ID: "49fa8fc1-2870-46ef-901b-7d8a32fd4164"
+Parent: "22e4bfa4-c6e8-40f0-ac36-2ce86cf3b9cd"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/Property/Data
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T134200Z

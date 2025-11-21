@@ -1,0 +1,33 @@
+﻿---
+ID: "1279e3fd-f16c-4de5-b1d6-0377242b9c59"
+Parent: "4a1b13ae-ac53-441f-b4e5-d2c726252f7c"
+Template: "4a1b13ae-ac53-441f-b4e5-d2c726252f7c"
+Path: /sitecore/templates/Feature/PageContent/GetDirections/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200423T081746Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "e1274dd7-7839-4785-99ee-c264b69276a6"
+      Hint: Bing API Url
+      Value: "https://www.bing.com/api/maps/mapcontrol?key=[YOUR_KEY_GOES_HERE]&callback=GetMap"
+    - ID: "e7b09bdf-2308-40bc-b737-371abbfd7042"
+      Hint: Map Url
+      Value: |
+        <link text="Get Directions" linktype="external" url="https://www.bing.com/maps" anchor="" title="Get Directions" target="_blank" />

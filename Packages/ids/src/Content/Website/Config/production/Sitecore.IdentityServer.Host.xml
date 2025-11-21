@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Settings>
+  <Sitecore>
+    <IdentityServer>
+      <CertificateThumbprint>PlaceholderForCertificateThumbprint</CertificateThumbprint>
+      <CertificateStoreLocation>PlaceholderForCertificateStoreLocation</CertificateStoreLocation>
+      <CertificateStoreName>PlaceholderForCertificateStoreName</CertificateStoreName>
+      <SitecoreMembershipOptions>
+        <ConnectionString>PlaceholderForConnectionString</ConnectionString>
+      </SitecoreMembershipOptions>
+      <AccountOptions>
+        <PasswordRecoveryUrl>PlaceholderForPasswordRecoveryUrl/sitecore/login?rc=1</PasswordRecoveryUrl>
+      </AccountOptions>
+      <Clients>
+        <DefaultClient>
+          <AllowedCorsOrigins>
+            <AllowedCorsOriginsGroup1>PlaceholderForClientOriginsGroup</AllowedCorsOriginsGroup1>
+          </AllowedCorsOrigins>
+        </DefaultClient>
+        <PasswordClient>
+          <ClientSecrets>
+            <ClientSecret1>PlaceholderForClientSecret</ClientSecret1>
+          </ClientSecrets>
+        </PasswordClient>
+      </Clients>
+    </IdentityServer>
+  </Sitecore>
+</Settings>

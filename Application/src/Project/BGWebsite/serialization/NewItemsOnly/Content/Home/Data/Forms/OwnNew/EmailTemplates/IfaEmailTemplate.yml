@@ -1,0 +1,276 @@
+﻿---
+ID: "a17fbc78-eb17-4317-9ea9-b0df1d12f37f"
+Parent: "fe7abe82-b6f8-4d21-8909-716181159da6"
+Template: "4792c00f-501a-46d9-b49d-0798e57f6393"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Forms/OwnNew/EmailTemplates/IfaEmailTemplate
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "222a2385-f1bd-41fb-a20b-298afb3ab70b"
+      Hint: OurVisionImage
+      Value: |
+        <image mediaid="{8AED6A9D-3130-4F35-BB1E-7EEFC54A56DB}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250130T152513Z
+    - ID: "4b93300b-fbcc-4ab6-9b07-2f21db0892b2"
+      Hint: To
+      Value: 
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><!--[if !mso]><!-->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" /><!--<![endif]-->
+        <meta name="format-detection" content="telephone=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, target-densitydpi=device-dpi" />
+        <title>Own New Rate Reducer Customer Query</title>
+        <style type="text/css">
+            /* desktop styles */
+            body { width: 100% !important; }
+            .ReadMsgBody, .ExternalClass { width: 100%; display: block !important;}
+            table, table td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+            #backgroundTable { margin: 0px; padding: 0px; width: 100% !important; }
+            img { display: block; }
+            div, button { display: block !important; }
+            a[href^=tel], a[href^=sms] { color: inherit; cursor: default; text-decoration: none; }
+            a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+            .mobile { display: none; font-size: 0; max-height: 0; line-height: 0; margin: 0; mso-hide: all; }
+            .mobile img { max-height: 0; width: 0; }
+            .preheader a { color: #000000 !important; text-decoration: underline !important; }
+            .whitelink { color: #ffffff !important; text-decoration: underline !important; }
+            .cta a { color: #ffffff !important; text-decoration: none !important; }
+            .link a { color: #6a6a6a !important; text-decoration: none !important; }
+            .terms a { color: #6a6a6a !important; text-decoration: underline !important; }
+            .socialicon a { color: #6a6a6a !important; text-decoration: none !important; }
+            /* mobile styles */
+            @media only screen and (max-width:520px) {
+            body { min-width: 100%; }
+            .wrapper { width: 320px !important; margin: 0 auto !important; }
+            .wrapto100pc { width: 100% !important; clear: both !important; float: left !important; min-width: 100% !important; }
+            .stack { margin-bottom: 20px !important; }
+            .center * { text-align: center !important; }
+            .img100pc { width: 100% !important; height: auto !important; max-width: none !important; }
+            .show { width: 100% !important; }
+            .hide { display: none !important; }
+            .mobhide { display: none !important; }
+            .pad10 { padding-left: 10px !important; padding-right: 10px !important; }
+            .pad20 { padding-left: 20px !important; padding-right: 20px !important; }
+            .onethirdcol { width: 33.33% !important; }
+            .onethirdcol img { max-width: 100px !important; height: auto !important; }
+            .navlink a { line-height: 18px !important; }
+            .preheader * { text-align: center !important; font-size: 12px !important; line-height: 16px !important; }
+            .cta { padding: 0px !important; }
+            .cta a { display: block !important; padding: 10px !important; }
+            .link { padding: 0px !important; }
+            .mobile { display: block !important; max-height: none !important; margin: 0px !important; }
+            .mobile img { width: 100% !important; height: auto !important; max-height: none !important; max-width: 100% !important; }
+            }
+        </style>
+        <div style="display: none; font-size: 0; line-height: 0; max-height: 0; max-width: 0; overflow: hidden; mso-hide: all;">
+            Dear {{IFAName}}
+            &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &#8199;&#847; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &nbsp;
+        </div>
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="maintable" style="background-color:#ffffff;" width="600">
+            <tbody>
+                <tr>
+                    <td style="margin: 0px; padding: 0px; text-align: center; background-color: #ffffff; width: 600px;" valign="top">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad20" style="padding: 10px 25px 10px 35px; background-color: #ad175e;">
+                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                            <tr>
+                                <td style="padding: 0px 0px 0px 0px;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tbody>
+                                        <tr>
+                                            <td align="left" style="width: 50%;">
+                                            <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                        <img alt="Own New logo" src="https://www.berkeleygroup.co.uk/-/media/migration/berkeley-group/generic-items/Own-New-Email-referral/own-new-logo-white-out-own-new-bg-rgb.png" height="44" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; height: 44px;" />
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                            <td align="right" style="width: 50%;">
+                                            <table align="right" border="0" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                        <img alt="Berkeley Group logo" src="https://www.berkeleygroup.co.uk/-/media/migration/berkeley-group/generic-items/Own-New-Email-referral/bg-logo-white-out-own-new-bg-rgb.png" height="44" style="border: none; margin: 0px; display: block; outline: none; height: 44px;" />
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 600px; height: 10px;" valign="middle">&nbsp;
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad20" align="center" style="margin: 0px; padding: 20px 35px; background-color: #ffffff; width: 100%;" valign="top">
+                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">Dear {{IFAName}}</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">{{Fullname}} has requested information about the Own New Rate Reducer from the <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk{{MarketingTrackingTokenStatic}}" target="_blank">Berkeley Group website</a>.</span></td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px 0px 0px 50px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">Full Name: {{Fullname}}</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px 0px 0px 50px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">Email Address: {{ClientEmail}}</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px 0px 0px 50px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">Phone: {{ClientTelNo}}</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">Submission from:</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;"><a rel="noopener noreferrer" href="{{DevelopmentURL}}" target="_blank">{{DevelopmentURL}}</a></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 100%; height: 10px;" valign="middle">&nbsp;
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="margin: 0px; padding: 0px; text-align: left; width: 100%;" valign="top">
+                                <span style="font-size: 14px; line-height: 21px; font-family: Arial, Helvetica, sans-serif; color: #505050;">If you have any questions at all please do not hesitate to let us know.</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" style="border-bottom: 1px solid #cecece; margin: 0px; padding: 0px; background-color: #ffffff; width: 600px; height: 10px;" valign="middle">&nbsp;
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad20" style="padding: 10px 35px ;">
+                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                            <tr>
+                                <td style="padding: 0px 0px 0px 0px;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tbody>
+                                        <tr>
+                                            <td align="left" style="width: 50%;">
+                                            <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                        <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/our-vision{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="Our Vision logo" src="https://www.berkeleygroup.co.uk/-/media/migration/berkeley-group/generic-items/our-vision-2030-white-email-logo.png" height="45" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; height: 45px;" /></a>
+                                                        </td>
+                                                        <td align="center" style="margin: 0px; padding: 0px; width: 5px; height: 45px;" valign="middle"></td>
+                                                        <td align="center" style="border-left: 1px solid #cecece; margin: 0px; padding: 0px; width: 1px; height: 45px;" valign="middle"></td>
+                                                        <td align="center" style="margin: 0px; padding: 0px; width: 5px; height: 45px;" valign="middle"></td>
+                                                        <td>
+                                                        <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/helping-you-move/our-customer-commitment{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="Institute of Customer Service Member logo" src="https://www.berkeleygroup.co.uk/-/media/migration/berkeley-group/generic-items/Own-New-Email-referral/ICS-logo.png" height="45" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; height: 45px;" /></a>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                            <td align="right" style="width: 50%;">
+                                            <table align="right" border="0" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                        <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="Berkeley Group footer logo" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/header-logos/logo-berkeley-group.png" height="51" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; height: 51px;" /></a>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: normal; color: #6a6a6a; text-align: left; line-height: 12px; padding: 20px 0px 0px 0px;"><span style="background-color: #ffffff; color: #6a6a6a;">[1] The terms and conditions of the Own New scheme can vary depending on personal circumstances. The scheme's availability and available interest rates will vary based on the development and the criteria of the lender. Own New is an independent scheme operated by Money Market Limited (registration number: 10821229). The Berkeley Group has not independently verified the information contained in this material and makes no representation as to its accuracy, completeness, or fitness for purpose. This communication is intended for information purposes only and does not constitute an offer, advice, a recommendation or an invitation by, or on behalf of, the Berkeley Group. Please speak to an Independent Financial Adviser for further information on how the Own New Rate Reducer will apply to your personal circumstances. Berkeley Group PLC will not receive a fee or commission from any Independent Financial Advisor(s).</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    - ID: "ab9f1d19-a3df-4ada-9236-0f2e32954efd"
+      Hint: SignOffName
+      Value: 
+    - ID: "b6fa9016-4be2-416f-a669-9ae272170c81"
+      Hint: FooterText
+      Value: "<p>[1] The terms and conditions of the Own New scheme can vary depending on personal circumstances...</p>"
+    - ID: "c5fc824d-2854-4681-9dd7-495354278f6d"
+      Hint: BodyText
+      Value: |
+        THIS IS Contains the body of TEXT email and you can use tokens in the form of "{{Form field name}}".:
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: "digital-emails@berkeleygroup.co.uk"
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Own New Rate Reducer Customer Query

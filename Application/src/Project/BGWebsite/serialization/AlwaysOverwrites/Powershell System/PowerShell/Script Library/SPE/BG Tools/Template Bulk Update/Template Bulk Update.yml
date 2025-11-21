@@ -1,0 +1,41 @@
+﻿---
+ID: "48fbe845-acd3-4eb7-877a-d4c3fd5fd8f4"
+Parent: "0185e8ed-2cea-494b-9b09-f36b701e4e90"
+Template: "dd22f1b3-bd87-4db2-9e7d-f7a496888d43"
+Path: /sitecore/system/Modules/PowerShell/Script Library/SPE/BG Tools/Template Bulk Update/Template Bulk Update
+DB: master
+SharedFields:
+- ID: "b1a94ff0-6897-47c0-9c51-aa6acb80b1f0"
+  Hint: Script
+  Value: |
+    $rootItem = Get-Item master:/sitecore/content/BGTenant/GroupWebsite/Home/helping-you-move/berkeley-inspiration;
+    
+    $sourceTemplate = Get-Item "{6543E6EE-68BF-4BF7-9DC1-7D09C06E4D3B}"; #/sitecore/templates/Project/GroupWebsite/ContentPages/BerkeleyInspirationPage
+    $targetTemplate = Get-Item "{6557848E-7A5A-4A69-8EA9-C33D94120E5B}"; #/sitecore/templates/Feature/Inspiration/InspirationArticle
+    
+    #Get-ChildItem $rootItem.FullPath -recurse | Where-Object { $_.TemplateName -eq $sourceTemplate.Name } | ForEach-Object {
+    Get-ChildItem $rootItem.FullPath -recurse | ForEach-Object {
+    
+        Write-Output $_.Name
+        Write-Output $_.ID
+        Write-Output "$($sourceTemplate.Name) ==> $($targetTemplate.Name)"
+    
+        $_.ChangeTemplate($targetTemplate);
+    
+        $WebDbItem = Get-Item web: -Id $_.ID -erroraction 'silentlycontinue'
+        if ($null -ne $WebDbItem) {
+            Write-Output "Re-publishing Item"
+            Publish-Item $_ -Target "web" -PublishMode SingleItem
+        }
+    
+        Write-Output ""
+    }
+    
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250114T091630Z

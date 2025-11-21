@@ -1,0 +1,110 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.MyHome
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Links
+@using Sitecore.Mvc
+@using Sitecore.Mvc.Extensions
+@using Templates = BG.Feature.MyHome.Templates
+
+@model BG.Feature.MyHome.Models.DashboardMenuModel
+
+@if (Model != null)
+{
+    var displayOnDesktop = @RenderingParametersHelper.GetValue(Templates.DashboardMenuSettingsParametersSettings.Fields.DisplayOnDesktop, false).ToBool();
+    var hideDesktopClass = displayOnDesktop ? "" : "desktop-hidden";
+
+    <div class="myhome-menu--wrap @hideDesktopClass">
+        <div class="myhome-menu--inner">
+            <ul class="myhome-menu">
+                @{
+                    if (Model.DashboardItems != null && Model.DashboardItems.Any())
+                    {
+                        foreach (var menuItem in Model.DashboardItems)
+                        {
+                            var menuTitle = menuItem.Fields[Templates.CommonFields.MenuTitle].Value;
+                            ImageField menuIcon = menuItem.Fields[Templates.CommonFields.MenuIcon];
+
+                            if (Sitecore.Context.PageMode.IsExperienceEditor)
+                            {
+                                if (menuItem.TemplateID == Templates.Notifications.Messages)
+                                {
+                                    <li>
+                                        <button type="button" data-modal="notificationsModal"
+                                             id="notificationBtn"
+                                             title="@menuItem[Templates.CommonFields.MenuTitle]"
+                                             class="notificationsModal">
+                                            <img src="@MediaItemHelper.GetMediaUrl(menuIcon.MediaItem)" alt="@menuIcon.Alt">@menuItem[Templates.CommonFields.MenuTitle]<span class="counter"></span>
+                                        </button>
+                                    </li>
+                                }
+
+                                if (menuItem.TemplateID != Templates.Notifications.Messages)
+                                {
+                                    <li>
+                                        <a href="@LinkManager.GetItemUrl(menuItem)" title="@menuTitle">
+                                            <img src="@MediaItemHelper.GetMediaUrl(menuIcon.MediaItem)" alt="@menuIcon.Alt">
+                                            @menuTitle
+                                        </a>
+                                    </li>
+                                }
+                            }
+                            else
+                            {
+                                if (Model.IsMyHomePlus)
+                                {
+                                    Model.NotificationsMenuItem = menuItem;
+
+                                    if (menuItem.TemplateID == Templates.Notifications.Messages)
+                                    {
+                                        <li>
+                                            <button type="button" data-modal="notificationsModal"
+                                                 id="notificationBtn"
+                                                 title="@menuItem[Templates.CommonFields.MenuTitle]"
+                                                 class="notificationsModal">
+                                                <img src="@MediaItemHelper.GetMediaUrl(menuIcon.MediaItem)" alt="@menuIcon.Alt">@menuItem[Templates.CommonFields.MenuTitle]<span class="counter"></span>
+                                                <span class="counter-loading"><span class="spinner"><span class="sr-only">Loading</span></span></span>
+                                            </button>
+                                        </li>
+                                    }
+
+                                }
+
+                                if (menuItem.TemplateID != Templates.Notifications.Messages)
+                                {
+                                    <li>
+                                        <a href="@LinkManager.GetItemUrl(menuItem)" title="@menuTitle">
+                                            <img src="@MediaItemHelper.GetMediaUrl(menuIcon.MediaItem)" alt="@menuIcon.Alt">
+                                            @menuTitle
+                                        </a>
+                                    </li>
+                                }
+                            }
+                        }
+                    }
+                }
+            </ul>
+
+            @Html.Sitecore().ControllerRendering("LanguageSwitcher", "GetLanguageSwitcher")
+
+            @{
+                if (Model.IsMyHomePlus)
+                {
+                    <a href="@Model.HelpButtonUrl" class="button button--secondary mr-6" id="myHomePlusHelp" title="@DictionaryHelper.Dictionary("/Help", "Help")">
+                        @DictionaryHelper.Dictionary("/Help", "Help")
+                    </a>
+                }
+            }
+            <a href="@Url.Action("LogOut", "DashboardMenu")" class="button button--primary" id="myHomeLogout" title="@DictionaryHelper.Dictionary("/LogOut", "Log out")">
+                @DictionaryHelper.Dictionary("/LogOut", "Log out")
+            </a>
+        </div>
+    </div>
+    if (Model.NotificationsMenuItem != null)
+    {
+        @Html.Partial("~/Views/Feature/MyHome/Notifications.cshtml", Model.NotificationsMenuItem)
+    }
+}

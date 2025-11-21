@@ -1,0 +1,258 @@
+﻿---
+ID: "4be44301-4e9d-42d2-abae-a807dfe6cdaf"
+Parent: "c9d47d46-938f-4298-a6f1-1c9922a0e32d"
+Template: "6edc704f-f114-433e-bb18-b24e6222db2c"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/DevelopmentsSearchResults/DevelopmentsSearchResults
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: 
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0be799c2-bfc0-4462-96c2-508534c89760"
+      Hint: No results title
+      Value: Sorry, there were no properties matching your search 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201013T131221Z
+    - ID: "48500d02-2a8b-474d-b301-6caff2aff768"
+      Hint: No results text
+      Value: |
+        <h3>We have properties in the following locations, so please choose one of the following</h3>
+        <br />
+        <ul>
+            <li><a href="#!">Berkshire</a></li>
+            <li><a href="#!">Buckinghamshire</a></li>
+            <li><a href="#!">Hempshire</a></li>
+            <li><a href="#!">Kent</a></li>
+            <li><a href="#!">London</a></li>
+        </ul>
+        <br />
+        <p>If not, please amend your search options or try searching again - these tips could help</p>
+        <ul>
+            <li>You can search by postcode, town, county or one of our developments name</li>
+            <li>Make sure your search term is spelt correctly</li>
+            <li>Broaden your area by expanding your search distance</li>
+            <li>Search again with no filters</li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "6ccd2245-cd8f-45f3-b996-3144409268b0"
+      Hint: Message
+      Value: |
+        <h3>The map cannot be loaded</h3>
+        <p>Please try again by refreshing the page, or come back later</p>
+    - ID: "7024acf2-ec62-4f30-b207-8d7bc93ecacd"
+      Hint: Image
+      Value: |
+        <image mediaid="{86C80ED2-A8B5-41C4-8EFB-C23099FCA3B8}" />
+  - Version: 2
+    Fields:
+    - ID: "0be799c2-bfc0-4462-96c2-508534c89760"
+      Hint: No results title
+      Value: Sorry, there were no properties matching your search 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211103T111532Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "48500d02-2a8b-474d-b301-6caff2aff768"
+      Hint: No results text
+      Value: |
+        <h3 style="text-align: left;">We have properties in the following locations.</h3>
+        <ul>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=641A55C7E6F54EF4AF2F59EFB1616680&amp;_z=z" target="_self" title="Developments in Berkshire" class="link--default">Berkshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=D08320D2E2494CB2B67124EC22EE14F9&amp;_z=z" target="_self" title="Developments in Buckinghamshire" class="link--default">Buckinghamshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=FD1AF009EFB640079E3952AE8540ACAE&amp;_z=z" target="_self" title="Developments in Hampshire" class="link--default">Hampshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=C4FFF37418234E458BF2768181D0DF7A&amp;_z=z" target="_self" title="Developments in Hertfordshire" class="link--default">Hertfordshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=1996EF7745A54FA789B2E0A0C88CB8F6&amp;_z=z" target="_self" title="Developments in Kent" class="link--default">Kent</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=653555521998475E9B0BE3CB70AB454D&amp;_z=z" target="_self" title="Developments in London" class="link--default">London</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=601D4A83FE0349C4A73EAB23F63AF1C6&amp;_z=z" target="_self" title="Developments in Oxfordshire" class="link--default">Oxfordshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=007C7B2DC3F2442EBA2070BE8DD0573A&amp;_z=z" target="_self" title="Developments in Surrey" class="link--default">Surrey</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=7961EBED6BD34CC2B33CF183D6EE55F4&amp;_z=z" target="_self" title="Developments in the West Midlands" class="link--default">West Midlands</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=828B7FE2513C4A39B7BC6508A8C01C0B&amp;_z=z" target="_self" title="Developments in West Sussex" class="link--default">West Sussex</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=744D5090ACBE4D2DA7D2FBE353B7D9F7&amp;_z=z" target="_self" title="Developments in Worcestershire" class="link--default">Worcestershire</a></li>
+        </ul>
+        <p style="text-align: left;">If not, please amend your search options or try searching again - these tips could help:</p>
+        <ul>
+            <li style="text-align: left;">You can search by postcode, town, county or one of our developments name</li>
+            <li style="text-align: left;">Make sure your search term is spelt correctly</li>
+            <li style="text-align: left;">Broaden your area by expanding your search distance</li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6ccd2245-cd8f-45f3-b996-3144409268b0"
+      Hint: Message
+      Value: |
+        <h3>The map cannot be loaded</h3>
+        <p>Please try again by refreshing the page, or come back later.</p>
+    - ID: "7024acf2-ec62-4f30-b207-8d7bc93ecacd"
+      Hint: Image
+      Value: |
+        <image mediaid="{86C80ED2-A8B5-41C4-8EFB-C23099FCA3B8}" />
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211103T111532Z
+  - Version: 3
+    Fields:
+    - ID: "0be799c2-bfc0-4462-96c2-508534c89760"
+      Hint: No results title
+      Value: Sorry, there were no properties matching your search 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211116T122610Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "48500d02-2a8b-474d-b301-6caff2aff768"
+      Hint: No results text
+      Value: |
+        <h3 style="text-align: left;">We have properties in the following locations.</h3>
+        <ul>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=641A55C7E6F54EF4AF2F59EFB1616680&amp;_z=z" title="Berkshire" class="link--default">Berkshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=D08320D2E2494CB2B67124EC22EE14F9&amp;_z=z" target="_self" title="Developments in Buckinghamshire" class="link--default">Buckinghamshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=FD1AF009EFB640079E3952AE8540ACAE&amp;_z=z" target="_self" title="Developments in Hampshire" class="link--default">Hampshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=C4FFF37418234E458BF2768181D0DF7A&amp;_z=z" target="_self" title="Developments in Hertfordshire" class="link--default">Hertfordshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=1996EF7745A54FA789B2E0A0C88CB8F6&amp;_z=z" target="_self" title="Developments in Kent" class="link--default">Kent</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=653555521998475E9B0BE3CB70AB454D&amp;_z=z" target="_self" title="Developments in London" class="link--default">London</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=601D4A83FE0349C4A73EAB23F63AF1C6&amp;_z=z" target="_self" title="Developments in Oxfordshire" class="link--default">Oxfordshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=007C7B2DC3F2442EBA2070BE8DD0573A&amp;_z=z" target="_self" title="Developments in Surrey" class="link--default">Surrey</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=7961EBED6BD34CC2B33CF183D6EE55F4&amp;_z=z" target="_self" title="Developments in the West Midlands" class="link--default">West Midlands</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=828B7FE2513C4A39B7BC6508A8C01C0B&amp;_z=z" target="_self" title="Developments in West Sussex" class="link--default">West Sussex</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=744D5090ACBE4D2DA7D2FBE353B7D9F7&amp;_z=z" target="_self" title="Developments in Worcestershire" class="link--default">Worcestershire</a></li>
+        </ul>
+        <p style="text-align: left;">If not, please amend your search options or try searching again - these tips could help:</p>
+        <ul>
+            <li style="text-align: left;">You can search by postcode, town, county or one of our developments name</li>
+            <li style="text-align: left;">Make sure your search term is spelt correctly</li>
+            <li style="text-align: left;">Broaden your area by expanding your search distance</li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6ccd2245-cd8f-45f3-b996-3144409268b0"
+      Hint: Message
+      Value: |
+        <h3>The map cannot be loaded</h3>
+        <p>Please try again by refreshing the page, or come back later.</p>
+    - ID: "7024acf2-ec62-4f30-b207-8d7bc93ecacd"
+      Hint: Image
+      Value: |
+        <image mediaid="{86C80ED2-A8B5-41C4-8EFB-C23099FCA3B8}" />
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211116T122610Z
+  - Version: 4
+    Fields:
+    - ID: "0be799c2-bfc0-4462-96c2-508534c89760"
+      Hint: No results title
+      Value: Sorry, there were no properties matching your search 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220211T143932Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "48500d02-2a8b-474d-b301-6caff2aff768"
+      Hint: No results text
+      Value: |
+        <h3 style="text-align: left;">We have properties in the following locations.</h3>
+        <ul>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=641A55C7E6F54EF4AF2F59EFB1616680&amp;_z=z" title="Berkshire" class="link--default">Berkshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=D08320D2E2494CB2B67124EC22EE14F9&amp;_z=z" target="_self" title="Developments in Buckinghamshire" class="link--default">Buckinghamshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=FD1AF009EFB640079E3952AE8540ACAE&amp;_z=z" target="_self" title="Developments in Hampshire" class="link--default">Hampshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=C4FFF37418234E458BF2768181D0DF7A&amp;_z=z" target="_self" title="Developments in Hertfordshire" class="link--default">Hertfordshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=1996EF7745A54FA789B2E0A0C88CB8F6&amp;_z=z" target="_self" title="Developments in Kent" class="link--default">Kent</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=653555521998475E9B0BE3CB70AB454D&amp;_z=z" target="_self" title="Developments in London" class="link--default">London</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=601D4A83FE0349C4A73EAB23F63AF1C6&amp;_z=z" target="_self" title="Developments in Oxfordshire" class="link--default">Oxfordshire</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=007C7B2DC3F2442EBA2070BE8DD0573A&amp;_z=z" target="_self" title="Developments in Surrey" class="link--default">Surrey</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=7961EBED6BD34CC2B33CF183D6EE55F4&amp;_z=z" target="_self" title="Developments in the West Midlands" class="link--default">West Midlands</a></li>
+            <li style="text-align: left;"><a href="#!"></a><a href="~/link.aspx?_id=828B7FE2513C4A39B7BC6508A8C01C0B&amp;_z=z" target="_self" title="Developments in West Sussex" class="link--default">West Sussex</a></li>
+        </ul>
+        <p style="text-align: left;">If not, please amend your search options or try searching again - these tips could help:</p>
+        <ul>
+            <li style="text-align: left;">You can search by postcode, town, county or one of our developments name</li>
+            <li style="text-align: left;">Make sure your search term is spelt correctly</li>
+            <li style="text-align: left;">Broaden your area by expanding your search distance</li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "6ccd2245-cd8f-45f3-b996-3144409268b0"
+      Hint: Message
+      Value: |
+        <h3>The map cannot be loaded</h3>
+        <p>Please try again by refreshing the page, or come back later.</p>
+    - ID: "7024acf2-ec62-4f30-b207-8d7bc93ecacd"
+      Hint: Image
+      Value: |
+        <image mediaid="{86C80ED2-A8B5-41C4-8EFB-C23099FCA3B8}" />
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20220211T143932Z
+  - Version: 5
+    Fields:
+    - ID: "0be799c2-bfc0-4462-96c2-508534c89760"
+      Hint: No results title
+      Value: Sorry, there were no properties matching your search 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240719T141729Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "48500d02-2a8b-474d-b301-6caff2aff768"
+      Hint: No results text
+      Value: |
+        <h3 style="text-align: left;">We have properties in the following locations.</h3>
+        <ul>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=641A55C7E6F54EF4AF2F59EFB1616680&amp;_z=z" title="Berkshire" class="link--default">Berkshire</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=D08320D2E2494CB2B67124EC22EE14F9&amp;_z=z" target="_self" title="Developments in Buckinghamshire" class="link--default">Buckinghamshire</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=FD1AF009EFB640079E3952AE8540ACAE&amp;_z=z" target="_self" title="Developments in Hampshire" class="link--default">Hampshire</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=C4FFF37418234E458BF2768181D0DF7A&amp;_z=z" target="_self" title="Developments in Hertfordshire" class="link--default">Hertfordshire</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=1996EF7745A54FA789B2E0A0C88CB8F6&amp;_z=z" target="_self" title="Developments in Kent" class="link--default">Kent</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=653555521998475E9B0BE3CB70AB454D&amp;_z=z" target="_self" title="Developments in London" class="link--default">London</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=601D4A83FE0349C4A73EAB23F63AF1C6&amp;_z=z" target="_self" title="Developments in Oxfordshire" class="link--default">Oxfordshire</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=007C7B2DC3F2442EBA2070BE8DD0573A&amp;_z=z" target="_self" title="Developments in Surrey" class="link--default">Surrey</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=7961EBED6BD34CC2B33CF183D6EE55F4&amp;_z=z" target="_self" title="Developments in the West Midlands" class="link--default">West Midlands</a></li>
+            <li style="text-align: left;"><a href="~/link.aspx?_id=828B7FE2513C4A39B7BC6508A8C01C0B&amp;_z=z" target="_self" title="Developments in West Sussex" class="link--default">West Sussex</a></li>
+        </ul>
+        <p style="text-align: left;">If not, please amend your search options or try searching again - these tips could help:</p>
+        <ul>
+            <li style="text-align: left;">You can search by postcode, town, county or one of our developments name</li>
+            <li style="text-align: left;">Make sure your search term is spelt correctly</li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\FrankHutchings
+    - ID: "6ccd2245-cd8f-45f3-b996-3144409268b0"
+      Hint: Message
+      Value: |
+        <h3>The map cannot be loaded</h3>
+        <p>Please try again by refreshing the page, or come back later.</p>
+    - ID: "7024acf2-ec62-4f30-b207-8d7bc93ecacd"
+      Hint: Image
+      Value: |
+        <image mediaid="{86C80ED2-A8B5-41C4-8EFB-C23099FCA3B8}" />
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240719T141729Z

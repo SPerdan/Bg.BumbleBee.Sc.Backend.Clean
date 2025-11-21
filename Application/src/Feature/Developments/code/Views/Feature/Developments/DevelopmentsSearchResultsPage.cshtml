@@ -1,0 +1,185 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model  BG.Feature.Developments.Models.DevelopmentsSearchBar
+
+@{
+    var defaultNoOfItems = int.Parse(Sitecore.Configuration.Settings.GetSetting(Constants.PropertiesTableSettings.DefaultNoOfPropertiesInTable));
+    var result = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfItems = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out noOfItems) ? defaultNoOfItems : noOfItems;
+
+    var field = Model != null && Model.SearchResultsItem != null ? Model.SearchResultsItem.Fields[Templates.SearchResultsPage.Fields.NoResultsTitle] : null;
+    var noResultsTitle = field != null ? field.Value : "";
+
+    var myHomePage = Sitecore.Context.Database.GetItem(Sitecore.Configuration.Settings.GetSetting(BG.Feature.MyHomePlus.Constants.SettingsItems.MyHomeItemPath));
+    var C360Available = ((CheckboxField)myHomePage.Fields[BG.Foundation.BaseTemplates.Templates.MyHomePage.Fields.C360Available]).Checked;
+}
+
+@if (Model != null)
+{
+    <div class="search-results">
+        <div class="search-bar--filters" sc-test="developments-search-results-bar">
+            <div class="search-bar">
+                @using (Html.BeginForm("DevelopmentsList", "DevelopmentsSearchPage", FormMethod.Get))
+                {
+                    <div class="form-flex-row">
+                        <div id="searchBoxContainer" class="form-group form-group-icon--left search-bar--search">
+                            <label for="searchBox"></label>
+                            <input id="searchBox" type="text" name="location" placeholder="@DictionaryHelper.Dictionary("/DevelopmentsSearchBarEnterLocation", "Search")" class="form-field autocomplete--field" autocomplete="off">
+                            <span class="icon-location"></span>
+                        </div>
+                        <button class="button button--primary update--button" type="button"
+                                title="@DictionaryHelper.Dictionary("/DevelopmentsSearch/Update", "Update")" aria-disabled="true">
+                            @DictionaryHelper.Dictionary("/DevelopmentsSearch/Update", "Update")
+                        </button>
+                        @{
+                            if (Model.Prices != null && Model.Prices.Any())
+                            {
+                                <div class="form-group form-group-icon--left">
+                                    <select class="form-field search-filter" id="search-filter--prices" name="price" aria-label="@DictionaryHelper.Dictionary("/DevelopmentsSearchPriceTitle", "Property price")">
+                                        @foreach (var price in Model.Prices)
+                                        {
+                                            var isSelected = price.Fields[Templates.SearchBarFilterSettings.Fields.SettingSelected.ToString()].Value.Equals("1") ? "selected=selected" : "";
+                                            <option value="@price.Fields[Templates.SearchBarFilterSettings.Fields.SettingValue.ToString()].Value" @isSelected>
+                                                @price.Fields[Templates.SearchBarFilterSettings.Fields.SettingText.ToString()].Value
+                                            </option>
+                                        }
+                                    </select>
+                                    <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                                    <span class="icon-pound"></span>
+                                </div>
+                            }
+
+                            if (Model.Bedrooms != null && Model.Bedrooms.Any())
+                            {
+                                <div class="form-group form-group-icon--left">
+                                    <select class="form-field search-filter" id="search-filter--bedrooms" name="bedrooms" aria-label="@DictionaryHelper.Dictionary("/DevelopmentsSearchBedroomsTitle", "Number of bedrooms")">
+                                        @foreach (var bedroom in Model.Bedrooms)
+                                        {
+                                            var isSelected = bedroom.Fields[Templates.SearchBarFilterSettings.Fields.SettingSelected.ToString()].Value.Equals("1") ? "selected=selected" : "";
+                                            <option value="@bedroom.Fields[Templates.SearchBarFilterSettings.Fields.SettingValue.ToString()].Value" @isSelected>
+                                                @bedroom.Fields[Templates.SearchBarFilterSettings.Fields.SettingText.ToString()].Value
+                                            </option>
+                                        }
+                                    </select>
+                                    <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                                    <span class="icon-bed"></span>
+                                </div>
+                            }
+                        }
+                    </div>
+                    <!-- Fix for trailing + replaced by space on redirect -->
+                    var value = Model.SelectedPrice;
+                    value = value;
+                    if (value == "5000000 ")
+                    {
+                        value = "5000000+";
+                    }
+                    <input type="hidden" value="@Model.SelectedLocation" class="location-filter--initial">
+                    <input type="hidden" value="@value" class="price-filter--initial">
+                    <input type="hidden" value="@Model.SelectedPropertyType" class="type-filter--initial">
+                    <input type="hidden" value="@Model.SelectedNoOfBedrooms" class="bedroom-filter--initial">
+                    <input type="hidden" value="true" name="isUpdate">
+                    <input type="hidden" value="@Html.Raw(Model.NoOfSearchResultsMessage)" class="devs-props">
+                    <input type="hidden" value="@Html.Raw(Model.OneDevelopmentWithPropertiesResultMessage)" class="dev-props">
+                    <input type="hidden" value="@Html.Raw(Model.OneDevelopmentWithOnePropertyResultMessage)" class="dev-prop">
+                    <input type="hidden" value="@Html.Raw(Model.EmptySearchResultsMessage)" class="empty-results">
+                }
+                <p class="filter-notice">@DictionaryHelper.Dictionary("/DevelopmentsSearch/SearchFilterNotice", "After applying filters close screen to view the results.")</p>
+            </div>
+            <a href="javascript:void(0);" class="filters--trigger close--trigger"></a>
+        </div>
+        <div class="search-bar--wrap">
+            <div class="search-bar--info">
+
+            </div>
+
+            <div class="search-bar--actions">
+                @using (Html.BeginForm("SaveSearchAndAlert", "DevelopmentsSearchPage", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    if (C360Available)
+                    {
+                        <button type="button" class="button--action button-icon--left save-cta disabled" aria-disabled="true" name="saveAndAlert"
+                                title="@DictionaryHelper.Dictionary("/DevelopmentsSearch/SaveSearch", "Save a Search")"
+                                value="@Constants.DevelopmentsSaveSearchesSettings.SaveAction">
+                            <i class="icon-star button-icon" aria-hidden="true"></i>
+                            @DictionaryHelper.Dictionary("/DevelopmentsSearch/SaveSearch", "Save a Search")
+                        </button>
+                        <button type="button" class="button--action button-icon--left alert-cta disabled" aria-disabled="true" name="saveAndAlert"
+                                title="@DictionaryHelper.Dictionary("/DevelopmentsSearch/CreateAlert", "Create an Alert")"
+                                value="@Constants.DevelopmentsSaveSearchesSettings.CreateAlert">
+                            <i class="icon-bell button-icon" aria-hidden="true"></i>
+                            @DictionaryHelper.Dictionary("/DevelopmentsSearch/CreateAlert", "Create an Alert")
+                        </button>
+                        <!-- Fix for trailing + replaced by space on redirect -->
+                        var value = Model.SelectedPrice;
+                        value = value;
+                        if (value == "5000000 ")
+                        {
+                            value = "5000000+";
+                        }
+                        <input type="hidden" value="@Model.SelectedLocation" class="location-filter--initial" name="selectedLocation">
+                        <input type="hidden" value="@value" class="price-filter--initial" name="selectedPrice">
+                        <input type="hidden" value="@Model.SelectedPropertyType" class="type-filter--initial" name="selectedPropertyType">
+                        <input type="hidden" value="@Model.SelectedNoOfBedrooms" class="bedroom-filter--initial" name="selectedNoOfBedrooms">
+                        <input type="hidden" value="@Model.Longitude" name="longitude">
+                        <input type="hidden" value="@Model.Latitude" name="latitude">
+                        <input type="hidden" value="@Model.BoundaryEntityType" name="boundaryEntityType">
+                    }
+                    else
+                    {
+                        <button type="button"
+                                class="button--action button-icon--left disabled"
+                                aria-disabled="true"
+                                name="saveAndAlert"
+                                title="@DictionaryHelper.Dictionary("/Site Maintenance Messaging/SearchSave", "Save search of our website are currently unavailable. We apologise for the inconvenience whilst the site undergoes necessary maintenance.")"
+                                value="">
+                            <i class="icon-star button-icon" aria-hidden="true"></i>
+                            @DictionaryHelper.Dictionary("/DevelopmentsSearch/SaveSearch", "Save a Search")
+                        </button>
+                        <button type="button"
+                                class="button--action button-icon--left disabled"
+                                aria-disabled="true"
+                                name="saveAndAlert"
+                                title="@DictionaryHelper.Dictionary("/Site Maintenance Messaging/SearchCreateEmailAlert", "Create alert of our website are currently unavailable. We apologise for the inconvenience whilst the site undergoes necessary maintenance.")"
+                                value="">
+                            <i class="icon-bell button-icon" aria-hidden="true"></i>
+                            @DictionaryHelper.Dictionary("/DevelopmentsSearch/CreateAlert", "Create an Alert")
+                        </button>
+                    }
+                }
+
+                <a href="javascript:void(0);" class="button button--secondary filters--trigger">Filters</a>
+            </div>
+
+        </div>
+        <div class="search-results--wrap">
+            <div class="search-results--list">
+                <input type="hidden" class="num-per-page" value="@noOfItems">
+                <input type="hidden" class="num-of-props" value="@DictionaryHelper.Dictionary("/DevelopmentsListViewPropertiesButton", "View {0} properties")">
+                <input type="hidden" class="num-of-prop" value="@DictionaryHelper.Dictionary("/DevelopmentsListViewPropertyButton", "View 1 property")">
+                <input type="hidden" class="outside-delimiter" value="@DictionaryHelper.Dictionary("/DevelopmentsSearch/DevelopmentsOutsideBoundary", "Developments outside boundary")">
+                <ul class="development-list--search">
+                </ul>
+            </div>
+            <div class="search-results--map">
+                <div class="search-no-results">
+                    <h1>
+                        @{ var searchedLocation = !string.IsNullOrWhiteSpace(Model.SelectedLocation) ? "'" + Model.SelectedLocation + "'" : string.Empty; }
+                        @noResultsTitle
+                        @searchedLocation
+                    </h1>
+                    @if (Model.SearchResultsItem != null)
+                    {
+                        @Html.Sitecore().Field(Templates.SearchResultsPage.Fields.NoResultsTextContent.ToString(), Model)
+                    }
+                </div>
+                @Html.Partial("~/Views/Foundation/Common/BingMapWrapper.cshtml", Model.SearchResultsItem)
+            </div>
+        </div>
+    </div>
+}

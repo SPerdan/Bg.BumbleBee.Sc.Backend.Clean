@@ -1,0 +1,18 @@
+﻿---
+ID: "40d972f8-9c07-426c-9624-24cc4d24ed50"
+Parent: "0bb87483-6c1f-41c1-8efd-3f9eb72d1a01"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Feature/Developments/OwnNew/Email
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250204T092523Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

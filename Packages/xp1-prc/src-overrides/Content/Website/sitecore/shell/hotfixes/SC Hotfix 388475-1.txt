@@ -1,0 +1,1 @@
+388367 Spatial search is implemented incorrectly

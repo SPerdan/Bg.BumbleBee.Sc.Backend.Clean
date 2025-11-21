@@ -1,0 +1,14 @@
+﻿---
+ID: "ed161e63-f643-4f17-8542-bdc4533e4375"
+Parent: "36ecbd83-f73b-472f-982b-30ddeb87d3dc"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/DynamicsData/_collectionId/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200626T112519Z

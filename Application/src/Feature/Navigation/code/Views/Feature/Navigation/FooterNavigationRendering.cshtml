@@ -1,0 +1,29 @@
+﻿@model IEnumerable<BG.Feature.Navigation.Models.TopNavigationElementModel>
+
+@using BG.Foundation.Dictionary.Helpers
+
+@{ 
+    var findAHomeTitle = DictionaryHelper.Dictionary("/FindAHomeTitle", "Find a Home");
+}
+
+<ul class="footer-pill--nav">
+    @foreach (var item in Model)
+    {
+        if (item.Title != null && item.Title.Equals(findAHomeTitle))
+        {
+            continue;
+        }
+        <text>
+            <li>
+                @if (!String.IsNullOrEmpty(item.Target))
+                {
+                    <a href="@item.Url" title="@item.Title" target="@item.Target"> @item.Title</a>
+                }
+                else
+                {
+                    <a href="@item.Url" title="@item.Title"> @item.Title</a>
+                }
+            </li>
+        </text>
+    }
+</ul>

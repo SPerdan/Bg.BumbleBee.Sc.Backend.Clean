@@ -1,0 +1,14 @@
+﻿---
+ID: "73a25a6d-0f0f-4d4b-a026-95b121075e67"
+Parent: "5aedbd62-aecc-47ad-affa-182a49f9b93c"
+Template: "5aedbd62-aecc-47ad-affa-182a49f9b93c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Folders/MongoDB Value Writers Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170207T103500Z

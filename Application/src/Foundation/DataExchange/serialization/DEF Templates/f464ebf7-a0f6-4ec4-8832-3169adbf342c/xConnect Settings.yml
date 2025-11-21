@@ -1,0 +1,14 @@
+﻿---
+ID: "85ec98a5-bded-46d9-9e1c-29c7ac67805a"
+Parent: "f464ebf7-a0f6-4ec4-8832-3169adbf342c"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Base Templates/Resolve Entity from xConnect Settings/xConnect Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170322T052901Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "097f3e60-533e-4de1-b513-6edce29c5366"
+Parent: "ebf36706-027d-4169-acf2-1dfef05d870c"
+Template: "ebf36706-027d-4169-acf2-1dfef05d870c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Readers/Dictionary Entries From Document Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.Converters.DataAccess.Readers.DictionaryEntriesFromDocumentValueReaderConverter, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170724T150631Z

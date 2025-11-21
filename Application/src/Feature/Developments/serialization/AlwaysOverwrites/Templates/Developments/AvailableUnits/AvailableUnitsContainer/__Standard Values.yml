@@ -1,0 +1,26 @@
+﻿---
+ID: "b7a26c4e-c749-47ce-ba87-7127367866a6"
+Parent: "c90c0a1e-3061-4bb9-8519-2b1db179a8a5"
+Template: "c90c0a1e-3061-4bb9-8519-2b1db179a8a5"
+Path: /sitecore/templates/Feature/Developments/AvailableUnits/AvailableUnitsContainer/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{06415287-5A2F-41D5-AF3D-6A8B4804363C}"
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200603T144549Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "ea6856d1-3904-40d3-8adb-2d8f2014d477"
+Parent: "0d9b5df9-092e-45d9-8664-5fc1c573beeb"
+Template: "0d9b5df9-092e-45d9-8664-5fc1c573beeb"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/Entity Type Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170511T215740Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

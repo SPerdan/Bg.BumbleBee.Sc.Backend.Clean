@@ -1,0 +1,18 @@
+﻿---
+ID: "1a701d34-78ac-4c8a-88a7-8496f6173c44"
+Parent: "c63abd36-fb54-4bf2-8136-2c5f4784b791"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Verification/Hash Generators/xConnect Hash Generator/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T122157Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

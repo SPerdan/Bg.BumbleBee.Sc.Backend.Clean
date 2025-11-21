@@ -1,0 +1,29 @@
+﻿---
+ID: "e00e0a3d-e9d2-42d9-b611-49a8a0e99249"
+Parent: "915998a1-09c1-419c-9c25-fb584ac9f02b"
+Template: "8cddb194-f456-4a75-89b7-346f8f39f95c"
+Path: /sitecore/Forms/St George Register Interest Form Version A/Page/SectionGrid/SectionMiddle/ContactTypeSection
+DB: master
+SharedFields:
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[{"matchTypeId":"{365C94DA-C1CD-4783-A91D-0D17A16C7117}","conditions":[{"fieldId":"5806798B18A64BC499B98C3CF75C438A","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"true"},{"fieldId":"8B6F60FC99A641B083AC7130AEAF53AA","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"Post"}],"actions":[{"fieldId":"BC1AB7B2BEA0401987F4A5317954BD9B","actionTypeId":"{AAE07A52-46A4-49EF-98B0-C2595BAC2382}","value":null}]}]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: BC1AB7B2BEA0401987F4A5317954BD9B
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 2700
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200915T151138Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

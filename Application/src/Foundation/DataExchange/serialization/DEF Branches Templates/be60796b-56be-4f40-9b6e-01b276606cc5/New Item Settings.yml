@@ -1,0 +1,25 @@
+﻿---
+ID: "d6870359-687b-4231-992b-a990c46d1bfa"
+Parent: "be60796b-56be-4f40-9b6e-01b276606cc5"
+Template: "7413953f-763f-44de-ac9b-2a29c6b5a0c5"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Commands/MongoDB Mappings Applied Action Rules/New Item Settings
+DB: master
+SharedFields:
+- ID: "8e3ba4db-4577-4a5c-a54a-7a1775596e19"
+  Hint: NewItemTemplate
+  Value: "{67F41E70-4B99-4A6F-942F-3C0F2F579E13}"
+- ID: "a46a30eb-0a43-4742-8f5d-a6ab94a7ad58"
+  Hint: NewItemName
+  Value: MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170614T072751Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

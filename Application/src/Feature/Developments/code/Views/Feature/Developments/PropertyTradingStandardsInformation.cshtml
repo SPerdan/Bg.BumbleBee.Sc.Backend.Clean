@@ -1,0 +1,132 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Mvc
+@using Sitecore.Shell
+
+@model BG.Feature.Developments.Models.PropertyTradingStandardsInformation
+
+@if (Model.TSPresentationSections != null)
+{
+    <div sc-test="trading-standards-component" class="main-container">
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+        @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+        <div class="trading-standards-component">
+            <div class="grid">
+                @if (Model.TSPresentationSections.TenureData.Count() > 0 && Model.TSPresentationSections.ServiceChargeData.Count() > 0)
+                {
+                    <div class="col-6 col-lg">
+
+                        @if (Model.TSPresentationSections.TenureData.Count() > 0)
+                        {
+                            <div class="table-wrapper">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2">
+                                                @DictionaryHelper.Dictionary("/TradingStandardsFields/SectionTitleTenure", "Tenure")
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var tenureField in Model.TSPresentationSections.TenureData)
+                                        {
+                                            <tr>
+                                                <th>@Html.Raw(tenureField[0])</th>
+                                                <td>@Html.Raw(tenureField[1])</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+
+                        @if (Model.TSPresentationSections.ServiceChargeData.Count() > 0)
+                        {
+                            <div class="table-wrapper">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2">
+                                                @DictionaryHelper.Dictionary("/TradingStandardsFields/SectionTitleServiceCharge", "Service Charge")
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var serviceField in Model.TSPresentationSections.ServiceChargeData)
+                                        {
+                                            <tr>
+                                                <th>@Html.Raw(serviceField[0])</th>
+                                                <td>@Html.Raw(serviceField[1])</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+
+                    </div>
+                }
+
+                <div class="col-6 col-lg">
+
+                    @if (Model.TSPresentationSections.CouncilData.Count() > 0)
+                    {
+                        <div class="table-wrapper">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th colspan="2">
+                                            @DictionaryHelper.Dictionary("/TradingStandardsFields/SectionTitleCouncil", "Council Tax")
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var councilField in Model.TSPresentationSections.CouncilData)
+                                    {
+                                        <tr>
+                                            <th>@Html.Raw(councilField[0])</th>
+                                            <td>@Html.Raw(councilField[1])</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+
+                    @if (Model.TSPropertyEERPresentation != null)
+                    {
+
+                        <div class="table-wrapper">
+                            <table class="table energy-efficiency-table">
+                                <thead>
+                                    <tr>
+                                        <th colspan="2">
+                                            @DictionaryHelper.Dictionary("/TradingStandardsFields/SectionTitleEnergyEfficiency", "Energy Efficiency")
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th>@DictionaryHelper.Dictionary("/PropertyEnergyEfficiencyRating_Band", "Band")</th>
+                                        <td style="background-color:@Model.TSPropertyEERPresentation.BandColor;">@Model.TSPropertyEERPresentation.BandName @Model.TSPropertyEERPresentation.BandRange</td>
+                                    </tr>
+                                    <tr>
+                                        <th>@DictionaryHelper.Dictionary("/PropertyEnergyEfficiencyRating_Current", "Current")</th>
+                                        <td style="background-color:@Model.TSPropertyEERPresentation.BandColor;">@Model.TSPropertyEERPresentation.CurrentEnergyEfficiencyRate</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="energy-description">
+                            @Html.Raw(Model.TSPropertyEERPresentation.Description)
+                        </div>
+                    }
+
+                </div>
+            </div>
+        </div>
+    </div>
+}

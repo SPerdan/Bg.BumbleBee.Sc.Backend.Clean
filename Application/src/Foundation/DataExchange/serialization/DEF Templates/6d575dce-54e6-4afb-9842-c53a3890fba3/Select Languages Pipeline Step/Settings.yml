@@ -1,0 +1,18 @@
+﻿---
+ID: "6d99fd4f-fb31-43d1-925c-ec745dd0f538"
+Parent: "607ace19-2701-4188-9091-eb73ee9a3253"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Pipeline Steps/Select Languages Pipeline Step/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20161228T095222Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

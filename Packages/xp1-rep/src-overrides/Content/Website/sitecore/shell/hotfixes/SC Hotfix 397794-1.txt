@@ -1,0 +1,1 @@
+393368 Item name and Display name are encoded (double-encoded) if they contain special characters

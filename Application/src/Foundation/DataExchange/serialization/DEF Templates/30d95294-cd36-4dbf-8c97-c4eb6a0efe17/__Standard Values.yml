@@ -1,0 +1,21 @@
+﻿---
+ID: "54cc99ba-c54b-4f2c-b124-d13227c6e02f"
+Parent: "30d95294-cd36-4dbf-8c97-c4eb6a0efe17"
+Template: "30d95294-cd36-4dbf-8c97-c4eb6a0efe17"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Submit Reference Data Batch Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.ReferenceData.SubmitXdbReferenceDataBatchStepConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.ReferenceData.SubmitXdbReferenceDataBatchStepProcessor, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170807T181524Z

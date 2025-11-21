@@ -1,0 +1,50 @@
+﻿@model BG.Feature.Metadata.Models.Metadata
+
+@{
+    if (!string.IsNullOrWhiteSpace(Model.CanonicalLink))
+    {
+        <link rel="canonical" href="@Model.CanonicalLink">
+    }
+
+    if (!string.IsNullOrWhiteSpace(@Model.OgTitle))
+    {
+        <meta property="og:title" content="@Model.OgTitle">
+    }
+
+    if (!string.IsNullOrWhiteSpace(Model.OgDescription))
+    {
+        <meta property="og:description" content="@Model.OgDescription">
+    }
+
+    if (!string.IsNullOrWhiteSpace(Model.OgUrl))
+    {
+        <meta property="og:url" content="@Model.OgUrl">
+    }
+
+    if (!string.IsNullOrWhiteSpace(Model.OgImage))
+    {
+        <meta property="og:image" content="@Model.OgImage">
+    }
+
+    if (!string.IsNullOrWhiteSpace(Model.TwitterCard))
+    {
+        <meta name="twitter:card" content="@Model.TwitterCard">
+    }
+
+    if (!string.IsNullOrWhiteSpace(Model.TwitterImageAlt))
+    {
+        <meta name="twitter:image:alt" content="@Model.TwitterImageAlt">
+    }
+
+    if (!string.IsNullOrWhiteSpace(Model.OgSiteName))
+    {
+        <meta property="og:site_name" content="@Model.OgSiteName">
+    }
+
+    if (!string.IsNullOrWhiteSpace(@Model.TwitterSite))
+    {
+        <meta name="twitter:site" content="@Model.TwitterSite">
+    }
+
+    <meta property="og:type" content="article">
+}

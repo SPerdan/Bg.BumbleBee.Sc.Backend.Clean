@@ -1,0 +1,27 @@
+﻿---
+ID: "34d795ec-0158-4f27-b457-e97d43520461"
+Parent: "bfa23995-a787-4424-95ef-19d5994ba694"
+Template: "bfa23995-a787-4424-95ef-19d5994ba694"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Steps/Write to Verification Log Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "1d32a5e7-c92a-4d2a-8f2c-2bfdc07d4f04"
+  Hint: TargetObjectLocation
+  Value: "{9BBBED78-4E89-49B9-B3D9-2205D6C118BE}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.VerificationLog.WriteVerificationLogPipelineStep.WriteVerificationLogPipelineStepConverter, Sitecore.DataExchange
+- ID: "761b7c97-da39-4f76-b68c-156ded1e9e10"
+  Hint: SourceObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.VerificationLog.WriteVerificationLogPipelineStep.WriteVerificationLogPipelineStepProcessor, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170621T141911Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "29ca0c65-beb2-45b7-b35b-e4720f27edc0"
+Parent: "294cd29f-08eb-4463-a1e5-5b404de57d1a"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Definitions/Definition/Definition Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170524T085731Z

@@ -1,0 +1,46 @@
+﻿---
+ID: "6b72e616-1173-4a0d-b773-c2132d7aa71a"
+Parent: "10148dc7-dca6-4aca-ac90-46fbf59a1d1f"
+Template: "579bad93-bfef-43e0-9a2e-c3ff30b87987"
+Path: /sitecore/content/Documents and settings/All users/Start menu/Right/Development Tools
+DB: core
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Apps/48x48/Magic-cube.png"
+- ID: "092e08f3-8863-40b1-a17c-ef10351aa4f6"
+  Hint: Icon
+  Value: "Apps/48x48/Magic-cube.png"
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: tree list
+  Value: |
+    {1F0770EA-8B77-4110-91AA-CC00DEE102DD}
+    {5E8CFCF9-CEF2-4BDB-9E35-219C50184066}
+    {A28303B4-F2D5-42E6-A3C6-79F1D06F40D4}
+    {054EDD60-23A2-411C-82A1-D2451AEF6A94}
+- ID: "56776edf-261c-4abc-9fe7-70c618795239"
+  Hint: __Help link
+  Value: 
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1600
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|sitecore\CMS uat ContentEditors|pe|+item:read|pd|+item:read|ar|sitecore\CMS prd ContentEditors|pe|+item:read|pd|+item:read|ar|sitecore\Sitecore Client Developing|pe|+item:read|pd|+item:read|
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20080414T081155Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "b27c8ac7-1044-4911-bfb3-f38a9703b93f"
+      Hint: Display name
+      Value: Development Tools

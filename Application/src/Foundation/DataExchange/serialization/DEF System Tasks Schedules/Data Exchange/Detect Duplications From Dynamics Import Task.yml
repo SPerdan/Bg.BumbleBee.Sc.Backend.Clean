@@ -1,0 +1,25 @@
+﻿---
+ID: "3f742924-a558-4ec1-bd03-7670da0a13e9"
+Parent: "d46b5a03-b74f-4059-be83-f5d7cb739149"
+Template: "70244923-fa84-477c-8cbd-62f39642c42b"
+Path: /sitecore/system/Tasks/Schedules/Data Exchange/Detect Duplications From Dynamics Import Task
+DB: master
+SharedFields:
+- ID: "50be51f8-746d-4dc2-9c3b-b14abc5ce9b7"
+  Hint: Schedule
+  Value: "21000101|99990101|127|00:10:00"
+- ID: "62e64dbb-0a39-4dd7-ba05-7bd08c5404e0"
+  Hint: Command
+  Value: "{81B9F815-2686-4FD4-9F79-A2F9647E036F}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220121T115913Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

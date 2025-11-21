@@ -1,0 +1,28 @@
+﻿---
+ID: "b9e7008c-cf76-46c5-b81c-bc30ea8704f0"
+Parent: "32d4ab47-5f81-4ff8-b963-66e0e12d4d2c"
+Template: "32d4ab47-5f81-4ff8-b963-66e0e12d4d2c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Read Database Table Data Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.ReadData.ReadTableDataStepConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "9dbabbda-5cc0-4623-ac13-e6c540008bcf"
+  Hint: ReadAllFields
+  Type: Checkbox
+  Value: 1
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sql.ReadData.ReadTableDataStepProcessor, Sitecore.DataExchange.Providers.Sql
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170902T222333Z

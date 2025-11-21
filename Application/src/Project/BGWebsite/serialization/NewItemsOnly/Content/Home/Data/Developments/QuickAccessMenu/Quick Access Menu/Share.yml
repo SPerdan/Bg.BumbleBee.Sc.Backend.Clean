@@ -1,0 +1,25 @@
+﻿---
+ID: "15c88da2-6ed6-420b-b141-195b435c1b8e"
+Parent: "e2040aef-2beb-4212-805d-82abc0467a67"
+Template: "fe72c7ee-4c55-4b5d-afce-f5d206aefb0b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/QuickAccessMenu/Quick Access Menu/Share
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200413T113234Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Share
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{11FADEF3-22C5-4EC7-9772-DB6CE7641168}" ></image>

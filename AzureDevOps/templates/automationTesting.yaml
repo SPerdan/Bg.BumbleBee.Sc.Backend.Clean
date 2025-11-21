@@ -1,0 +1,147 @@
+parameters:
+- name: environmentServiceConnection
+- name: testFiltercriteria
+- name: reportRecipients
+- name: automationTestsBranch
+  default: 'master'
+  type: string
+
+jobs:
+- job: BuildTests
+  dependsOn: Sitecore_cdy
+
+  steps:
+  - checkout: git://Digital-Web-and-Apps/Bg.BumbleBee.Sc.Automation@${{ parameters.automationTestsBranch }}
+
+  - task: NuGetToolInstaller@1
+
+  - task: NuGetCommand@2
+    inputs:
+      restoreSolution: '**/*.sln'
+  
+  - task: qetza.replacetokens.replacetokens-task.replacetokens@3
+    displayName: Replace tokens in App.DevOps.config'
+    inputs:
+      rootDirectory: $(Pipeline.Workspace)/s
+      targetFiles: ProjectATests\App.DevOps.config
+      escapeType: none
+      actionOnMissing: fail
+      keepToken: true
+  
+  - task: FileTransform@2
+    displayName: Transform App.config
+    inputs:
+      folderPath: $(Pipeline.Workspace)/s
+      xmlTargetFiles: ProjectATests\App.config
+      xmlTransformationRules: -transform ProjectATests\App.DevOps.config -xml ProjectATests\App.config
+  
+  - powershell: Get-Content $(Pipeline.Workspace)/s/ProjectATests/App.config
+  
+  - task: VSBuild@1
+    inputs:
+      solution: '**/*.sln'
+      msbuildArgs: /p:DeployOnBuild=true /p:DeployDefaultTarget=WebPublish /p:WebPublishMethod=Package /p:OutDir="$(build.artifactStagingDirectory)"
+      platform: Any CPU
+      configuration: Release
+  
+  - task: CopyFiles@2
+    inputs:
+      SourceFolder: $(System.DefaultWorkingDirectory)/AzureDevOps/Scripts
+      Contents: '**'
+      TargetFolder: $(build.artifactStagingDirectory)/Scripts
+  
+  - task: CopyFiles@2
+    inputs:
+      SourceFolder: $(System.DefaultWorkingDirectory)/libraries
+      Contents: '**'
+      TargetFolder: $(build.artifactStagingDirectory)/libraries
+  
+  - task: PublishPipelineArtifact@1
+    inputs:
+      targetPath: $(build.artifactStagingDirectory)
+      artifact: Bg.BumbleBee.Sc.Automation.Tests.$(env-name)
+      publishLocation: pipeline
+
+- job: RunTests
+  dependsOn: BuildTests
+  steps:
+  - checkout: none
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: Bg.BumbleBee.Sc.Automation.Tests.$(env-name)
+      targetPath: $(Pipeline.Workspace)/a
+
+  - task: AzurePowerShell@5
+    displayName: Whitelist Microsoft Agent IP CDY
+    inputs:
+      azurePowerShellVersion: LatestVersion
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      FailOnStandardError: true
+      ScriptType: FilePath
+      ScriptPath: $(Pipeline.Workspace)/a/Scripts/UpdateFrontDoorClientIP.ps1
+      ScriptArguments: -resourceGroupName $(env-afd-rg-name) -wafPolicyName $(env-afd-waf-policy-name)
+      errorActionPreference: stop
+
+  - task: VSTest@2
+    timeoutInMinutes: 100
+    displayName: Test run for Test plans
+    inputs:
+      testAssemblyVer2: $(Pipeline.Workspace)/a/ProjectATests.dll
+      testFiltercriteria: TestCategory=${{ parameters.testFiltercriteria }} 
+      runOnlyImpactedTests: false
+      uiTests: true
+      vsTestVersion: 16.0
+      runInParallel: false
+      runTestsInIsolation: false
+      codeCoverageEnabled: false
+      distributionBatchType: basedOnExecutionTime
+      platform: $(ReleasePlatform)
+      configuration: $(ReleaseConfiguration)
+      rerunFailedTests: true
+      rerunFailedThreshold: 30
+      diagnosticsEnabled: true
+      collectDumpOn: always
+    continueOnError: true
+
+  - pwsh: Get-ChildItem -Depth 4 $(Pipeline.Workspace)
+
+  - task: PublishPipelineArtifact@1
+    inputs:
+      targetPath: $(Pipeline.Workspace)/a/results/
+      artifact: TestResultsPage-${{ parameters.environmentServiceConnection }}
+      publishLocation: pipeline
+
+  - task: PublishTestResults@2
+    displayName: Publish results 
+    inputs:
+      testResultsFormat: VSTest
+      testRunTitle: SmokeTestOnUAT
+      testResultsFiles: '$(Agent.TempDirectory)/TestResults/**/*.trx'
+
+  - task: AzurePowerShell@5
+    displayName: Remove Whitelisted Agent IP CDY
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      ScriptPath: $(Pipeline.Workspace)/a/Scripts/UpdateFrontDoorClientIP.ps1
+      ScriptArguments: -resourceGroupName $(env-afd-rg-name) -wafPolicyName $(env-afd-waf-policy-name) -remove
+      FailOnStandardError: true
+      azurePowerShellVersion: LatestVersion
+    condition: always()
+
+# - job: SendReport
+#   dependsOn: RunTests
+#   steps:
+#   - task: EmailReport@1
+#     continueOnError: true
+#     inputs:
+#       sendMailConditionConfig: 'Always'
+#       subject: '[{environmentStatus}] {passPercentage} tests passed in $(Release.EnvironmentName) stage for $(Build.BuildNumber)'
+#       toAddress: ${{ parameters.reportRecipients }}
+#       defaultDomain: 'endava.com'
+#       groupTestResultsBy: 'run'
+#       includeCommits: true
+#       maxTestFailuresToShow: '15'
+#       includeOthersInTotal: false
+#       usePreviousEnvironment: false
+#       smtpConnectionEndpoint: 'SMTP Test Reporting'

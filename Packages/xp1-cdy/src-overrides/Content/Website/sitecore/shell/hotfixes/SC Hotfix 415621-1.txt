@@ -1,0 +1,1 @@
+319982 [HF:415621] [EE] strip HTML tags for Single-line text and multi line text fields

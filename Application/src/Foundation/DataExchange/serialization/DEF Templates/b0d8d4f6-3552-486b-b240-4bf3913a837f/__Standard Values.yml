@@ -1,0 +1,20 @@
+﻿---
+ID: "a10685e3-eb1e-417d-8469-5cfa3ac38fe4"
+Parent: "b0d8d4f6-3552-486b-b240-4bf3913a837f"
+Template: "b0d8d4f6-3552-486b-b240-4bf3913a837f"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Endpoints/Sitecore Item Model Repository Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: |
+    Sitecore.DataExchange.Providers.Sc.Converters.Endpoints.ItemModelRepositoryEndpointConverter, Sitecore.DataExchange.Providers.Sc
+    
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160413T133858Z

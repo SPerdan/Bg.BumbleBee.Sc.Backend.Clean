@@ -1,0 +1,18 @@
+﻿---
+ID: "10612fc9-4f61-4f25-bf1a-d17475c385b0"
+Parent: "54bec88d-a5f0-446f-8130-3717404a5e63"
+Template: "54bec88d-a5f0-446f-8130-3717404a5e63"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Pipeline Step Override Actions/Change Processor Pipeline Step Override Action/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.PipelineSteps.ChangeProcessorPipelineStepOverrideActionConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170707T134638Z

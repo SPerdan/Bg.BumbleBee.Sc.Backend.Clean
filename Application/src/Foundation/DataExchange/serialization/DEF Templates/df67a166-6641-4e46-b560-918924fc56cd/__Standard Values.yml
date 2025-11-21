@@ -1,0 +1,18 @@
+﻿---
+ID: "92fc3e6b-053d-4d5c-8b02-20ec29a120f4"
+Parent: "df67a166-6641-4e46-b560-918924fc56cd"
+Template: "df67a166-6641-4e46-b560-918924fc56cd"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Folders/Dynamics Endpoints Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160509T143446Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

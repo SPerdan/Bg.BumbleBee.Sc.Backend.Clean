@@ -1,0 +1,17 @@
+﻿---
+ID: "2f99d8ca-b913-4397-9f2d-38b5c55116cc"
+Parent: "f4243028-5ce9-4d11-8474-ff33b2f98cae"
+Template: "4b7c123d-0d43-4b25-a51e-2ec4c38ab11b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus/PhasePageMenu/Phase
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: Phase
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T072144Z

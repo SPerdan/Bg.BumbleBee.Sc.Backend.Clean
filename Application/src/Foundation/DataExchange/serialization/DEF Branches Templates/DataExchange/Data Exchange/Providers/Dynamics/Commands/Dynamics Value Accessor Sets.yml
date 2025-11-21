@@ -1,0 +1,25 @@
+﻿---
+ID: "b34e0979-7c5d-478a-953c-d2847f9bc9aa"
+Parent: "afe5c1f3-2630-488c-8905-33b7c43557f4"
+Template: "b2613cc1-a748-46a3-a0db-3774574bd339"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Commands/Dynamics Value Accessor Sets
+DB: master
+SharedFields:
+- ID: "854cc8f6-94ad-4521-a4b6-44ed8f794c98"
+  Hint: Command
+  Value: "dataExchange:createItemWithoutPromptingForNameCommand(settingsItem={B34E0979-7C5D-478A-953C-D2847F9BC9AA})"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T053645Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

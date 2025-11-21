@@ -1,0 +1,70 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Mvc
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+
+@model BG.Feature.PageContent.Models.AccordionModel
+
+@{
+    int i = 0;
+    var tabColor = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.BackgroundAndTextColorSettings.Fields.TabColor_FieldName, false);
+    var textColor = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.BackgroundAndTextColorSettings.Fields.TextColor_FieldName, false);
+
+}
+
+<div class="extended-accordion-component" sc-test="accordion">
+    <div class="mobile-accordion-component">
+        @if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            if (!Model.Tabs.Any())
+            {
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            }
+            else
+            {
+                foreach (var item in Model.Tabs)
+                {
+                    var idName = string.Format("section{0}", item.IdHashAsInt());
+                    <div class="mobile-accordion-item">
+                        <a href="#@idName" style="background-color:@tabColor ; color:@textColor " class="mobile-accordion-heading">
+                            <p>
+                                @Html.Sitecore().Field(Templates.Accordion.Fields.TabTitle.ToString(), item)
+                            </p>
+                        </a>
+                        <section id="@idName" class="mobile-accordion-content">
+                            <div class="inner">
+                                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                                @Html.Sitecore().DynamicPlaceholder("phAccordionTab", seed: item.IdHashAsInt())
+                                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+                            </div>
+                        </section>
+                    </div>
+                }
+            }
+        }
+        else
+        {
+            foreach (var item in Model.Tabs)
+            {
+                var idName = string.Format("section{0}", item.IdHashAsInt());
+                var isActive = Model.IsFirstTabActive && i.Equals(0) ? "active" : "";
+                <div class="mobile-accordion-item">
+                    <a href="#@idName" style="background-color:@tabColor ; color:@textColor " class="mobile-accordion-heading @isActive">
+                        <p>
+                            @Html.Sitecore().Field(Templates.Accordion.Fields.TabTitle.ToString(), item)
+                        </p>
+                    </a>
+                    <section id="@idName" class="mobile-accordion-content">
+                        <div class="inner">
+                            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                            @Html.Sitecore().DynamicPlaceholder("phAccordionTab", seed: item.IdHashAsInt())
+                            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+                        </div>
+                    </section>
+                </div>
+                i++;
+            }
+        }
+    </div>
+</div>

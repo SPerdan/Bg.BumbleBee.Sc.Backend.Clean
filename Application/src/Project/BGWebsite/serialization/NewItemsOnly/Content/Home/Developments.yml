@@ -1,0 +1,2908 @@
+﻿---
+ID: "5bd144ee-8d00-45e7-831c-9ef221986ac6"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "07419a67-d189-4180-a119-7750e50cfda4"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/developments
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1400
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{B501EA2E-48E7-46B3-9584-34C607EFDED6}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{C62D0CE4-BC09-499E-A72E-64DD034E80B1}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{0BCDF0D0-14DC-472F-BFCE-8143323B6C46}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="7A785E67111044F88FEE64D137F5347B"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}|{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="7EA7F74397EA43869292A248AF8F4486"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{A7F106E9-B4E3-4C65-89B1-9B1C05A35230}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="635A244C7E7A47D9927EA89295D897EF"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{B501EA2E-48E7-46B3-9584-34C607EFDED6}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240130T142804Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240130T142804Z
+  - Version: 2
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{B501EA2E-48E7-46B3-9584-34C607EFDED6}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{C62D0CE4-BC09-499E-A72E-64DD034E80B1}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{0BCDF0D0-14DC-472F-BFCE-8143323B6C46}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="7A785E67111044F88FEE64D137F5347B"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}|{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="7EA7F74397EA43869292A248AF8F4486"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{A7F106E9-B4E3-4C65-89B1-9B1C05A35230}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="635A244C7E7A47D9927EA89295D897EF"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{B501EA2E-48E7-46B3-9584-34C607EFDED6}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240130T145432Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240130T145432Z
+  - Version: 3
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240304T100201Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240304T100201Z
+  - Version: 4
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240304T100507Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240304T100507Z
+  - Version: 5
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240311T084215Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\GeorgeBoyce
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240311T084215Z
+  - Version: 6
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{B9240CF8-4217-4358-9C9E-4827FD7178B5}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{3C337202-5AD2-4DC6-9735-923E7308C8DA}-0" />
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="r[@uid='{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240917T060420Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20240917T060420Z
+  - Version: 7
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{00E4C620-E739-4939-B07E-0C2414D3A5EB}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{FEF2400F-455E-4690-812C-46200C8D85A0}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{7853F7A6-0261-4144-B500-EDC8631AE240}"
+              p:after="r[@uid='{00E4C620-E739-4939-B07E-0C2414D3A5EB}']"
+              s:ds="{BF75D8C4-1906-4E04-BF3A-0D10A9F7B9F7}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn2-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}"
+              p:after="r[@uid='{7853F7A6-0261-4144-B500-EDC8631AE240}']"
+              s:ds="{95AFF8BE-78B2-4BFE-B25E-70B5C59183E2}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn1-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}"
+              p:after="r[@uid='{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}']"
+              s:id="{44A9A980-6502-4FE5-B319-299ED2432906}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}"
+              p:after="r[@uid='{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}']"
+              s:ds="{B9240CF8-4217-4358-9C9E-4827FD7178B5}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{3C337202-5AD2-4DC6-9735-923E7308C8DA}-0" />
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="r[@uid='{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{7562AF45-1E19-4222-B84C-8A4F29BA2C25}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{7562AF45-1E19-4222-B84C-8A4F29BA2C25}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241021T144104Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20241021T144104Z
+  - Version: 8
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{00E4C620-E739-4939-B07E-0C2414D3A5EB}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{FEF2400F-455E-4690-812C-46200C8D85A0}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{7853F7A6-0261-4144-B500-EDC8631AE240}"
+              p:after="r[@uid='{00E4C620-E739-4939-B07E-0C2414D3A5EB}']"
+              s:ds="{BF75D8C4-1906-4E04-BF3A-0D10A9F7B9F7}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn2-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}"
+              p:after="r[@uid='{7853F7A6-0261-4144-B500-EDC8631AE240}']"
+              s:ds="{95AFF8BE-78B2-4BFE-B25E-70B5C59183E2}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn1-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}"
+              p:after="r[@uid='{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}']"
+              s:id="{44A9A980-6502-4FE5-B319-299ED2432906}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}"
+              p:after="r[@uid='{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}']"
+              s:ds="{B9240CF8-4217-4358-9C9E-4827FD7178B5}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{3C337202-5AD2-4DC6-9735-923E7308C8DA}-0" />
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="r[@uid='{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{7562AF45-1E19-4222-B84C-8A4F29BA2C25}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{7562AF45-1E19-4222-B84C-8A4F29BA2C25}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20241022T081707Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\MarkTillin
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20241022T081707Z
+  - Version: 9
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{00E4C620-E739-4939-B07E-0C2414D3A5EB}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{FEF2400F-455E-4690-812C-46200C8D85A0}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{7853F7A6-0261-4144-B500-EDC8631AE240}"
+              p:after="r[@uid='{00E4C620-E739-4939-B07E-0C2414D3A5EB}']"
+              s:ds="{BF75D8C4-1906-4E04-BF3A-0D10A9F7B9F7}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn2-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}"
+              p:after="r[@uid='{7853F7A6-0261-4144-B500-EDC8631AE240}']"
+              s:ds="{95AFF8BE-78B2-4BFE-B25E-70B5C59183E2}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn1-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}"
+              p:after="r[@uid='{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}']"
+              s:id="{44A9A980-6502-4FE5-B319-299ED2432906}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}"
+              p:after="r[@uid='{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}']"
+              s:ds="{B9240CF8-4217-4358-9C9E-4827FD7178B5}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{3C337202-5AD2-4DC6-9735-923E7308C8DA}-0" />
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="r[@uid='{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{7562AF45-1E19-4222-B84C-8A4F29BA2C25}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{7562AF45-1E19-4222-B84C-8A4F29BA2C25}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Developments
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250115T084532Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20250115T084532Z
+  - Version: 10
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{00E4C620-E739-4939-B07E-0C2414D3A5EB}"
+              p:after="p[@uid='{D7502030-BFC8-4871-85EB-AC825763245B}']"
+              s:ds="{FEF2400F-455E-4690-812C-46200C8D85A0}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{7853F7A6-0261-4144-B500-EDC8631AE240}"
+              p:after="r[@uid='{00E4C620-E739-4939-B07E-0C2414D3A5EB}']"
+              s:ds="{BF75D8C4-1906-4E04-BF3A-0D10A9F7B9F7}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn2-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}"
+              p:after="r[@uid='{7853F7A6-0261-4144-B500-EDC8631AE240}']"
+              s:ds="{95AFF8BE-78B2-4BFE-B25E-70B5C59183E2}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0/phColumn1-{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}-0" />
+            <r
+              uid="{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}"
+              p:after="r[@uid='{4E637BD7-9B6A-4BD1-B150-2D56D2C232F1}']"
+              s:id="{44A9A980-6502-4FE5-B319-299ED2432906}"
+              s:ph="/phMain/phCentered-{7562AF45-1E19-4222-B84C-8A4F29BA2C25}-0" />
+            <r
+              uid="{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}"
+              p:after="r[@uid='{3FD0CADA-D8A9-467D-B159-CDA8B2BBFAF5}']"
+              s:ds="{B9240CF8-4217-4358-9C9E-4827FD7178B5}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{3C337202-5AD2-4DC6-9735-923E7308C8DA}-0" />
+            <r
+              uid="{58B229D2-8535-45A2-82A8-536B6E14CDD4}"
+              p:after="r[@uid='{1FCA8E1C-F846-4799-9481-9AEA0AA24EDF}']"
+              s:ds="{D3227702-017C-41CB-888B-7682C9E45297}"
+              s:id="{EA106A1B-59BC-4ECF-B81A-8A51BB2E8286}"
+              s:ph="/phMain/phDevelopmentsSearchBar" />
+            <r
+              uid="{84860AE4-C7D4-4408-9F22-D45C13A9817D}"
+              p:after="r[@uid='{58B229D2-8535-45A2-82A8-536B6E14CDD4}']"
+              s:ds="{1D653416-45D5-4A2F-B24C-D7261EFF4603}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}-0" />
+            <r
+              uid="{DE8584BB-EFE8-4A0A-8620-625831819D9B}"
+              p:after="r[@uid='{84860AE4-C7D4-4408-9F22-D45C13A9817D}']"
+              s:ds="{5C263CB0-E99B-42C6-AF95-81E294466E32}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn3-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{DC852CED-71A3-4F41-9244-0AC7D3B84F65}"
+              p:after="r[@uid='{DE8584BB-EFE8-4A0A-8620-625831819D9B}']"
+              s:ds="{C2402BEA-AFDD-48E3-8C37-7AD9248C0E37}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn2-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{9E353146-7DC2-401A-86E5-37D45F54A57C}"
+              p:after="r[@uid='{DC852CED-71A3-4F41-9244-0AC7D3B84F65}']"
+              s:ds="{C50B45B5-F050-4DF2-BD5D-957888E054AC}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0/phColumn1-{1454782F-A6D7-4F03-B9EC-FA4F3819D616}-0" />
+            <r
+              uid="{1454782F-A6D7-4F03-B9EC-FA4F3819D616}"
+              p:after="r[@uid='{9E353146-7DC2-401A-86E5-37D45F54A57C}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}-0" />
+            <r
+              uid="{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}"
+              p:after="r[@uid='{1454782F-A6D7-4F03-B9EC-FA4F3819D616}']"
+              s:ds="{E9DEE1C9-27C8-4BAE-B191-37D619583476}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn3-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{E32E204D-FD31-448E-B623-AF45FD12A948}"
+              p:after="r[@uid='{8F146561-D34A-4F7C-94EB-89DC3A95CBE4}']"
+              s:ds="{6CA85196-0B89-4190-95C4-74FBCC2E9B2F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn2-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}"
+              p:after="r[@uid='{E32E204D-FD31-448E-B623-AF45FD12A948}']"
+              s:ds="{A81CE3C2-7B1F-4EA6-8736-4E449A6AA584}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:par="Alignment=%7b5F7824A6-9BE2-4893-966F-FA7BD9EDEED5%7d&amp;LinkMenuItem"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0/phColumn1-{8958A86D-0E55-4959-A3D4-55AFD52564DD}-0" />
+            <r
+              uid="{8958A86D-0E55-4959-A3D4-55AFD52564DD}"
+              p:after="r[@uid='{A6AE26B4-68AD-469D-B52B-D6F68134FE2B}']"
+              s:id="{2E603C58-E640-4B81-AC1B-24E82E62DDF7}"
+              s:ph="/phMain/phCentered-{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}-0" />
+            <r
+              uid="{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}"
+              p:after="r[@uid='{8958A86D-0E55-4959-A3D4-55AFD52564DD}']"
+              s:ds="{2BBCBCCD-3F03-410E-9516-5203FB8E268D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn2-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{DF105195-0802-4A11-91FB-31C2AE8BC7A9}"
+              p:after="r[@uid='{8B318226-A5BA-4C59-AFD3-B1B0D3D6EA8A}']"
+              s:ds="{8195065B-D108-4EC5-B2BD-2CCCECB9EB73}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0/phColumn1-{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}-0" />
+            <r
+              uid="{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}"
+              p:after="r[@uid='{DF105195-0802-4A11-91FB-31C2AE8BC7A9}']"
+              s:ds="{ED7079A2-43E4-4188-A66C-09385B848D5E}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn4-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{D488A2FD-EA9C-4D90-9869-58F7F186034F}"
+              p:after="r[@uid='{1AD2213D-1AEF-4618-9D7B-AA5C4D0FDCA8}']"
+              s:ds="{9A314335-F7C1-4200-A201-4B4D83E0817D}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn3-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}"
+              p:after="r[@uid='{D488A2FD-EA9C-4D90-9869-58F7F186034F}']"
+              s:ds="{790FDB74-4D4D-4395-ABBD-D143AF0C69DE}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn2-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}"
+              p:after="r[@uid='{B880186B-8654-4E65-ADC7-CD3AD0DB7FC5}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{34A8C087-3635-464B-AF63-1422D9182EB1}-0" />
+            <r
+              uid="{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}"
+              p:after="r[@uid='{C1AA7FC3-938F-4FCF-9078-1C01CE65A1B9}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0" />
+            <r
+              uid="{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}"
+              p:after="r[@uid='{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}']"
+              s:ds="{1587C189-3872-4258-AEBD-B96B5BCEB74C}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{8A1374C6-A013-47A5-88B4-D16309180317}-0/phColumn1-{5CB6E43D-2BC3-419D-9D0B-4626A58302BC}-0" />
+            <r
+              uid="{84487115-A5C2-449A-ACB3-1FD4A9C9904D}"
+              p:after="r[@uid='{EEFE2847-BDAD-490B-835D-2C22CFC19BC8}']"
+              s:ds="{FA49E707-01E4-42BB-B218-9F6B3D2D1608}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn4-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}"
+              p:after="r[@uid='{84487115-A5C2-449A-ACB3-1FD4A9C9904D}']"
+              s:ds="{AC83B110-F5CC-4DDA-8E9E-BC5A791CA679}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn3-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{AABED5EE-97A6-4001-8A8F-E500435D4E6B}"
+              p:after="r[@uid='{E2BE5742-C5D0-4CA4-A3B8-EDD6F9C8C3F2}']"
+              s:ds="{85C75F8E-894C-4084-8B3B-EBE6988E2CA8}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn2-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}"
+              p:after="r[@uid='{AABED5EE-97A6-4001-8A8F-E500435D4E6B}']"
+              s:ds="{04DB2945-6804-4AD9-8E35-B0A5E1683D1F}"
+              s:id="{CD6D2FEB-60B2-4AA7-8CC0-EA43A7BE3678}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0/phColumn1-{1983F87A-9606-471A-B7C1-3FB171F8FC34}-0" />
+            <r
+              uid="{1983F87A-9606-471A-B7C1-3FB171F8FC34}"
+              p:after="r[@uid='{F5BD0DC1-C325-492E-BF45-541D7D1B07F8}']"
+              s:id="{C18215D4-0925-458E-A4F6-87800510D054}"
+              s:ph="/phMain/phCentered-{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}-0" />
+            <r
+              uid="{F1F3D1FE-2A56-4825-A06C-660C6DE46E0B}"
+              p:after="r[@uid='{1983F87A-9606-471A-B7C1-3FB171F8FC34}']"
+              s:ds="{91B42776-7868-42B0-9671-79FC09808D91}"
+              s:id="{9A20DED6-789D-4F36-91A5-999FF41166E4}"
+              s:ph="/phMain/phCentered-{8573105D-859F-4F1A-8FF3-0515A27ADFC8}-0" />
+            <r
+              uid="{827F2304-BF7D-4E72-AF95-5C4D89072D6F}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds="{B57E5C30-69F3-4D63-AFC3-77323F8BD9DF}"
+              s:id="{7530B9D8-E424-4204-8F47-FC5506D180C4}"
+              s:ph="phMain">
+              <rls>
+                <ruleset>
+                  <rule
+                    uid="{99DBEE2B-F9A6-4ED0-9AB7-7EC5866FC528}"
+                    s:name="Mobile Header">
+                    <conditions>
+                      <condition
+                        uid="F81D2D5848F44023B3F3B87BEB1150A5"
+                        s:id="{F563E8D0-1D8A-4744-BD90-3C8D7E483884}"
+                        s:Value="{A5D3DE24-ECDF-462D-A30E-4CBF585E74E5}|{15FB4B13-691C-4BBD-8904-6CEC99CA18C4}|{B6C812AD-AF28-479A-ADFE-310BB46BF009}|{48CB8908-4E63-40C4-84AF-14E86E0CAFE1}" />
+                    </conditions>
+                    <actions>
+                      <action
+                        uid="6E36C25DBE7248ADA97C420EE6D2789E"
+                        s:id="{0F3C6BEC-E56B-4875-93D7-2846A75881D2}"
+                        s:DataSource="{37B7F6D5-BEB7-4307-8782-EFBC7E165C8D}" />
+                    </actions>
+                  </rule>
+                  <rule
+                    uid="{00000000-0000-0000-0000-000000000000}"
+                    s:name="Default">
+                    <conditions>
+                      <condition
+                        uid="90FE4EEDB9AC4F3091472E1DB9FA424A"
+                        s:id="{4888ABBB-F17D-4485-B14B-842413F88732}" />
+                    </conditions>
+                    <actions />
+                  </rule>
+                </ruleset>
+              </rls>
+            </r>
+            <r
+              uid="{3C337202-5AD2-4DC6-9735-923E7308C8DA}"
+              p:after="r[@uid='{827F2304-BF7D-4E72-AF95-5C4D89072D6F}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8573105D-859F-4F1A-8FF3-0515A27ADFC8}"
+              p:after="r[@uid='{3C337202-5AD2-4DC6-9735-923E7308C8DA}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}"
+              p:after="r[@uid='{8573105D-859F-4F1A-8FF3-0515A27ADFC8}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{8A1374C6-A013-47A5-88B4-D16309180317}"
+              p:after="r[@uid='{B6715CD5-2A55-4E96-A62C-CD59D2E438F5}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{34A8C087-3635-464B-AF63-1422D9182EB1}"
+              p:after="r[@uid='{8A1374C6-A013-47A5-88B4-D16309180317}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{7562AF45-1E19-4222-B84C-8A4F29BA2C25}"
+              p:after="r[@uid='{34A8C087-3635-464B-AF63-1422D9182EB1}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}"
+              p:after="r[@uid='{7562AF45-1E19-4222-B84C-8A4F29BA2C25}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{9E2EB883-18CF-4051-83F4-AFC87B679710}"
+              p:after="r[@uid='{4AEFB34E-67E5-446A-AAD2-7FEEE883F283}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}"
+              p:after="r[@uid='{9E2EB883-18CF-4051-83F4-AFC87B679710}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+            <r
+              uid="{BE4B7F75-18B2-4BF1-B1EF-3995DA2C441B}"
+              p:after="r[@uid='{D3AA17FF-8D23-4A68-9656-3D2B50D3B966}']"
+              s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Locations
+    - ID: "1d3ba1eb-f08e-4b6c-ab80-8f1429ed5eb2"
+      Hint: Submenu Card Link 1
+      Value: |
+        <link id="{A3B11FAC-137E-4895-8A23-37C0D32C4510}" querystring="" target="" text="Read more" anchor="" title="Read more about our Forthcoming Developments" class="" url="/BGTenant/GroupWebsite/Home/developments/Forthcoming" linktype="internal" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250115T085007Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "49cd4efb-d341-4c19-b02d-610f1b8cfabf"
+      Hint: Submenu Card Image 1
+      Value: |
+        <image mediaid="{AC51999B-9E1B-4854-8F8B-3EFA86956516}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\AlexDoamo
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "6e391bb2-590a-4c07-81c3-678dc3e309f3"
+      Hint: Description
+      Value: Explore stunning new build homes and apartments in fantastic city and countryside locations across the UK. Find new developments near you.
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Our New Homes and Developments for Sale
+    - ID: "c68bbff6-636b-4cf6-ace9-76c3537cad33"
+      Hint: OGTitle
+      Value: New Homes and Developments For Sale | Berkeley Group
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20250115T085007Z

@@ -1,0 +1,23 @@
+﻿---
+ID: "f1b43a2d-7d4c-4ce9-af8d-d74d8ccb3da5"
+Parent: "8b199cae-7c00-4cc0-b6e6-13ba954a25bb"
+Template: "8b199cae-7c00-4cc0-b6e6-13ba954a25bb"
+Path: /sitecore/templates/Feature/PageContent/PropertyStraplineSitePlotCodeFolder/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{ED065703-461B-4F9B-B9B5-FE30A04013E2}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240806T082154Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

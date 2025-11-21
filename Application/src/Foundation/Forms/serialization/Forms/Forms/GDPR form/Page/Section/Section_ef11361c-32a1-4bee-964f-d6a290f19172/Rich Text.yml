@@ -1,0 +1,35 @@
+﻿---
+ID: "eb025863-04c5-4eae-8c48-b47422ed244d"
+Parent: "ef11361c-32a1-4bee-964f-d6a290f19172"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/Forms/GDPR form/Page/Section/Section/Rich Text
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{05CA0543-8E65-4964-98D4-FFC435B144EC}"
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: |
+    <div><p>If you wish to unsubscribe and not receive any news, offers and the latest properties by any of the above please do not tick any boxes and click update preferences below.</p><p>We always treat your personal details with the utmost care.</p></div><div>
+    <p>It is really important to us that you know exactly how we look after your personal information and what we will use it for.
+    For further information please read our <a href="/privacy-policy" rel="noopener noreferrer" title="Privacy Policy (opens in a new window)" target="_blank">Privacy Policy</a> and our website <a href="/legal" rel="noopener noreferrer" title="Terms and Conditions (opens in a new window)" target="_blank">Terms and Conditions</a>.</p>
+    </div>
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: C7C438ED65CC4CCFBD19476A239F529A
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210706T083538Z

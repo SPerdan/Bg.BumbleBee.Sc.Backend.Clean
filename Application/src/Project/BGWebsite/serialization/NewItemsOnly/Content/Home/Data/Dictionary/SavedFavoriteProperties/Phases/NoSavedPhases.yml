@@ -1,0 +1,22 @@
+﻿---
+ID: "1bd38baf-0d8a-402c-b8a0-16ef529496b3"
+Parent: "126b7c9c-e6eb-46c3-bd06-0114d12cb564"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/SavedFavoriteProperties/Phases/NoSavedPhases
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: NoSavedPhases
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: You have not saved any Phases
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201214T174006Z

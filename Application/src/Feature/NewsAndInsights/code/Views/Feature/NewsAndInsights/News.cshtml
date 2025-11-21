@@ -1,0 +1,62 @@
+﻿@using BG.Feature.NewsAndInsights
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+
+@model System.String
+
+@{
+    var noOfItemsPerPage = string.IsNullOrWhiteSpace(RenderingParametersHelper.GetValue(Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName)) ? Constants.CodeSettings.DefaultNoOfArticlesPerPage : RenderingParametersHelper.GetValue(Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName);
+}
+
+<div sc-test="news-component" class="news-component">
+        <div class="container-alignment container-alignment--spread">
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+            @Html.Sitecore().Placeholder("phPageTitle")
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+            @Html.Sitecore().Placeholder("phRssFeed")
+            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+        </div>
+        <input type="hidden" class="redirect-page" value="@Model">
+        <input type="hidden" class="search-results-no-matches" value="@DictionaryHelper.Dictionary("/NewsNoMatches", "Sorry, no matching news articles were found.")">
+        <input type="hidden" class="search-placeholder" value="@DictionaryHelper.Dictionary("/SearchNews", "Search News")">
+        <input type="hidden" class="page-number" value=" @noOfItemsPerPage">
+        <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+        <input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+
+        <div class="news-article--filters">
+            <form id="news-filter--form">
+                <div class="grid">
+                    <div class="col col-3 col-lg">
+                        <div class="form-group">
+                            <select class="form-field news-article--filter" id="news-filter--brands"></select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                    <div class="col col-3 col-lg">
+                        <div class="form-group">
+                            <select class="form-field news-article--filter" id="news-filter--categories"></select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                    <div class="col col-3 col-lg">
+                        <div class="form-group">
+                            <select class="form-field news-article--filter" id="news-filter--types"></select>
+                            <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                    <div class="col col-3 col-lg">
+                        <div class="form-group form-group-icon--right">
+                            <label for="news-filter--search"></label>
+                            <input type="text" class="form-field" id="news-filter--search"  autocomplete="off">
+                            <i class="icon-search" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="news-article-component extended @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper")" id="list-card-component"></div>
+        <ul class="pagination--default" id="pagination-wrapper"></ul>
+    </div>

@@ -1,0 +1,25 @@
+﻿---
+ID: "6f16679b-e923-4740-976c-3d7fbdb9e6e6"
+Parent: "17fee51b-b4bc-4618-9159-b439de8f1b80"
+Template: "70244923-fa84-477c-8cbd-62f39642c42b"
+Path: /sitecore/system/Tasks/Berkeley Schedules/Cleanup Database/Cleanup Dev and Phases
+DB: master
+SharedFields:
+- ID: "50be51f8-746d-4dc2-9c3b-b14abc5ce9b7"
+  Hint: Schedule
+  Value: "20200101|99990101|1|23:59:59"
+- ID: "62e64dbb-0a39-4dd7-ba05-7bd08c5404e0"
+  Hint: Command
+  Value: "{62F4BDCE-001B-4E12-91FA-04167CB850E5}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210223T132332Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

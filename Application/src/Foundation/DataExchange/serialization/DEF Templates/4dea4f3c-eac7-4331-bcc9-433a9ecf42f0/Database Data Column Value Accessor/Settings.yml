@@ -1,0 +1,18 @@
+﻿---
+ID: "2a03bd51-3cd3-45ea-839a-2b57315ffae3"
+Parent: "13303c94-a0c4-453d-9bb0-695be0ad65b4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Data Access/Value Accessors/Database Data Column Value Accessor/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170902T165811Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

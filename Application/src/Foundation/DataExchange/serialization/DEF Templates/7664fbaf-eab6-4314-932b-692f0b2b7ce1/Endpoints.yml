@@ -1,0 +1,14 @@
+﻿---
+ID: "a33fa9a2-e66a-4b82-82cf-eed5df3f13d5"
+Parent: "7664fbaf-eab6-4314-932b-692f0b2b7ce1"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Submit Marketing Definition Pipeline Step/Endpoints
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170328T132835Z

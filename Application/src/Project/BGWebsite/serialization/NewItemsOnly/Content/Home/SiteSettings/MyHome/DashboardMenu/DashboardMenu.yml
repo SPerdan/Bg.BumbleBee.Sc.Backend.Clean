@@ -1,0 +1,28 @@
+﻿---
+ID: "37c0c374-8ea8-4650-9664-9c7235a6e4e6"
+Parent: "241abfb5-8ae0-4f3f-84cf-a2a3a3aa2b29"
+Template: "2dc6c15c-7f13-4f20-abd9-fb296ab6eeea"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHome/DashboardMenu/DashboardMenu
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T130753Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "d41cee6e-1438-474e-939b-a64187436e84"
+      Hint: Menu Items
+      Type: Multilist
+      Value: |
+        {7F36AB52-D880-4760-8547-E75C3467AAE4}
+        {A6D6F3FD-3EE2-4239-9F73-51B08393442B}
+        {42DF5400-5DAD-444C-BB20-32E1D96084D8}
+        {9F7DDE25-B8AD-4DA6-A83B-DCA22BCB9B09}
+        {6A802B8A-DC4E-482B-B84C-8907BA1D64DF}
+        {EE78E376-8995-4DF4-845C-44B7DC7257C1}

@@ -1,0 +1,18 @@
+﻿---
+ID: "02bd7f6e-08bd-4c34-b440-d3d515bc364f"
+Parent: "55ed5437-a4f8-4f1c-972b-5027a5b242ef"
+Template: "55ba870a-fcd3-46d3-866c-1ba9610900af"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/SiteSettings/GlobalSettings/SiteLogo/SiteLogo
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210222T152031Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

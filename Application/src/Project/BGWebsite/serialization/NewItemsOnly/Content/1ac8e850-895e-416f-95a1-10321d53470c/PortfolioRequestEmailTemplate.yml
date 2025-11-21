@@ -1,0 +1,194 @@
+﻿---
+ID: "d3e4a2a2-a2a3-4ed1-b0cd-dc82f7c907b3"
+Parent: "1ac8e850-895e-416f-95a1-10321d53470c"
+Template: "1217cef9-ce65-49f6-a5ca-4681f1c9ea78"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/PortfolioRequestFormEmailTemplate/PortfolioRequestEmailTemplate
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ba9546b-c737-47b1-9d13-f7cb5ddde654"
+      Hint: DefaultEmailTo
+      Value: bgcreative@berkeleygroup.co.uk
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240109T164133Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        This is the error message template
+        
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <title>Onboarding</title>
+        <style type="text/css">
+            body {
+            margin: 0;
+            }
+            a {
+            text-decoration: none;
+            }
+            a:hover {
+            text-decoration: underline;
+            }
+        </style>
+        <table style="font-family:Arial, 'Sans-Serif';" width="600" cellspacing="0" cellpadding="0" align="center">
+            <tbody>
+                <tr>
+                    <td valign="top">
+                    <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px;" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td>
+                                A customer has requested a portfolio the Berkeley Group Portal:
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                <span style="font-weight: bold;">Customer Details</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                <table style="font-family:Arial, 'Sans-Serif'; font-size: 16px;" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td valign="top">Name:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{Title}} {{FirstName}} {{LastName}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Address:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{FirstAddressLine}}{{SecondAddressLine}}{{Town}}{{County}}{{Postcode}}{{Country}}</td>
+                                        </tr>                                
+                                        <tr>
+                                            <td valign="top">Email Address:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top"><a style="color: #0070c1;" href="mailto:{{CustomerEmailAddressMailTo}}">{{EmailAddress}}</a></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="font-size: 1px; line-height: 1px; height: 5px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Phone Number:</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{CustomerPhoneNumber}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td valign="top">Type (PDF/Download):</td>
+                                            <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                            </td>
+                                            <td valign="top">{{PortfolioType}}</td>
+                                        </tr>                                
+                                        <tr>
+                                            <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                            <span style="font-weight: bold;">Marketing Preferences</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                            The customer has updated their marketing preferences with the options below:
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>&bull; Email - {{ContactByEmailValue}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td>&bull; Telephone - {{ContactByPhoneValue}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td>&bull; Post - {{ContactByPostValue}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td>&bull; Text Message - {{ContactByTextValue}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                            <table style="font-size: 16px;" cellspacing="0" cellpadding="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td valign="top"><span style="font-weight: bold;">Tracking detail stored for the user:</span></td>
+                                                        <td style="font-size: 1px; line-height: 1px; width: 10px;" valign="top"><br />
+                                                        </td>
+                                                        <td valign="top">{{TrackingDetails}}</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-size: 1px; line-height: 1px; height: 25px;" valign="top"><br />
+                                            </td>
+                                        </tr>            
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 1px; line-height: 1px; height: 50px;" valign="top"><br />
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: "digital-emails@berkeleygroup.co.uk"
+    - ID: "e6556784-c0d7-4cd9-9348-fb1fd77995a5"
+      Hint: NoTrackingDetails
+      Value: No tracking detail captured
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Portfolio Request from the Berkeley Group Portal
+    - ID: "f65cf754-f7e1-44b8-a01d-1473af149c30"
+      Hint: BCC
+      Value: admin.bcc@berkeleygroup.co.uk
+    - ID: "fbb26870-40c2-41e8-8da9-5afb88fda868"
+      Hint: To
+      Value: 

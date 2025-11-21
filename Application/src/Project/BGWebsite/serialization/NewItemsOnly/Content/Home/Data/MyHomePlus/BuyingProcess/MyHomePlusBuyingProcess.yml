@@ -1,0 +1,45 @@
+﻿---
+ID: "9a8fa809-04f6-4287-85d7-b4ecfe48ce42"
+Parent: "c9299edc-fe13-4539-9322-3ca552149e86"
+Template: "78551e40-8cfa-4232-9ba2-75dc03516b9b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/BuyingProcess/MyHomePlusBuyingProcess
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "11561824-782b-4493-96fa-8adfec139f3d"
+      Hint: Select Items
+      Type: Multilist
+      Value: |
+        {CAB2E5A8-D6B1-4527-B093-65CAD598AD97}
+        {0032FBB6-4095-4412-A78C-51A06DD57834}
+        {FC846ADD-6AF1-4878-BE67-04937A1A7A65}
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T125536Z
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: The Buying Process
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "11561824-782b-4493-96fa-8adfec139f3d"
+      Hint: Select Items
+      Type: Multilist
+      Value: |
+        {CAB2E5A8-D6B1-4527-B093-65CAD598AD97}
+        {0032FBB6-4095-4412-A78C-51A06DD57834}
+        {FC846ADD-6AF1-4878-BE67-04937A1A7A65}
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210519T104147Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "62d54e62-1d97-4389-a27f-80fb17be44f3"
+      Hint: Title
+      Value: 购买流程

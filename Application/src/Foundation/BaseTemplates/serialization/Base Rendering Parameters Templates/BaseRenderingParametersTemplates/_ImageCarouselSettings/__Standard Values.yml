@@ -1,0 +1,14 @@
+﻿---
+ID: "82aaa885-b2e2-4fd2-8883-590725224b7f"
+Parent: "a1b26fa8-a2f8-4fd1-a86c-e26c20f9412c"
+Template: "a1b26fa8-a2f8-4fd1-a86c-e26c20f9412c"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ImageCarouselSettings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200227T140954Z

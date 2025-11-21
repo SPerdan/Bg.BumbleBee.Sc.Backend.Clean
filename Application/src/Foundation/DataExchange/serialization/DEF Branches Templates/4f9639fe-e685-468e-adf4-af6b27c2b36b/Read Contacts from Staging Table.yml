@@ -1,0 +1,42 @@
+﻿---
+ID: "1e4ead99-7ab6-450f-9143-040073d9e0cf"
+Parent: "4f9639fe-e685-468e-adf4-af6b27c2b36b"
+Template: "32d4ab47-5f81-4ff8-b963-66e0e12d4d2c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Read Contacts from Staging Table
+DB: master
+SharedFields:
+- ID: "39ffa253-bdc7-4026-a9e7-df48cc2f1876"
+  Hint: FilterExpression
+  Value: 
+- ID: "49952aa7-6200-4ace-a42f-3949de2a5a23"
+  Hint: Table
+  Value: "{B6453E8F-7094-4092-9DBF-637CD47474BA}"
+- ID: "5ce88f0f-f19a-4e4c-8dee-47711468980a"
+  Hint: EndpointFrom
+  Value: "{46446607-ED44-44F9-B281-F633527E5B18}"
+- ID: "80d53de3-0c92-4df7-9a2f-4916cae99bdd"
+  Hint: FieldsToRead
+  Type: Treelist
+  Value: "{A816E74A-693B-4AD4-B341-C9CD6008CB52}"
+- ID: "9dbabbda-5cc0-4623-ac13-e6c540008bcf"
+  Hint: ReadAllFields
+  Type: Checkbox
+  Value: 0
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 750
+- ID: "bd4056ea-da68-44dc-aab3-a8fb642119b3"
+  Hint: Distinct
+  Type: Checkbox
+  Value: 1
+- ID: "dbdceed6-3467-4f87-96a8-1ba6fe098a7c"
+  Hint: DynamicValueLocation
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171017T101244Z

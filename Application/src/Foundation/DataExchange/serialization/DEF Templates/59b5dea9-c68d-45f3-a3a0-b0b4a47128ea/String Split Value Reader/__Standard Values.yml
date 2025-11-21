@@ -1,0 +1,18 @@
+﻿---
+ID: "f7b72005-e3eb-4bd5-809c-e16c0a47596e"
+Parent: "9ad54363-326c-4ea4-aba0-2d57aa945265"
+Template: "9ad54363-326c-4ea4-aba0-2d57aa945265"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/String Split Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.StringSplitValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170925T133332Z

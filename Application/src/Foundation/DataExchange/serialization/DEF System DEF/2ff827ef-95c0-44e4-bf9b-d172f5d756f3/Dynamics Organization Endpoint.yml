@@ -1,0 +1,22 @@
+﻿---
+ID: "8bae29af-a0eb-43fa-9739-6216f9c91f8d"
+Parent: "2ff827ef-95c0-44e4-bf9b-d172f5d756f3"
+Template: "a4acac4e-dc2f-4d7d-874e-25a2c1bbb98b"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Endpoints/Providers/Dynamics/Dynamics Organization Endpoint
+DB: master
+SharedFields:
+- ID: "500e0aad-2824-41f3-a67d-eed36f4c9e11"
+  Hint: ConnectionStringName
+  Value: dynamicscrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125248Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

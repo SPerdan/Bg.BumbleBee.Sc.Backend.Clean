@@ -1,0 +1,18 @@
+﻿---
+ID: "c68ee15e-2a84-48cf-ac15-d5b26ca06bf4"
+Parent: "8471c3ff-650d-4964-be13-42eb8cfcc6f3"
+Template: "87f0f8ba-9eab-4dbb-b474-4fc9c2cddd0b"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/SiteSettings/NavigationSettings/FooterSettings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210223T091806Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "98a00be2-f397-4c30-83c6-62e673b9faa8"
+Parent: "4e2d617c-b661-4cbd-9538-0d80d4151429"
+Template: "22bb4ef8-e7a9-478f-b4e6-8498343793fc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Filter Expressions/Event Filter Expressions
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171121T082603Z

@@ -1,0 +1,30 @@
+﻿---
+ID: "85449a3e-8271-427c-af6a-5506cb28c7e7"
+Parent: "60c7810f-a6ba-4e88-be52-f1ef631bdd4d"
+Template: "77d68b68-1979-4765-88f9-9a98aff0f7f3"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/SpamControls/FieldTypesToControl/FieldTypesSpamControlled
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251001T074735Z
+    - ID: "a5cf5fec-1f34-44bc-8cb9-178af958323f"
+      Hint: FormFieldsToCheck
+      Type: Multilist with Search
+      Value: |
+        {983BFA5F-C6B6-4AEE-A3BB-46B95D52E7DF}
+        {05CA0543-8E65-4964-98D4-FFC435B144EC}
+        {4EE89EA7-CEFE-4C8E-8532-467EF64591FC}
+        {A296A1C1-0DA0-4493-A92E-B8191F43AEC6}
+        {5B153FC0-FC3F-474F-8CB8-233FB1BEF292}
+        {04C39CAC-8976-4910-BE0D-879ED3368429}
+        {DF74F55B-47E6-4D1C-92F8-B0D46A7B2704}
+        {886ADEC1-ABF8-40E1-9926-D9189C4E8E1B}
+        {0908030B-4564-42EA-A6FA-C7A5A2D921A8}
+        {FC18F915-EAC6-460A-8777-6E1376A9EA09}
+        {84F6A2A4-3CFA-41E1-A251-283649B0E47D}
+        {D8386D04-C1E3-4CD3-9227-9E9F86EF3C88}

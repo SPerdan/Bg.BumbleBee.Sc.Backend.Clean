@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<sitecore>
+<phrase key="Access to your applications and resources, even when you are offline" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>オフラインの場合でもアプリケーションおよびリソースにアクセスします。</ja>
+  </phrase>
+<phrase key="Application Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>アプリケーション アクセス</ja>
+  </phrase>
+<phrase key="Click {0}here{1} to return to the {2} application." source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>{2} アプリケーションに戻るには {0}ここ{1} をクリック</ja>
+  </phrase>
+<phrase key="Enter password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>パスワードを入力</ja>
+  </phrase>
+<phrase key="Enter user name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>ユーザー名を入力</ja>
+  </phrase>
+<phrase key="Forgot your password?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>パスワードをお忘れですか？</ja>
+  </phrase>
+<phrase key="Invalid selection" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>無効な選択</ja>
+  </phrase>
+<phrase key="Invalid username or password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>無効なユーザー名またはパスワード</ja>
+  </phrase>
+<phrase key="is requesting your permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>権限が必要です。</ja>
+  </phrase>
+<phrase key="Log in" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>ログイン</ja>
+  </phrase>
+<phrase key="Log out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>ログアウト</ja>
+  </phrase>
+<phrase key="No, Do Not Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>いいえ、許可しません。</ja>
+  </phrase>
+<phrase key="Offline Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>オフライン アクセス</ja>
+  </phrase>
+<phrase key="Password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>パスワード</ja>
+  </phrase>
+<phrase key="Personal Information" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>個人情報</ja>
+  </phrase>
+<phrase key="Remember me" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>パスワードを保存</ja>
+  </phrase>
+<phrase key="Remember My Decision" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>決定を保存</ja>
+  </phrase>
+<phrase key="Request Id" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>リクエストID</ja>
+  </phrase>
+<phrase key="required" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>必須</ja>
+  </phrase>
+<phrase key="Sorry, there was an error" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>申し訳ありません。エラーが発生しました。</ja>
+  </phrase>
+<phrase key="The {0} field is required." source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja> {0} フィールドは必須です。</ja>
+  </phrase>
+<phrase key="There are no login schemes configured for this client." source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>このクライアント用に設定されたログイン スキーマはありません。</ja>
+  </phrase>
+<phrase key="Uncheck the permissions you do not wish to grant." source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>付与したくない権限のチェックを外します。</ja>
+  </phrase>
+<phrase key="User Name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>ユーザー名</ja>
+  </phrase>
+<phrase key="Would you like to logout of Sitecore Identity?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>Sitecore Identity からログアウトしますか？</ja>
+  </phrase>
+<phrase key="Yes" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>はい</ja>
+  </phrase>
+<phrase key="Yes, Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>はい、許可します。</ja>
+  </phrase>
+<phrase key="You are now logged out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>ログアウトしました。</ja>
+  </phrase>
+<phrase key="You must pick at least one permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <ja>権限を最低一つ選択してください。</ja>
+  </phrase>
+</sitecore>

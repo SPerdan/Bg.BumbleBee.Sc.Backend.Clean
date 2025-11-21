@@ -1,0 +1,25 @@
+﻿---
+ID: "1b668a34-5f50-4f94-99dd-1600c1f1f4df"
+Parent: "9609bb8b-0e12-479f-82a3-cc7f9752a0b1"
+Template: "9609bb8b-0e12-479f-82a3-cc7f9752a0b1"
+Path: /sitecore/templates/Feature/PageContent/TravelTimelineItems/TravelTimelineCardsFolder/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {CD2835BC-AB3E-4DF9-B9D8-8E07CF4B4BFC}
+    {9609BB8B-0E12-479F-82A3-CC7F9752A0B1}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230403T103336Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

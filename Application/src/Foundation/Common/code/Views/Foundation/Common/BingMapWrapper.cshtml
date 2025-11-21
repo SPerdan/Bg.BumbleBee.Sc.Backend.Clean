@@ -1,0 +1,29 @@
+﻿@using BG.Foundation.Common
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using Sitecore.Data.Items;
+
+@model Sitecore.Data.Items.Item
+
+<div id="map">
+    <div class="bing-down-wrapper">
+        <div class="map-not-shown">
+            <div class="map-not-shown-content">
+                @{
+                    if (Model != null && Model.Fields[Templates.BingApiDown.Fields.ApiDownImage] != null)
+                    {
+                        ImageField apiDownImage = Model.Fields[Templates.BingApiDown.Fields.ApiDownImage];
+                        <img src="@MediaItemHelper.GetMediaUrl(apiDownImage.MediaItem)" alt="@apiDownImage.Alt">
+                    }
+                }
+
+                @if (Model != null)
+                {
+                    @Html.Sitecore().Field(Templates.BingApiDown.Fields.ApiDownMessage.ToString(), Model)
+                }
+            </div>
+        </div>
+    </div>
+</div>
+

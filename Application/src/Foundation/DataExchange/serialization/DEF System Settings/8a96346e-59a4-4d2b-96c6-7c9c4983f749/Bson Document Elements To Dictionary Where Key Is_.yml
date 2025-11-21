@@ -1,0 +1,22 @@
+﻿---
+ID: "ed24cc93-733e-4362-a77a-5407b26badfd"
+Parent: "8a96346e-59a4-4d2b-96c6-7c9c4983f749"
+Template: "8fda0efc-f74e-49ce-b8b3-6940b89a5e41"
+Path: /sitecore/system/Settings/Data Exchange/Providers/MongoDB/Data Access/Value Readers/Bson Value Readers/Bson Document Elements To Dictionary Where Key Is New Guid Value Reader
+DB: master
+SharedFields:
+- ID: "d09785e9-869d-4d88-ba42-53df64910223"
+  Hint: ReaderType
+  Value: Sitecore.DataExchange.Providers.MongoDB.DataAccess.Readers.Bson.BsonDocumentElementsToDictionaryWhereKeyIsNewGuidValueReader, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170802T155720Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

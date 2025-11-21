@@ -1,0 +1,24 @@
+﻿---
+ID: "97e19ff5-277a-494d-af23-ab0b799ef974"
+Parent: "0bb5ea9c-249f-4c60-ba66-db1521a37a75"
+Template: "c3b8a5f2-8b6f-4467-9c7b-2be72ed332a9"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus/PropertyPageMenu/News
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: News
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200721T053428Z
+    - ID: "55dd626f-e037-4196-a309-b4c5abba588b"
+      Hint: Link menu item
+      Value: "{4D7A6564-57D5-442A-B96D-0605B047A92E}"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

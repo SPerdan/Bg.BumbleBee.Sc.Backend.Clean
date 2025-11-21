@@ -1,0 +1,33 @@
+﻿---
+ID: "bff3aac0-75af-4c6d-b12a-45f5955a9ef8"
+Parent: "3c0eac7a-ced9-487b-8ad3-d1e7157c196f"
+Template: "3c0eac7a-ced9-487b-8ad3-d1e7157c196f"
+Path: /sitecore/templates/Foundation/CommonTemplates/Pages/Robots/__Standard Values
+DB: master
+SharedFields:
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B24DD8B9-1D59-4F3D-8D16-941AA6CB3797}" />
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210412T105505Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "943bf3a4-ca28-4a37-9228-24c443733209"
+      Hint: Robots Txt
+      Value: |
+        User-agent: *
+        Disallow: /sitecore

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Settings xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <Sitecore>
+    <ExternalIdentityProviders>
+      <IdentityProviders>
+        <AzureAd type="Sitecore.Plugin.IdentityProviders.IdentityProvider, Sitecore.Plugin.IdentityProviders">
+          <Enabled xdt:Transform="Replace">true</Enabled>
+          <ClaimsTransformations xdt:Transform="InsertIfMissing">               
+            <ClaimsTransformation3 type="Sitecore.Plugin.IdentityProviders.DefaultClaimsTransformation, Sitecore.Plugin.IdentityProviders" xdt:Transform="InsertIfMissing">
+              <SourceClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name" xdt:Transform="InsertIfMissing"/>
+              </SourceClaims>
+              <NewClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="name" xdt:Transform="InsertIfMissing"/>
+              </NewClaims>
+            </ClaimsTransformation3>
+            <!--AzureAD user group to Sitecore role transformation.-->
+            <AzureGroupTransformation1 type="Sitecore.Plugin.IdentityProviders.DefaultClaimsTransformation, Sitecore.Plugin.IdentityProviders" xdt:Transform="InsertIfMissing">
+              <SourceClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="groups" value="1896fb2d-da7e-40a5-88d9-0bd2474442e7" xdt:Transform="InsertIfMissing"/>
+              </SourceClaims>
+              <NewClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="role" value="sitecore\CMS uat ContentEditors" xdt:Transform="InsertIfMissing"/>
+              </NewClaims>
+            </AzureGroupTransformation1>
+            <AzureGroupTransformation2 type="Sitecore.Plugin.IdentityProviders.DefaultClaimsTransformation, Sitecore.Plugin.IdentityProviders" xdt:Transform="InsertIfMissing">
+              <SourceClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="groups" value="9c29f71d-473e-4845-9177-d24e9698fa10" xdt:Transform="InsertIfMissing"/>
+              </SourceClaims>
+              <NewClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="role" value="sitecore\CMS uat Developers" xdt:Transform="InsertIfMissing"/>
+              </NewClaims>
+            </AzureGroupTransformation2>
+            <AzureADUserToAdminUser type="Sitecore.Plugin.IdentityProviders.DefaultClaimsTransformation, Sitecore.Plugin.IdentityProviders" xdt:Transform="InsertIfMissing">
+              <SourceClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="groups" value="b3427f9d-c49a-4cdd-ba7f-fd2805b6b3d0" xdt:Transform="InsertIfMissing"/>
+              </SourceClaims>
+              <NewClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="http://www.sitecore.net/identity/claims/isAdmin" value="true" xdt:Transform="InsertIfMissing"/>
+              </NewClaims>
+            </AzureADUserToAdminUser>
+            <AzureGroupTransformation3 type="Sitecore.Plugin.IdentityProviders.DefaultClaimsTransformation, Sitecore.Plugin.IdentityProviders" xdt:Transform="InsertIfMissing">
+              <SourceClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="groups" value="d9fd19c0-d10d-4cf4-86ba-eca24282eb68" xdt:Transform="InsertIfMissing"/>
+              </SourceClaims>
+              <NewClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="role" value="sitecore\Sales Manager Latest News" xdt:Transform="InsertIfMissing"/>
+              </NewClaims>
+            </AzureGroupTransformation3>
+            <AzureGroupTransformation4 type="Sitecore.Plugin.IdentityProviders.DefaultClaimsTransformation, Sitecore.Plugin.IdentityProviders" xdt:Transform="InsertIfMissing">
+              <SourceClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="groups" value="936841ea-0424-4262-af8e-cb47eebe529c" xdt:Transform="InsertIfMissing"/>
+              </SourceClaims>
+              <NewClaims xdt:Transform="InsertIfMissing">
+                <Claim1 type="role" value="sitecore\External Affairs Limited" xdt:Transform="InsertIfMissing"/>
+              </NewClaims>
+            </AzureGroupTransformation4>
+          </ClaimsTransformations>
+        </AzureAd>
+      </IdentityProviders>
+    </ExternalIdentityProviders>
+  </Sitecore>
+</Settings>

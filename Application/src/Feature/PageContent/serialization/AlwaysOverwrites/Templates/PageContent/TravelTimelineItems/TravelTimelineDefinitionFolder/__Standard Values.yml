@@ -1,0 +1,25 @@
+﻿---
+ID: "e3208318-3825-4ab4-b2c8-4e8861a76e28"
+Parent: "56a2aff9-ef61-4b86-8855-303d6fdcf2ed"
+Template: "56a2aff9-ef61-4b86-8855-303d6fdcf2ed"
+Path: /sitecore/templates/Feature/PageContent/TravelTimelineItems/TravelTimelineDefinitionFolder/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {4C81B9D0-199C-4AAE-BA8E-425D76DD2D66}
+    {56A2AFF9-EF61-4B86-8855-303D6FDCF2ED}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230403T091709Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

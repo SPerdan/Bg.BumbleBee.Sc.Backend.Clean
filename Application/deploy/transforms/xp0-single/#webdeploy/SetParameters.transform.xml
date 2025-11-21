@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <setParameter name="Unicorn Shared Secret" value="#{config-sitecore-unicorn-sharedsecret}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Host Name" value="#{config-sitecore-site-definition-host-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Target Host Name" value="#{config-sitecore-site-definition-host-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Host Name Preview" value="#{config-sitecore-site-definition-host-name-preview}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Culture Name" value="en-GB" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C Client Id" value="#{config-settings-adb2c-client-id}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C Tenant Name" value="#{config-settings-adb2c-tenant-name}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C SignIn PolicyId" value="#{config-settings-adb2c-signin-policy-id}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C SignUp PolicyId" value="#{config-settings-adb2c-signup-policy-id}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C EditProfile PolicyId" value="#{config-settings-adb2c-editprofile-policy-id}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="ADB2C ResetPassword PolicyId" value="#{config-settings-adb2c-resetpassword-policy-id}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Azure Search Service Name" value="#{config-settings-azuresearch-servicename}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+  <setParameter name="Media Link Server Url" value="#{config-settings-media-link-server-url}#" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)" />
+</parameters>

@@ -1,0 +1,18 @@
+﻿---
+ID: "0e7b701c-4424-40c9-b095-3d97891aaab0"
+Parent: "6effd3a9-0f33-4783-9008-2ca320b9604c"
+Template: "5c8862a6-7b47-4354-92f6-11eb080e6d0c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessors/Providers/xConnect/Interaction Contact Id
+DB: master
+SharedFields:
+- ID: "e08e3c9c-a3c1-447b-ae78-0aea3a691e6e"
+  Hint: ValueReader
+  Value: "{25F92C0B-8AEB-4252-8B06-DD869D453F08}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171121T120057Z

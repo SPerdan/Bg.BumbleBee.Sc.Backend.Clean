@@ -1,0 +1,34 @@
+﻿---
+ID: "1d128831-f121-494a-8047-8a4f763e386e"
+Parent: "8bbd7db0-2280-447b-978c-ceccb995fd96"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/Inspiration/phInspirationCentered
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phInspirationCentered
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: |
+    {AECF74BC-F742-4A11-8A54-0B894606D5DA}
+    {9A20DED6-789D-4F36-91A5-999FF41166E4}
+Languages:
+- Language: en
+  Fields:
+  - ID: "87871ff5-1965-46d6-884f-01d6a0b9c4c1"
+    Hint: Description
+    Value: |
+      <p>Used for the Inspiration component.</p>
+      <p>It supports a H1 page title rendering, and paragraph rendering which supports both H2 page title and paragraph entities.</p>
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250128T072505Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

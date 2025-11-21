@@ -1,0 +1,22 @@
+﻿---
+ID: "579eb6bf-4ac4-4935-b48c-d628004bf5ed"
+Parent: "0160bafc-ccb7-4940-aeda-c0189a705061"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Staging Database to xConnect Contact Mappings/Add Dynamics Memberships to xConnect Contact Membership Facet/Membership Facet
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{229D1816-9EC1-4A07-8CBA-AF0515729A08}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{18410AAD-3A47-426C-8AFB-950568ECCA03}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171025T143953Z

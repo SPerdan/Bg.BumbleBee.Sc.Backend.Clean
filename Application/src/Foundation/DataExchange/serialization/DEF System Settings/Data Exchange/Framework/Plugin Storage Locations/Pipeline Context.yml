@@ -1,0 +1,14 @@
+﻿---
+ID: "adde6b1e-20cd-4de7-bffa-14426395ba91"
+Parent: "a8113105-acd3-4e85-821f-d86517df1b64"
+Template: "e3d5765b-3966-44f3-8d71-71e809981759"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Plugin Storage Locations/Pipeline Context
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170716T173442Z

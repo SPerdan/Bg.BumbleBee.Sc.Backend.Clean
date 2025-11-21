@@ -1,0 +1,14 @@
+﻿---
+ID: "a32ed10e-3c48-4b1d-a65e-168aff02529f"
+Parent: "990da247-b9c0-4b85-bd82-da4a70f7745f"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/system/Tasks/Berkeley Schedules/PortalFeed
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210820T115420Z

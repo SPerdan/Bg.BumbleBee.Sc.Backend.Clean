@@ -1,0 +1,29 @@
+﻿---
+ID: "455cc8ac-a6f0-41ed-bf24-25f891300e8d"
+Parent: "6eac34e6-6bcb-4dac-876e-7ebbdc6c53e6"
+Template: "6eac34e6-6bcb-4dac-876e-7ebbdc6c53e6"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Filter Expressions/Filter Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.FilterExpressions.FilterExpressionConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+- ID: "c1c95218-3d5f-48a1-9916-fdf52163843a"
+  Hint: LogicalOperator
+  Value: Or
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171018T135738Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

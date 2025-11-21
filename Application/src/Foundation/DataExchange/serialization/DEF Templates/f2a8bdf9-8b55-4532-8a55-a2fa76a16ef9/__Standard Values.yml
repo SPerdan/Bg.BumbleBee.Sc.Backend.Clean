@@ -1,0 +1,18 @@
+﻿---
+ID: "47762983-dcb9-44d8-8149-fc86268ea975"
+Parent: "f2a8bdf9-8b55-4532-8a55-a2fa76a16ef9"
+Template: "f2a8bdf9-8b55-4532-8a55-a2fa76a16ef9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Readers/Identified Contact Reference Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.Readers.IdentifiedContactReferenceValueReaderConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170611T164836Z

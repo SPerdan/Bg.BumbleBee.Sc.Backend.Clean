@@ -1,0 +1,18 @@
+﻿---
+ID: "8ad8d6c4-6f24-41a2-9c50-31bbffea952a"
+Parent: "84d1679c-1577-4f2d-9adb-dfeff830b1e4"
+Template: "84d1679c-1577-4f2d-9adb-dfeff830b1e4"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Readers/Message Item From Email Sent Event Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Local.DataAccess.Readers.MessageItemFromEmailSentEventValueReaderConverter, Sitecore.DataExchange.Providers.XConnect.Local
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171127T204208Z

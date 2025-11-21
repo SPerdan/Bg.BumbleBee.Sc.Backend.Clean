@@ -1,0 +1,22 @@
+﻿---
+ID: "28c05f5b-0606-4961-9aa7-69906e1ffeb6"
+Parent: "c9c9b588-4350-4a2f-bd62-57495acd9b41"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to xConnect Contact Mappings/Staging References To xConnect Contact Dynamics Membership Facet/Staging Data to Contact Facet
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{229D1816-9EC1-4A07-8CBA-AF0515729A08}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{2A7CE8F0-C99D-4FA1-A028-AF8FA1EE025C}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171013T172909Z

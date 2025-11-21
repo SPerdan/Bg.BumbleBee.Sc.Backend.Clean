@@ -1,0 +1,18 @@
+﻿---
+ID: "0ffe60ef-af35-4c30-ad7c-79f9d06320a2"
+Parent: "2fa0d677-5f97-4ec1-9935-3a1b088d03e4"
+Template: "4bb18da0-9911-4607-8a8e-32eaac56ff80"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Mappings Applied Actions Root/$name/Providers
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170307T225905Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

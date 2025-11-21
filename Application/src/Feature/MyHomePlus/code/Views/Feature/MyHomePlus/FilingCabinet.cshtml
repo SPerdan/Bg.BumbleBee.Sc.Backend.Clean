@@ -1,0 +1,106 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model BG.Feature.MyHomePlus.Models.FilingCabinet.FilingCabinet
+
+@{
+    var listItems = Model.TabItems;
+
+    var defaultItemsPerPage = int.Parse(Settings.GetSetting(Constants.FilingCabinet.DefaultNoOfFilingDocumentsPerPage));
+    var itemsPerPage = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfDocumentsPerPageValue = string.IsNullOrWhiteSpace(itemsPerPage) || !int.TryParse(itemsPerPage, out noOfDocumentsPerPageValue) ? defaultItemsPerPage : noOfDocumentsPerPageValue;
+    var anchorValue = RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.AnchorSettings.Fields.AnchorId_FieldName, false);
+}
+
+@if (Model.Success.Equals(false) && !Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <h2 class="filing-cabinet-title">@Model.Title</h2>
+    <div class="tab-content-wrapper">
+        @Model.Message
+    </div>
+}
+else
+{
+    if (!listItems.Any() && Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        <div class="filing-cabinet-component" sc-test="filing-cabinet-component">
+            @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+        </div>
+    }
+
+    if (!Sitecore.Context.PageMode.IsNormal)
+    {
+
+        <div class="filing-cabinet-component alt-background" sc-test="filing-cabinet-component" id="filingCabinet">
+            <div sc-test="paragraph-component" class="simple-callout-component themeable text-left">
+                <h2 class="filing-cabinet-title">@Model.Title</h2>
+            </div>
+            <div class="tab-component themeable">
+                <div class="tab-item-link">
+                    @foreach (var tabItem in listItems)
+                    {
+                        <button class="tablinks" data-id="@tabItem.Item.Fields[Templates.FilingCabinetItems.Fields.DataId]"
+                                title="@tabItem.Item[Templates.FilingCabinetItems.Fields.Label]">
+                            @Html.Sitecore().Field(Templates.FilingCabinetItems.Fields.Label.ToString(), tabItem)
+                            (@tabItem.DocumentCount)
+                        </button>
+                    }
+                </div>
+                <div class="tab-content-wrapper">
+                    @DictionaryHelper.Dictionary("/NoDocuments", "There are no documents available.")
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        if (listItems.Any())
+        {
+            <div class="filing-cabinet-component alt-background" sc-test="filing-cabinet-component" id="filingCabinet">
+                @if (!string.IsNullOrWhiteSpace(anchorValue))
+                {
+                    <a id="@anchorValue"></a>
+                }
+                @if (!string.IsNullOrWhiteSpace(Model.Title))
+                {
+                    <div sc-test="paragraph-component" class="simple-callout-component themeable text-left">
+                        <h2 class="filing-cabinet-title">@Model.Title</h2>
+                    </div>
+                }
+                <input type="hidden" class="loading-message" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+                <input type="hidden" class="error-message" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+                <input type="hidden" class="num-per-page" value="@noOfDocumentsPerPageValue">
+                <input type="hidden" class="no-documents" value=" @DictionaryHelper.Dictionary("/NoDocuments", "There are no documents available.")">
+                <div class="tab-component themeable">
+                    <div class="tab-item-link">
+                        @foreach (var tabItem in listItems)
+                        {
+                            <button class="tablinks" data-id="@tabItem.Item.Fields[Templates.FilingCabinetItems.Fields.DataId]"
+                                    title="@tabItem.Item[Templates.FilingCabinetItems.Fields.Label]">
+                                @Html.Sitecore().Field(Templates.FilingCabinetItems.Fields.Label.ToString(), tabItem.Item)
+                                (@tabItem.DocumentCount)
+                            </button>
+                        }
+                    </div>
+                    <div class="tab-content-wrapper">
+                        @foreach (var tabItem in listItems)
+                        {
+                            <div data-id="@tabItem.Item.Fields[Templates.FilingCabinetItems.Fields.DataId]" class="tab-item-content">
+                                <div class="table-wrapper">
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    }
+}
+
+<input type="hidden" id="scode" value="@Model.SiteCode">
+<input type="hidden" id="pcode" value="@Model.PlotCode">

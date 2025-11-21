@@ -1,0 +1,10 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Foundation.Forms.Extensions
+@using Sitecore.Mvc
+@model BG.Foundation.Forms.CustomFields.RichText
+
+@Html.Raw(Model.Html)
+@if (!Html.Sitecore().IsExperienceFormsEditMode())
+{
+    @Html.Raw(Model.Script)
+}

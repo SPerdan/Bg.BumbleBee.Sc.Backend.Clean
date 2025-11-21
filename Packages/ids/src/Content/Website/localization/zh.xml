@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<sitecore>
+<phrase key="Access to your applications and resources, even when you are offline" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>即使您处于脱机状态，也可以访问您的应用程序和资源</zh>
+  </phrase>
+<phrase key="Application Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>应用访问</zh>
+  </phrase>
+<phrase key="Click {0}here{1} to return to the {2} application." source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>单击{0}此处{1}以返回{2}应用程序。</zh>
+  </phrase>
+<phrase key="Enter password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>输入密码</zh>
+  </phrase>
+<phrase key="Enter user name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>输入用户名</zh>
+  </phrase>
+<phrase key="Forgot your password?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>忘记密码？</zh>
+  </phrase>
+<phrase key="Invalid selection" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>选择无效</zh>
+  </phrase>
+<phrase key="Invalid username or password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>用户名或密码无效</zh>
+  </phrase>
+<phrase key="is requesting your permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>正在请求您的许可</zh>
+  </phrase>
+<phrase key="Log in" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>登录</zh>
+  </phrase>
+<phrase key="Log out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>登出</zh>
+  </phrase>
+<phrase key="No, Do Not Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>不，不允许</zh>
+  </phrase>
+<phrase key="Offline Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>离线访问</zh>
+  </phrase>
+<phrase key="Password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>密码</zh>
+  </phrase>
+<phrase key="Personal Information" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>个人信息</zh>
+  </phrase>
+<phrase key="Remember me" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>记住账号</zh>
+  </phrase>
+<phrase key="Remember My Decision" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>记住我的决定</zh>
+  </phrase>
+<phrase key="Request Id" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>请求ID</zh>
+  </phrase>
+<phrase key="required" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>必须</zh>
+  </phrase>
+<phrase key="Sorry, there was an error" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>对不起，出现了一个错误</zh>
+  </phrase>
+<phrase key="The {0} field is required." source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>{0}字段是必需的。</zh>
+  </phrase>
+<phrase key="There are no login schemes configured for this client." source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>没有为此客户端配置登录方案。</zh>
+  </phrase>
+<phrase key="Uncheck the permissions you do not wish to grant." source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>取消选中您不希望授予的权限。</zh>
+  </phrase>
+<phrase key="User Name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>用户名</zh>
+  </phrase>
+<phrase key="Would you like to logout of Sitecore Identity?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>你想退出Sitecore Identity？</zh>
+  </phrase>
+<phrase key="Yes" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>是</zh>
+  </phrase>
+<phrase key="Yes, Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>是的，允许</zh>
+  </phrase>
+<phrase key="You are now logged out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>您现在已退出</zh>
+  </phrase>
+<phrase key="You must pick at least one permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <zh>您必须至少选择一个权限</zh>
+  </phrase>
+</sitecore>

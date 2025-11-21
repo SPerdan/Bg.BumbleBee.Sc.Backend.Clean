@@ -1,0 +1,14 @@
+﻿---
+ID: "e1d3318d-74f2-458b-9063-782af5f1c853"
+Parent: "a919f3dc-8780-4860-90f2-e75e259733f6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/LinkButtonContainer/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200408T055803Z

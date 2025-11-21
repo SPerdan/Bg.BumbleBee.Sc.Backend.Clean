@@ -1,0 +1,28 @@
+﻿---
+ID: "0b2a8d89-5864-4836-b3a5-3fb93e531aaf"
+Parent: "1df266ce-9037-4021-9a14-26746a7b5005"
+Template: "d05b38ef-0bc6-4392-b33f-fe13ed0bb5a8"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Accounts/DigitalMarketing/InjectedUserIDJsonPacket
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250213T113351Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "e46e5377-b3c6-46d5-a531-1acdb0032ded"
+      Hint: JS
+      Value: |
+        <script type="text/javascript">
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          'event' : 'login',
+          'userId' : '{{ADB2C-ID}}'
+        })
+        </script>

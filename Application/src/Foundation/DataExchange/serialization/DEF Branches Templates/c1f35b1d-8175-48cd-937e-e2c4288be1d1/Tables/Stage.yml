@@ -1,0 +1,18 @@
+﻿---
+ID: "b6453e8f-7094-4092-9dbf-637cd47474ba"
+Parent: "5dcde965-872f-4921-8413-2b2fe70c9371"
+Template: "a61ffe52-f71a-4f4a-b39c-a10654a9e281"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Databases/Staging/Tables/Stage
+DB: master
+SharedFields:
+- ID: "4dc3dae9-ad8b-4fcd-981c-17adc9ba30c0"
+  Hint: TableName
+  Value: Stage
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T154551Z

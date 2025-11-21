@@ -1,0 +1,65 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.Brand
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+@using Sitecore.Data.Fields
+
+@model BG.Feature.Brand.Models.AnchorNavigation
+
+<div sc-test="anchor-navigation-component" class="brands-navigation">
+    @{
+        if (!Sitecore.Context.PageMode.IsNormal)
+        {
+            <aside class="brands-navigation--main">
+                <figure>
+                    @Html.Sitecore().Field(Templates.AnchorNavigation.Fields.LogoGroupImage.ToString(), Model.AnchorNavigationBrand, new { @class = "img--responsive" })
+                </figure>
+                <article>
+                    @Html.Sitecore().Field(Templates.AnchorNavigation.Fields.Text.ToString(), Model.AnchorNavigationBrand)
+                </article>
+            </aside>
+        }
+        else
+        {
+            if (Model.AnchorNavigationBrand != null)
+            {
+                <aside class="brands-navigation--main">
+                    <figure>
+                        @Html.Sitecore().Field(Templates.AnchorNavigation.Fields.LogoGroupImage.ToString(), Model.AnchorNavigationBrand, new { @class = "img--responsive" })
+                    </figure>
+                    <article>
+                        @Html.Sitecore().Field(Templates.AnchorNavigation.Fields.Text.ToString(), Model.AnchorNavigationBrand)
+                    </article>
+                </aside>
+            }
+        }
+
+        if (!Model.Brands.Any())
+        {
+            if (Sitecore.Context.PageMode.IsExperienceEditor)
+            {
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            }
+        }
+        else
+        {
+            <ul class="brands-navigation--list">
+                @foreach (var brand in Model.Brands)
+                {
+                    if (!string.IsNullOrWhiteSpace(brand.Fields[Templates.Brand.Fields.Logo].Value))
+                    {
+                        ImageField brandImage = brand.Fields[Templates.Brand.Fields.Logo];
+
+                        <li>
+                            <a href="#@brand.Name.ToLower().Trim().Replace(" ", "")" title="@brand.Fields[Templates.Brand.Fields.Title]">
+                                <img class="img--responsive" src="@MediaItemHelper.GetMediaUrl(brandImage.MediaItem)"
+                                     alt="@brandImage.Alt">
+                            </a>
+                        </li>
+                    }
+                }
+            </ul>
+        }
+    }
+</div>

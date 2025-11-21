@@ -1,0 +1,41 @@
+﻿---
+ID: "687e820d-119a-4962-8c94-aefc3b345c3a"
+Parent: "9c10b337-a4e1-4efd-872f-79c0c3fdb030"
+Template: "4f66e11c-2402-4a4f-a6ee-a2ea53897130"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Contact from xConnect Pipeline/Resolve Dynamics Contact by Identifier
+DB: master
+SharedFields:
+- ID: "010e5d89-6409-4fbc-843b-ceb84c8ed3bb"
+  Hint: IdentifierObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "08f5cf95-e339-4934-bcfe-ec0022a36d6b"
+  Hint: EntityName
+  Value: contact
+- ID: "0a5bfbc1-1690-4736-a8a1-354b9dbec60a"
+  Hint: EndpointFrom
+  Value: "{96BC5FAA-32C5-4B5A-AED0-259E9E853345}"
+- ID: "1a6810e6-b18b-4e38-825a-fc9988d3518a"
+  Hint: FinishPipelineIfObjectNotResolved
+  Type: Checkbox
+  Value: 1
+- ID: "2d566ef3-300c-4b9a-afdc-be5c59576aa9"
+  Hint: ValueReaderToConvertIdentifierValueForComparison
+  Value: "{3E95281D-B0A7-4DB7-BE7E-0517B22EC623}"
+- ID: "4ce9ed44-bc7f-44e5-886d-97d9a6890faa"
+  Hint: IdentifierValueAccessor
+  Value: "{97AE5054-5A9F-4EA6-A463-ED31413DB46F}"
+- ID: "5c061c42-ff86-4f43-b5ad-831dc03dc77d"
+  Hint: ResolvedObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "d8dcad31-3541-407a-8b1c-b92ec252bbf1"
+  Hint: AttributesToRead
+  Type: Treelist
+  Value: "{29CEBA3C-FC54-4B5B-810C-980B5FEA817D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171019T124741Z

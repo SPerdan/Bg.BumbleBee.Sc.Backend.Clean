@@ -1,0 +1,14 @@
+﻿---
+ID: "379663f3-291d-45c0-a468-6e1171c4267b"
+Parent: "a2a68c40-1cb5-49bd-97e1-739602cdefb6"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/WebEdit/Custom Experience Buttons/Feature/MyHome/DashboardMenu
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200717T144921Z

@@ -1,0 +1,24 @@
+﻿---
+ID: "e51d1a92-aa0a-4082-9117-431be9223c24"
+Parent: "9575e6a0-8850-424d-8290-e2cea0985f0f"
+Template: "7413953f-763f-44de-ac9b-2a29c6b5a0c5"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Commands/xConnect Endpoints/New Item Settings
+DB: master
+SharedFields:
+- ID: "8e3ba4db-4577-4a5c-a54a-7a1775596e19"
+  Hint: NewItemTemplate
+  Value: "{A224C368-7BF2-49C6-BAC0-2D7D7659E97C}"
+- ID: "a46a30eb-0a43-4742-8f5d-a6ab94a7ad58"
+  Hint: NewItemName
+  Value: xConnect
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170208T171900Z

@@ -1,0 +1,24 @@
+﻿@using Sitecore.Mvc
+@using BG.Feature.PageContent.Models
+
+@model HomeviewWidget
+
+@{
+    if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        <span>Homeview Widget Component</span>
+    }
+    else
+    {
+
+        if (Model != null && !string.IsNullOrWhiteSpace(Model.Script))
+        {
+            <div class="homeviews-widget-component">
+                <!-- embed HomeViews company-widget widget code-->
+                <div class="homeviews-widget" data-mode="preview"></div>
+                @Html.Raw(Model.Script)
+                <!-- end HomeViews widget code-->
+            </div>
+        }
+    }
+}

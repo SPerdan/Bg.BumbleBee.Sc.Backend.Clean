@@ -1,0 +1,144 @@
+﻿---
+ID: "155817bd-d1da-46d9-be17-b2192510685e"
+Parent: "3c7496ab-8f05-42fa-9129-51fadff44fb7"
+Template: "6c0da616-ae70-4e5b-aeed-77afdcc38728"
+Path: /sitecore/templates/Branches/Project/MainWebsite/EnhancedDevelopmentPage/$name
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {37469EDA-3FB1-4500-B023-1E809E900E2B}
+    {9642AF58-42BF-4E6D-95D8-B6AADC8D419E}
+    {63FD6B81-A899-48D6-970D-21E5173A6271}
+    {18E9EDFE-409A-4B93-AC5F-1EC3351F637D}
+    {101D57C0-84C0-415F-88AC-4F94ED33C32E}
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <p
+          uid="{39D94519-56CA-4A07-A3B9-29034EF1650A}"
+          p:after="p[@uid='{BD409A95-31FD-4EC2-A3EF-B75A8D95FDBF}']"
+          s:key="phMain"
+          s:md="{46FD960D-EEAF-45BC-BA4E-10C57DA7ED2B}" />
+        <r
+          uid="{7FAB966D-FE4C-43E9-AF46-3B2CB7D823D9}"
+          p:after="r[@uid='{1D1FF4F0-85B1-4341-A3A0-DD8E73455FC5}']"
+          s:ds="{37C0C374-8EA8-4650-9664-9C7235A6E4E6}"
+          s:id="{4E9E3125-D4FF-4F66-BBDD-003543E9BFCD}"
+          s:par="Display On Desktop"
+          s:ph="phMain" />
+        <r
+          uid="{83426186-7F3C-409F-9CB7-A73BDA4AF892}"
+          p:after="r[@uid='{7FAB966D-FE4C-43E9-AF46-3B2CB7D823D9}']"
+          s:ds="{A3FDFD26-A8EC-48BE-8763-3FABECC5796A}"
+          s:id="{0C389C2C-AFD0-4ADC-934D-1AB88E764338}"
+          s:par=""
+          s:ph="/phMain/phCentered-{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}-0/phDevelopmentsForm-{F622E338-8442-43BD-8F81-6C10F1B7EC25}-1925781002" />
+        <r
+          uid="{F622E338-8442-43BD-8F81-6C10F1B7EC25}"
+          p:after="r[@uid='{83426186-7F3C-409F-9CB7-A73BDA4AF892}']"
+          s:ds="{A22F9504-62F1-401A-8656-3B977088CF9E}"
+          s:id="{C2D9E913-BE69-4DD9-8E6D-8B654EEECD0F}"
+          s:par=""
+          s:ph="/phMain/phCentered-{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}-0" />
+        <r
+          uid="{8EC7B9CC-26BA-4DCC-B792-C364987DFD7B}"
+          p:after="r[@uid='{F622E338-8442-43BD-8F81-6C10F1B7EC25}']"
+          s:id="{FC2BBFBC-69E1-4E52-9EE5-0F3DE77F5590}"
+          s:ph="phMain" />
+        <r
+          uid="{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}"
+          p:after="r[@uid='{8EC7B9CC-26BA-4DCC-B792-C364987DFD7B}']"
+          s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+          s:ph="phMain" />
+        <r
+          uid="{3FD55F67-9F71-4E01-84CE-A258043B2D79}"
+          p:after="r[@uid='{66AE720A-0CCB-4823-9EE2-0A64BCC930C1}']"
+          s:ds="{2AB53233-4756-4819-B84F-7E0BBDD3D936}"
+          s:id="{4DB81743-3077-4ABC-959D-C35B2EB5F7C2}"
+          s:par=""
+          s:ph="phMain" />
+        <r
+          uid="{DE4AA4E1-1C5D-4F76-82B6-C8C9692D7817}"
+          p:after="r[@uid='{3FD55F67-9F71-4E01-84CE-A258043B2D79}']"
+          s:ds="{7A297592-0908-475C-B3B3-D7F1C33C36AE}"
+          s:id="{D23DF296-F0D7-44CA-8976-DDADDD4F197C}"
+          s:ph="/phMain/phCentered-{5714CF32-3DEA-4B6C-9BDB-626056445FDC}-0" />
+        <r
+          uid="{5714CF32-3DEA-4B6C-9BDB-626056445FDC}"
+          p:after="r[@uid='{DE4AA4E1-1C5D-4F76-82B6-C8C9692D7817}']"
+          s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+          s:ph="phMain" />
+        <r
+          uid="{37AFC6EC-18A5-4532-A600-928FB8F641C3}"
+          p:after="r[@uid='{5714CF32-3DEA-4B6C-9BDB-626056445FDC}']"
+          s:id="{06833951-9DA1-4633-9879-600E028FB220}"
+          s:ph="phMain" />
+        <r
+          uid="{156CBAE1-8538-4363-9177-63E45513D80C}"
+          p:after="r[@uid='{37AFC6EC-18A5-4532-A600-928FB8F641C3}']"
+          s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+          s:ph="/phMain/phCentered-{37AFC6EC-18A5-4532-A600-928FB8F641C3}-0" />
+        <r
+          uid="{2BF8EC5F-1729-4A70-BB6C-B090B0EB317D}"
+          p:after="r[@uid='{156CBAE1-8538-4363-9177-63E45513D80C}']"
+          s:ds="{F77C20CA-F946-43A3-8583-234D865FC788}"
+          s:id="{FD0B46ED-B349-48EA-8CFC-91FC4C6F8DA0}"
+          s:par=""
+          s:ph="/phMain/phShare" />
+        <r
+          uid="{BCAA2E18-3578-4C6F-A617-0859B4659C0A}"
+          p:after="*[1=2]"
+          s:id="{F4640015-7152-4514-9541-0BC92FAC8E61}"
+          s:ph="/phMain/phCentered-{37AFC6EC-18A5-4532-A600-928FB8F641C3}-0" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{83426186-7F3C-409F-9CB7-A73BDA4AF892}"
+              s:ds="{37415738-A118-43A9-8986-B5D42FAB5774}" />
+          </d>
+        </r>
+    - ID: "0cd66299-f77e-46f8-8a00-24897cdfe816"
+      Hint: Find Address
+      Value: 
+    - ID: "1fb2b692-c14e-4820-8e61-ebb0efa19131"
+      Hint: Call Description
+      Value: 
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230112T134035Z
+    - ID: "661a1757-573a-49be-a1fc-1d5e68e9b3e3"
+      Hint: Longitude
+      Value: 
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: $name
+    - ID: "7757e381-9fd7-4183-877a-f1bf34216369"
+      Hint: Latitude
+      Value: 
+    - ID: "d6cb8b6f-be37-49a4-8512-c2515f5a8582"
+      Hint: Related Development
+      Value: 
+    - ID: "fe314d1e-1573-46fe-9c66-524a1718ed72"
+      Hint: MarketingLatitude
+      Value: 

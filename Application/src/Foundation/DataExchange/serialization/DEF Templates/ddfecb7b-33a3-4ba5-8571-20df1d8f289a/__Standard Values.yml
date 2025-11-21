@@ -1,0 +1,23 @@
+﻿---
+ID: "1212649c-abd6-4f36-94b4-23e4120a5b1c"
+Parent: "ddfecb7b-33a3-4ba5-8571-20df1d8f289a"
+Template: "ddfecb7b-33a3-4ba5-8571-20df1d8f289a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessor Sets/xConnect Entity Facet Value Accessor Set/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {8A140187-897F-4C90-8024-46DC953F9344}
+    {01156B46-74AC-49FF-B5DE-4F99B281AFF9}
+    {72D0FCB8-E0B4-4655-9DEC-3E290182BF50}
+    {F8AB8CB2-CF29-4C4F-9E30-C4D200E7AF4F}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170730T044938Z

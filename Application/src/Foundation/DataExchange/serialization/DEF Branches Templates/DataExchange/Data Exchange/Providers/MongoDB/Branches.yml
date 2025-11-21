@@ -1,0 +1,14 @@
+﻿---
+ID: "8d8e8f21-b3e3-4b57-a83b-e86d5b470cef"
+Parent: "b5f53ef6-9edb-47eb-9855-861ac8cb704f"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Branches
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170824T022138Z

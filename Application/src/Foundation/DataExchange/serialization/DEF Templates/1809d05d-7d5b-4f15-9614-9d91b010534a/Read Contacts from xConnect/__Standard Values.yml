@@ -1,0 +1,27 @@
+﻿---
+ID: "f3eeee5d-4787-4ebf-9a1c-96129b77ae62"
+Parent: "a0fa5b87-6ff3-4ae7-9313-6c1f4a53984b"
+Template: "a0fa5b87-6ff3-4ae7-9313-6c1f4a53984b"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Read Contacts from xConnect/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.PipelineSteps.ReadContactsFromXConnectStepConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "74826b1a-9ab5-4420-aef5-d1d4a3968c0b"
+  Hint: InteractionMaxCount
+  Value: 100
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.Processors.PipelineSteps.ReadXConnectContactsStepProcessor, Sitecore.DataExchange.Providers.XConnect
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171018T130416Z

@@ -1,0 +1,22 @@
+﻿---
+ID: "cf7a787a-ace6-4ae7-a674-69fd45aa464c"
+Parent: "2cdb590f-95ab-4cf5-80c3-5d97c9a3ae4e"
+Template: "a1230d32-5b11-495e-bd9f-5469be8b65e0"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Apply Mapping Rules/Common
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{CF7A787A-ACE6-4AE7-A674-69FD45AA464C}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T123245Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Anonymous

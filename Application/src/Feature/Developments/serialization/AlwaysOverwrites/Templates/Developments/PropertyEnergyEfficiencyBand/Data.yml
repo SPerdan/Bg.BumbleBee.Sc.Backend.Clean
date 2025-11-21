@@ -1,0 +1,14 @@
+﻿---
+ID: "c4bb0b61-20a2-441b-8413-82d7d0d28ec7"
+Parent: "50c00e45-6994-41de-9ea4-78948b7af33d"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/PropertyEnergyEfficiencyBand/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200916T085913Z

@@ -1,0 +1,50 @@
+﻿---
+ID: "bfab5443-305c-41c6-8781-e4170c9b6b73"
+Parent: "9db41fc3-43bf-404b-8997-878b401f0d9e"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: /sitecore/media library/Email Template Assets/Social Media footer icons/pinterest
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/bfab5443305c41c68781e4170c9b6b73.ashx?h=16&thn=1&w=16&extension=webp"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 35
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "3e3156dc-ed8d-42e4-adce-26ed14c5eae4"
+  Value: /9j/7gAhQWRvYmUAZEAAAAABAwAQAwIDBgAAAAAAAAAAAAAAAP/bAIQAAgICAgICAgICAgMCAgIDBAMCAgMEBQQEBAQEBQYFBQUFBQUGBgcHCAcHBgkJCgoJCQwMDAwMDAwMDAwMDAwMDAEDAwMFBAUJBgYJDQoJCg0PDg4ODg8PDAwMDAwPDwwMDAwMDA8MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM/8IAEQgAIwAjAwERAAIRAQMRAf/EAIAAAQACAgMAAAAAAAAAAAAAAAAEBQYHAgMIAQEAAAAAAAAAAAAAAAAAAAAAEAACAgIDAQAAAAAAAAAAAAAEBQMGEAIAQAcwEQACAgIABQMEAwAAAAAAAAABAgMEEQUAITESBhBBYSAwcYEyYhMSAQAAAAAAAAAAAAAAAAAAAED/2gAMAwEBAhEDEQAAAPB5zLArADcR2GAGMA2YXBqchgmkIAAAH//aAAgBAgABBQDs/wD/2gAIAQMAAQUA7P8A/9oACAEBAAEFAORxySyGpHS2PNYFmT1rdq6q/p1zVDJLTjzUk0+wb2jz6CzsDiWZ2AmBi7b4f//aAAgBAgIGPwBP/9oACAEDAgY/AE//2gAIAQEBBj8A4SKJGllkYLHEgLMzHoABzJ4WbY6e9r4WOFls15YlJ+C6gfRo7epMcPkXm+2OsrbhkEhpVkLI/aDyDkqT8j8DjX+HT+SXfKNfsZa1fZVdg7TIVt4DqyOzhSoYNlccuXG71dMg1atjNdQchEkVZAmf6d3b+vXSaCactpa11tvJWZQQk1WJmR1Y81ywUHHF7zuGrtdh5A5ZqOvsrEtdJf8AMRCTvViSoUcuuM/xzjFzY3H77V6Z552HIdznJAHsB0HrYelO1eSzA9aV16mKXAdQfbIH2f/Z
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 684
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/jpeg
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: jpg
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 35 x 35
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 35
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230915T094601Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\StephenScott
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: pinterest
+- Language: "zh-CN"
+  Versions:
+  - Version: 1

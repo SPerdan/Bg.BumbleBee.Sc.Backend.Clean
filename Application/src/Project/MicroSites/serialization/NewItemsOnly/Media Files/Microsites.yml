@@ -1,0 +1,22 @@
+﻿---
+ID: "42071cf6-a29f-4766-a32f-cc0b0895e1ca"
+Parent: "18b467e9-f36c-4fcb-88d7-631c6f36ebc5"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Project/Microsites
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {AC3705C8-2C09-4030-BBF8-946A8183C81E}
+    {0FBEBDBC-55B4-4883-90DF-29906DB4EB47}
+    {FE5DD826-48C6-436D-B87A-7C4210C7413B}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210525T113952Z

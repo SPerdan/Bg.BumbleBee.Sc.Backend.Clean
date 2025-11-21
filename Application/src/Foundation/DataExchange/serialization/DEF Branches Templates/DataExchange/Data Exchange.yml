@@ -1,0 +1,18 @@
+﻿---
+ID: "ca73bfb5-0e8c-4945-993c-934d08a4495a"
+Parent: "b09fcc1b-176d-4a30-9d97-9a9c7140e7aa"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/cloud_updown.png
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160412T152308Z

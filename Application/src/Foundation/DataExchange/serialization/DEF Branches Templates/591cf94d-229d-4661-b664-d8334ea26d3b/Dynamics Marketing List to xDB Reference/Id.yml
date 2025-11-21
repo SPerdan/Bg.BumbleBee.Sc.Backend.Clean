@@ -1,0 +1,25 @@
+﻿---
+ID: "6cae4ea6-d798-4d18-a5bb-73a764f7ab1d"
+Parent: "09fc1ed1-622e-4b5d-af48-bf7e4b4eeb45"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/xDB Reference Data Mappings/Dynamics Marketing List to xDB Reference/Id
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{D776AB20-4168-4C7E-B224-F349464E0D1C}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{976643E1-E213-4B75-B103-BABA1F3131C4}"
+- ID: "fd738fc4-54b9-4aa3-bb8c-5749ba0907c4"
+  Hint: SourceValueTransformer
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171227T114640Z

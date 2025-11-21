@@ -1,0 +1,1 @@
+470250 Clone operation does not work in the background which freezes the application and timeout in the Azure if more than ~150-300 items are cloned

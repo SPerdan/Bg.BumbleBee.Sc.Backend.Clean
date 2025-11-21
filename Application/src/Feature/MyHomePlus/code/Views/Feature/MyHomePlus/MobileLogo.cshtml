@@ -1,0 +1,18 @@
+﻿@using Sitecore.Mvc
+
+@model BG.Feature.MyHomePlus.Models.Developments.DevelopmentLogo
+
+@if (Model.IsVisible || Sitecore.Context.PageMode.IsExperienceEditor)
+{
+    <div class="submenu-component themeable" sc-test="mhp-mobile-logo">
+        <div class="main-container">
+            <div class="mobile-visible desktop-hidden">
+                <div class="select-wrapper-list ">
+                    <a href="#top">
+                        @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.MobileDevelopmentLogo.Fields.MobileDevelopmentLogo.ToString(), Model.CurrentItem)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+}

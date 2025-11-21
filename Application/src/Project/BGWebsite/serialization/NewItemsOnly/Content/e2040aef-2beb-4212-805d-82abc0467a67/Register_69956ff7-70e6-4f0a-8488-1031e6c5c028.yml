@@ -1,0 +1,40 @@
+﻿---
+ID: "69956ff7-70e6-4f0a-8488-1031e6c5c028"
+Parent: "e2040aef-2beb-4212-805d-82abc0467a67"
+Template: "fe72c7ee-4c55-4b5d-afce-f5d206aefb0b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/QuickAccessMenu/Quick Access Menu/Register
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T160545Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link text="Register" linktype="anchor" url="register-interest-form" anchor="register-interest-form" title="" class="" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Register
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{7A647E84-03F3-4CB9-A676-A8D0C112057F}" ></image>
+    - ID: "da747368-bbbc-4e28-b0c7-e1459e12defb"
+      Hint: AnchorLink
+      Value: 
+  - Version: 3
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20240904T155118:638610618785301095Z"
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{7249D496-3DBC-4C87-A6A0-C9C067093D83}"></image>

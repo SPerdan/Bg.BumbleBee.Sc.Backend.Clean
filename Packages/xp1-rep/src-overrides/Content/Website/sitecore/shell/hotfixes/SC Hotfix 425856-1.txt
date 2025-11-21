@@ -1,0 +1,1 @@
+318519 Insert Sitecore Link in RTE always inserts default 'en' version of item Display Name as link text

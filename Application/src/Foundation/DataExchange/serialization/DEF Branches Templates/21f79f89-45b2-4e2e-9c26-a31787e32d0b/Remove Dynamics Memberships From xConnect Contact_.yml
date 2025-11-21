@@ -1,0 +1,18 @@
+﻿---
+ID: "2990923b-2dc5-41ff-88c0-eb0d3b199d21"
+Parent: "21f79f89-45b2-4e2e-9c26-a31787e32d0b"
+Template: "9748075a-268b-4bd4-8444-c6898b12d502"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Staging Database to xConnect Contact Mappings/Remove Dynamics Memberships From xConnect Contact Membership Facet
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171025T144826Z

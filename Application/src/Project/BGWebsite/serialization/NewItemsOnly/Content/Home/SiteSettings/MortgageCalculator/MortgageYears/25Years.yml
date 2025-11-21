@@ -1,0 +1,28 @@
+﻿---
+ID: "0bba0b40-3724-4064-8b50-2397ad4490d7"
+Parent: "dc13ffed-e87d-446b-81f9-d4781e63c3a0"
+Template: "48f9d03d-8305-43b2-bd90-64a91a00c5ab"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MortgageCalculator/MortgageYears/25Years
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T143507Z
+    - ID: "552ef612-74bb-476f-8c5b-053c13da5f7f"
+      Hint: SelectedOption
+      Type: Checkbox
+      Value: 1
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "7168ad57-445b-4757-bce8-acd0a7eb647f"
+      Hint: Value
+      Value: 25
+    - ID: "786f95b3-6b67-4a17-ba0d-3cb0b6300ea6"
+      Hint: Text
+      Value: 25 Years

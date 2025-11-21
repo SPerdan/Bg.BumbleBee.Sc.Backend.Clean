@@ -1,0 +1,28 @@
+﻿---
+ID: "4f7ea0e9-8370-4323-ae04-89c3cc1986bd"
+Parent: "20ca30c7-4f66-40b6-a81a-895dd9418c76"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/Developments/phVideoHeaderOverlay
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phVideoHeaderOverlay
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: |
+    {F0E03779-AF3B-4CE2-ADD4-887567F3F911}
+    {A6EFBD33-D03C-4FF6-9755-5D8268C30A77}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240223T075243Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

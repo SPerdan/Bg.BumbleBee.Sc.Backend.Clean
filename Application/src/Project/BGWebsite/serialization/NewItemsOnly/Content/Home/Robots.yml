@@ -1,0 +1,14 @@
+﻿---
+ID: "89c8b418-4a7e-4214-8091-0829ca9b49e6"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "3c0eac7a-ced9-487b-8ad3-d1e7157c196f"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Robots
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210412T101748Z

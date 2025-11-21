@@ -1,0 +1,29 @@
+﻿---
+ID: "1eb780ec-7180-4ed1-bb60-c46a4d9e56a0"
+Parent: "d0c6b7e3-96f4-4cd1-b4ae-a37d3d862ec7"
+Template: "8cddb194-f456-4a75-89b7-346f8f39f95c"
+Path: /sitecore/Forms/Portfolio Request Form/Page/SectionGrid/SectionLeft/PhoneNoMandatorySection
+DB: master
+SharedFields:
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[{"matchTypeId":"{365C94DA-C1CD-4783-A91D-0D17A16C7117}","conditions":[{"fieldId":"29D04B4EF28B4D67A78130C6A6027A01","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"Phone"},{"fieldId":"29D04B4EF28B4D67A78130C6A6027A01","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"Text Message"}],"actions":[{"fieldId":"2025B90408B04405BECF7B1D9A05D864","actionTypeId":"{AAE07A52-46A4-49EF-98B0-C2595BAC2382}","value":null}]}]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 2025B90408B04405BECF7B1D9A05D864
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 900
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240108T103817Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

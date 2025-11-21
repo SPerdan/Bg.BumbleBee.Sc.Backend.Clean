@@ -1,0 +1,61 @@
+﻿---
+ID: "81b9f815-2686-4fd4-9f79-a2f9647e036f"
+Parent: "b4f46720-5827-4f28-9a34-4712430754c8"
+Template: "590aac05-db3e-44a4-b5b1-ecacebad5b6c"
+Path: /sitecore/system/Tasks/Commands/Data Exchange/Run Detect Duplications From Dynamics Import
+DB: master
+SharedFields:
+- ID: "4bc75539-d5c4-487b-af35-ff13d62bd286"
+  Hint: Method
+  Value: Execute
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: BG.Feature.Developments.Infrastructure.SchedulerJobs.DetectDuplicationsFromDynamicsImport, BG.Feature.Developments
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220121T130729Z
+    - ID: "28772bca-10ef-4149-98dc-4d339e6080b7"
+      Hint: Bcc
+      Value: admin.bcc@berkeleygroup.co.uk
+    - ID: "4b93300b-fbcc-4ab6-9b07-2f21db0892b2"
+      Hint: To
+      Value: DigitalDevelopmentTeam@berkeleygroup.co.uk
+    - ID: "5277f274-d87e-4c51-a2a5-4bf339af4312"
+      Hint: TimeframeStart
+      Value: "01:00"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "96d27092-3e84-4fa7-84b5-487f33a10d63"
+      Hint: TimeframeStart
+      Value: "01:00"
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        <h2>Scheduled Task &ndash; Detect Duplications From Dynamics Import Task</h2>
+        <p>Results from task run &ndash; {{taskRunDate}}</p>
+        <hr />
+        <h3>Developments</h3>
+        <p>{{devsDuplicateTable}}</p>
+        <h3>Phases</h3>
+        <p>{{phasesDuplicateTable}}</p>
+        <h3>Properties</h3>
+        <p>{{propsDuplicateTable}}</p>
+    - ID: "a6b77e16-22fc-433e-a144-add21d1b089c"
+      Hint: TimeframeEnd
+      Value: "02:00"
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: scheduled.task@berkeleygroup.co.uk
+    - ID: "d69517eb-1fc7-4ad4-bf8d-8d12469fb436"
+      Hint: TimeframeEnd
+      Value: "02:00"
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Dynamics Duplications Task System Email

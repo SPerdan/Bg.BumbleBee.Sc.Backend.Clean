@@ -1,0 +1,28 @@
+﻿---
+ID: "60235883-9d10-4abd-829e-c00bb3de9806"
+Parent: "d2802bb6-21f6-4ea5-b2e7-02b62edc7f27"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect Interaction Events Property Value Accessor
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/radio_button_selected.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {5C8862A6-7B47-4354-92F6-11EB080E6D0C}
+    {2EF9EF17-E54E-47DC-B76A-C5E65A407AEF}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{8EF38AB1-0577-44B7-8C8D-9BE31723BB7B}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170517T141524Z

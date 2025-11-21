@@ -1,0 +1,16 @@
+﻿@using BG.Feature.NewsAndInsights
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc;
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    LinkField linkField = Model.Item != null ? Model.Item.Fields[Templates.RssFeedComponent.Fields.Link] : null;
+    var rssFeedText = linkField != null ? linkField.Text : string.Empty;
+}
+<div sc-test="rssFeedComponent" class="rss-feed-component">
+    @Html.Sitecore().BeginField(Templates.RssFeedComponent.Fields.Link.ToString(), Model.Item, new { haschildren = true, @class = "button button--link button-icon--right" })
+    @rssFeedText
+    <span class="icon-rss button-icon"></span>
+    @Html.Sitecore().EndField()
+</div>

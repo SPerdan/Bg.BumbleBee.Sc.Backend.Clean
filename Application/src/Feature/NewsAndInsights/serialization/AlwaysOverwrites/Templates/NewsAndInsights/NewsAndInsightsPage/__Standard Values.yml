@@ -1,0 +1,27 @@
+﻿---
+ID: "13035854-ce76-4e76-aff0-415ca616a302"
+Parent: "70bc68d0-2e5d-4f10-bed7-b6631cae964c"
+Template: "70bc68d0-2e5d-4f10-bed7-b6631cae964c"
+Path: /sitecore/templates/Feature/NewsAndInsights/NewsAndInsightsPage/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{FA2AA10D-9397-436A-8D74-B04BBB9B125D}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200403T132705Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,20 @@
+﻿---
+ID: "1435819c-f8e5-474a-a0aa-992964bdeb52"
+Parent: "e2040aef-2beb-4212-805d-82abc0467a67"
+Template: "e524d11f-f575-4b79-b0c0-d85598124425"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/QuickAccessMenu/Quick Access Menu/Call
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20240904T153051:638610606513887245Z"
+    - ID: "372174f4-b96c-4720-a02a-8d51865c8cab"
+      Hint: Display Name
+      Value: Call
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{082DDCD0-384C-4705-BB50-FD2C42F520DF}" />

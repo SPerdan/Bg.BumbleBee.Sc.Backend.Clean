@@ -1,0 +1,22 @@
+﻿---
+ID: "a4272b5e-7b17-4711-8b3c-22881e333b09"
+Parent: "413b7586-8257-44fa-9380-052b8343f55b"
+Template: "413b7586-8257-44fa-9380-052b8343f55b"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Filter Expressions/Null Value Condition Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.NullValueConditionExpressionConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160623T144402Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

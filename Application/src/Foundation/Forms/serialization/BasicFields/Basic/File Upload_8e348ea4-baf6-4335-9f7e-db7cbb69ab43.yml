@@ -1,0 +1,34 @@
+﻿---
+ID: "8e348ea4-baf6-4335-9f7e-db7cbb69ab43"
+Parent: "b5350d9a-ceee-4d15-b9ff-797ceacccdc7"
+Template: "a60edcaf-1285-46b5-8380-d790bb8c8708"
+Path: /sitecore/system/Settings/Forms/Field Types/Basic/File Upload
+DB: master
+SharedFields:
+- ID: "12594037-53e5-44c0-ad63-deb52dead374"
+  Hint: View Path
+  Value: /Views/FormBuilder/FieldTemplates/FileUpload.cshtml
+- ID: "16882a65-d10b-4e9e-9d6a-b13480a34f2d"
+  Hint: Model Type
+  Value: BG.Foundation.Forms.CustomFields.FileUpload, BG.Foundation.Forms
+- ID: "73f3c325-9b2a-4854-b698-038e06887fcd"
+  Hint: Property Editor
+  Value: "{0CC7B9BA-0C19-413B-9D9B-D2B5F0C9AA33}"
+- ID: "8f40d151-4155-4564-b343-fa445410e3e0"
+  Hint: Icon
+  Value: OfficeWhite/32x32/folder_into.png
+- ID: "f2322bb9-bf52-45a6-a969-ac3735cc7cbf"
+  Hint: Field Template
+  Value: "{74AA3659-87BA-411A-9A4A-623FEE2C17BC}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200525T142522Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

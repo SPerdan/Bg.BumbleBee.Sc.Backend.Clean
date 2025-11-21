@@ -1,0 +1,18 @@
+﻿---
+ID: "ce33dcb7-b537-4a0d-ae08-ea1d444a5cc3"
+Parent: "c4074fa0-eb4b-44bc-84b2-344cdc14feed"
+Template: "c4074fa0-eb4b-44bc-84b2-344cdc14feed"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Writers/Method Value Writer/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Writers.MethodValueWriterConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170627T034308Z

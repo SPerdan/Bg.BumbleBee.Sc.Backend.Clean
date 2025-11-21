@@ -1,0 +1,14 @@
+﻿---
+ID: "3059f1f1-25ba-4de9-9f4d-e56f06738dd3"
+Parent: "c8787a1e-51f2-4015-ae3a-cb4a7a027371"
+Template: "7948694e-6ad8-4410-a45b-bddce4aa68d8"
+Path: /sitecore/system/Settings/Data Exchange/Framework/Mapping Context Storage Locations/Mapping Context Source
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170314T201440Z

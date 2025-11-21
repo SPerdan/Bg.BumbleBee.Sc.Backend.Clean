@@ -1,0 +1,46 @@
+﻿@using BG.Feature.MyHomePlus
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using Sitecore.Data
+
+@{
+
+    var settingsValue = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.SubmenuSettings.Fields.LinkMenuItem_FieldName, false);
+    Item SubmenuItem = !string.IsNullOrEmpty(settingsValue) ? Sitecore.Context.Database.GetItem(new ID(settingsValue)) : null;
+    var anchorValue = (SubmenuItem != null && SubmenuItem.Fields[BG.Foundation.BaseTemplates.Templates.SimpleMenuItem.Fields.Label] != null) ? SubmenuItem.Fields[BG.Foundation.BaseTemplates.Templates.SimpleMenuItem.Fields.Label].Value : string.Empty;
+
+    var defaultItemsPerPage = int.Parse(Settings.GetSetting(Constants.SettingsItems.DefaultPropertiesPerPage));
+    var itemsPerPage = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfPropertiesPerPageValue = string.IsNullOrWhiteSpace(itemsPerPage) || !int.TryParse(itemsPerPage, out noOfPropertiesPerPageValue) ? defaultItemsPerPage : noOfPropertiesPerPageValue;
+}
+
+@if (!Sitecore.Context.PageMode.IsNormal)
+{
+    <div sc-test="mhp-developments-list-component" class="main-container">
+        <h3>@DictionaryHelper.Dictionary("/DevelopmentsList", "Developments List")</h3>
+        <div>
+            @DictionaryHelper.Dictionary("/EmptyComponetInExperienceEditor", "This component will be displayed after you start navigating in the website.")
+        </div>
+    </div>
+}
+else
+{
+    <div sc-test="mhp-developments-list-component" class="main-container">
+        <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+        <input type="hidden" class="county" value="">
+        <input type="hidden" class="city" value="">
+        <input type="hidden" class="development-status" value="Default">
+        <input type="hidden" class="num-per-page" value="@noOfPropertiesPerPageValue">
+        <ul class="mhp-development-list alt-background">
+        </ul>
+    </div>
+
+    <div class="main-container rest-message—fail" id="error-msg"></div>
+}
+
+

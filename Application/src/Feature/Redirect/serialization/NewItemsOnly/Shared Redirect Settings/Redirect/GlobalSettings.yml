@@ -1,0 +1,21 @@
+﻿---
+ID: "532ae930-c5e9-4a52-80e1-10fda2c9abb4"
+Parent: "46f6302b-edc1-4179-9f7b-5cf7d58582d9"
+Template: "c70b014a-0995-4352-8947-f312b4a1369c"
+Path: /sitecore/content/Redirect/GlobalSettings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00403e73-f24f-4ca9-b714-6af516854848"
+      Hint: PortalDomains
+      Value: www.berkeleygroup.co.uk
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240227T160309Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

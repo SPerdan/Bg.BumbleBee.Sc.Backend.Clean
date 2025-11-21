@@ -1,0 +1,18 @@
+﻿---
+ID: "0e990335-34da-41db-bf56-2e6d3936ad4f"
+Parent: "f8259499-0049-4a54-b938-dc309eaa438b"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/TableActionsName/SavedSearchesAndSearchHistory
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210112T164533Z

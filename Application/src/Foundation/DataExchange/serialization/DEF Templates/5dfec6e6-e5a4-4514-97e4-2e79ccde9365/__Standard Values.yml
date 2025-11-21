@@ -1,0 +1,21 @@
+﻿---
+ID: "983fa69a-4e42-4517-ae38-62ce77a1ac4a"
+Parent: "5dfec6e6-e5a4-4514-97e4-2e79ccde9365"
+Template: "5dfec6e6-e5a4-4514-97e4-2e79ccde9365"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Endpoints/xDB Reference Data Client Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.ReferenceData.ReferenceDataClientEndpointConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "98191705-4b79-4a31-a412-12e2effa358c"
+  Hint: TroubleshooterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Troubleshooters.TestXdbReferenceDataClientEndpointConnection, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170730T221627Z

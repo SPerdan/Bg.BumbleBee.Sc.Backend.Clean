@@ -1,0 +1,14 @@
+﻿---
+ID: "cc689301-9bd8-49ef-a813-29edb377ac47"
+Parent: "12263582-6047-4064-bb31-b2bdd7948e86"
+Template: "8c0fae3c-ef73-4fba-bfff-79f5e97c5141"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/XObject Mapping Settings/XObject Mapping Definitions/Event Mappings for Dynamics Activities
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T130357Z

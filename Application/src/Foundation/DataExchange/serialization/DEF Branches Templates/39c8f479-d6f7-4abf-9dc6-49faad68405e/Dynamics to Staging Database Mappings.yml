@@ -1,0 +1,18 @@
+﻿---
+ID: "ed6bac31-7f3a-493e-af26-c515c78b19fb"
+Parent: "39c8f479-d6f7-4abf-9dc6-49faad68405e"
+Template: "5125162f-30a6-469a-bb6e-4facfcc306e2"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to Staging Database Mappings
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171012T095239Z

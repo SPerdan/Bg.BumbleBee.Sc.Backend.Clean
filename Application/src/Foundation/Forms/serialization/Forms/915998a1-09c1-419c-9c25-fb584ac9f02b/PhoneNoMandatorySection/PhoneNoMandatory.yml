@@ -1,0 +1,45 @@
+﻿---
+ID: "64f27d4d-70d2-40d8-9a53-983e2d5500fb"
+Parent: "7ecc26d4-0bce-4c10-b304-35594a6647b2"
+Template: "0908030b-4564-42ea-a6fa-c7a5a2d921a8"
+Path: /sitecore/Forms/St George Register Interest Form Version A/Page/SectionGrid/SectionMiddle/PhoneNoMandatorySection/PhoneNoMandatory
+DB: master
+SharedFields:
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[{"matchTypeId":"{365C94DA-C1CD-4783-A91D-0D17A16C7117}","conditions":[{"fieldId":"F577D0DF6561435AA14176D2D288E002","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"true"},{"fieldId":"353F08C3D06E4E32ADFECE7A4ACA2DCC","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"true"},{"fieldId":"8B6F60FC99A641B083AC7130AEAF53AA","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"Phone"},{"fieldId":"8B6F60FC99A641B083AC7130AEAF53AA","operatorId":"{1D38B217-A2EE-4E7B-B6ED-13E751462FEB}","value":"Text Message"}],"actions":[{"fieldId":"866C6A9E6EDC4484A0661DBFAADD2860","actionTypeId":"{5744A87E-E32C-42CC-862F-96842A0202BB}","value":null}]}]}
+- ID: "7abaa3f6-6ec0-4b65-a463-7919bfae55aa"
+  Hint: Css Class
+  Value: "js-sync"
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 866C6A9E6EDC4484A0661DBFAADD2860
+- ID: "8a43af61-0812-4b37-a343-96cde3f12bb1"
+  Hint: Required
+  Type: Checkbox
+  Value: 1
+- ID: "9f7da002-7b86-436b-8dda-7efe5837b88e"
+  Hint: Min Length
+  Value: 0
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200915T104358Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: Phone No. *
+    - ID: "a6972f08-cbb5-4830-a8c9-8a0ae34650d1"
+      Hint: Placeholder Text
+      Value: Phone No.

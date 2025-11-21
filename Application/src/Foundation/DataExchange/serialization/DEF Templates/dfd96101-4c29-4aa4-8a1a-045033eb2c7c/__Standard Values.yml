@@ -1,0 +1,25 @@
+﻿---
+ID: "00e2a56b-65d6-4630-a53d-78aa2f6d9c5c"
+Parent: "dfd96101-4c29-4aa4-8a1a-045033eb2c7c"
+Template: "dfd96101-4c29-4aa4-8a1a-045033eb2c7c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Filter Expressions/JSON Query/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.FilterExpressions.JsonAggregateArgsBuilderConverter, Sitecore.DataExchange.Providers.MongoDB
+- ID: "d71fa18d-d510-45cd-8161-3a368a789fa8"
+  Hint: Json
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170810T121555Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

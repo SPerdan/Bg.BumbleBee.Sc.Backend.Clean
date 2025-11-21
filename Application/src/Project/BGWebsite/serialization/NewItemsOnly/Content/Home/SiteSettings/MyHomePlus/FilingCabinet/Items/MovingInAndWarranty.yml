@@ -1,0 +1,31 @@
+﻿---
+ID: "d2f1baa8-5acf-4859-93b5-2dd83481a3df"
+Parent: "6b2f3449-0c17-4323-b272-183e7c91eca7"
+Template: "94e746a4-85ea-41db-afd6-40e478704b98"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/FilingCabinet/Items/MovingInAndWarranty
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: Moving in & Warranty
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210510T105645Z
+    - ID: "34cb8761-5161-44f5-8113-36b1e69db8eb"
+      Hint: Data Id
+      Value: MovingInAndWarranty
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "9db46359-1224-4d20-a688-df400a0179c2"
+      Hint: Category type
+      Value: COMPLETED

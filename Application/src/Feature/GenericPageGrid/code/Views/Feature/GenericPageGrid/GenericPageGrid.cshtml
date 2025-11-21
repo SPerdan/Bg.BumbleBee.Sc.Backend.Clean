@@ -1,0 +1,24 @@
+﻿@using System.Web.Mvc.Html
+@using BG.Feature.GenericPageGrid
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+
+@model Sitecore.Data.Items.Item
+
+@if (Model == null)
+{
+    if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {  
+        @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+    }
+}
+else
+{
+    <div class="generic-grid-component" id="list-card-component" sc-test="generic-page-grid-component"></div>
+    <ul class="pagination--default" id="pagination-wrapper"></ul>
+    <input type="hidden" class="page-number" value="@RenderingParametersHelper.GetValue(Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName)">
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+    <input type="hidden" class="generic-grid--element" value="@Model.ID.ToString()">
+}

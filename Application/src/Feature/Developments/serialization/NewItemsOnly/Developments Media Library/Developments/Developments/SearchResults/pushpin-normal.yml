@@ -1,0 +1,43 @@
+﻿---
+ID: "2a8b437e-15cb-41ca-a76e-5d9987154043"
+Parent: "d3e330dc-c0f7-4d9c-b029-d8773a7f5a91"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Feature/Developments/Developments/SearchResults/pushpin-normal"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/2A8B437E15CB41CAA76E5D9987154043.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 25
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "775aab6f-e448-4d53-bb4a-6c0ffb9a6dea"
+  Value: iVBORw0KGgoAAAANSUhEUgAAABkAAAAhCAYAAAAswACjAAAABHNCSVQICAgIfAhkiAAAA1JJREFUSEulVjFM20AUfRebiaFMzIQZVDrBUAkQCwIbUnViapHYyQxD0wFm0hlUmFgqNeBTxIIgG0xFgpmwdGEKA1MSrnqHz3ISn+PQL1kK3Pd/9/5/984CKVEoFEba7fYsgIJSakwIMQVgBEBDKXUjhHgAUHEcp1apVBq2UsK2sLy8XMzlct/Coml74RpBS1LKclJiDwh332q1LsJdY3h4GPl8Xj/j4+MYHR3F4+Mj7u/vUa/XcXd3F9UlO9d157tZdYAsLS1NOY5zYXY/PT2NYrGogWzx/PyMvb09XF9fm5RGu92er1arN+YfEUjY/zoBWHRzcxMzMzP92hStX11doVwug6Bsn+M4ecMoAvE8j4N8T4D9/f3U3aex2tjY0EBsnZTyA3M1iO/7XwH85O/t7W2wTW8NMtrd3TWvrwdBcKhBPM9rCCHesThB/jd2dnbMjB6CIMgL3/cLAH73axNbcH5+rlvB3IWFBWtLmWPaBuATQQ4BfJmYmIjT7CBD5VBB4VD1GoHImu8lxdbWlpH3EUEuAcyura2BT3fwTFBpcQCTk8ae4jk9PWVqTZh5sBBb0B3Hx8fgYwvb5thaSppyJhPFX1REEvXYEBNxbGKhE7BlWsIGxCbdtzLhHLlBA5I6E3oUrcUWbAl9LaXNNTKpAFhNU9fJyQkODg56ClGmKysrmdSlTzvdlYqwxe3trT4nVBtzKZLJyclUQYSKXBehtT/wxNuUMqgDmDkqpZ5c1x0ztlISQvCC0rJL6nFWIN4xPA4MpdR3KWVJg8TZECDUd9a6UR7bQ9kSyLCg3UdWH15Yf/gGgaioQRixMK3HALy8vMyZi6vjZoxbPi2DM7KpJ06T9sE5xKxHW7zJ6bnjySiXy11SCIYVb0gqinc82XG3PD9UGu8P/h3O4CnOwArChcXFxTHXdX8IIfwBBnPUbDZLZ2dn/EzqCOsnEbM8z/sF4LO2BtGbqpS2vb+tVutjUvFUJmaRjIaGhl578SrJaIcGVCk1L6WkNVkjlQnfMpeapUItCIK5fi3tC9LNJl4wCwvd6n67SGFzFAQBfa9vZAIJ1cbvMi1rRrPZzKcNO46cCSRUWuRvADKzyNwuJsb9bRAWA4EYNvxWllLar8qECf0DG9TMrcIc8YgAAAAASUVORK5CYII=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 923
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/png
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: png
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 25 x 33
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 33
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201005T090834Z
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: normal pin

@@ -1,0 +1,14 @@
+﻿---
+ID: "27004320-4e20-4550-952b-c84ca2352274"
+Parent: "85577a9b-762b-4e4d-ad01-3fe380823b08"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Truncate String Value Reader/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170613T113904Z

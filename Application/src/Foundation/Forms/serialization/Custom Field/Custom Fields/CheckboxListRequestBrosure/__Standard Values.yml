@@ -1,0 +1,31 @@
+﻿---
+ID: "11630442-849a-4a8b-a399-64985a3c0b90"
+Parent: "a8b1b9cf-dc74-4f15-a65d-2f43b68154f2"
+Template: "a8b1b9cf-dc74-4f15-a65d-2f43b68154f2"
+Path: /sitecore/templates/System/Forms/Fields/Custom Fields/CheckboxListRequestBrosure/__Standard Values
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{6F80F1B8-EC40-49E6-BAE8-40084FDC4AA2}"
+- ID: "7b9e1f46-3ea5-4222-a352-5d21816fe8c4"
+  Hint: Value Field Name
+  Value: Value
+- ID: "fbae2861-c81d-4d2e-86bc-a3432e7d059b"
+  Hint: Display Field Name
+  Value: __Display name
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201007T110404Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: Label

@@ -1,0 +1,17 @@
+﻿---
+ID: "6f9ad68a-c4b5-4f1e-842b-7864cd5ab04a"
+Parent: "efb87c73-dd33-4436-b41b-8a7451f4aecb"
+Template: "a2c09f0a-f871-4822-985a-940d35af4255"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/SpamControls/RestrictedWords/RestrictedWords
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230323T080955Z
+    - ID: "3ddc491a-7bb7-4c1e-9978-3146b50fc514"
+      Hint: RestrictedWords
+      Value: "First=s%2A%2Aually&Bitcoin=Bitcoin&Downloader=Downloader&Headace=Headace&Fiveteen=%2B442039960808&Sixteen=alexsham.dev%40gmail.com&Seventeen=tel%3A1-319-382-0597&Eighteen=mailservers&Twenty=gambling&Twentythree=darby.gerry%40gmail.com"

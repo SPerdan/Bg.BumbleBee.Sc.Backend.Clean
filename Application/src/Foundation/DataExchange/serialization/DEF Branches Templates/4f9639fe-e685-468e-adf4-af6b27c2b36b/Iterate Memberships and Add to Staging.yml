@@ -1,0 +1,25 @@
+﻿---
+ID: "881c544f-f34b-4b01-a680-0f378a70fe82"
+Parent: "4f9639fe-e685-468e-adf4-af6b27c2b36b"
+Template: "0fd90877-c5a1-4a9a-b7d5-a8469cfa89b1"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Read Marketing Lists from Dynamics Pipeline/Iterate Memberships and Add to Staging
+DB: master
+SharedFields:
+- ID: "44ac03a6-54f0-42ca-9fd3-acaa2a898a75"
+  Hint: DataLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "585fe5a4-68d8-4c1e-8056-635f3d73d723"
+  Hint: Pipelines
+  Type: Treelist
+  Value: "{B6302C47-0F0E-441E-8F0B-F571E18D1348}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 600
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T145621Z

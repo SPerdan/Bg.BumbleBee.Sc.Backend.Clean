@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+  <!-- remove unwanted parameters -->
+  <!-- amend scope for existing parameters -->
+  <parameter>
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Master Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Core Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Security Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Reporting Connection String']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Reporting Service Api Key']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\ConnectionStrings\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Application Insights Instrumentation Key']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\App_Config\\Sitecore\\Azure\\Sitecore\.Cloud\.ApplicationInsights\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Application Insights Role']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\Web\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Store Sitecore Counters In Application Insights']/parameterEntry[1])" />
+    <parameterEntry kind="XmlFile" scope="^Website\\Web\.config$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='Use Application Insights']/parameterEntry[1])" />
+    <parameterEntry type="TextFile" scope="^Website\\App_Data\\license\.xml$" xdt:Transform="SetAttributes(scope)" xdt:Locator="XPath(//parameter[@name='License Xml']/parameterEntry[1])" />
+  </parameter>
+  <!-- add new parameters -->
+  <parameter name="Application Default HostName" description="Application Default HostName" tags="Hidden,NoStore" xdt:Transform="InsertIfMissing" xdt:Locator="Match(name)">
+    <parameterEntry type="XmlFile" scope="^Website\\Web\.config$" match="/configuration/system.webServer/applicationInitialization/add[@initializationPage='/sitecore/service/heartbeat.aspx' and @hostName='localhost']/@hostName" />
+  </parameter>
+</parameters>

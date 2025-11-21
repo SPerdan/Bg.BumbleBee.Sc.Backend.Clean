@@ -1,0 +1,65 @@
+﻿---
+ID: "8b69a5e6-b300-450a-badc-e39ef8ce58a3"
+Parent: "6473ee1d-ad47-4f5f-b67c-a03b87cd82d0"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/Forms/St George Register Interest Form Version A/ThankYouPage/ThankYouMessage
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{05CA0543-8E65-4964-98D4-FFC435B144EC}"
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: |
+    <div class="thank-you--message">
+        <p>Thank you for submitting your details. One of our Sales Consultants will be in touch with you within 24 hours.</p>
+        <p><strong>Now is the perfect time to create your personal MyHome account.</strong></p>
+        <p><a href="/my-home" title="MyHome"><img width="150" height="64" alt="MyHome logo" src="https://www.berkeleygroup.co.uk/-/media/migration/berkeley-group/generic-items/myhomeplus/myhome-logo-01.ashx?extension=webp" /></a></p>
+        <p>Have you created your MyHome account yet?</p>
+        <ul>
+            <li><img width="28" height="28" src="/-/media/feature/myhome/dashboardmenu/showmedia/search-and-alerts.ashx?extension=webp" alt="Search and Alerts" /> Save your searches and get alerts for new homes</li>
+            <li><img width="28" height="28" src="/-/media/feature/myhome/dashboardmenu/showmedia/saved-properties.ashx?extension=webp" alt="Saved Properties" /> Save your favourite developments, phases or homes from across Berkeley Group for easy access</li>
+            <li><img width="28" height="28" src="/-/media/feature/myhome/dashboardmenu/showmedia/calculator.ashx?extension=webp" alt="Calculator" /> Use the mortgage calculator to understand what your monthly payments could be</li>
+        </ul>
+        <p>&nbsp;</p>
+        <p><a href="https://www.berkeleygroup.co.uk/api/signup" target="_self" title="Create Your Account" class="secondary-button" rel="nofollow">Create My Account</a>&nbsp; &nbsp;<a href="https://www.berkeleygroup.co.uk/api/signin" target="_self" title="Sign In to Your Account" class="primary-button" rel="nofollow">Sign in</a></p>
+    </div>
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: FBFF46F40DA94491AEF9954DAD309846
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201019T105704Z
+    - ID: "6c7242c3-ddf1-4635-aa80-65c069e5f34e"
+      Hint: ScriptText
+      Value: |
+        <script>
+         window.dataLayer = window.dataLayer || []; 
+         dataLayer.push({
+         "event": "generate_lead",
+         "lead":{{FORM_LEAD_DATA}}
+        });
+        navUtils.scrollTo("register-interest-form");
+        </script>
+        <script>
+        	// Do not change anything in the following two lines
+        	window.VWO = window.VWO || [];
+        	VWO.event = VWO.event || function () {VWO.push(["event"].concat([].slice.call(arguments)))};
+         
+        	// Replace the property values with your actual values
+        	VWO.event("registerInterest", {
+        		"formSubmission": true
+        	});
+        </script>

@@ -1,0 +1,24 @@
+﻿---
+ID: "b61fa997-c9f5-429a-aa28-310ebc76e752"
+Parent: "8d1d8142-9f19-47f6-8b41-5be947c6d6ea"
+Template: "59d2f8a3-b47e-45a5-a2a6-d18cf7a82808"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Filter Expressions/Staging/Where BatchID eq Pipeline Source/Batch ID Expression
+DB: master
+SharedFields:
+- ID: "7a97a031-8c1a-4a31-b97a-329afaff9017"
+  Hint: LeftValueAccessor
+  Value: "{6477D5C1-5755-4119-9674-81A21FB62D84}"
+- ID: "9e4e3098-9e1a-4075-9345-bf96f49ce081"
+  Hint: ConditionOperator
+  Value: "{9449E935-2E93-4A5D-ACCD-6DECB350974D}"
+- ID: "ca182ee0-c5f3-496b-ab0a-acfa68692859"
+  Hint: RightValueAccessor
+  Value: "{229D1816-9EC1-4A07-8CBA-AF0515729A08}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171020T112249Z

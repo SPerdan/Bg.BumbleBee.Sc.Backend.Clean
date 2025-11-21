@@ -1,0 +1,18 @@
+﻿---
+ID: "867b31df-46de-4aba-ad56-26996b64b32c"
+Parent: "20d72893-ba2d-4121-98bc-ab61aa64b7da"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/BingApiDown/API Down Data
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201015T144302Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "a82432a2-091e-4a0a-988b-a97d95ac1bcd"
+Parent: "99258fc4-5cbd-43bb-a747-a64a5f74cd68"
+Template: "9748075a-268b-4bd4-8444-c6898b12d502"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Dynamics to Sitecore Mappings/Dynamics CollectionPropertyMapping to Sitecore CollectionPropertyMapping
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230626T122251Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

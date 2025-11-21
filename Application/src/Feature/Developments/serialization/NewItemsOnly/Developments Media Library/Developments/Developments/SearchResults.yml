@@ -1,0 +1,14 @@
+﻿---
+ID: "d3e330dc-c0f7-4d9c-b029-d8773a7f5a91"
+Parent: "a231302b-70d6-4ef9-9151-0dbf709e2f86"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/media library/Feature/Developments/Developments/SearchResults
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201005T090744Z

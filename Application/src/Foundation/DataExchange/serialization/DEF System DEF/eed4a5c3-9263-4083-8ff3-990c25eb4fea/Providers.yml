@@ -1,0 +1,22 @@
+﻿---
+ID: "24acdff6-cbf8-41d9-a52c-f1d868b25afb"
+Parent: "eed4a5c3-9263-4083-8ff3-990c25eb4fea"
+Template: "bb7b0fcd-8619-4c50-a012-6be3bb21a749"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{24ACDFF6-CBF8-41D9-A52C-F1D868B25AFB}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T123245Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Anonymous

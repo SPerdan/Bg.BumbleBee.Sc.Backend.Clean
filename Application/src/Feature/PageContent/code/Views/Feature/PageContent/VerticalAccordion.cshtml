@@ -1,0 +1,138 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var field = Model.Item != null ? (MultilistField)Model.Item.Fields[Templates.VerticalAccordion.Fields.Tabs] : null;
+    var tabs = field != null ? field.GetItems() : new Item[0];
+}
+
+@if (Model.Item != null)
+{
+    <div class="vertical-accordion-component vertical-accordion--desktop" sc-test="vertical-accordion-component">
+
+        <h2 class="desktop-accordion-component--heading">@Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Title.ToString(), Model.Item)</h2>
+
+        @if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Image.ToString(), Model.Item)
+
+            if (tabs.Length.Equals(0))
+            {
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            }
+
+            foreach (var tabItem in tabs)
+            {
+                <div class="desktop-accordion-panel">
+                    <div class="desktop-panel-item">
+                        <p>
+                            <text>
+                                @Templates.VerticalAccordion.Fields.TabTitle_FieldName:
+                            </text>
+                            @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Title.ToString(), tabItem)
+                        </p>
+                        <p>
+                            <text>
+                                @Templates.VerticalAccordion.Fields.TabColor_FieldName:
+                            </text>
+                            @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.TabColor.ToString(), tabItem)
+                            <br>
+                            <text>
+                                @Templates.VerticalAccordion.Fields.TabTextColor_FieldName:
+                            </text>
+                            @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.TabTextColor.ToString(), tabItem)
+
+                        </p>
+
+                        @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Image.ToString(), tabItem)
+
+                        <span class="icon"></span>
+                    </div>
+                    <div class="desktop-panel-content">
+                        <div class="content-wrapper">
+                            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                            @Html.Sitecore().DynamicPlaceholder("phVerticalAccordionTab", seed: tabItem.IdHashAsInt())
+                            @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="desktop-accordion-component">
+
+                @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Image.ToString(), Model.Item)
+
+                @foreach (var tabItem in tabs)
+                {
+                    ImageField imgField = (ImageField)tabItem.Fields[Templates.VerticalAccordion.Fields.Image.ToString()];
+
+                    string tabImageUrl = imgField != null && imgField.MediaItem != null ? MediaItemHelper.GetMediaUrl(imgField.MediaItem) : "";
+
+                    if (!string.IsNullOrEmpty(tabImageUrl))
+                    {
+                        <div class="desktop-accordion-panel">
+                            <div class="desktop-panel-item"
+                                 data-background="@tabImageUrl">
+                                <p>
+                                    @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Title.ToString(), tabItem)
+                                </p>
+                                <span class="icon"></span>
+                            </div>
+                            <div class="desktop-panel-content">
+                                <div class="content-wrapper">
+                                    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                                    @Html.Sitecore().DynamicPlaceholder("phVerticalAccordionTab", seed: tabItem.IdHashAsInt())
+                                    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+            </div>
+        }
+    </div>
+
+    @*mobile*@
+    if (!Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        <div class="vertical-accordion--mobile">
+            <div class="mobile-accordion-component">
+                <h2>@Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Title.ToString(), Model.Item)</h2>
+
+
+                @foreach (var tabItem in tabs)
+                {
+                    var idName = string.Format("section{0}", tabItem.IdHashAsInt());
+                    var tabColor = Html.Sitecore().Field(Templates.VerticalAccordion.Fields.TabColor.ToString(), tabItem);
+                    var tabTextColor = Html.Sitecore().Field(Templates.VerticalAccordion.Fields.TabTextColor.ToString(), tabItem);
+
+                    <div class="mobile-accordion-item">
+
+                        <a href="#@idName" style="background-color: @tabColor; color:@tabTextColor" class="mobile-accordion-heading">
+                            <p>
+                                @Html.Sitecore().Field(Templates.VerticalAccordion.Fields.Title.ToString(), tabItem)
+                            </p>
+                        </a>
+                        <section id="@idName" class="mobile-accordion-content">
+                            <div class="inner">
+                                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                                @Html.Sitecore().DynamicPlaceholder("phVerticalAccordionTab", seed: tabItem.IdHashAsInt())
+                                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+                            </div>
+                        </section>
+                    </div>
+                }
+
+            </div>
+        </div>
+    }
+}

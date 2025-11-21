@@ -1,0 +1,1 @@
+95929 Cannot select a media item using the “Search” tab of the “Media Browser” dialog box

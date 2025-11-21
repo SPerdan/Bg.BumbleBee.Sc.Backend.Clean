@@ -1,0 +1,55 @@
+﻿---
+ID: "b4c5a991-0533-493d-b324-26b9166442c6"
+Parent: "5d18b24e-8bfc-4718-a3e8-5dc4f87b0cd2"
+Template: "f52c08f8-b31e-4760-99dd-11fa90f80cac"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/AdminPlusPreview/Buying Guide Preview"
+DB: master
+SharedFields:
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{955187E6-FE7C-48A1-BAAB-C98C4C9AAD80}"
+        p:after="*[1=2]"
+        s:l="{B20890F7-1808-454C-B3F4-C8475814FE9F}">
+        <p
+          uid="{F8C18752-2E63-43F3-AC62-347D7E4FEE08}"
+          s:key="mhpHeader"
+          s:md="{57A3B47B-0DE4-4887-A207-2781A62ED0B8}" />
+        <p
+          uid="{F565C220-F88A-44EB-B12A-E2D9A2C22388}"
+          s:key="mhpFooter"
+          s:md="{E50CF832-4D20-4722-ACA5-F18DCA3E30ED}" />
+        <p
+          uid="{C37719EB-3B48-4254-A611-67DB9EAB5BC2}"
+          s:key="mhpMain"
+          s:md="{FB39C68E-7B2E-4CAB-855E-022B19ADA75F}" />
+        <p
+          uid="{5015ABE2-E920-41C0-89B7-ECAE39C238FD}"
+          s:key="phCentered"
+          s:md="{584B6492-CC4F-4466-89B9-3D26208A8333}" />
+        <r
+          uid="{D010976C-0EA3-488E-9B91-512AC318D881}"
+          s:ds="{DCBCBF41-4D97-4729-8B44-91BB31363EF4}"
+          s:id="{47095489-8D87-4AE4-8063-1D7B1138710F}"
+          s:par=""
+          s:ph="mhpMain" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Buying Guide Preview
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210714T112701Z
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Buying Guide Preview

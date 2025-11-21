@@ -1,0 +1,14 @@
+﻿---
+ID: "5120ae57-c79c-4e06-80e0-d17eeb4621a3"
+Parent: "ac3705c8-2c09-4030-bbf8-946a8183c81e"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/templates/Branches/Project/Microsites/MicrositesMediaLibraryStructure/$name
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210525T100137Z

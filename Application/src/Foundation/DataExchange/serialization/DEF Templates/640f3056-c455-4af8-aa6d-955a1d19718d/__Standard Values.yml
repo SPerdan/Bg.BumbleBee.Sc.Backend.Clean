@@ -1,0 +1,14 @@
+﻿---
+ID: "fd2e196c-b4aa-496a-acaa-17e4c491f7d4"
+Parent: "640f3056-c455-4af8-aa6d-955a1d19718d"
+Template: "640f3056-c455-4af8-aa6d-955a1d19718d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Folders/Dynamics Mappings Applied Action Rules Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170308T184951Z

@@ -1,0 +1,43 @@
+﻿@using BG.Foundation.Utilities.Extensions
+@using System.Web.Mvc.Html
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using BG.Foundation.BaseTemplates
+
+@{
+    Layout = "~/Views/Project/GroupWebsite/OuterLayout.cshtml";
+    var settingsItem = Sitecore.Context.Database.GetItem(Sitecore.Context.Site.ContentStartPath);
+    var showBanner = ((CheckboxField)settingsItem.Fields[Templates.Banner.Visible]).Checked;
+    var bannerCss = settingsItem.Fields[Templates.Banner.Contents.CSS].Value;
+    var bannerHtml = settingsItem.Fields[Templates.Banner.Contents.HTML].Value;
+}
+
+<!-- header -->
+<header class="header-component @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "sc-editor-mode")">
+    @Html.Partial("~/Views/Foundation/Common/Header.cshtml", "phHeader")
+
+    
+</header>
+<!-- end header  -->
+<!-- main content   -->
+<main id="main-content" class="content-main">
+    @if (showBanner)
+    {
+        @Html.Raw(bannerCss)
+        @Html.Raw(bannerHtml)
+    }
+    @if (Model.Item.TemplateID == Templates.DevelopmentsPages.DevelopmentPage.ID)
+    {
+        <!-- mostly used for filter background and table rows -->
+        <input type="hidden" class="development-id" value="@Model.Item.ID">
+    }
+    @Html.Sitecore().Placeholder("phTheme")
+    @Html.Partial("~/Views/Foundation/Common/Content.cshtml", "phMain")
+</main>
+<!-- end main content  -->
+<!-- footer  -->
+<footer class="footer-component--wrap">
+    @Html.Partial("~/Views/Foundation/Common/Footer.cshtml", "phFooter")
+</footer>
+<!-- end footer  -->

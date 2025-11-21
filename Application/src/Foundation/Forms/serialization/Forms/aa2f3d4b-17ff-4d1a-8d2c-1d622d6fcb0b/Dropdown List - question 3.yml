@@ -1,0 +1,39 @@
+﻿---
+ID: "42baf394-022f-4d42-b712-bb997a29fe93"
+Parent: "aa2f3d4b-17ff-4d1a-8d2c-1d622d6fcb0b"
+Template: "9121d435-48b8-4649-9d13-03d680474fad"
+Path: "/sitecore/Forms/Apply form Upload CV/Page/Section grid/Second section - Application details/Dropdown List - question 3"
+DB: master
+SharedFields:
+- ID: "21ed172d-97e2-4ac4-8eaf-0a8860b891f4"
+  Hint: Default Selection
+  Value: "{09ED6253-B915-455F-AE27-30988592A54E}"
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 978A3D791A534ACC874B83F6AC5AB7B3
+- ID: "8a43af61-0812-4b37-a343-96cde3f12bb1"
+  Hint: Required
+  Type: Checkbox
+  Value: 1
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200609T143329Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\laura
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: "Where did you hear about us? *"

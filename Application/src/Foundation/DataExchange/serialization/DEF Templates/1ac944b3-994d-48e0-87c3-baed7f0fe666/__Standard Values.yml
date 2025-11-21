@@ -1,0 +1,27 @@
+﻿---
+ID: "4022959a-490d-4b1b-9ee5-f850939eb40a"
+Parent: "1ac944b3-994d-48e0-87c3-baed7f0fe666"
+Template: "1ac944b3-994d-48e0-87c3-baed7f0fe666"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Add xDB Reference Data Client to Context Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.ReferenceData.AddXdbReferenceDataClientToContextStepConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "708d16a2-43b0-459b-9b91-b03fb39032a9"
+  Hint: DefinitionTypeVersion
+  Value: 1
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.ReferenceData.AddXdbReferenceDataClientToContextStepProcessor, Sitecore.DataExchange.Providers.XConnect
+- ID: "f873893a-9b9f-4b98-90ed-17bc7146c480"
+  Hint: MinimumBatchSize
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170731T041531Z

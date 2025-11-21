@@ -1,0 +1,27 @@
+﻿---
+ID: "0711eb5f-5746-4662-872f-28049fef9bc3"
+Parent: "9c10b337-a4e1-4efd-872f-79c0c3fdb030"
+Template: "e21f2c61-6ea5-41ca-8795-f5167bccfd46"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Contact from xConnect Pipeline/Add Contact Model to xConnect Batch
+DB: master
+SharedFields:
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+- ID: "8fd77171-9ac2-4da8-b082-5045f4d4803c"
+  Hint: EntityModelLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "b8a8463b-25fc-4790-a1ae-380a7d0d154d"
+  Hint: EntityType
+  Value: "{8ECD641B-8F97-DB64-DF17-7E94D8AF6124}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 475
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171026T101336Z

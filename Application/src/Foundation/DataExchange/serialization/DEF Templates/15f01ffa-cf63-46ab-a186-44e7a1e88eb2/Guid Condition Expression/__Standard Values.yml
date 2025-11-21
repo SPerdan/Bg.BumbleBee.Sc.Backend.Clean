@@ -1,0 +1,18 @@
+﻿---
+ID: "f5fe98dc-3cd7-4531-9772-987d336fe1b3"
+Parent: "3472df4a-1001-436a-b103-7db214b4c53c"
+Template: "3472df4a-1001-436a-b103-7db214b4c53c"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Filter Expressions/Guid Condition Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.GuidConditionExpressionConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170906T181114Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "a485d400-7606-4445-831c-a1d57b7af675"
+Parent: "2e3827a1-2fbc-43bf-b231-578b2c76e250"
+Template: "9c6fe1c6-12a5-4c17-84fa-eefa0e7da6d7"
+Path: /sitecore/system/Settings/Data Exchange/Providers/xConnect/Collection Models/Default/Default Collection Model
+DB: master
+SharedFields:
+- ID: "43f24fd8-d362-43e2-ab95-99a8b7e8e573"
+  Hint: CollectionModelType
+  Value: Sitecore.XConnect.Collection.Model.CollectionModel, Sitecore.XConnect.Collection.Model
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170520T210803Z

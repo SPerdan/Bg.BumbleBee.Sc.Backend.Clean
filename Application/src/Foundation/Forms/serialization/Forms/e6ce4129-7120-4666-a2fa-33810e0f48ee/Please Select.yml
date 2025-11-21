@@ -1,0 +1,29 @@
+﻿---
+ID: "09ed6253-b915-455f-ae27-30988592a54e"
+Parent: "e6ce4129-7120-4666-a2fa-33810e0f48ee"
+Template: "b3bdfe59-6667-4432-b261-05d0e3f7fdf6"
+Path: "/sitecore/Forms/Apply form Upload CV/Page/Section grid/Second section - Application details/Dropdown List - question 3/Settings/Datasource/Please Select"
+DB: master
+SharedFields:
+- ID: "3a07c171-9bca-464d-8670-c5703c6d3f11"
+  Hint: Value
+  Value: Please Select
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Please Select
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200609T143329Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\laura

@@ -1,0 +1,14 @@
+﻿---
+ID: "8d397804-238c-42b9-8f88-04a4589b7ed3"
+Parent: "25653485-7ca1-480c-ae92-fc26e2044060"
+Template: "25653485-7ca1-480c-ae92-fc26e2044060"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Folders/xConnect Tenant Settings Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170209T090200Z

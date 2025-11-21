@@ -1,0 +1,14 @@
+﻿---
+ID: "fd16f48f-0a52-4190-b1bd-ad218ecc586c"
+Parent: "b19993b9-1d15-4c7f-9614-cd76db9ec364"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/AzureSearch/_IndexedItem/Indexing Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200316T133845Z

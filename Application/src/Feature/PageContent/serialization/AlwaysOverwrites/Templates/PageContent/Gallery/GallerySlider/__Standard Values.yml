@@ -1,0 +1,36 @@
+﻿---
+ID: "fe1c124f-e7a7-4c57-ac1d-a86045d93609"
+Parent: "6b152652-a92d-402e-bacf-a7f978c33f69"
+Template: "6b152652-a92d-402e-bacf-a7f978c33f69"
+Path: /sitecore/templates/Feature/PageContent/Gallery/GallerySlider/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {998FFAE8-5D85-405A-A449-3AAC8881AE84}
+    {7C56D144-1A6C-462A-9433-0113014C1D8F}
+    {657CE15C-F428-4CAE-AC53-875457A8490C}
+    {33520444-574B-4A72-BEEB-5067E90FD111}
+    {FBA20C41-DFE9-438E-AF2B-9FE815F3C14C}
+    {05A76B3F-CFD7-41B5-A393-C64919043598}
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200526T100524Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

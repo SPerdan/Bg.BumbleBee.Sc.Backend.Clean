@@ -1,0 +1,14 @@
+﻿@using Sitecore.Mvc
+@using Sitecore.Data.Fields
+@using BG.Feature.Navigation
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+
+@model Sitecore.Data.Items.Item
+
+@{
+    ImageField footerImage = Model.Fields[Templates.FooterSettings.Fields.HomeviewsFooterImage];
+
+    <div class="footer-homeviews-component">
+        <img width="200" height="24" alt="@footerImage.Alt" src="@MediaItemHelper.GetMediaUrl(footerImage.MediaItem)">
+    </div>
+}

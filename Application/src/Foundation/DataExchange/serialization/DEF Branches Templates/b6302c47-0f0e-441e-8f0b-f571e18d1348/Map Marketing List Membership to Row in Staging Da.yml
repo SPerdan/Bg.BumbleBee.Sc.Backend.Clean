@@ -1,0 +1,21 @@
+﻿---
+ID: "4bb1d506-c9f8-45eb-b023-551283937bb6"
+Parent: "b6302c47-0f0e-441e-8f0b-f571e18d1348"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Add Single Marketing List Membership to Staging Database Pipeline/Map Marketing List Membership to Row in Staging Database
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+- ID: "cb970e4d-aa7c-4ad1-8984-59bf01163d08"
+  Hint: MappingSet
+  Value: "{CE885B1F-6E0E-4D20-ABF9-98180A65354A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T155327Z

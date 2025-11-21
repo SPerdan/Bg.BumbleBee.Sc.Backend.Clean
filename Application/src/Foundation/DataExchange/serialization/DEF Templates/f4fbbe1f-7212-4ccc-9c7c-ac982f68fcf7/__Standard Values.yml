@@ -1,0 +1,26 @@
+﻿---
+ID: "1176a195-d1b8-49cd-a917-9bd3588c50ab"
+Parent: "f4fbbe1f-7212-4ccc-9c7c-ac982f68fcf7"
+Template: "f4fbbe1f-7212-4ccc-9c7c-ac982f68fcf7"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/ISO Date Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.IsoDateValueReaderConverter, Sitecore.DataExchange
+- ID: "b562e97d-f8e4-47d5-82c9-361179169363"
+  Hint: ConvertToUtc
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160507T051136Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

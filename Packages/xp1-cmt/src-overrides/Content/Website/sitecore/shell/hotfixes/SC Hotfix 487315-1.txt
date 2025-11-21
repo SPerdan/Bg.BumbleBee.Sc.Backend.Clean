@@ -1,0 +1,1 @@
+482547 Hiding Components in Personalization that have the "Ignore other caching settings override with defined below" caching option throws exception

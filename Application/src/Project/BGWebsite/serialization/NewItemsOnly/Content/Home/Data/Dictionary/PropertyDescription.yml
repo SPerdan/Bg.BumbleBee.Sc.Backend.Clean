@@ -1,0 +1,14 @@
+﻿---
+ID: "cb1d02c7-9361-4735-9e7a-b3973cd539ac"
+Parent: "f6e7e085-378b-433d-b955-ce4acdbe6bba"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/PropertyDescription
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210511T133128Z

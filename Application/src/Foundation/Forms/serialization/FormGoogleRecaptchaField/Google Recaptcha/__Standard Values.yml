@@ -1,0 +1,52 @@
+﻿---
+ID: "21958b13-2e23-465d-b015-dd1c5550aa27"
+Parent: "656cbb19-4974-4e16-84a9-d4a88a0b9606"
+Template: "656cbb19-4974-4e16-84a9-d4a88a0b9606"
+Path: /sitecore/templates/System/Forms/Fields/Google Recaptcha/__Standard Values
+DB: master
+SharedFields:
+- ID: "0d0b481f-9f52-46aa-9688-1bcfdb27e5af"
+  Hint: Private Key
+  Value: "6LdWdHooAAAAAH4mjwdjmh-aTLTxQvf-m5RCDRL2"
+- ID: "10e5829a-1943-4597-b9ee-406ce3d13e13"
+  Hint: Validations
+  Type: Treelist
+  Value: "{F246C77E-8A24-4AD7-B009-12DF3600D9D5}"
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{4EE89EA7-CEFE-4C8E-8532-467EF64591FC}"
+- ID: "8a43af61-0812-4b37-a343-96cde3f12bb1"
+  Hint: Required
+  Type: Checkbox
+  Value: 1
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+- ID: "d4222552-36c8-45af-ae89-b64ec702dc97"
+  Hint: Public Key
+  Value: 6LdWdHooAAAAAJ_Yqt3rsSbayqg7p9qac5SOZsZJ
+- ID: "d99833ea-238a-4505-90ef-c69bf3eba946"
+  Hint: Is Tracking Enabled
+  Type: Checkbox
+  Value: 1
+- ID: "ec220338-1089-47ed-8311-393c261400e4"
+  Hint: Max Length
+  Value: 255
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160919T131742Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "7189dea1-3788-4b6e-b400-e7b3e3b9ec32"
+      Hint: Error Message
+      Value: "{0}* is required."
+    - ID: "71ffd7b2-8b09-4f7b-8a66-1e4cef653e8d"
+      Hint: Title
+      Value: Google reCaptcha*

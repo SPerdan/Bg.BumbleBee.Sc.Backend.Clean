@@ -1,0 +1,18 @@
+﻿---
+ID: "d87a0616-10bc-4315-afc9-7304b257b85b"
+Parent: "2c2e79de-8acb-437b-9f7a-9fdbaa0f3957"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/ThemingSettings/Secondary/Theme Color
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210305T134618Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

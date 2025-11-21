@@ -1,0 +1,30 @@
+﻿---
+ID: "6be8d84a-3ad9-4527-aa31-f5195e1c1f4d"
+Parent: "90690296-82ec-4d65-9695-48971d87f5a8"
+Template: "90690296-82ec-4d65-9695-48971d87f5a8"
+Path: /sitecore/templates/Feature/PageContent/TabbedContentComponent/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{609A4721-255A-490E-8BA9-5E821DB3CCD4}"
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200506T072949Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,17 @@
+﻿# Format of file is <FileSpec> | <FileName>
+#   <FileSpec>   file specification from base folder of .zip file
+#   <FileName>   file name that specifies the new name
+#
+# e.g. Content\Website\App_Config\Include\someconfig.config | someconfig.config.disabled
+#      - takes someconfig.config and disables it by adding .disabled at the end as an extension. Vice-versa is applicable.
+#
+# The following files exist in the package and need to be renamed
+#
+
+#Content\Website\App_Data\Config\Sitecore\Collection\sc.XConnect.Collection.Initialize.xml.disabled | sc.XConnect.Collection.Initialize.xml
+#Content\Website\App_Data\Config\Sitecore\MarketingAutomation\sc.XConnect.MarketingAutomation.Operations.Web.Initialize.xml.disabled | sc.XConnect.MarketingAutomation.Operations.Web.Initialize.xml
+#Content\Website\App_Data\Config\Sitecore\ReferenceData\sc.XConnect.ReferenceData.Service.Initialize.xml.disabled | sc.XConnect.ReferenceData.Service.Initialize.xml
+
+# Disable Performance Counters
+Content\Website\App_Data\Config\Sitecore\CoreServices\sc.PerformanceCounters.AppInsights.xml | sc.PerformanceCounters.AppInsights.xml.disabled
+Content\Website\App_Data\Config\Sitecore\CoreServices\sc.PerformanceCounters.DisableCounters.xml.disabled | sc.PerformanceCounters.DisableCounters.xml

@@ -1,0 +1,34 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data
+@using Sitecore.Data.Items
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var result = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    int noOfItems = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out noOfItems) ? 10 : noOfItems;
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+}
+<div sc-test="collection-component" class="main-container">
+    @if (!string.IsNullOrWhiteSpace(anchorValue))
+    {
+        <a id="@anchorValue"></a>
+    }
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+    @Html.Sitecore().DynamicPlaceholder("phTitleColumns")
+    @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    <div class="collection-list-component alt-background">
+        <div class="table-wrapper">
+        </div>
+    </div>
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="num-per-page" value="@noOfItems">
+    <input type="hidden" class="data-source-page-id" value="@Model.Item.ID">
+    <input type="hidden" class="development-page-id" value="@Sitecore.Context.Item.Parent.ID">
+    <input type="hidden" class="rest-message--fail"
+           value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+</div>

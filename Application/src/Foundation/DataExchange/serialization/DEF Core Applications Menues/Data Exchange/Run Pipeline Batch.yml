@@ -1,0 +1,14 @@
+﻿---
+ID: "a5e477bb-fe09-4de7-a240-a7890956ab98"
+Parent: "adb7e6a2-cc86-4358-8cd0-bd9ee2766b23"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Applications/Content Editor/Menues/Data Exchange/Run Pipeline Batch
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T091244Z

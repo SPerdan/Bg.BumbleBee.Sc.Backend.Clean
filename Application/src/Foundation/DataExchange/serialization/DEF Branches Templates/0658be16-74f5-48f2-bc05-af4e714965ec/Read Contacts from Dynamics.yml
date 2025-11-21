@@ -1,0 +1,28 @@
+﻿---
+ID: "e015ddb3-5abb-47f9-87b9-11db685ace7a"
+Parent: "0658be16-74f5-48f2-bc05-af4e714965ec"
+Template: "86a5f63e-a5d6-4de6-8fab-f20987e2620a"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Contacts to xConnect Sync Pipelines/Read Contacts from Dynamics Pipeline/Read Contacts from Dynamics
+DB: master
+SharedFields:
+- ID: "8099fdc6-b566-4711-8b6e-ff2934187767"
+  Hint: EntityName
+  Value: contact
+- ID: "95b8ab42-0b81-4bb0-a9cd-7804ef8c9b06"
+  Hint: AttributesToRead
+  Type: Treelist
+  Value: "{29CEBA3C-FC54-4B5B-810C-980B5FEA817D}"
+- ID: "ad963103-122c-48e1-b0bb-444e98572ab9"
+  Hint: EndpointFrom
+  Value: "{96BC5FAA-32C5-4B5A-AED0-259E9E853345}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T130625Z

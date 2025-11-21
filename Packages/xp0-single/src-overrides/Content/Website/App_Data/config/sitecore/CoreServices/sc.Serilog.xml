@@ -1,0 +1,19 @@
+﻿<Settings>
+    <Serilog>
+        <Using>
+            <AppInsightsAssembly>Sitecore.DataExchange.Service.TenantService.Logging.Serilog.AppInsights</AppInsightsAssembly>
+        </Using>
+        <WriteTo>
+            <ApplicationInsightsSink>
+                <Name>SitecoreApplicationInsightsSink</Name>
+                <Args>
+                    <developerMode>False</developerMode>
+                    <minimumLevel>Error</minimumLevel>
+                </Args>
+            </ApplicationInsightsSink>
+        </WriteTo>
+        <Properties>
+            <Application>Data Exchange Framework Web</Application>
+        </Properties>
+    </Serilog>
+</Settings>

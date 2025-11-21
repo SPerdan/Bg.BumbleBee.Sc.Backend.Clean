@@ -1,0 +1,22 @@
+﻿---
+ID: "e7445015-f399-417a-9ce1-48e0b229d179"
+Parent: "81811c37-5225-4ce6-8e50-61cd1d8b4f98"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/NewsAndInsights/News/phRssFeed
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phRssFeed
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: "{E3DEBD40-29A7-4734-A4DA-0660D51CE59B}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200219T144108Z

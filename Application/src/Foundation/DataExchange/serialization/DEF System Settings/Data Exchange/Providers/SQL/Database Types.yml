@@ -1,0 +1,14 @@
+﻿---
+ID: "e52b56d7-1dbb-478f-8426-77fcf144f16b"
+Parent: "5b7094f2-3069-42aa-b734-24f905cc716d"
+Template: "040d183d-cfe7-4b19-9e51-3f4fe472adf3"
+Path: /sitecore/system/Settings/Data Exchange/Providers/SQL/Database Types
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170921T001240Z

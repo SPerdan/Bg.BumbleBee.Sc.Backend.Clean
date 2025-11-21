@@ -1,0 +1,14 @@
+﻿---
+ID: "1bbbe89a-bf15-4568-98e1-eb4c018762a1"
+Parent: "22c4811c-f276-4d89-a4a7-c286b0c9a3a7"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/QuickMenuSettings/MobileMenuItemTypes
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200619T125553Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "26c3871d-cd37-4ebb-bae0-01ee20bf8e92"
+Parent: "a2c09f0a-f871-4822-985a-940d35af4255"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/Forms/_investorsRestrictedWords/Restricted Words
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230316T121814Z

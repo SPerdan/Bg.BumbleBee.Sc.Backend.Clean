@@ -1,0 +1,95 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data.Fields;
+
+@model BG.Feature.NewsAndInsights.Models.DevelopmentNewsModel
+
+@{
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+    var index = 0;
+    var linkText = "";
+}
+
+@if (Model != null)
+{
+    if (Model.NewsItems.Any())
+    {
+        <div class="main-container" sc-test="development-news">
+            @if (!string.IsNullOrWhiteSpace(anchorValue))
+            {
+                <a id="@anchorValue"></a>
+            }
+            <div id="news">
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                @Html.Sitecore().Placeholder("phTitleColumns")
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+            </div>
+            <div class="development-news-section themeable">
+                @if (Model.ViewAllLink.Count > 0)
+                {
+                    <ul class="dev-news-cta">
+                    @foreach (var linkItem in Model.ViewAllLink)
+                    {
+                        if (Model.ViewAllText.ElementAtOrDefault(index) != null)
+                        {
+                            linkText = Model.ViewAllText[index];
+                            <li>
+                                <a href="@linkItem" class="button button--link" title="@linkItem">@linkText</a>
+                            </li>
+                        }
+                        index++;
+                    }
+                    </ul>
+                }
+
+                <div class="news-article-component ">
+                    @foreach (var item in Model.NewsItems)
+                    {
+                        var imageItem = Sitecore.Context.Database.GetItem(item.Id);
+                        ImageField image = imageItem != null ? imageItem.Fields[BG.Feature.NewsAndInsights.Templates.NewsArticle.Fields.ImageRequired] : null;
+                        <div class="news-article-item">
+                            <a href="@item.LinkHref" class="image-wrapper">
+                                @if (imageItem != null && image != null)
+                                {
+                                    <img src="@item.ImageUrl" alt="@item.Title" loading="lazy" height="@image.Height" width="@image.Width">
+                                }
+                                else
+                                {
+                                    <img src="@item.ImageUrl" alt="@item.Title" loading="lazy">
+                                }
+                            </a>
+                            <span class="article-tag">@item.ContentType</span>
+                            <div class="news-article-content">
+                                <h3><a href="@item.LinkHref">@item.Title</a></h3>
+                                <div>@Html.Raw(item.Description)</div>
+                                <a href="@item.LinkHref" class="button button--link" title="@item.LinkTooltip">@item.LinkText</a>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+    else if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        <div class="main-container" sc-test="development-news">
+            @if (!string.IsNullOrWhiteSpace(anchorValue))
+            {
+                <a id="@anchorValue"></a>
+            }
+            <div id="news">
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+                @Html.Sitecore().Placeholder("phTitleColumns")
+                @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+            </div>
+            <div class="development-news-section themeable">
+                <div class="dev-news-cta">
+                    <a href="@Model.ViewAllLink" class="button button--link" title="@Model.ViewAllText">@Model.ViewAllText</a>
+                </div>
+
+                <div class="news-article-component ">
+                </div>
+            </div>
+        </div>
+    }
+}

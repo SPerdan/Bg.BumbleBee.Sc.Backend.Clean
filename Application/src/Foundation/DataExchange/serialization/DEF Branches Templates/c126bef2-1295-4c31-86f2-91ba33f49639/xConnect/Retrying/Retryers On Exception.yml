@@ -1,0 +1,18 @@
+﻿---
+ID: "22ad8fd5-e0e3-4c2c-973f-02c90a7e56ed"
+Parent: "bde0c9eb-a601-4b30-bcae-0fc587a6b98e"
+Template: "edd548e5-88fa-408c-bccc-8fd7414063f3"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/Retrying/Retryers On Exception
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170917T011142Z

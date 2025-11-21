@@ -1,0 +1,42 @@
+﻿---
+ID: "76fa0d8e-5e4b-4e77-b2fb-e134d6d09751"
+Parent: "b5a5e8ae-73ed-43a2-a16a-47b95b7b2c00"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/CommonTemplates/Pages/BasePage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/32x32/form_green.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {CBE454B5-D1F6-476F-A1EA-D2E01482C3FD}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {B19993B9-1D15-4C7F-9614-CD76DB9EC364}
+    {A9252911-7DD0-4266-9FBE-3EB5D772727C}
+    {668C6B1D-AA40-498D-ADA1-8A7A48A551A5}
+    {31E276EC-BAD2-4698-BF41-F3BC36CC0835}
+    {30BCA75D-FD05-40F3-9BF6-4E357921ABCD}
+    {C5BAA926-A992-4CA1-86ED-20E420108D8D}
+    {6BF618F9-DED1-433F-BC09-334D78550017}
+    {6985F1A2-A757-43A9-A540-4CC13E207A9B}
+    {CF1AD49A-FA0B-4700-A3DF-0E06A026B9D7}
+    {4E0B4A26-4215-4EEE-84AA-1CA73A3F3507}
+    {E81A32F3-A8A2-4C0D-87D8-7E9BB7E55094}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{92C2AB19-E9DD-47DF-B6EA-AA79440D47AA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200214T083740Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

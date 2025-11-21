@@ -1,0 +1,46 @@
+﻿---
+ID: "aee76986-7f55-4df6-b3ae-dae5caaba53d"
+Parent: "4e582571-1548-473d-8b8a-fb24dafe1f73"
+Template: "84f6a2a4-3cfa-41e1-a251-283649b0e47d"
+Path: /sitecore/Forms/Own Mortgage/ThankYouPage/ThankYouMessage
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{05CA0543-8E65-4964-98D4-FFC435B144EC}"
+- ID: "6e4d02c3-d01d-40c5-b333-01521b85567d"
+  Hint: HtmlText
+  Value: |
+    <div class="own-new-rate thank-you--message">
+        <h2>Thank you for submitting your request</h2>
+        <p>Your chosen Independent Financial Advisor(s) will be in touch with you within 24 hours.</p>
+    </div>
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 3A330E9E767F4D79897B981148E4BD00
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250129T075351Z
+    - ID: "6c7242c3-ddf1-4635-aa80-65c069e5f34e"
+      Hint: ScriptText
+      Value: |
+        <script>
+        let thankyouMessage = document.querySelector('.thank-you--message');
+        let destContainer = document.querySelector('.js-message-panel');
+        destContainer.innerHTML = '';
+        destContainer.appendChild(thankyouMessage );
+        
+        navUtils.scrollTo("collapsible-own-new-rate-form");
+        </script>

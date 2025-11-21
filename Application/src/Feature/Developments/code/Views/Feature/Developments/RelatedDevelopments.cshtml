@@ -1,0 +1,48 @@
+﻿@using BG.Feature.Developments
+@using BG.Foundation.Dictionary.Helpers
+
+@model  BG.Feature.Developments.Models.RelatedDevelopments
+
+@if (Model != null && Model.Developments != null && Model.Developments.Any())
+{
+    <div class="container related-developments" sc-test="related-developments">
+        <h3>@Html.Sitecore().Field(Templates.RelatedDevelopments.Fields.Title.ToString(), Model.DataSourceItem)</h3>
+        <div class="simple-slider-component simple-slider--margin" data-items-to-be-displayed="4" data-items-to-be-slideby="3">
+            <ul class="controls" aria-label="thumbnail Navigation" tabindex="-1">
+                <li class="prev icon-chevron-right" data-controls="prev" title="prev" tabindex="0">
+                </li>
+                <li class="next icon-chevron-left" data-controls="next" title="next" tabindex="0">
+                </li>
+            </ul>
+            <div class="simple-slider-wrapper themeable">
+
+                @foreach (var development in Model.Developments)
+                {
+                    <div class="card-wrapper">
+                        <a href="@development.DevelopmentUrl" class="card-info-wrapper" title="@development.DevelopmentName">
+                            <img src="@development.ImageUrl" alt="@development.DevelopmentName">
+                            <div class="card-info-content">
+                                <span class="title">@development.DevelopmentName</span>
+                                <span class="address">@development.DevelopmentAddress</span>
+                                <span class="tag">@development.PriceRange</span>
+                            </div>
+                        </a>
+                    </div>
+                }
+
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        <div class="container related-developments" sc-test="related-developments">
+            <h3>@Html.Sitecore().Field(Templates.RelatedDevelopments.Fields.Title.ToString(), Model.DataSourceItem)</h3>
+            <div>
+                @DictionaryHelper.Dictionary("/EmptyComponentWithoutSelection", "Oops! This component seems to be empty.")
+            </div>
+        </div>
+    }
+}

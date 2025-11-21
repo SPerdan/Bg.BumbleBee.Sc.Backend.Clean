@@ -1,0 +1,163 @@
+﻿---
+ID: "8d960344-feec-4552-832d-7401123eb328"
+Parent: "59fe2d35-0203-4874-a05d-943569a3b12b"
+Template: "59fe2d35-0203-4874-a05d-943569a3b12b"
+Path: /sitecore/templates/Project/Microsites/Homepage/Homepage/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {516C2F64-2C29-4E5F-ADF1-37B757FE2034}
+    {9642AF58-42BF-4E6D-95D8-B6AADC8D419E}
+    {3C0EAC7A-CED9-487B-8AD3-D1E7157C196F}
+    {845022E8-2A98-47F5-B707-59F79B837154}
+- ID: "55fc026e-8f0c-4974-84ed-125b9faa54cc"
+  Hint: IncludeInSearchResultsAndSitemap
+  Type: Checkbox
+  Value: 1
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B1205047-BC42-474A-BDF6-D34C4828B163}">
+        <p
+          uid="{F2AD42D7-3A33-45AD-BAB9-BC6FF4642B0A}"
+          key="phFooter"
+          md="{07F59A91-1C3D-436A-A7CB-750D5F437BA4}" />
+        <p
+          uid="{39D94519-56CA-4A07-A3B9-29034EF1650A}"
+          key="phMain"
+          md="{6D6F3824-91E3-44BC-A0D7-3C354BDD92BA}" />
+        <p
+          uid="{AB359707-9899-44B0-864D-B60B7CDC07CB}"
+          key="phHeader"
+          md="{766AA515-5012-4C93-9472-029CE4193F60}" />
+        <p
+          uid="{A0AC3859-0AFB-422E-A804-B1CBE6BB779E}"
+          key="/phHeader/phDevelopmentsSearchBar"
+          md="{009C33CF-1C70-4876-91FE-CFD252FCC345}" />
+        <p
+          uid="{CAB76439-A3E8-4D50-BB32-E7DFE8A4CDBD}"
+          key="/phHeader/phMyHome"
+          md="{19AE992B-3079-400D-A04B-04C25A101FC1}" />
+        <p
+          uid="{5CA8EAC7-3407-4C9B-8CF3-8BBEA2104409}"
+          key="/phMain/phImageCarouselOverlay"
+          md="{CAEB0FDE-3C5F-4FCE-A6D4-18749CBD1AB4}" />
+        <p
+          uid="{BBB3FE1F-A8C7-4D89-B6DE-BA5FED4ED363}"
+          key="/phFooter/phFooterSocialLinks"
+          md="{A4A80BEB-4B32-4BC5-8FB3-4D3841F9D30C}" />
+        <p
+          uid="{0CC7F8F1-3669-4B3E-A908-45CC22E8E73C}"
+          key="/phMain/phAccordionTab"
+          md="{1E18746D-8576-44E8-8F71-609D6A800E57}" />
+        <p
+          uid="{DC3755E8-3379-470E-BD09-F8DBFB470AB1}"
+          key="phSimpleCarousel"
+          md="{4F486A35-A323-40DA-9D90-C63F011EF93C}" />
+        <p
+          uid="{AF93650B-3EA9-4B5E-A7CD-858446BDB4D5}"
+          key="phTabbedContent"
+          md="{48F783B3-FA79-4151-9588-5A1CCC3215F2}" />
+        <p
+          uid="{DDE48EC7-4DF5-424C-B02C-648AFD6617F2}"
+          key="phVerticalAccordionTab"
+          md="{9E8A0BAF-393E-4F95-97F9-262C2C30971E}" />
+        <p
+          uid="{FC454432-DBAA-46FA-9635-89500EC210A4}"
+          key="phColumn1"
+          md="{36F39FAB-3728-46AF-B5B9-A2A2ADD8EB48}" />
+        <p
+          uid="{97EA7EB1-E29A-4892-936C-6DE78A6433E2}"
+          key="phColumn2"
+          md="{D711B166-D7D3-4264-9BCD-4C46357DBBCF}" />
+        <p
+          uid="{6427E82D-8111-40FA-826E-FA3C1154155C}"
+          key="phColumn3"
+          md="{A3D9A37F-D47D-4B4D-90A2-E0B745A316DC}" />
+        <p
+          uid="{E508B8BD-CC5C-4198-9BDD-478799D5AF3E}"
+          key="phColumn4"
+          md="{27552608-A5C8-45F2-B47B-9EA6FD2B8D44}" />
+        <r
+          ds=""
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="phHeader"
+          uid="{4648D025-2B47-4503-B656-B3DEC2332435}" />
+        <r
+          ds=""
+          id="{5A6C1D49-962E-4BD6-AE5C-324933D3FE73}"
+          par=""
+          ph="phMain"
+          uid="{7F702FC9-42E4-4BDD-8683-EE599EFF7972}" />
+        <r
+          ds=""
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          par=""
+          ph="/phHeader/phLogo"
+          uid="{AD4C9941-BAE1-4608-8643-398329ACA66B}" />
+        <r
+          ds=""
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          par=""
+          ph="/phFooter/phFooterNavigation"
+          uid="{AABDC799-BA9F-4D67-9234-2CCAA778E7B3}" />
+        <r
+          id="{D8137A6A-4028-46B9-AE91-6F9438BBFA51}"
+          ph="/phFooter/phFooterSocialLinks"
+          uid="{1CB70D4C-C816-40EC-A19A-3C7B847618A0}" />
+        <r
+          id="{BFC9F072-AB5D-45A7-98C1-D2E4C913FC5E}"
+          ph="phFooter"
+          uid="{BFE6D3E8-38D6-4C14-AEFF-629DAC183CC3}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <p
+              uid="{A668428D-36D1-40DF-8F7E-F255B0B58880}"
+              p:after="p[@uid='{AB359707-9899-44B0-864D-B60B7CDC07CB}']"
+              s:key="phMyHome"
+              s:md="{19AE992B-3079-400D-A04B-04C25A101FC1}" />
+            <p
+              uid="{EB924D68-BB17-412C-8183-53F672BB4E0C}"
+              p:after="p[@uid='{5CA8EAC7-3407-4C9B-8CF3-8BBEA2104409}']"
+              s:key="/phMain/phCentered"
+              s:md="{14A6B7C3-3AAF-467A-8DF0-9B1EA218F4F6}" />
+            <p
+              uid="{5915A30D-DD1F-451F-9736-6BD5DDE68EC7}">
+              <p:d />
+            </p>
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200207T105833Z
+    - ID: "492806f0-e0d8-4ca4-a061-e3aa452523e8"
+      Hint: Change Frequency
+      Value: weekly
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "7f3002b0-d3e5-4bce-bf9d-9e56f0ab2925"
+      Hint: Priority
+      Value: 0.8

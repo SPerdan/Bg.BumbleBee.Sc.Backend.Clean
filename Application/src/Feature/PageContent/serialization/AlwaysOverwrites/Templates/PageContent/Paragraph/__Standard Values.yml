@@ -1,0 +1,26 @@
+﻿---
+ID: "db8fe921-6b88-405e-8626-04a5880af08a"
+Parent: "9d6e9372-40da-46fe-ac00-8bf783c0d093"
+Template: "9d6e9372-40da-46fe-ac00-8bf783c0d093"
+Path: /sitecore/templates/Feature/PageContent/Paragraph/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210426T122533Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

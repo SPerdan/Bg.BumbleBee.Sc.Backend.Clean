@@ -1,0 +1,41 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+
+@model IEnumerable<string>
+
+@{
+    var result = @RenderingParametersHelper.GetValue(BG.Foundation.BaseTemplates.Templates.ItemsPerPageTables.Fields.NoOfItemsPerPage_FieldName);
+    var defaultNoOfItems = int.Parse(Sitecore.Configuration.Settings.GetSetting(Constants.GenericNews.DefaultNoOfItemsPerPage, "9"));
+    int noOfItems = string.IsNullOrWhiteSpace(result) || !int.TryParse(result, out noOfItems) ? defaultNoOfItems : noOfItems;
+}
+
+<div sc-test="generic-news-component" class="main-container">
+
+    <input type="hidden" class="rest-message--success"
+           value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="rest-message--fail"
+           value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+    <input type="hidden" name="newsPerPage" value="@noOfItems" class="newsPerPage">
+
+    <div class="mixed-news-component">
+        <div class="btn-filters-wrapper mobile-hidden">
+            @foreach (var tag in Model)
+            {
+                <button class="news-tag-btn button" title="@tag" data-tag="@tag">@tag</button>
+            }
+        </div>
+        <div class="select-wrapper">
+            <select id="mixedFiltersMobile" class="desktop-hidden">
+                @foreach (var tag in Model)
+                {
+                    <option value="@tag">@tag</option>
+                }
+            </select>
+            <em class="form-carett form-carett--down"></em>
+        </div>
+    </div>
+</div>

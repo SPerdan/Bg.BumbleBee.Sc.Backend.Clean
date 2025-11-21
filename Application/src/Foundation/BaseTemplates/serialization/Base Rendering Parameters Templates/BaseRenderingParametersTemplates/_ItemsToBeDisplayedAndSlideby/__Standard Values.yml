@@ -1,0 +1,18 @@
+﻿---
+ID: "380db273-db1d-4ba4-bb3b-8161b1711608"
+Parent: "2aa74161-4e9c-4c8d-9ea3-32c18e79809a"
+Template: "2aa74161-4e9c-4c8d-9ea3-32c18e79809a"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ItemsToBeDisplayedAndSlideby/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200508T105249Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

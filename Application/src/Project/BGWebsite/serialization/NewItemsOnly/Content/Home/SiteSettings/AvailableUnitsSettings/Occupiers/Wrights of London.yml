@@ -1,0 +1,25 @@
+﻿---
+ID: "595c0040-4017-491a-bc11-483ab861b500"
+Parent: "2bf3d192-a328-40d1-8e18-2ecf026445a1"
+Template: "fa533458-8bd3-464a-a8bb-62ff9f6fe5c9"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/AvailableUnitsSettings/Occupiers/Wrights of London
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200603T154407Z
+    - ID: "2f421820-e735-4d12-baaf-9f091a09a119"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{66E4B9D6-A2F8-433F-B206-FFDBE0E00532}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Wrights of London

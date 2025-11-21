@@ -1,0 +1,69 @@
+﻿@using System.Web.Mvc
+@using System.Web.Mvc.Html
+@using Sitecore.Shell
+@using BG.Foundation.Dictionary.Helpers
+
+@model BG.Foundation.InteractiveBrochuresImport.Models.ImportModel
+
+@{
+    Layout = "~/Views/Foundation/InteractiveBrochuresImport/Layouts/InteractiveBrochuresImportLayout.cshtml";
+}
+
+@using (Html.BeginForm("ImportfromFile", "InteractiveBrochuresImport", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="container-fluid">
+        <div class="col-sm-9 col-md-12 main">
+            <h2 class="page-header">Interactive Brochure Import</h2>
+
+            <div class="form-inline">
+                <div class="form-group">
+                    <p>
+                        Please upload a zip file with the agreed file/folder structure.
+                    </p>
+                    <p>
+                        The zip should have a containing folder with the brochures interactive media content and a root trigger file called index.html.
+                    </p>
+
+                    <hr>
+
+                    <input type="file" name="@Html.NameFor(x => x.File)" id="@Html.IdFor(x => x.File)" class="form-control" placeholder="Choose a file">
+                    <button type="submit" class="btn btn-primary" id="submitBtn" onclick="uploadHolder()">Import</button>
+                </div>
+
+                <div id="uploadHolder">
+                    <hr>
+                    <div class="alert alert-warning">
+                        <h3>Interactive Brochure Uploading</h3>
+                        <div>Please wait, uploading Zip contents and creating the related Sitecore item:</div>
+                        <div><span class="loader"></span></div>
+                    </div>
+                </div>
+
+                @if (Model.File != null)
+                {
+                    <hr>
+
+                    <div id="feedbackHolder">
+                        @if (Model.ImportStatus.brochureUploadSuccessful)
+                        {
+                            <div class="alert alert-success">
+                                <h3>Interactive Brochure Uploaded</h3>
+                                <div>Sitecore path: @Model.ImportedSitecoreItemPath</div>
+                                <div>Interactive Brochure link: <a href="@Model.InteractiveBrochuresUrl" target="_blank">@Model.InteractiveBrochuresUrl</a> </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="alert alert-danger">
+                                <p>Error upacking and uploading the Brochure package:</p>
+                                <p>@Model.ImportStatus.feedbackMessaging</p>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+}

@@ -1,0 +1,1 @@
+452871 [HF: 453932] [Rule] [Search Query Builder] Using 2 and more OR operators brake search query

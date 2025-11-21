@@ -1,0 +1,18 @@
+﻿---
+ID: "d465facc-09a9-41a1-88db-39f89c1f017d"
+Parent: "cad59e76-289c-42b7-b381-8f9d7d9486e9"
+Template: "84d1679c-1577-4f2d-9adb-dfeff830b1e4"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Providers/xConnect/Message Item From Email Sent Event Reader
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171128T082442Z

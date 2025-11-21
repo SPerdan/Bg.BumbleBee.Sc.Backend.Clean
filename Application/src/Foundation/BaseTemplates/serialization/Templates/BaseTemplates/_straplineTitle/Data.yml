@@ -1,0 +1,14 @@
+﻿---
+ID: "c6a03fff-c142-442f-b00d-5684941c0fd6"
+Parent: "828b78e6-bd77-4d63-9d0a-b969a31e6fa7"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_straplineTitle/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200605T105607Z

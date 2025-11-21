@@ -1,0 +1,61 @@
+﻿@using Sitecore.Mvc
+@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+
+@model BG.Feature.PageContent.Models.BoardOfDirectors
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+
+@{
+
+    if (Model.BoardOfDirectorsItems == null)
+    {
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+        }
+    }
+    else
+    {
+        <div class="container board-of-directors-component" sc-test="board-of-directors-component">
+            <div class="info-card-component" data-number-of-columns="@Model.ColumnCount">
+                @foreach (var directorItem in Model.BoardOfDirectorsItems)
+                {
+                    if (!Sitecore.Context.PageMode.IsExperienceEditor)
+                    {
+                        if (!string.IsNullOrWhiteSpace(directorItem.Fields[Templates.Director.Fields.Name].Value))
+                        {
+                            <div class="card-item">
+                                <div class="card-header">
+                                    @Html.Sitecore().Field(Templates.Director.Fields.Image.ToString(), directorItem, new { @class = "img--responsive" })
+                                </div>
+                                <div class="card-info">
+                                    <h5>@Html.Sitecore().Field(Templates.Director.Fields.Name.ToString(), directorItem)</h5>
+                                    <div class="title">@Html.Sitecore().Field(Templates.Director.Fields.Title.ToString(), directorItem)</div>
+                                    @Html.Sitecore().Field(Templates.Director.Fields.TextContent.ToString(), directorItem)
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="card-item">
+                            <div class="card-header">
+                                @Html.Sitecore().Field(Templates.Director.Fields.Image.ToString(), directorItem, new { @class = "img--responsive" })
+                            </div>
+                            <div class="card-info">
+                                <h5>@Html.Sitecore().Field(Templates.Director.Fields.Name.ToString(), directorItem)</h5>
+                                <div class="title">@Html.Sitecore().Field(Templates.Director.Fields.Title.ToString(), directorItem)</div>
+                                @Html.Sitecore().Field(Templates.Director.Fields.TextContent.ToString(), directorItem)
+                            </div>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+    }
+}
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)

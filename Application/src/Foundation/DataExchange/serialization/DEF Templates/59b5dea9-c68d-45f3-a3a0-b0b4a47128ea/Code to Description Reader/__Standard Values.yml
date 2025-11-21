@@ -1,0 +1,18 @@
+﻿---
+ID: "0d7a44a2-ca93-4b80-8254-7f7fa9479e31"
+Parent: "970fae22-66d2-4f79-85ed-8c7a3fc6cf4d"
+Template: "970fae22-66d2-4f79-85ed-8c7a3fc6cf4d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Code to Description Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.CodeToDescriptionValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T181830Z

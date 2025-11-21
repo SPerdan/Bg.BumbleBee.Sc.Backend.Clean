@@ -1,0 +1,18 @@
+﻿---
+ID: "5167f5cf-da3d-4f1c-9d9f-cbd0a2a15396"
+Parent: "a935598e-1456-41c4-a6db-99875b295fbf"
+Template: "a935598e-1456-41c4-a6db-99875b295fbf"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Values to Array Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.ValuesToArrayValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170725T002325Z

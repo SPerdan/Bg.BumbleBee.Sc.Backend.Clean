@@ -1,0 +1,29 @@
+﻿---
+ID: "d31c2338-f605-4d15-ac60-c8838334af71"
+Parent: "b7e30777-e37b-4712-a9f8-763d48843c87"
+Template: "b7e30777-e37b-4712-a9f8-763d48843c87"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Folders/Folders for Pipelines/Pipelines Root/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {70ED1D4D-3796-400D-A64E-E538D933E12C}
+    {2DC9C843-B841-483C-BB9B-AE0C9386404C}
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160504T221554Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

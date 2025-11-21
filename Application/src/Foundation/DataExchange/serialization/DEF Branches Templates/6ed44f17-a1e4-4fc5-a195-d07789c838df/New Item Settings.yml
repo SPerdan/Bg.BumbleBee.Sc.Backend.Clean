@@ -1,0 +1,21 @@
+﻿---
+ID: "5244c562-0b45-4853-a81e-a7b6feda78bc"
+Parent: "6ed44f17-a1e4-4fc5-a195-d07789c838df"
+Template: "7413953f-763f-44de-ac9b-2a29c6b5a0c5"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Commands/Dynamics Mappings Applied Actions/New Item Settings
+DB: master
+SharedFields:
+- ID: "8e3ba4db-4577-4a5c-a54a-7a1775596e19"
+  Hint: NewItemTemplate
+  Value: "{CBA3A367-1234-43B8-B95D-A99BFF249199}"
+- ID: "a46a30eb-0a43-4742-8f5d-a6ab94a7ad58"
+  Hint: NewItemName
+  Value: Dynamics
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20161112T095819Z

@@ -1,0 +1,38 @@
+﻿---
+ID: "f16cf5f5-4992-42af-bab4-16c730383cfb"
+Parent: "2cc8813c-0477-4445-9907-d92daa6d4940"
+Template: "0dd0f780-3323-40de-bc1d-494918a80edc"
+Path: /sitecore/Forms/Register Interest Form/Page/SectionGrid/SectionLeft/DevelopmentEmail
+DB: master
+SharedFields:
+- ID: "589a7ade-81d4-4a60-b9e2-7eaf6ae8a563"
+  Hint: Field Type
+  Value: "{19FCEC18-357E-4D5F-9663-4553CC44D9A3}"
+- ID: "5d09f88a-0e2a-4f87-8151-af4a2aa26ec3"
+  Hint: Value Provider
+  Value: "{FB9907C5-C809-45C4-9915-08580979E3C0}"
+- ID: "71c6de8e-4718-4977-b83e-b49552ee14b0"
+  Hint: Conditions
+  Value: |
+    {"fieldConditions":[]}
+- ID: "84ece662-5034-40cb-9c60-744db64bb294"
+  Hint: Field Key
+  Value: 201E805A8EA84E04880F54FCC1DED53E
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201008T135905Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "ab1836d0-3172-485b-a3a3-7504af273d82"
+      Hint: Default Value
+      Value: 

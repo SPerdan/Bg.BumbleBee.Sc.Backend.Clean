@@ -1,0 +1,19 @@
+﻿---
+ID: "7cc5f0e2-654a-4e26-a40b-04f85aff0600"
+Parent: "7bc71c7a-6199-4b8f-97fe-d11c11b9e5c7"
+Template: "7bc71c7a-6199-4b8f-97fe-d11c11b9e5c7"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Data Access/Value Accessor Sets/Sitecore Item Field Value Accessor Set/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{6F7375CC-9942-4E30-8C63-95281B69C65F}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160610T131059Z

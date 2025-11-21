@@ -1,0 +1,30 @@
+﻿---
+ID: "1ec4284d-3fcd-46a3-9a53-9cdb0dd49c3e"
+Parent: "8c0fae3c-ef73-4fba-bfff-79f5e97c5141"
+Template: "8c0fae3c-ef73-4fba-bfff-79f5e97c5141"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/XObject Mapping Definitions/XObject Mapping Definition Group/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{AF19DEDC-424E-4F0A-B63A-F019F7028173}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.XObjectMapping.XObjectMappingDefinitionGroupConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170624T161650Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

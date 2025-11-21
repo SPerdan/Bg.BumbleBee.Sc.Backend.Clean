@@ -1,0 +1,702 @@
+﻿---
+ID: "09440e50-5fd7-44bc-a6a0-e40f7706caa6"
+Parent: "8cf3f6fa-3397-4e42-895e-ee6bdf86421c"
+Template: "648a8d65-c810-4d18-8daf-ed3cb04a96c0"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Developments/EmailNotification/EmailNotificationTemplate
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210105T230254Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "a52b2d20-6b6e-4963-a4a7-fc90a0dde503"
+      Hint: BodyRichText
+      Value: |
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><!--[if !mso]><!-->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" /><!--<![endif]-->
+        <meta name="format-detection" content="telephone=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, target-densitydpi=device-dpi" />
+        <title>
+        Your Development and Property alert from berkeleygroup.co.uk
+        </title>
+        <style type="text/css">
+            /* desktop styles */
+            body { width: 100% !important; }
+            .ReadMsgBody, .ExternalClass { width: 100%; display: block !important;}
+            table, table td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+            #backgroundTable { margin: 0px; padding: 0px; width: 100% !important; }
+            img { display: block; }
+            div, button { display: block !important; }
+            a[href^=tel], a[href^=sms] { color: inherit; cursor: default; text-decoration: none; }
+            a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+            .mobile { display: none; font-size: 0; max-height: 0; line-height: 0; margin: 0; mso-hide: all; }
+            .mobile img { max-height: 0; width: 0; }
+            .preheader a { color: #000000 !important; text-decoration: underline !important; }
+            .whitelink { color: #ffffff !important; text-decoration: underline !important; }
+            .cta a { color: #ffffff !important; text-decoration: none !important; }
+            .link a { color: #6a6a6a !important; text-decoration: none !important; }
+            .terms a { color: #6a6a6a !important; text-decoration: underline !important; }
+            .socialicon a { color: #6a6a6a !important; text-decoration: none !important; }
+            /* mobile styles */
+            @media only screen and (max-width:520px) {
+            body { min-width: 100%; }
+            .wrapper { width: 320px !important; margin: 0 auto !important; }
+            .wrapto100pc { width: 100% !important; clear: both !important; float: left !important; min-width: 100% !important; }
+            .stack { margin-bottom: 20px !important; }
+            .center * { text-align: center !important; }
+            .img100pc { width: 100% !important; height: auto !important; max-width: none !important; }
+            .show { width: 100% !important; }
+            .hide { display: none !important; }
+            .mobhide { display: none !important; }
+            .pad10 { padding-left: 10px !important; padding-right: 10px !important; }
+            .pad20 { padding-left: 20px !important; padding-right: 20px !important; }
+            .onethirdcol { width: 33.33% !important; }
+            .onethirdcol img { max-width: 100px !important; height: auto !important; }
+            .navlink a { line-height: 18px !important; }
+            .preheader * { text-align: center !important; font-size: 12px !important; line-height: 16px !important; }
+            .cta { padding: 0px !important; }
+            .cta a { display: block !important; padding: 10px !important; }
+            .link { padding: 0px !important; }
+            .mobile { display: block !important; max-height: none !important; margin: 0px !important; }
+            .mobile img { width: 100% !important; height: auto !important; max-height: none !important; max-width: 100% !important; }
+            }
+        </style>
+        <!--[if gte mso 9]>
+            <xml>
+            <o:OfficeDocumentSettings>
+            <o:AllowPNG></o:AllowPNG>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+            </xml>
+        <![endif]-->
+        <div style="display:none;font-size:1px;color:#FFFFFF;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">
+        There are new developments and properties available
+        </div>
+        <div style="display: none; max-height: 0px; overflow: hidden;">
+        &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp; &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+        </div>
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapper" style="background-color: #eeeeee; margin: 0 auto;" width="100%">
+            <!-- Android Gmail app fix -->
+            <tbody>
+                <tr>
+                    <td align="center">
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="width: 600px;" width="600">
+                        <tbody>
+                            <tr>
+                                <td align="center" class="preheader" style="padding: 10px 30px;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="width: 320px;" width="320">
+                                    <tbody>
+                                        <tr>
+                                            <td align="center" style="font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: ffffff; text-align: center; line-height: 14px; text-align: center;">
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="width: 600px; min-width: 600px;" width="600">
+                        <tbody>
+                            <tr>
+                                <td style="border-left: 1px solid #707070; border-right: 1px solid #707070; border-bottom: 1px solid #707070; border-top: 30px solid #BF1E2E;">
+                                <!-- PREHEADER begins --><!-- PREHEADER ends --><!-- IH3 begins -->
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" class="show">
+                                    <tbody>
+                                        <tr>
+                                            <td align="center">
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="background-color: #ffffff; width: 721px; margin: 0px auto; height: 80px;" width="600">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                        <table border="0" cellpadding="0" cellspacing="0" style="background-color: #ffffff; left: 188.5px; width: 600px; height: 75px;" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td align="left" class="wrapto100pc stack" style="padding: 10px 20px; width: 600px; margin: 0px; vertical-align: middle;" valign="middle">
+                                                                    <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/header-logos/logo-berkeley-group.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; max-width: 200px; width: 149px; height: 51px;" /></a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <!-- IH3 ends -->
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <!-- A2 begins -->
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" class="show" style="left: 185.5px; width: 600px; height: 146px;">
+                                    <tbody>
+                                        <tr>
+                                            <td align="center">
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="background-color: #ffffff; width: 722px; margin: 0px auto; left: 186.5px; height: 143px;" width="600">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="padding: 0px 20px 20px 20px;">
+                                                        <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td style="font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: normal; color:#505050; line-height: 30px; padding: 20px 0px 15px;">
+                                                                    <strong>New results available within your saved search for <span style="color: #d2001a;">{{SearchText}}</span>.</strong>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td class="link" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #63B4E8; line-height: 20px; padding: 0px 0px 0px;">
+                                                                    <a rel="noopener noreferrer" href="{{FullResultsLink}}" style="color: #63B4E8; text-decoration: none;" target="_blank"><span style="color: #0070c1;">View Full Results</span></a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <!-- A2 ends --><!-- B3 begins -->
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" class="show" id="dev-container">
+                                    <tbody>
+                                        <tr class="dev-row">
+                                            <td align="center" style="background-color: #ffffff; padding: 0px 0px;">
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="background-color: #ffffff; width: 600px; margin: 0 auto;" width="600">
+                                                <tbody>
+                                                    <tr>
+                                                        <td align="center">
+                                                        <table border="0" cellpadding="0" cellspacing="0" style="width: 100%;" width="100%" class="dev-col-container">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <th align="center" class="wrapto100pc" style="width: 15px; padding: 0px 0px 0px; margin: 0px; vertical-align: top ;align: center;" valign="top" width="15">
+                                                                    <table border="0" width="15">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="padding: 0px; width: 15px;">&nbsp;
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                    <th align="center" class="wrapto100pc dev-column" style="width: 275px; padding: 0px 0px 0px; margin: 0px;align: center; vertical-align: top;" valign="top" width="275">
+                                                                    <table border="0" width="275">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="padding: 20px 0px; border-bottom: 1px solid #cecece; width: 275px;">
+                                                                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td align="center">
+                                                                                            <a rel="noopener noreferrer" href="#" target="_blank"><img alt="{{DevelopmentImageAlt}}" class="img100pc" src="{{DevelopmentImage}}" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; max-width: 275px; width: 275px; height: 138px;" /></a>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td style="padding: 10px 0px 0px;">
+                                                                                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                                                <tbody>
+                                                                                                    <tr>
+                                                                                                        <td class="link" style="width: 160px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 0px 10px; text-align: left;">
+                                                                                                        <strong>{{DevelopmentName}}</strong>
+                                                                                                        </td>
+                                                                                                        <td class="link" style="width: 120px; font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: normal; color: #6a6a6a; line-height: 16px; padding: 0px 0px 10px; text-align: right;">
+                                                                                                        <div>
+                                                                                                        <!--[if mso]>
+            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{DevelopmentLink}}{{MarketingTrackingTokenStatic}}" style="height:30px;v-text-anchor:middle;width:130px;" arcsize="14%" stroke="f" fillcolor="#d2001a">
+            <w:anchorlock></w:anchorlock>
+            <center>
+            <![endif]--><a href="{{DevelopmentLink}}{{MarketingTrackingTokenStatic}}" style="background-color:#d2001a;border-radius:4px;color:#ffffff;display:inline-block;font-family:sans-serif;font-size:13px;line-height:30px;text-align:center;text-decoration:none;width:130px;-webkit-text-size-adjust:none;"><span style="color: #ffffff;">View Development</span></a> <!--[if mso]>
+            </center>
+            </v:roundrect>
+        <![endif]-->
+                                                                                                        </div>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                </tbody>
+                                                                                            </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td style="padding: 5px 0px 0px;">
+                                                                                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                                                <tbody>
+                                                                                                    <tr>
+                                                                                                        <td style="width: 70px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 0px 10px; text-align: left;">
+                                                                                                        No.
+                                                                                                        </td>
+                                                                                                        <td style="width: 70px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 0px 10px; text-align: left;">
+                                                                                                        Bed(s)
+                                                                                                        </td>
+                                                                                                        <td style="width: 70px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 0px 10px; text-align: left;">
+                                                                                                        Price
+                                                                                                        </td>
+                                                                                                        <td style="width: 60px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 0px 10px; text-align: left;">&nbsp;
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                </tbody>
+                                                                                            </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr class="prop-row">
+                                                                                            <td style="padding: 5px 0px 5px; background: #F2F2F2; vertical-align: middle ;" valign="middle">
+                                                                                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                                                <tbody>
+                                                                                                    <tr>
+                                                                                                        <td style="width: 73px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 5px 0px; text-align: left;">{{PropertyNr}}</td>
+                                                                                                        <td style="width: 73px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 5px 0px; text-align: left;">{{PropertyBeds}}</td>
+                                                                                                        <td style="width: 73px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 5px 0px; text-align: left;">{{PropertyPrice}}</td>
+                                                                                                        <td style="width: 51px;text-align: right;">
+                                                                                                        <div>
+                                                                                                        <div>
+                                                                                                        <!--[if mso]>
+            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{PropertyLink}}{{MarketingTrackingTokenDynamic}}" style="height:25px;v-text-anchor:middle;width:51px;" arcsize="16%" stroke="f" fillcolor="#0050c1">
+            <w:anchorlock></w:anchorlock>
+            <center>
+            <![endif]--><a href="{{PropertyLink}}{{MarketingTrackingTokenDynamic}}" style="background-color:#0050c1;border-radius:4px;color:#ffffff;display:inline-block;font-family:sans-serif;font-size:11px;line-height:25px;text-align:center;text-decoration:none;width:51px;-webkit-text-size-adjust:none;"><span style="color: #ffffff;">View </span></a> <!--[if mso]>
+            </center>
+            </v:roundrect>
+        <![endif]-->
+                                                                                                        </div>
+                                                                                                        </div>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                </tbody>
+                                                                                            </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr class="prop-row">
+                                                                                            <td style="padding: 5px 0px 5px; background: #FFFFFF; vertical-align: middle ;" valign="middle">
+                                                                                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                                                <tbody>
+                                                                                                    <tr>
+                                                                                                        <td style="width: 73px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 5px 0px; text-align: left;">{{PropertyNr}}</td>
+                                                                                                        <td style="width: 73px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 5px 0px; text-align: left;">{{PropertyBeds}}</td>
+                                                                                                        <td style="width: 73px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #505050; line-height: 16px; padding: 0px 5px 0px; text-align: left;">{{PropertyPrice}}</td>
+                                                                                                        <td style="width: 51px;text-align: right;">
+                                                                                                        <div>
+                                                                                                        <!--[if mso]>
+            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{PropertyLink}}{{MarketingTrackingTokenDynamic}}" style="height:25px;v-text-anchor:middle;width:51px;" arcsize="16%" stroke="f" fillcolor="#0050c1;">
+            <w:anchorlock></w:anchorlock>
+            <center>
+            <![endif]--><a href="{{PropertyLink}}{{MarketingTrackingTokenDynamic}}" style="background-color:#0050c1;border-radius:4px;color:#ffffff;display:inline-block;font-family:sans-serif;font-size:11px;line-height:25px;text-align:center;text-decoration:none;width:51px;-webkit-text-size-adjust:none;"><span style="color: #ffffff;">View </span></a> <!--[if mso]>
+            </center>
+            </v:roundrect>
+        <![endif]-->
+                                                                                                        </div>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                </tbody>
+                                                                                            </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                    <th align="center" class="wrapto100pc" style="width: 15px; padding: 0px 0px 0px; margin: 0px; vertical-align: top ;align: center;" valign="top" width="15">
+                                                                    <table border="0" width="15">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="padding: 0px; width: 15px;">&nbsp;
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                    <th align="center" class="wrapto100pc dev-column" style="width: 275px; padding: 0px 0px 0px; margin: 0px; vertical-align: top;" valign="top" width="275">
+                                                                    <table border="0" width="275">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="padding: 20px 0px; width: 275px;">
+                                                                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td align="center">&nbsp;
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                    <th align="center" class="wrapto100pc" style="width: 15px; padding: 0px 0px 0px; margin: 0px; vertical-align: top ;align: center;" valign="top" width="15">
+                                                                    <table border="0" width="15">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="padding: 0px; width: 15px;">&nbsp;
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" style="background-color: #ffffff; padding: 20px 0px 20px; width: 100%;">
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc" style="background-color: #ffffff; width: 600px; margin: 0 auto;" width="600">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <th align="center" class="mobhide" style="width: 300px; padding: 0px; margin: 0px; vertical-align: top;" valign="top" width="300">
+                                                                    <table border="0" width="300">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td align="center" class="link" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #63B4E8; line-height: 20px; padding: 0px 0px 0px;">
+                                                                                <a rel="noopener noreferrer" href="{{FullResultsLink}}" style="color: #63B4E8; text-decoration: none;" target="_blank"><span style="color: #0070c1;">View Full Results</span></a>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                    <th align="center" class="mobhide" style="width: 300px; padding: 0px; margin: 0px; vertical-align: top;" valign="top" width="300">
+                                                                    <table border="0" width="300">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td align="center" class="link" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #0070c1; line-height: 20px; padding: 0px 0px 0px;">
+                                                                                <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/{{MarketingTrackingTokenStatic}}" style="color: #0070c1;; text-decoration: none;" target="_blank"><span style="color: #0070c1;">Start New Search</span></a>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </th>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" colspan="2" style="border-top: 1px solid #707070; margin: 0px; padding: 0px; background-color: #ffffff; width: 600px; height: 10px;" valign="middle">&nbsp;
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center" colspan="2" style="margin: 0px; padding: 0px; background-color: #ffffff; width: 600px;" valign="top">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="padding: 0px 20px 0px 20px;">
+                                                        <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td align="center" class="link" style="padding: 0px 0px 0px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #6a6a6a; line-height: 25px;">
+                                                                    If you wish to update your alerts settings then please do so in your MyHome account <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/my-home{{MarketingTrackingTokenStatic}}" style="color: #63B4E8; text-decoration: none;" target="_blank"><span style="color: #0070c1;">here</span></a>.
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" style="padding: 15px 0px 0px;">
+                                                        <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/my-home{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="My Home Plus" class="img100pc" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/myhomeplus/myhomedevices.jpg" style="width: 350px; height: 266px;" /></a>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" style="padding: 15px 0px 20px;">
+                                                        <div><!--[if mso]>
+            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.berkeleygroup.co.uk/my-home{{MarketingTrackingTokenStatic}}" style="height:40px;v-text-anchor:middle;width:180px;" arcsize="10%" stroke="f" fillcolor="#d2001a">
+            <w:anchorlock></w:anchorlock>
+            <center>
+            <![endif]-->
+                                                        <a href="https://www.berkeleygroup.co.uk/my-home{{MarketingTrackingTokenStatic}}" style="background-color:#d2001a;border-radius:4px;color:#ffffff;display:inline-block;font-family:sans-serif;font-size:14px;line-height:40px;text-align:center;text-decoration:none;width:180px;-webkit-text-size-adjust:none;">Access MyHome</a>
+                                                        <!--[if mso]>
+            </center>
+            </v:roundrect>
+        <![endif]--></div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="background-color: #f7f7f7; padding: 20px 20px 20px;">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <th class="wrapto100pc stack" style="width: 260px; padding: 0px 0px; margin: 0px; vertical-align: top;" valign="middle" width="260">
+                                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" valign="top" width="100%">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 18px; text-align: left;">
+                                                                                <span style="font-size: 16px; color: #505050;"><strong>Access Your MyHome Account Today</strong></span>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 10px 0px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 18px; text-align: left;">
+                                                                                <span style="font-size: 12px; font-family: arial, helvetica, sans-serif; color: #505050;">MyHome gives you exclusive access to a personalised area where you can setup alerts for new releases, save your searches and save the properties and developments you would like to look at again.</span>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </th>
+                                                        <th class="mobhide" style="width: 20px; padding: 0px; margin: 0px; vertical-align: middle;" valign="middle" width="10">&nbsp;
+                                                        </th>
+                                                        <th class="wrapto100pc" style="width: 260px; padding: 0px; margin: 0px; vertical-align: middle;" valign="middle" width="260">
+                                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td align="center">
+                                                                                <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td>
+                                                                                            <img alt="icon" width="25" height="25" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/myhomeplus/saved-searches-icon.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 25px; height: 25px;" />
+                                                                                            </td>
+                                                                                            <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 16px; text-align: left; padding-left: 10px;">
+                                                                                            <strong><span style="font-size: 16px; color: #505050;">Searches and Alerts</span></strong>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 16px; text-align: left;">
+                                                                                <span style="font-size: 12px; color: #505050;">Save your searches so you can get your results even quicker</span>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td align="center" style="padding: 5px 0px 0px;">
+                                                                                <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td>
+                                                                                            <img alt="icon" width="25" height="25" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/myhomeplus/favourites-icon.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 25px; height: 25px;" />
+                                                                                            </td>
+                                                                                            <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 16px; text-align: left; padding-left: 10px;">
+                                                                                            <strong><span style="font-size: 16px; color: #505050;">Saved Properties</span></strong>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 0px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 16px; text-align: left;">
+                                                                                <span style="font-size: 12px; color: #505050;">View and create alerts for properties / developments you have saved.</span>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td align="center" style="padding: 5px 0px 0px;">
+                                                                                <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td>
+                                                                                            <img alt="icon" width="25" height="25" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/myhomeplus/mortage-calculator-icon.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 25px; height: 25px;" />
+                                                                                            </td>
+                                                                                            <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 16px; text-align: left; padding-left: 10px;">
+                                                                                            <strong><span style="font-size: 16px; color: #505050;">Mortgage Calculator</span></strong>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #575756; line-height: 16px; text-align: left;">
+                                                                                <span style="font-size: 12px; color: #505050;">You can use our mortgage calculator to find out how much your monthly mortgage repayments are likely to be.</span>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </th>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="pad20" style="background-color: #444444; padding: 0px 35px 0px;">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="padding: 10px 0px 5px 0px;">
+                                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td style="padding: 0px 0px 5px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 21px; font-weight: normal; color: #999999; line-height: 12px; text-align: center;">
+                                                                    <strong><span style="font-size: 12px;">Connect with us</span></strong>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td>
+                                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" style="width: 195px;" width="195">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td align="center">
+                                                                                <table align="center" border="0" cellpadding="0" cellspacing="0">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://www.facebook.com/Berkeley-Group-1183410411769830/" target="_blank"><img alt="Facebook" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/facebook.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                                            </td>
+                                                                                            <td style="width: 5px;">&nbsp;
+                                                                                            </td>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://www.instagram.com/berkeley_group/" target="_blank"><img alt="Instagram" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/instagram.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                                            </td>
+                                                                                            <td style="width: 5px;">&nbsp;
+                                                                                            </td>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://www.linkedin.com/company/berkeley-group-holdings-plc/" target="_blank"><img alt="LinkedIn" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/linkedin.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                                            </td>
+                                                                                            <td style="width: 5px;">&nbsp;
+                                                                                            </td>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://twitter.com/berkeleygroupuk/" target="_blank"><img alt="X" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/x.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                                            </td>
+                                                                                            <td style="width: 5px;">&nbsp;
+                                                                                            </td>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://www.youtube.com/user/berkeleygroup/" target="_blank"><img alt="YouTube" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/social-media-footer-icons/youtube.ashx" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 35px; height: 35px;" /></a>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="pad20" style="background-color: #FFFFFF; padding: 20px 35px ;">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="padding: 0px 0px 0px 0px;">
+                                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                    <table align="right" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc stack" style="width: 250px;" width="250">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td align="right">
+                                                                                <table align="right" border="0" cellpadding="0" cellspacing="0" class="wrapto100pc">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="Berkeley Group Logo" src="https://www.berkeleygroup.co.uk/-/media/email-template-assets/footer-logos/berkeley_group_footer.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 132px; height: 44px;" /></a>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    <table align="left" border="0" cellpadding="0" cellspacing="0" style="width: 250px;" width="250">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td align="left">
+                                                                                <table align="left" border="0" cellpadding="0" cellspacing="0">
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td>
+                                                                                            <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/about-us/our-vision{{MarketingTrackingTokenStatic}}" target="_blank"><img alt="Our Vision Logo" src="https://www.berkeleygroup.co.uk/-/media/Migration/Berkeley%20Group/Generic%20Items/Our-Vision-2030-White-Email-Logo.jpg" style="border: none; margin: 0px; display: block; outline: none; text-decoration: none; width: 83px; height: 45px;" /></a>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: normal; color: #6a6a6a; text-align: left; line-height: 12px; padding: 20px 0px 0px 0px;">
+                                                        <br />
+                                                        Disclaimer
+                                                        <br />
+                                                        This message is intended only for the use of the person(s) ("Intended Recipient") to whom it is addressed. It may contain information, which is privileged and confidential. If you are not the intended recipient you are prohibited from printing, copying or distributing it. If you have received this email in error, please notify the sender immediately and delete this email from your system. Thank you.
+                                                        <br />
+                                                        <br />
+                                                        The Berkeley Group plc
+                                                        <br />
+                                                        Registered Office: Berkeley House, 19 Portsmouth Road, Cobham, Surrey, KT11 1JG
+                                                        <br />
+                                                        Registered in England and Wales Number 01454064
+                                                        <br />
+                                                        View a full list of all Berkeley Group UK operating companies and joint ventures <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/brands-and-companies" style="color: #6a6a6a; text-decoration: underline;" target="_blank">here</a>.
+                                                        <br />
+                                                        The Berkeley Group Privacy Notice can be viewed <a rel="noopener noreferrer" href="https://www.berkeleygroup.co.uk/privacy-policy" style="color: #6a6a6a; text-decoration: underline;" target="_blank">here</a>.
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <!-- B3 ends -->
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    - ID: "c6c97a9b-efba-452a-b555-428d37835dd6"
+      Hint: From
+      Value: "Berkeley Group <digital-emails@berkeleygroup.co.uk>"
+    - ID: "efc5284a-964c-4263-a524-ba6432660058"
+      Hint: Subject
+      Value: Your Development and Property alert from berkeleygroup.co.uk

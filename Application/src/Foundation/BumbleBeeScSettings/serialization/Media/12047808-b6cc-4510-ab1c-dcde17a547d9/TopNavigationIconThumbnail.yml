@@ -1,0 +1,44 @@
+﻿---
+ID: "e4b62553-099f-4383-8b4b-4ebf2503f238"
+Parent: "12047808-b6cc-4510-ab1c-dcde17a547d9"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: /sitecore/media library/Foundation/BumbleBeeScSettings/SystemRenderingThumbnail/TopNavigation/TopNavigationIconThumbnail
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/E4B62553099F43838B4B4EBF2503F238.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 53
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "3e80d784-4847-40d7-aed5-8a950b351598"
+  Value: iVBORw0KGgoAAAANSUhEUgAAADUAAAAnCAYAAACv+ADgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAKiSURBVGhD7ZjbaxNBFMb9C6Va461YSjWmbagirYjWQIsKinivCrZN67sai73h9alq2hg1l65QHyw28SEXUtfatIQc+ZbdJZudFLI9m2ZlP/hgmHNmOL/ZzexM9tB/KBfKKXKhnKKGQRWLRYrHEzQ//54+fggrbfTZoYZASdI36uzwUsveVoO9x320lJTULD7ZDrW29pvO9p0zAWlGDDmcsh0qnf5Fd27dpUOeo0Ioz4HDlEgk1WweNew3lcvlaGjwshDs7Zt3ahaPWKG2NrdoemqGfN5uvWC00YdYNpulM6f7DEDw1ItpdQYesUGVSiUKjk2YCtaMGHJevXxtijUt1OrPVeEOpxkx5KRTaTrR6TPEmhYqGv1sKFTkyGKEZFmm/qrdEN8uTrFBYbUrCxUZORsbRbo0dEXvw1PD0+PUrkONPBpTfmuc2lUo7ITYEbnFBjU7M2eCqDZyNKiB8wHKZDLqaF6xQeFUgNOBCAbWTg75fJ56unqVp2aX2KDW1/9S4OKgEAhGDDmxWFwBbN13kLpO+pUjVDi8oMS4xAYFLS5EhGc89CGGDWH43gNTHAbktavXKZVKqbNZFytUuVxWXqv9LR69WLSfPgkpQIl4subBVjPgnocmd7QjskJBAAs9m9SLRBt9sLQkUXB0nI61dRhAqo2FwOJgjBWxQaEAnBZwIbw//FAvEG30IaYViaeA26+/55QBptJtR9ppefm7kl+vdgyF+xJWf7tzn2bkIBdjIFznJ8YfG17XSuMTYEWWoQqFAt28cbtmQdsZYzAWdyw7ZAlq5ccK+bt7hQXXY8yBubhVN5Qs/6GBCwFhkVbcFP9RRD9FLb1ytYy5MCen6ob6+iVGoyNBVmNOTlneKJpZLpRT5EI5RS6UU+RCOUNE/wDASsKJuJMBfAAAAABJRU5ErkJggg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 781
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/png
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: PNG
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 53 x 39
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 39
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200331T094059Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

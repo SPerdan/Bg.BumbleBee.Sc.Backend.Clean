@@ -1,0 +1,21 @@
+﻿---
+ID: "d3b8f7bc-91b5-4653-b10e-dc4e442a9b36"
+Parent: "ae4db4b1-17db-41d8-86d6-3e1720c61236"
+Template: "34d69975-7ad7-460d-aac2-1988355f404d"
+Path: "/sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Common/Pipeline Batch Last Started Reader/Property Value Reader - LastRequestedAt"
+DB: master
+SharedFields:
+- ID: "169aeca8-d5ae-4a1a-8f79-f88fedcfe279"
+  Hint: PropertyName
+  Value: LastRequestedAt
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170829T162832Z

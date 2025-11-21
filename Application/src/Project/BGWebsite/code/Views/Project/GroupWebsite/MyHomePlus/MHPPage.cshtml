@@ -1,0 +1,42 @@
+﻿@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.QueryStringsManager.Utils
+@using BG.Foundation.Dictionary.Helpers
+@using System.Web.Mvc.Html
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using BG.Foundation.BaseTemplates
+
+@{
+    Layout = "~/Views/Project/GroupWebsite/OuterLayout.cshtml";
+
+    var previewQs = QueryStringsHelper.RequestQueryString(WebsiteQueryStrings.PreviewDevice.Description());
+    var headerClass = string.IsNullOrWhiteSpace(previewQs) ? "header-component" : "";
+
+    var settingsItem = Sitecore.Context.Database.GetItem(Sitecore.Context.Site.ContentStartPath);
+    var showBanner = ((CheckboxField)settingsItem.Fields[Templates.Banner.Visible]).Checked;
+    var bannerCss = settingsItem.Fields[Templates.Banner.Contents.CSS].Value;
+    var bannerHtml = settingsItem.Fields[Templates.Banner.Contents.HTML].Value;
+}
+
+<header class="@headerClass @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"sc-editor-mode")">
+    @Html.Partial("~/Views/Foundation/Common/Header.cshtml", "mhpHeader")
+</header>
+<!-- end header  -->
+<!-- main content   -->
+<main id="main-content" class="content-main">
+    @if (showBanner)
+    {
+        @Html.Raw(bannerCss)
+        @Html.Raw(bannerHtml)
+    }
+    @Html.Sitecore().Placeholder("mhpTheme")
+    @Html.Partial("~/Views/Foundation/Common/Content.cshtml", "mhpMain")
+</main>
+<!-- end main content  -->
+<!-- footer  -->
+<footer class="footer-component--wrap">
+    @Html.Partial("~/Views/Foundation/Common/Footer.cshtml", "mhpFooter")
+</footer>
+<!-- end footer  -->
+<input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">

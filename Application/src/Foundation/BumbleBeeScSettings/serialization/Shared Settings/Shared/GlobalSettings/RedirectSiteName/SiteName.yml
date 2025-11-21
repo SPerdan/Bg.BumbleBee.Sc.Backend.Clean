@@ -1,0 +1,21 @@
+﻿---
+ID: "27d995d1-43f4-4d40-bbce-22a2c735a933"
+Parent: "e27f1862-12bd-49aa-a922-ee2f051c118d"
+Template: "ff565228-36cf-49f5-936d-168abce5189a"
+Path: /sitecore/content/Shared/GlobalSettings/RedirectSiteName/SiteName
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00cef1eb-8658-41fd-a984-b08a91336c6c"
+      Hint: Label
+      Value: BKWebsite
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20231108T125626Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

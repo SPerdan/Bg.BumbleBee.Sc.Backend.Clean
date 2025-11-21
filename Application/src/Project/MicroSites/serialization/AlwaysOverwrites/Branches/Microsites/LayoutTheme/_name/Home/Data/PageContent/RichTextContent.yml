@@ -1,0 +1,21 @@
+﻿---
+ID: "314c8b6b-f86a-44ec-9c4b-0b1a50e0ef71"
+Parent: "679a4303-cdd3-4cf8-bfa8-3cc3ad929d76"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/Data/PageContent/RichTextContent
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A87A00B1-E6DB-45AB-8B54-636FEC3B5523}
+    {8B34821A-6125-4C80-9CF3-D755B2F438C0}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210223T104031Z

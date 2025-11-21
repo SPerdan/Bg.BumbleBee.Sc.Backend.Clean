@@ -1,0 +1,24 @@
+﻿---
+ID: "bfae07c3-8723-46e4-905a-2773b0c137f6"
+Parent: "3d292fc5-9e67-4385-8e23-e888196be51d"
+Template: "b0a292bb-4fc9-4a9b-ad71-7f85414c38ab"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Read Contacts from xConnect Pipeline/Add Dynamics Entity Queue to Context
+DB: master
+SharedFields:
+- ID: "09e015fb-6100-4591-9995-cfd084093c4e"
+  Hint: EndpointTo
+  Value: "{96BC5FAA-32C5-4B5A-AED0-259E9E853345}"
+- ID: "549d7f4e-ffdb-475d-a2fe-a97606f8020a"
+  Hint: BatchEntryStoragePluginLocation
+  Value: "{ADDE6B1E-20CD-4DE7-BFFA-14426395BA91}"
+- ID: "762d4828-feba-41d3-b207-7e894615cd6a"
+  Hint: MinimumBatchSize
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171023T074350Z

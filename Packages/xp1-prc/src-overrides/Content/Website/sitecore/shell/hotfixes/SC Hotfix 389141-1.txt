@@ -1,0 +1,1 @@
+227832 New ID is appended to the existing ticket ID in "CORE_SC_TICKET" value in the "Properties" table of the "core" database.

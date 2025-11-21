@@ -1,0 +1,14 @@
+﻿---
+ID: "ea80c8ca-716d-454f-aee8-4ee8951ebfca"
+Parent: "c33b726d-782f-45d4-b9d3-f5963059600f"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_layoutMhpCss/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200207T130743Z

@@ -1,0 +1,52 @@
+﻿---
+ID: "fc269505-3bac-4410-9f8c-ec8d279add37"
+Parent: "0721b590-27c7-488f-bc4a-63b643ee403d"
+Template: "d44ae29c-d708-4b3f-b04c-99e7f9288720"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics CollectionPropertyMapping to Sitecore Sync Pipeline/Process Single Collection Property to Sitecore Pipeline/Resolve Sitecore Collection Property Item Pipeline Step
+DB: master
+SharedFields:
+- ID: "010e5d89-6409-4fbc-843b-ceb84c8ed3bb"
+  Hint: IdentifierObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "21875be1-ad41-4541-88cf-7e47551bb6ac"
+  Hint: ItemNameValueAccessor
+  Value: "{53E44637-7C0C-4603-AEDB-8702FF53E926}"
+- ID: "2d566ef3-300c-4b9a-afdc-be5c59576aa9"
+  Hint: ValueReaderToConvertIdentifierValueForComparison
+  Value: "{04F8F869-98CE-4D3C-A4D4-7E92CDB57BD7}"
+- ID: "3798a7e3-61ff-4ba3-b8ba-f5cba2929517"
+  Hint: TemplateForNewItem
+  Value: "{77C1E747-B1D9-4F0D-BA0B-F398577B7BB5}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sc.Converters.PipelineSteps.ResolveSitecoreItemStepConverter, Sitecore.DataExchange.Providers.Sc
+- ID: "4ce9ed44-bc7f-44e5-886d-97d9a6890faa"
+  Hint: IdentifierValueAccessor
+  Value: "{53E44637-7C0C-4603-AEDB-8702FF53E926}"
+- ID: "5c061c42-ff86-4f43-b5ad-831dc03dc77d"
+  Hint: ResolvedObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+- ID: "922e98e7-be62-4a67-8273-551f2e8c8bfe"
+  Hint: EndpointFrom
+  Value: "{BA3B8A23-1DB3-4782-AABB-B866BA06C825}"
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: BG.Foundation.DataExchange.ResolveSitecoreItemStep.ResolveSitecoreItemStepProcessorColEx, BG.Foundation.DataExchange
+- ID: "d922ea57-bce2-4457-bc60-5fcaafa36707"
+  Hint: ParentForItem
+  Value: "{CB1E398B-AD1F-4AAD-AFB7-C55924DBB56E}"
+- ID: "e074292d-0467-443c-a1b5-cbd5e5162813"
+  Hint: MatchingFieldValueAccessor
+  Value: "{B2592878-31F2-4876-804A-DEEF72FEF632}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T130135Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

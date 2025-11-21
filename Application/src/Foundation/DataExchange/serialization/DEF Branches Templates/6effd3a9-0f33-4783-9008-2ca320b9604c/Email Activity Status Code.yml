@@ -1,0 +1,18 @@
+﻿---
+ID: "8324ff47-91c8-4eb6-8f89-23cee5122752"
+Parent: "6effd3a9-0f33-4783-9008-2ca320b9604c"
+Template: "5c8862a6-7b47-4354-92f6-11eb080e6d0c"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessors/Providers/xConnect/Email Activity Status Code
+DB: master
+SharedFields:
+- ID: "e08e3c9c-a3c1-447b-ae78-0aea3a691e6e"
+  Hint: ValueReader
+  Value: "{786F711D-13EC-4683-B75B-B1273C03B008}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171124T101422Z

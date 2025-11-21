@@ -1,0 +1,18 @@
+﻿---
+ID: "ef48e52f-842e-48c3-828c-bf6d522ead3a"
+Parent: "e76c9169-ed68-47e3-9331-dade94c18067"
+Template: "e76c9169-ed68-47e3-9331-dade94c18067"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Apply Mapping Rules/Base Templates/Base Apply Mapping Rule/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160506T225036Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

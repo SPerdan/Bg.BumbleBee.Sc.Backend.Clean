@@ -1,0 +1,77 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Links
+@using Sitecore.Mvc
+@using Sitecore.Resources.Media
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    LinkField media = Model.Item != null ? Model.Item.Fields[Templates.TwoColumnsCard.Fields.Media] : null;
+    LinkField videoSubtitle = Model.Item != null ? Model.Item.Fields[Templates.TwoColumnsCard.Fields.VideoSubtitle] : null;
+    ImageField thumbnail = Model.Item != null ? Model.Item.Fields[Templates.TwoColumnsCard.Fields.Thumbnail] : null;
+    LinkField ButtonReadMore = Model.Item != null ? Model.Item.Fields[Templates.TwoColumnsCard.Fields.Link] : null;
+
+    var anchorValue = @RenderingParametersHelper.GetAnchorValue();
+
+}
+
+@if (Model.Item != null)
+{
+    <div sc-test="two-columns-card-component" class="two-col-card-component @RenderingParametersHelper.GetValue(Templates.TwoColumnsCardParametersSettings.Fields.Theme_FieldName) themeable">
+        @if (!string.IsNullOrEmpty(anchorValue))
+        {
+            <a id="@anchorValue"></a>
+        }
+        <div class="container">
+            <div class="card-details @RenderingParametersHelper.GetValue(Templates.TwoColumnsCardParametersSettings.Fields.ComponentArrangement_FieldName)">
+                <div class="media-content">
+
+                    @if (!string.IsNullOrWhiteSpace(Model.Item.Fields[Templates.TwoColumnsCard.Fields.Image].Value))
+                    {
+                        @Html.Sitecore().Field(Templates.TwoColumnsCard.Fields.Image.ToString(), Model.Item)
+                    }
+                    else if (media != null)
+                    {
+                        if (media.IsMediaLink)
+                        {
+                            <video id="movie-12393" class="page-movie" controls="controls" preload="none" poster="@MediaItemHelper.GetMediaUrl(thumbnail.MediaItem)" width="100%" height="100%" tabindex="0">
+                                <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/webm">
+                                <source src="@MediaItemHelper.GetMediaUrl(media.TargetItem)" type="video/mp4">
+                                <track src="@MediaItemHelper.GetMediaUrl(videoSubtitle.TargetItem)" kind="descriptions" srclang="en" label="English">
+                                <p>@DictionaryHelper.Dictionary("/InternalVideoError", "Sorry, your browser doesn't support embedded videos.")</p>
+                            </video>
+                        }
+                        else
+                        {
+                            <div class="iframe-wrap">
+                                <iframe sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox" width="560" height="315" src="@media.Url" title="@media.Title" loading="lazy" allow="fullscreen">
+                                </iframe>
+                            </div>
+                        }
+                    }
+                </div>
+                <div class="info-content">
+                    <h3 class="title">@Html.Sitecore().Field(Templates.TwoColumnsCard.Fields.Title.ToString(), Model.Item)</h3>
+                    @Html.Sitecore().Field(Templates.TwoColumnsCard.Fields.TextContent.ToString(), Model.Item)
+
+                    @if (Sitecore.Context.PageMode.IsExperienceEditor)
+                    {
+                        @Html.Sitecore().Field(Templates.TwoColumnsCard.Fields.Link.ToString(), Model.Item, new { @class = "cta", text = @DictionaryHelper.Dictionary("/ReadMore", "Read More") })
+                    }
+                    else
+                    {
+                        if (!string.IsNullOrWhiteSpace(ButtonReadMore.GetFriendlyUrl()))
+                        {
+                            @Html.Sitecore().Field(Templates.TwoColumnsCard.Fields.Link.ToString(), Model.Item, new { @class = "cta", text = @DictionaryHelper.Dictionary("/ReadMore", "Read More") })
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+}

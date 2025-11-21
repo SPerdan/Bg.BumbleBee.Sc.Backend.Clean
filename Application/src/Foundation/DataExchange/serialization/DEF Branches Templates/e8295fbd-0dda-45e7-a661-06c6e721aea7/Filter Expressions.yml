@@ -1,0 +1,14 @@
+﻿---
+ID: "b15e202e-c390-4c01-bfa8-d7e9f96651ae"
+Parent: "e8295fbd-0dda-45e7-a661-06c6e721aea7"
+Template: "0eaea32c-73f7-4254-9e22-1ead14b367e2"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/SQL/Filter Expressions
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171018T143659Z

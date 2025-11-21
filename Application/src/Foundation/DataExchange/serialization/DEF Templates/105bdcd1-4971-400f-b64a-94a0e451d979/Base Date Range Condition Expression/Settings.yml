@@ -1,0 +1,18 @@
+﻿---
+ID: "3990e29e-a428-4117-a2ea-365d8a7ad251"
+Parent: "5ac9253e-9a58-433c-ac81-84ba6318e2c5"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Filter Expressions/Base Date Range Condition Expression/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160324T100849Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

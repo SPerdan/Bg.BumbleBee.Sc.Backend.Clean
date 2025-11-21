@@ -1,0 +1,26 @@
+﻿---
+ID: "150a0fc7-b275-41f3-a173-afa7de290525"
+Parent: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Template: "c3c9e93c-f197-4fbd-820d-dcb565707af7"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Data Access/Value Accessors/Entity Attribute Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.Converters.DataAccess.ValueAccessors.EntityAttributeValueAccessorConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "506bad49-3da6-474c-acb5-7bcb509bfbd7"
+  Hint: Enabled
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160206T000941Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,13 @@
+﻿@using BG.Foundation.Utilities.Extensions
+
+<div class="grid @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")" sc-test="3-Column-2-8-2">
+    <div class="col col-2 col-lg">
+        @Html.Sitecore().DynamicPlaceholder("phColumn1")
+    </div>
+    <div class="col col-8 col-lg">
+        @Html.Sitecore().DynamicPlaceholder("phColumn2")
+    </div>
+    <div class="col col-2 col-lg">
+        @Html.Sitecore().DynamicPlaceholder("phColumn3")
+    </div>
+</div>

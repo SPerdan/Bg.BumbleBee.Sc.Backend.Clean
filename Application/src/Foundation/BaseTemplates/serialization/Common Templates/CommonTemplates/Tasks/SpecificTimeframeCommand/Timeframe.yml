@@ -1,0 +1,14 @@
+﻿---
+ID: "42c9ccb2-c16a-4290-b5bd-e37f1778d556"
+Parent: "8aa58400-53c1-4a5c-8b53-5f643d453200"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/CommonTemplates/Tasks/SpecificTimeframeCommand/Timeframe
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210113T225902Z

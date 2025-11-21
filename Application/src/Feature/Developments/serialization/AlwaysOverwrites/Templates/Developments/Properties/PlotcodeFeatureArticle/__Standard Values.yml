@@ -1,0 +1,22 @@
+﻿---
+ID: "80f3aece-bd59-41fd-9ad5-bc615099b907"
+Parent: "d21a8fd9-f7cc-465e-81ae-3c65ebc29838"
+Template: "d21a8fd9-f7cc-465e-81ae-3c65ebc29838"
+Path: /sitecore/templates/Feature/Developments/Properties/PlotcodeFeatureArticle/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240903T101542Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "99c904e8-2f83-4da7-b0d9-54516319f620"
+      Hint: DisplayMediaRight
+      Type: Checkbox
+      Value: 0

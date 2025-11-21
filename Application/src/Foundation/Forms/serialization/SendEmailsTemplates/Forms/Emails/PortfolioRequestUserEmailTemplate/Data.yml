@@ -1,0 +1,14 @@
+﻿---
+ID: "71034323-0d69-4e98-af61-b234c595abae"
+Parent: "7fb6acec-240e-42c4-9e30-3ebe571fddf6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/Forms/Emails/PortfolioRequestUserEmailTemplate/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230421T093521Z

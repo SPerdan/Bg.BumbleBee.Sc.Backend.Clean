@@ -1,0 +1,14 @@
+﻿---
+ID: "60c44516-1df8-4798-8f88-02550e7cd119"
+Parent: "b9597702-f11e-4fc3-8298-1a1272efb257"
+Template: "b9597702-f11e-4fc3-8298-1a1272efb257"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_SubmenuSettings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200717T064046Z

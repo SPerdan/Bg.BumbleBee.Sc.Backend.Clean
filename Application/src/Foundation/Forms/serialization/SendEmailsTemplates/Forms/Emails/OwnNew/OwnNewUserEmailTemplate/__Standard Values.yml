@@ -1,0 +1,22 @@
+﻿---
+ID: "998054ee-712d-4b5e-a4c0-a042dfc0214a"
+Parent: "c5918ad1-1b81-4dcd-bd23-72c02768da32"
+Template: "c5918ad1-1b81-4dcd-bd23-72c02768da32"
+Path: /sitecore/templates/Foundation/Forms/Emails/OwnNew/OwnNewUserEmailTemplate/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250207T135410Z
+    - ID: "50543b23-1ee5-457c-a66d-1647db214c5b"
+      Hint: StarRatingImg
+      Value: |
+        <image mediaid="{54C925F9-47BE-46C4-A89E-15F74CEC40FC}" />
+    - ID: "8aa810c5-567a-4fcf-bbb8-7f5c15bd4dff"
+      Hint: SignInLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title=""  querystring="" id="{F97EF05A-4EBB-47D7-A381-88BA4A1072F6}" />

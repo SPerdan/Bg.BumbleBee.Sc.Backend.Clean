@@ -1,0 +1,65 @@
+﻿---
+ID: "b3a37337-afab-4531-8002-c3c2212c3ab1"
+Parent: "ecb2614c-4f08-4087-8924-2c8224de7d7b"
+Template: "eb06cec0-5e2d-4dc4-875b-01adcc577d13"
+Path: /sitecore/content/Applications/Data Exchange Framework SDK/Upgrade Tenant Wizard
+DB: core
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: /sitecore/shell/themes/standard/Software/16x16/application.png
+- ID: "094829c2-d7a7-4c38-b025-b99ff2001b56"
+  Hint: Disable close
+  Type: checkbox
+  Value: 0
+- ID: "2b3ecbbc-432a-4cea-bb75-ce481b644ff8"
+  Hint: Disable resize
+  Type: checkbox
+  Value: 0
+- ID: "b4e951ee-906f-4249-b2c6-68e31c82e118"
+  Hint: Disable maximize
+  Type: checkbox
+  Value: 0
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+- ID: "c687aa26-a85d-4c42-b32e-11e5faecdf05"
+  Hint: Chrome
+  Value: 
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{A1E56279-21B8-4885-A7F6-AF9E517009E5}" />
+    </r>
+- ID: "f54c1557-f8ce-4130-90a7-b89575c4cdbe"
+  Hint: Disable minimize
+  Type: checkbox
+  Value: 0
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{35517498-AD36-493A-B91B-2C3D4D375B37}"
+- ID: "fc2b18b3-1631-4c3f-9e47-51df05030026"
+  Hint: Icon
+  Value: Software/32x32/application.png
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "14dca483-aac7-4d87-ae27-3163d21798b7"
+      Hint: Tool tip
+      Value: Upgrade the tenant from one version of Data Exchange Framework to another
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170406T194758Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "67b6378b-c9f1-47c7-9cac-bfa79b0727d9"
+      Hint: Display name
+      Value: Upgrade Tenant Wizard

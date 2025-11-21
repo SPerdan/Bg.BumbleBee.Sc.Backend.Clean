@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sitecore>
+  <phrase key="Access to your applications and resources, even when you are offline" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Få adgang til dine programmer og ressourcer, også når du er offline</da>
+  </phrase>
+  <phrase key="Application Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Programadgang</da>
+  </phrase>
+  <phrase key="Click {0}here{1} to return to the {2} application." source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Klik {0}her{1} for at vende tilbage til programmet {2}.</da>
+  </phrase>
+  <phrase key="Enter password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Indtast adgangskode</da>
+  </phrase>
+  <phrase key="Enter user name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Indtast brugernavn</da>
+  </phrase>
+  <phrase key="Forgot your password?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Har du glemt adgangskoden?</da>
+  </phrase>
+  <phrase key="Invalid selection" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Ugyldigt valg</da>
+  </phrase>
+  <phrase key="Invalid username or password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Ugyldigt brugernavn eller adgangskode</da>
+  </phrase>
+  <phrase key="is requesting your permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>anmoder om din tilladelse</da>
+  </phrase>
+  <phrase key="Log in" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Log på</da>
+  </phrase>
+  <phrase key="Log out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Log af</da>
+  </phrase>
+  <phrase key="No, Do Not Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Nej, tillad ikke</da>
+  </phrase>
+  <phrase key="Offline Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Offline adgang</da>
+  </phrase>
+  <phrase key="Password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Adgangskode</da>
+  </phrase>
+  <phrase key="Personal Information" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Personlige oplysninger</da>
+  </phrase>
+  <phrase key="Remember me" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Husk mig</da>
+  </phrase>
+  <phrase key="Remember My Decision" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Husk min beslutning</da>
+  </phrase>
+  <phrase key="Request Id" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Anmodnings-ID</da>
+  </phrase>
+  <phrase key="required" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>obligatorisk</da>
+  </phrase>
+  <phrase key="Sorry, there was an error" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Der opstod desværre en fejl</da>
+  </phrase>
+  <phrase key="The {0} field is required." source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Feltet {0} er obligatorisk.</da>
+  </phrase>
+  <phrase key="There are no login schemes configured for this client." source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Der er ikke konfigureret nogen logonskemaer for denne klient.</da>
+  </phrase>
+  <phrase key="Uncheck the permissions you do not wish to grant." source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Fjern markeringen for de tilladelser, du ikke ønsker at tildele.</da>
+  </phrase>
+  <phrase key="User Name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Brugernavn</da>
+  </phrase>
+  <phrase key="Would you like to logout of Sitecore Identity?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Vil du logge af Sitecore Identity?</da>
+  </phrase>
+  <phrase key="Yes" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Ja</da>
+  </phrase>
+  <phrase key="Yes, Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Ja, tillad</da>
+  </phrase>
+  <phrase key="You are now logged out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Du er nu logget af</da>
+  </phrase>
+  <phrase key="You must pick at least one permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <da>Du skal vælge mindst én tilladelse</da>
+  </phrase>
+</sitecore>

@@ -1,0 +1,14 @@
+﻿---
+ID: "ce4bfbac-508b-4d31-9e06-a4b5d35f603a"
+Parent: "b7c08374-0f52-4e63-bdfa-c16b2c6dfb20"
+Template: "59fe2d35-0203-4874-a05d-943569a3b12b"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T114636Z

@@ -1,0 +1,24 @@
+﻿---
+ID: "56c952ad-e8ed-4e24-b5e5-09dbc59e4dad"
+Parent: "a4777ad8-3963-49df-8ace-305ebc93bdf5"
+Template: "a4777ad8-3963-49df-8ace-305ebc93bdf5"
+Path: /sitecore/templates/Feature/Developments/QuickAccessMenu/ColorSettings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200412T174121Z
+    - ID: "32a51db4-0a2e-432d-8927-83d3d62f3a77"
+      Hint: Primary Color
+      Value: #d1001f
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "90d5d711-796e-4b19-8633-d6db56d0f0e6"
+      Hint: Secondary Color
+      Value: #636363

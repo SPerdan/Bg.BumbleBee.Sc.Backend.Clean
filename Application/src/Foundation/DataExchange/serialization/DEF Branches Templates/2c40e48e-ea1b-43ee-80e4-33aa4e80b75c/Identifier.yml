@@ -1,0 +1,25 @@
+﻿---
+ID: "8c9e25aa-9445-4487-bf4f-a6d984983826"
+Parent: "2c40e48e-ea1b-43ee-80e4-33aa4e80b75c"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Value Mapping Sets/Dynamics to xConnect Interaction Mappings/Dynamics Activity to xConnect Dynamics Interaction Facet/Identifier
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{C3759BEC-9067-4F60-B71B-45C3CBB54BFC}"
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{45824555-B180-420C-A499-E99CF43DA6BC}"
+- ID: "fd738fc4-54b9-4aa3-bb8c-5749ba0907c4"
+  Hint: SourceValueTransformer
+  Value: "{105EA5FF-AF51-426D-8856-02BB25E1DA56}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T115923Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "1775471d-e5cd-4c05-be18-dc6b43bb3f2c"
+Parent: "83901f28-123b-47e1-881d-ee0ce6ead8e1"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Feature/PageContent/Accordion
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200520T094201Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

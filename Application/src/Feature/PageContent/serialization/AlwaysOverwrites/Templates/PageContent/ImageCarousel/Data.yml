@@ -1,0 +1,14 @@
+﻿---
+ID: "15486d5a-f587-4845-bbd7-6d42112f3f7b"
+Parent: "64cdf156-2dca-49ba-9017-7b58a07b0361"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/ImageCarousel/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200310T081658Z

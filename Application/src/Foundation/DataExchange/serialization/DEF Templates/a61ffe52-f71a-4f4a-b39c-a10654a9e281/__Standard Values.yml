@@ -1,0 +1,33 @@
+﻿---
+ID: "2dff05fd-4899-41c1-b138-5ea671e80f5e"
+Parent: "a61ffe52-f71a-4f4a-b39c-a10654a9e281"
+Template: "a61ffe52-f71a-4f4a-b39c-a10654a9e281"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Databases/SQL Database Table/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{E72E52ED-FCC2-4E1D-8562-6165021F0D92}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.BatchHandling.DatabaseTableConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "4dc3dae9-ad8b-4fcd-981c-17adc9ba30c0"
+  Hint: TableName
+  Value: $name
+- ID: "a0cb3965-8884-4c7a-8815-b6b2e5ced162"
+  Hint: __Editors
+  Type: TreelistEx
+  Value: "{A0C460F4-DBAE-4A5A-8F3A-C4ADFCDACEEA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170906T215305Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

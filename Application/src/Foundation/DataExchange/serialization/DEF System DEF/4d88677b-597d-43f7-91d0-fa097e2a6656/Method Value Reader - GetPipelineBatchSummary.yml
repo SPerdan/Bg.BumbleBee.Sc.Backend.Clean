@@ -1,0 +1,32 @@
+﻿---
+ID: "4f1aeaa1-95ce-43df-a010-c8d5f9796e4c"
+Parent: "4d88677b-597d-43f7-91d0-fa097e2a6656"
+Template: "65788922-2057-467a-baab-920ea313dbef"
+Path: "/sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Readers/Common/Pipeline Batch Last Started Reader/Method Value Reader - GetPipelineBatchSummary"
+DB: master
+SharedFields:
+- ID: "00232424-a6ec-4cf5-851c-042a2b4629db"
+  Hint: IsExtensionMethod
+  Type: Checkbox
+  Value: 1
+- ID: "207e4872-7a8c-437d-8f59-5a6ff9da7be7"
+  Hint: MethodName
+  Value: GetPipelineBatchSummary
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "ca96a677-dcf6-4263-88d6-54f3ff31a810"
+  Hint: ExtensionMethodType
+  Value: Sitecore.DataExchange.Extensions.PipelineBatchExtensions, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200702T111548Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "e473ae70-2853-431d-aa9a-550b5bec790b"
+Parent: "75b29c4c-5b06-49d9-99f7-cddc27c4b68d"
+Template: "75b29c4c-5b06-49d9-99f7-cddc27c4b68d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Verification/Hash Generators/Base Templates/Base Hash Generator/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T092030Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

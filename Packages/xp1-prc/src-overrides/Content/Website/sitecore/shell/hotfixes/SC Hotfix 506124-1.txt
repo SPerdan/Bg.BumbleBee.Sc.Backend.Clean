@@ -1,0 +1,1 @@
+346937 GetPublishedVersionOfItem is not thread-safe

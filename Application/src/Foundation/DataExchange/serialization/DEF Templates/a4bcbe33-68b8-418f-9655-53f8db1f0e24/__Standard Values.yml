@@ -1,0 +1,28 @@
+﻿---
+ID: "28a94bab-1d2a-406a-95d0-c4846a216d47"
+Parent: "a4bcbe33-68b8-418f-9655-53f8db1f0e24"
+Template: "a4bcbe33-68b8-418f-9655-53f8db1f0e24"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Submit Interaction to xConnect Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.PipelineSteps.SubmitInteractionToXConnectConverter, Sitecore.DataExchange.Providers.XConnect
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.XConnect.Processors.PipelineSteps.SubmitInteractionToXConnectStepProcessor, Sitecore.DataExchange.Providers.XConnect
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170328T133432Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

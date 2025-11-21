@@ -1,0 +1,21 @@
+﻿---
+ID: "e3c598e1-2c3d-4c68-be71-9c882fd71ae0"
+Parent: "f1eb2615-0d7f-47b5-9cf6-72109f90f9f7"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/MyHome/Pages/MyHomePage/Data/Help Link
+DB: master
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: General Link
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210408T103607Z

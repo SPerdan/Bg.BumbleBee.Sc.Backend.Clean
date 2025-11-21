@@ -1,0 +1,18 @@
+﻿---
+ID: "9edb1628-66b5-4d6c-a4dd-ac42752f9f10"
+Parent: "fa7568cc-247e-4c11-a549-6b5491cf0455"
+Template: "e52ca3a6-a58e-4710-a98e-560f53152fe8"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Dynamics/Phase
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200618T132911Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

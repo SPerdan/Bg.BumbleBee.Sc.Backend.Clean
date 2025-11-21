@@ -1,0 +1,25 @@
+﻿---
+ID: "de54e152-500a-49f9-b6b0-458953aba1f8"
+Parent: "23f429ba-9bbf-4fdd-9bcd-1e7e46a0d029"
+Template: "4f554d94-f449-429c-9da0-187f316bc95e"
+Path: /sitecore/system/Modules/Redirects/Regex
+DB: master
+SharedFields:
+- ID: "3a32ff07-c588-4696-b512-3a553d1ad6a8"
+  Hint: UrlMapping
+  Value: 
+- ID: "57a41bca-df6e-45cd-80b1-a840df5ce724"
+  Hint: RedirectType
+  Value: 
+- ID: "a15d77b0-f075-4b6e-8d9f-d406c69f1a8d"
+  Hint: PreserveQueryString
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20181015T111019Z

@@ -1,0 +1,31 @@
+﻿---
+ID: "f01e3643-2329-4461-b0dd-19d6e5354110"
+Parent: "d5afe44b-34c7-4d34-983b-7c000167b946"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/Developments/HighlightsDevelopments/Data/Developments List
+DB: master
+SharedFields:
+- ID: "074f44ca-359a-4c13-b3aa-4a6be2a675b1"
+  Hint: Validation
+  Value: "^.{0,155}$"
+- ID: "1eb8ae32-e190-44a6-968d-ed904c794ebf"
+  Hint: Source
+  Value: "DataSource=query:./ancestor-or-self::*[CompareCaseInsensitive(@@templatename,'LayoutTheme')]//* &ExcludeItemsForDisplay=Data,SiteSettings &IncludeTemplatesForSelection=DevelopmentPage"
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Treelist
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Fields:
+  - ID: "b12e4906-b96b-495e-b343-cd2e92dc6347"
+    Hint: ValidationText
+    Value: Developments List field should be in the range of 1 (Min) to 4 (Max).
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201028T100450Z

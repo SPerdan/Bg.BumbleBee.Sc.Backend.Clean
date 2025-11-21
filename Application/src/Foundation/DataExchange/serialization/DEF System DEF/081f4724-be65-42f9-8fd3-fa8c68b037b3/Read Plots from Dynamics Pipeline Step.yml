@@ -1,0 +1,36 @@
+﻿---
+ID: "3f4560f9-de5e-4998-a16f-1aff6080e5cc"
+Parent: "081f4724-be65-42f9-8fd3-fa8c68b037b3"
+Template: "86a5f63e-a5d6-4de6-8fab-f20987e2620a"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Pipelines/Dynamics Plots to Sitecore Sync Pipeline/Read Plot from Dynamics Pipeline/Read Plots from Dynamics Pipeline Step
+DB: master
+SharedFields:
+- ID: "1fe9c9a1-2fbc-4f60-87da-25b8556c193b"
+  Hint: ExcludeUseDeltaSettings
+  Type: Checkbox
+  Value: 0
+- ID: "55a8deab-c1ed-42c4-9497-51a46b181ea3"
+  Hint: MaxCount
+  Value: 
+- ID: "8099fdc6-b566-4711-8b6e-ff2934187767"
+  Hint: EntityName
+  Value: ebecs_plot
+- ID: "95b8ab42-0b81-4bb0-a9cd-7804ef8c9b06"
+  Hint: AttributesToRead
+  Type: Treelist
+  Value: "{936570F6-ABF8-4211-8E9A-A765AE49C7A9}"
+- ID: "ad963103-122c-48e1-b0bb-444e98572ab9"
+  Hint: EndpointFrom
+  Value: "{8BAE29AF-A0EB-43FA-9739-6216F9C91F8D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125740Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

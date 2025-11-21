@@ -1,0 +1,18 @@
+﻿---
+ID: "b0eac2c7-3ffd-4e48-a89e-bdd8ac42ef20"
+Parent: "48b926f2-bf42-4968-950c-9671b48e6ab6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Filter Expressions/Random Size Query/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170810T145936Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

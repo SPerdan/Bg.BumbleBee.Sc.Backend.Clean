@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /sitecore
+Allow: /assets/css/
+Allow: /assets/js/
+Disallow: /showmedia.cfm?
+Disallow: *tel:*
+Disallow: *?propertyid=*
+Disallow: *?developmentID=*
+Disallow: *?userSearchID=*
+Disallow: *?articleID=*
+Disallow: /search_api/
+
+Sitemap: https://www.berkeleygroup.co.uk/sitemaps/sitemap-index

@@ -1,0 +1,34 @@
+﻿---
+ID: "05ca0543-8e65-4964-98d4-ffc435b144ec"
+Parent: "b5350d9a-ceee-4d15-b9ff-797ceacccdc7"
+Template: "a60edcaf-1285-46b5-8380-d790bb8c8708"
+Path: /sitecore/system/Settings/Forms/Field Types/Basic/Rich Text
+DB: master
+SharedFields:
+- ID: "12594037-53e5-44c0-ad63-deb52dead374"
+  Hint: View Path
+  Value: /Views/FormBuilder/FieldTemplates/RichText.cshtml
+- ID: "16882a65-d10b-4e9e-9d6a-b13480a34f2d"
+  Hint: Model Type
+  Value: BG.Foundation.Forms.CustomFields.RichText, BG.Foundation.Forms
+- ID: "73f3c325-9b2a-4854-b698-038e06887fcd"
+  Hint: Property Editor
+  Value: "{11A4CF20-18CF-4C47-8EAD-214FD8901199}"
+- ID: "8f40d151-4155-4564-b343-fa445410e3e0"
+  Hint: Icon
+  Value: WordProcessing/32x32/imp_exp_html.png
+- ID: "f2322bb9-bf52-45a6-a969-ac3735cc7cbf"
+  Hint: Field Template
+  Value: "{84F6A2A4-3CFA-41E1-A251-283649B0E47D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200929T132648Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

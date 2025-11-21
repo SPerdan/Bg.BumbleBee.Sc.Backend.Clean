@@ -1,0 +1,14 @@
+﻿---
+ID: "259de239-ad16-4521-8900-cd953f77bfdd"
+Parent: "8d84fa7f-7f69-4539-aaf5-7d3767068e37"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseTemplates/_showCaption/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230811T092618Z

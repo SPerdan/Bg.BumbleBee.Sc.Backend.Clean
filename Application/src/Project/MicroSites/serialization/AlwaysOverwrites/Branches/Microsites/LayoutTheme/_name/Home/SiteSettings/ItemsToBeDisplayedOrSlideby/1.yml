@@ -1,0 +1,21 @@
+﻿---
+ID: "a43e9522-5543-470c-90c1-5ddac08b9a1a"
+Parent: "00c3f341-9bc7-425e-9694-1f2c048c9e8c"
+Template: "e4bee86c-465e-455b-8825-58ca58b1cef7"
+Path: /sitecore/templates/Branches/Project/Microsites/LayoutTheme/$name/Home/SiteSettings/ItemsToBeDisplayedOrSlideby/1
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200508T104843Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70da1ee2-a107-49bc-a873-b5133f307cfb"
+      Hint: Value
+      Value: 1

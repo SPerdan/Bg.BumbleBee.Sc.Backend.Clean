@@ -1,0 +1,18 @@
+﻿---
+ID: "b2d75228-3304-4493-8aed-29927a52af0f"
+Parent: "09430cfe-c2c0-419f-b244-c4d217534c7a"
+Template: "09430cfe-c2c0-419f-b244-c4d217534c7a"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Data Access/Value Accessors/Sitecore Item Id Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sc.Converters.DataAccess.ValueAccessors.SitecoreItemIdValueAccessorConverter, Sitecore.DataExchange.Providers.Sc
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171229T074617Z

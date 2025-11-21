@@ -1,0 +1,21 @@
+﻿---
+ID: "c11af252-8310-4df3-8e03-e770c62a5b4b"
+Parent: "8ece69b2-8c75-45af-8d3d-c4cea3d5dc00"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Shared/GlobalSettings
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {A87A00B1-E6DB-45AB-8B54-636FEC3B5523}
+    {C70B014A-0995-4352-8947-F312B4A1369C}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210404T200634Z

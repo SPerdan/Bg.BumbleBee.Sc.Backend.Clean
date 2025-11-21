@@ -1,0 +1,19 @@
+﻿---
+ID: "d3a7d844-9e05-4dc7-8c55-a2e225f57b86"
+Parent: "3121735d-3873-4b36-89d3-51ddf0df3c90"
+Template: "3121735d-3873-4b36-89d3-51ddf0df3c90"
+Path: /sitecore/templates/Feature/Awards/AwardsFolder/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{BE939125-C967-4628-A4CB-62600B819CC8}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200325T132006Z

@@ -1,0 +1,85 @@
+﻿---
+ID: "0032fbb6-4095-4412-a78c-51a06dd57834"
+Parent: "9a8fa809-04f6-4287-85d7-b4ecfe48ce42"
+Template: "27f42b8b-ba2e-423a-adfe-937afb52c0d3"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/MyHomePlus/BuyingProcess/MyHomePlusBuyingProcess/Exchanged Tab
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>Next steps</h3>
+        <ul>
+            <li>Meet the Customer Relations Team, your dedicated point of contact from now until completion</li>
+            <li>Ensure that you are aware of the payment structure for your property</li>
+            <li>Receive regular updates on the progress of your new property and development</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210429T125859Z
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>Exchanged</h3>
+        <p>Once your solicitor has dealt with any enquiries and is happy for you to proceed, you will be asked to sign the contract.</p>
+        <p>You will now arrange payment of the deposit, less the reservation fee you have already paid and contracts will be exchanged. At this point the agreement formed is legally binding on both parties to complete the sale and purchase of your new property.</p>
+        <p>Depending on the stage of construction a completion date will be agreed or notice of completion will be served to your solicitor.</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link linktype="internal" text="Options &amp; Choises" querystring="" target="" id="{4066F03E-4E78-4D7F-8E19-2CBE4BE7205B}" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: Contact The Team
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{648BC4DC-4D4F-4E31-9498-5F19925326DD}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1
+- Language: "zh-CN"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25af16f0-0fbd-492a-80d9-442f3b8f77b2"
+      Hint: Right Content
+      Value: |
+        <h3>接下来的步骤</h3>
+        <ul>
+        <li>与客户关系团队会面，该团队从现在开始一直到房屋交付将担任您的专属联系团队</li>
+        <li>确保您了解您房产的付款结构</li>
+        <li>定期接收有关您的新房产和开发项目进度的最新信息</li>
+        </ul>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210519T103312Z
+    - ID: "60ea774d-afc4-4d26-b2bf-ca79dad4a29c"
+      Hint: Left Content
+      Value: |
+        <h3>已交换</h3>
+        <p>您的律师处理了所有咨询问题并且同意您继续操作后，您需要签署合同。</p>
+        <p>您现在应安排支付定金（减去您已支付的预订费用），并交换合同。此时，所形成的协议对双方具有法律约束力，可以完成新房产的买卖。</p>
+        <p>根据施工阶段的不同，双方将约定一个房屋交付日期，或向您的律师提供房屋交付通知。</p>
+    - ID: "9687ead6-a263-457d-81ca-0a5adc8c21cb"
+      Hint: Primary Button
+      Value: |
+        <link linktype="internal" text="查看 选项和选择" querystring="" target="" id="{4066F03E-4E78-4D7F-8E19-2CBE4BE7205B}" />
+    - ID: "b251ac62-7d0e-43e6-b589-faa387bd77bd"
+      Hint: Contact Button Label
+      Value: 联系团队
+    - ID: "e51ff245-c41f-4417-843d-6cf862c69dfb"
+      Hint: Purchase Status
+      Value: "{648BC4DC-4D4F-4E31-9498-5F19925326DD}"
+    - ID: "f7350338-83f4-46bb-9963-7423da129d77"
+      Hint: Show Contact Button
+      Type: Checkbox
+      Value: 1

@@ -1,0 +1,143 @@
+﻿---
+ID: "2b6a6752-55c7-4648-b7c5-7bc475c59965"
+Parent: "0cfed133-7b4c-4289-aafc-3d3059b9843c"
+Template: "d0f2912b-31a9-40b8-bdc7-4e3bf09cb493"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/Developments/Upgrades"
+DB: master
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20210721T072201:637624489210837881Z"
+  - Version: 2
+    Fields:
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Upgrades
+    - ID: "1f052bf1-fae1-439f-8285-9002040afc23"
+      Hint: Select Options Text
+      Value: Please make your selections
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20211110T082644Z
+    - ID: "3d82a4f0-8c4c-4dde-8827-674ae757675c"
+      Hint: Title
+      Value: Upgrades
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{6441D2AD-8999-454A-B76D-61EFC41BF9F0}"
+    - ID: "4960def8-1910-4b89-85ed-7f579c1be873"
+      Hint: Description
+      Value: |
+        <h3>Thank you for making your selections</h3>
+        <p><strong>Once you have clicked 'Confirm Selections' you will not be able to make any amends.</strong></p>
+        <p>Once we have confirmed your selections a summary will be sent to you by email, and a copy will be saved for reference in your Filing Cabinet.</p>
+        <p>If you wish to discuss your choices after confirmation, please contact your dedicated <a href="{{MeetTheTeam}}" target="_self" class="link--default">Customer Relations</a> representative.</p>
+    - ID: "5201052a-673f-409a-bcfe-fd376792db9f"
+      Hint: Description
+      Value: |
+        <h1>Thank you</h1>
+        <p>Thank you for submitting your Upgrades. Once we have confirmed your selections a summary will be sent to you by email, and a copy will be saved for reference in your <a href="{{MhpPropertyLink}}" title="Property" target="_self" class="link--default">Filing Cabinet</a>.</p>
+        <p>Useful links:</p>
+        <ul>
+            <li>
+            <a href="/my-home/Developments" title="Developments" target="_self" class="link--default">Developments</a>
+            </li>
+            <li>
+            <a href="{{MhpDevelopmentLink}}" title="My development" target="_self" class="link--default">My Development</a>
+            </li>
+            <li>
+            <a href="{{MhpPropertyLink}}" title="Property" target="_self" class="link--default">My Filing Cabinet</a>
+            </li>
+        </ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\JamesPhang
+    - ID: "6d3bd9c9-859f-4148-8384-8cbc5c7c5ae9"
+      Hint: Browser Title
+      Value: 
+    - ID: "73968f67-3a26-4801-bcca-7fcbcc425489"
+      Hint: Description
+      Value: <p>We understand that buying a new property is a new and exciting time and we want all of our customers to be involved as much as possible in the process. Berkeley prides itself on the high level of standard specification in all our homes, however you also have the option to request some additional Upgrades.</p>
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Upgrades
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20211110T082644Z
+    - ID: "d071ca3c-e581-4bd7-b2e1-0aa5290d0af2"
+      Hint: No selection text
+      Value: |
+        <h3>Please make a selection</h3>
+        <p>You haven't selected any of the available Upgrades.</p>
+    - ID: "edc544f4-209a-4074-a83b-d2ffbe2872a4"
+      Hint: Description
+      Value: |
+        <p>Below are the specific Upgrades available to you. If you would like us to provide you with a personalised quotation for one or more of the extras below please select from the items available and click 'Request Upgrades'.</p>
+        <p><strong>Once you have made your submission we will be in touch to discuss pricing and availability and to finalise your Upgrades.</strong></p>
+    - ID: "f05af68f-4a47-483d-b37d-f7d1e29e91a3"
+      Hint: Selected Options Text
+      Value: "You have selected the following Upgrade options listed below:"
+    - ID: "f66fbb87-12cd-4946-a449-1c6e2a2bd3f7"
+      Hint: Title
+      Value: Available Upgrades
+  - Version: 4
+    Fields:
+    - ID: "01dbd5dd-f404-4cba-b63e-295a5a9c3477"
+      Hint: "Selected Options Description - Non-Interactive View Only"
+      Value: <p>We understand that buying a new property is an exciting time and we want you to be involved as much as possible. We pride ourselves on the high level of standard specification in all our homes, however there may also be some additional optional items requested.</p>
+    - ID: "1f052bf1-fae1-439f-8285-9002040afc23"
+      Hint: Select Options Text
+      Value: "Please make your selections:"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20221107T080650:638034052107188235Z"
+    - ID: "2775e447-dcdd-449c-b8fc-1379fa2a2517"
+      Hint: Selected Options Description
+      Value: <p>We understand that buying a new property is an exciting time and we want you to be involved as much as possible. We pride ourselves on the high level of standard specification in all our homes, however you also have the option to request some additional optional items.</p>
+    - ID: "368e09f9-9084-4933-898a-00d4c2e137f8"
+      Hint: "Description - Non-Interactive View Only"
+      Value: <p>We understand that buying a new property is an exciting time and we want you to be involved as much as possible. We pride ourselves on the high level of standard specification in all our homes, however there may also be the option to request some additional optional items.</p>
+    - ID: "40d2e1a1-21ba-42eb-bdbc-9bfcd697cb4a"
+      Hint: Confirmed Upgrades Text
+      Value: "The following upgrades have been confirmed:"
+    - ID: "73968f67-3a26-4801-bcca-7fcbcc425489"
+      Hint: Description
+      Value: <p>We understand that buying a new property is an exciting time and we want you to be involved as much as possible. We pride ourselves on the high level of standard specification in all our homes, however you also have the option to request some additional optional items.</p>
+    - ID: "74411351-382d-48ac-b51c-d4b70c183f6d"
+      Hint: Confirmed Upgrades Description
+      Value: <p>We understand that buying a new property is an exciting time and we want you to be involved as much as possible. We pride ourselves on the high level of standard specification in all our homes, however you also have the option to request some additional optional items.</p>
+    - ID: "8d677ab3-5729-4272-b93f-1815bc7a1950"
+      Hint: "Confirmed Upgrades Text - Non-Interactive View Only"
+      Value: "The following upgrades have been confirmed:"
+    - ID: "aac91b08-41fd-465d-9f0a-fdaa29ffb29d"
+      Hint: "Description - Non-Interactive View Only"
+      Value: |
+        <p>Below are the upgrades which may be available for your home. To discuss any of these please get in touch with your <a href="{{MeetTheTeam}}" target="_self" class="link--default">Customer Relations</a> representative.</p>
+    - ID: "b77dfd9a-8f84-4f61-9fa5-75eb99153954"
+      Hint: "Selected Options Text - Non-Interactive View Only"
+      Value: "The following upgrades have been requested, subject to confirmation:"
+    - ID: "c5b8042e-8976-41ed-8d95-c182a1a5f822"
+      Hint: "Select Options Text - Non-Interactive View Only"
+      Value: "These are the possible Upgrades available:"
+    - ID: "df1ee52c-fc1f-4106-ac71-690622b0285f"
+      Hint: "Confirmed Upgrades Description - Non-Interactive View Only"
+      Value: <p>We understand that buying a new property is an exciting time and we want you to be involved as much as possible. We pride ourselves on the high level of standard specification in all our homes, however there may also be some additional optional items confirmed.</p>
+    - ID: "edc544f4-209a-4074-a83b-d2ffbe2872a4"
+      Hint: Description
+      Value: |
+        <p>Below are the upgrades available for your home. If you would like us to provide you with a personalised quotation for one or more of the items below please select the ones you are interested in and select 'Request Upgrades'.</p>
+        <p><strong>Once you have made your submission we will be in touch to discuss pricing and availability so that we can together finalise your Upgrades.</strong></p>
+    - ID: "f05af68f-4a47-483d-b37d-f7d1e29e91a3"
+      Hint: Selected Options Text
+      Value: "You have requested the following upgrades, subject to confirmation:"

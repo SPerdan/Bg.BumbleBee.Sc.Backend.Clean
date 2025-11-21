@@ -1,0 +1,18 @@
+﻿---
+ID: "e96e6456-950b-44d1-a8d4-2e36d348d7b3"
+Parent: "1686f296-8a5f-4683-9293-214a50e29f51"
+Template: "7bd1a550-c777-4efa-b8f3-e3c7829e5965"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Reference Data Model Types/Dynamics Marketing List Common Data
+DB: master
+SharedFields:
+- ID: "43fba768-7916-4061-99fa-6ac731f63193"
+  Hint: Type
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReferenceData.DynamicsMarketingListCommonData, Sitecore.DataExchange.Providers.DynamicsCrm
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171227T105017Z

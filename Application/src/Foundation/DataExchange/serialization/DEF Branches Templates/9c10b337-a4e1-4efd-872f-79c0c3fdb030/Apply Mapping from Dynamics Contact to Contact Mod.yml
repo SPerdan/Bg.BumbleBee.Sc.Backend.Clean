@@ -1,0 +1,31 @@
+﻿---
+ID: "c1a248d1-b3c8-497e-a244-4b24b34b718e"
+Parent: "9c10b337-a4e1-4efd-872f-79c0c3fdb030"
+Template: "8e726575-35cf-48a0-b2c9-00c30d16f2d9"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/xConnect Contacts to Dynamics Sync Pipelines/Process Single Contact from xConnect Pipeline/Apply Mapping from Dynamics Contact to Contact Model
+DB: master
+SharedFields:
+- ID: "7a61bec7-b04d-400c-8837-1fa87ae66629"
+  Hint: Actions
+  Type: Treelist
+  Value: "{9AA676D4-71B5-4BC4-92B9-9799F89B2009}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 450
+- ID: "bfc7293c-4c0d-4fbd-862e-69c10d3b7095"
+  Hint: TargetObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+- ID: "cb970e4d-aa7c-4ad1-8984-59bf01163d08"
+  Hint: MappingSet
+  Value: "{2083D5A0-31F5-40A8-950B-318F611BF57C}"
+- ID: "dc6ccab3-a90f-4f91-82a9-7d358b0039ff"
+  Hint: SourceObjectLocation
+  Value: "{EC64487D-E7E6-40B0-A86C-40C74B95E04E}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171026T095754Z

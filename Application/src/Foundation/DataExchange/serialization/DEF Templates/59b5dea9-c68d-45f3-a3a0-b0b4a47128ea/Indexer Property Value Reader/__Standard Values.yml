@@ -1,0 +1,18 @@
+﻿---
+ID: "55cdb782-06be-45b2-a086-185a402f95d0"
+Parent: "a0ac3a22-fc6d-4682-92f6-e215ce0c1bd5"
+Template: "a0ac3a22-fc6d-4682-92f6-e215ce0c1bd5"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Indexer Property Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.IndexerPropertyValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171217T095016Z

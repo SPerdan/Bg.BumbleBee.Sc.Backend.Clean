@@ -1,0 +1,14 @@
+﻿---
+ID: "a41ce2ef-51cd-400f-8436-07d56a10c01f"
+Parent: "75cc5ce4-8979-4008-9d3c-806477d57619"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/layout/Layouts/Foundation
+DB: core
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210311T095250Z

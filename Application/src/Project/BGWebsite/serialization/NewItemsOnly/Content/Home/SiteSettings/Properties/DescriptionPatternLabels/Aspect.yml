@@ -1,0 +1,28 @@
+﻿---
+ID: "6a3aee00-998f-4869-a5c9-6954dea4c2e9"
+Parent: "297f2829-79fa-4e2b-b9a3-fbe5780b2c14"
+Template: "a3d9fc44-5e16-414b-8d7c-90c38e1bcebd"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Properties/DescriptionPatternLabels/Aspect
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 88
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "16a3d946-464b-45fb-91bf-7e1ddf0d42f3"
+      Hint: "Label - singular value"
+      Value: "{value} aspect"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201019T130453Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "88ced321-808d-433a-b389-af140fbbeb4b"
+      Hint: Field Name
+      Value: Property Aspect

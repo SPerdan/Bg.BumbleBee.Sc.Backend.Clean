@@ -1,0 +1,18 @@
+﻿---
+ID: "8090baa3-936f-4353-bc5d-42dc1cb87bf9"
+Parent: "fe72c7ee-4c55-4b5d-afce-f5d206aefb0b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/QuickAccessMenu/DesktopMenuItem/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200803T075156Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

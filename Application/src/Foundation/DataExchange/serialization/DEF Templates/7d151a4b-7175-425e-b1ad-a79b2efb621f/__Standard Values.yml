@@ -1,0 +1,14 @@
+﻿---
+ID: "66ad5cf2-b295-4e45-99a6-3640f95b76f5"
+Parent: "7d151a4b-7175-425e-b1ad-a79b2efb621f"
+Template: "7d151a4b-7175-425e-b1ad-a79b2efb621f"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Filter Expressions/Base In Condition Expression/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171011T203549Z

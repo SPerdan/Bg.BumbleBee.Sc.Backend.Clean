@@ -1,0 +1,18 @@
+﻿---
+ID: "7e5a735c-a3b0-4d40-8ce6-a8212f0bb3e0"
+Parent: "0b09d064-9c11-4fde-aa29-0258b9f47531"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/PageContent/MortgageCalculator/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T145240Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "4feae932-d4e6-40ef-954e-1fd04ce3d298"
+Parent: "4e2d617c-b661-4cbd-9538-0d80d4151429"
+Template: "22bb4ef8-e7a9-478f-b4e6-8498343793fc"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Filter Expressions/Contact Filter Expressions
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{ACDEE026-FF4B-45FA-A8E7-E27C76F24EAE}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T130221Z

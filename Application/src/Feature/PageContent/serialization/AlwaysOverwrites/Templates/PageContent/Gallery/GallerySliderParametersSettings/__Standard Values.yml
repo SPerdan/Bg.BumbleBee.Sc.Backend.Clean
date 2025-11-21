@@ -1,0 +1,14 @@
+﻿---
+ID: "cfe25878-5586-4fe4-a191-55eb0f8a003b"
+Parent: "7c613f60-e6d6-4b42-8d66-84d9e2af44e6"
+Template: "7c613f60-e6d6-4b42-8d66-84d9e2af44e6"
+Path: /sitecore/templates/Feature/PageContent/Gallery/GallerySliderParametersSettings/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T143512Z

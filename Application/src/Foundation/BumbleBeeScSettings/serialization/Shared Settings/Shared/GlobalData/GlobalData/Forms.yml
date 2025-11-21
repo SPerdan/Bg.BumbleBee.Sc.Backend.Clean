@@ -1,0 +1,18 @@
+﻿---
+ID: "5f172b6f-ec7e-412e-9cca-8559fa9c50f1"
+Parent: "7d8375ea-2666-4edd-811d-99cee883e736"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Shared/GlobalData/Forms
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200915T124218Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

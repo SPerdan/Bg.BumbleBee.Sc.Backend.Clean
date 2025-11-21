@@ -1,0 +1,19 @@
+﻿---
+ID: "54353d50-1623-4881-959f-1c77c8597c0f"
+Parent: "13d6d6c6-c50b-4bbd-b331-2b04f1a58f21"
+Template: "e86d4a17-a00e-480e-ac36-d63c0465a3ec"
+Path: /sitecore/system/Data Exchange
+DB: master
+SharedFields:
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|sitecore\CMS uat Developers|pe|+item:create|+item:write|+item:read|^*|pd|+item:create|+item:write|+item:read|^*|ar|sitecore\CMS prd Developers|pe|+item:create|+item:write|+item:read|^*|pd|+item:create|+item:write|+item:read|^*|
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200609T100413Z

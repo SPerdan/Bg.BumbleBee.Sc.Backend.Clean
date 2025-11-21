@@ -1,0 +1,1 @@
+464217 [HF: 459396] Setting an alt text causes the image to disappear in the experience editor.

@@ -1,0 +1,14 @@
+﻿---
+ID: "b8e2c77b-77bf-4384-92a8-7562f90c7663"
+Parent: "3551c612-ff27-4cbe-ac76-5a2f0003607f"
+Template: "3551c612-ff27-4cbe-ac76-5a2f0003607f"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Collection Models/PII Facet Property/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170520T163319Z

@@ -1,0 +1,30 @@
+﻿---
+ID: "1c935c1b-b685-4516-82e4-b2b0c76ade27"
+Parent: "1d0be1bd-1ee8-4a3e-bfec-689bfacf2860"
+Template: "1d0be1bd-1ee8-4a3e-bfec-689bfacf2860"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Link Entities/Link Entity/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{1D0BE1BD-1EE8-4A3E-BFEC-689BFACF2860}"
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.LinkEntityConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "506bad49-3da6-474c-acb5-7bcb509bfbd7"
+  Hint: Enabled
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T145149Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

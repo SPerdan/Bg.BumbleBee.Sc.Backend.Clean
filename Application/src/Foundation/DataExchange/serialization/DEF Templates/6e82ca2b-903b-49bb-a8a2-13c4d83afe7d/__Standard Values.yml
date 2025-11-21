@@ -1,0 +1,21 @@
+﻿---
+ID: "b035400d-bd74-47d8-aefc-3062d2b56ef0"
+Parent: "6e82ca2b-903b-49bb-a8a2-13c4d83afe7d"
+Template: "6e82ca2b-903b-49bb-a8a2-13c4d83afe7d"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Endpoints/Database Connection Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.Endpoints.DatabaseConnectionEndpointConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "98191705-4b79-4a31-a412-12e2effa358c"
+  Hint: TroubleshooterType
+  Value: Sitecore.DataExchange.Providers.Sql.Endpoints.DatabaseConnectionEndpointTroubleshooter, Sitecore.DataExchange.Providers.Sql
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170902T170602Z

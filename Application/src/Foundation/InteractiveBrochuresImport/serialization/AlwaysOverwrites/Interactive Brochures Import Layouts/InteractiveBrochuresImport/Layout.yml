@@ -1,0 +1,18 @@
+﻿---
+ID: "3ecf940f-e9aa-4979-b488-14c76f074130"
+Parent: "1eb61b73-c8f9-4aaf-b95f-910dace5b66e"
+Template: "3a45a723-64ee-4919-9d41-02fd40fd1466"
+Path: /sitecore/layout/Layouts/Foundation/InteractiveBrochuresImport/Layout
+DB: core
+SharedFields:
+- ID: "a036b2bc-ba04-44f6-a75f-bae6cd242abf"
+  Hint: Path
+  Value: /Views/Foundation/InteractiveBrochuresImport/Layouts/InteractiveBrochuresImportLayout.cshtml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210311T095622Z

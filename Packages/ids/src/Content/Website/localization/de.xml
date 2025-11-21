@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<sitecore>
+<phrase key="Access to your applications and resources, even when you are offline" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Zugriff auf Ihre Anwendungen und Ressourcen, auch wenn Sie offline sind</de>
+  </phrase>
+<phrase key="Application Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Anwendungszugriff</de>
+  </phrase>
+<phrase key="Click {0}here{1} to return to the {2} application." source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Klicken Sie auf {0}hier{1}, um zur Anwendung {2} zurückzukehren.</de>
+  </phrase>
+<phrase key="Enter password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Passwort eingeben</de>
+  </phrase>
+<phrase key="Enter user name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Benutzernamen eingeben</de>
+  </phrase>
+<phrase key="Forgot your password?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Haben Sie Ihr Passwort vergessen?</de>
+  </phrase>
+<phrase key="Invalid selection" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Ungültige Auswahl</de>
+  </phrase>
+<phrase key="Invalid username or password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Ungültiger Benutzername oder Passwort</de>
+  </phrase>
+<phrase key="is requesting your permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Erfordert Ihre Zustimmung</de>
+  </phrase>
+<phrase key="Log in" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Anmelden</de>
+  </phrase>
+<phrase key="Log out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Abmelden</de>
+  </phrase>
+<phrase key="No, Do Not Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Nein, nicht zulassen</de>
+  </phrase>
+<phrase key="Offline Access" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Offline Zugriff</de>
+  </phrase>
+<phrase key="Password" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Passwort </de>
+  </phrase>
+<phrase key="Personal Information" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Persönliche Informationen</de>
+  </phrase>
+<phrase key="Remember me" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Benutzername merken</de>
+  </phrase>
+<phrase key="Remember My Decision" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Meine Entscheidungen merken</de>
+  </phrase>
+<phrase key="Request Id" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Anforderungs-ID</de>
+  </phrase>
+<phrase key="required" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>erforderlich </de>
+  </phrase>
+<phrase key="Sorry, there was an error" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Leider ist ein Fehler aufgetreten</de>
+  </phrase>
+<phrase key="The {0} field is required." source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Das Feld {0} ist erforderlich.</de>
+  </phrase>
+<phrase key="There are no login schemes configured for this client." source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Für diesen Client sind keine Login-Schemata konfiguriert.</de>
+  </phrase>
+<phrase key="Uncheck the permissions you do not wish to grant." source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Deaktivieren Sie die Berechtigungen, die Sie nicht gewähren möchten.</de>
+  </phrase>
+<phrase key="User Name" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Benutzername</de>
+  </phrase>
+<phrase key="Would you like to logout of Sitecore Identity?" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Möchten Sie sich von Sitecore Identity abmelden?</de>
+  </phrase>
+<phrase key="Yes" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Ja</de>
+  </phrase>
+<phrase key="Yes, Allow" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Ja, zulassen</de>
+  </phrase>
+<phrase key="You are now logged out" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Du bist jetzt ausgeloggt</de>
+  </phrase>
+<phrase key="You must pick at least one permission" source="Sitecore.Plugin.IdentityServer.Texts">
+    <de>Du musst mindestens eine Berechtigung auswählen.</de>
+  </phrase>
+</sitecore>

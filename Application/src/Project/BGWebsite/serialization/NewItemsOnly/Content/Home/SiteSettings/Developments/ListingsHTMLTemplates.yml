@@ -1,0 +1,18 @@
+﻿---
+ID: "2ca1706b-87cf-4c72-96be-2828f2eb8914"
+Parent: "3841f360-3e1a-4c86-b3e1-0308155b5452"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Developments/ListingsHTMLTemplates
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240614T100327Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

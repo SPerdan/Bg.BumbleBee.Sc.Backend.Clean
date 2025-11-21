@@ -1,0 +1,52 @@
+﻿---
+ID: "59fe2d35-0203-4874-a05d-943569a3b12b"
+Parent: "e90e89e7-716a-4f90-8390-7fe701a84b5d"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/Microsites/Homepage/Homepage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Network/32x32/home.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {4332DC8F-9B9E-4C3C-AC4C-E796380EB42E}
+    {30BCA75D-FD05-40F3-9BF6-4E357921ABCD}
+    {828B78E6-BD77-4D63-9D0A-B969A31E6FA7}
+    {CBE454B5-D1F6-476F-A1EA-D2E01482C3FD}
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B1205047-BC42-474A-BDF6-D34C4828B163}">
+        <p
+          uid="{4B93FCFF-CE57-481C-BCE3-E827D88400FD}"
+          key="phHeader"
+          md="{766AA515-5012-4C93-9472-029CE4193F60}" />
+        <p
+          uid="{7B20BDE8-D7C9-4002-815A-86BFB16BB977}"
+          key="phBody"
+          md="{6D6F3824-91E3-44BC-A0D7-3C354BDD92BA}" />
+        <p
+          uid="{30B8EAEB-C050-498B-BEDC-DC8619F1ECE3}"
+          key="phFooter"
+          md="{07F59A91-1C3D-436A-A7CB-750D5F437BA4}" />
+      </d>
+    </r>
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{8D960344-FEEC-4552-832D-7401123EB328}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200207T105455Z

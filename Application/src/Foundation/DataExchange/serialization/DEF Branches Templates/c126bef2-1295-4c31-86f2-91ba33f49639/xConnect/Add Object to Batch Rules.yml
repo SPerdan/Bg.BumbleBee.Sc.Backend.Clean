@@ -1,0 +1,14 @@
+﻿---
+ID: "b8b08562-dc44-45cc-ba75-263870c82e55"
+Parent: "bc9a188f-6e3d-4efa-83d8-afc2b6efbc2a"
+Template: "1ebd2770-b4dd-41a2-9b4b-6d355bc44e5e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/xConnect/Branches/xConnect Tenant Settings Root/xConnect/Add Object to Batch Rules
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170908T173019Z

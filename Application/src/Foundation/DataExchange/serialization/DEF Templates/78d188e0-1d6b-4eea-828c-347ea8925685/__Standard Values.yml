@@ -1,0 +1,18 @@
+﻿---
+ID: "1f05871e-2ace-4341-acc5-3772123114c9"
+Parent: "78d188e0-1d6b-4eea-828c-347ea8925685"
+Template: "78d188e0-1d6b-4eea-828c-347ea8925685"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Data Access/Value Accessors/xConnect XObject ClrObject Property Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Converters.DataAccess.XClrObjectPropertyValueAccessorConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170803T130537Z

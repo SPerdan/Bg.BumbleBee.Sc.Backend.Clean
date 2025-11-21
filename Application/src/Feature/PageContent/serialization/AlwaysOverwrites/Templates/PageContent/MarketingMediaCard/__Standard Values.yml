@@ -1,0 +1,30 @@
+﻿---
+ID: "781a45e0-4ddd-4ed2-8e2e-8304b9c7d6b3"
+Parent: "2502453e-6d7d-4669-aa36-27c403d5e381"
+Template: "2502453e-6d7d-4669-aa36-27c403d5e381"
+Path: /sitecore/templates/Feature/PageContent/MarketingMediaCard/__Standard Values
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: multimedia/32x32/eject_orange.png
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240909T143313Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "a5c7218b-577c-4243-bdbb-4bc25d39bd57"
+      Hint: InteractIcon
+      Value: |
+        <image mediaid="{69BC3A81-0AE3-46AB-B301-087591B0BEED}" />
+    - ID: "dc6ccbba-cbf1-4003-8faa-67f1a1fa14f8"
+      Hint: DownloadIcon
+      Value: |
+        <image mediaid="{00299D92-3A8C-410C-9EB0-11CD29C6DB85}" />

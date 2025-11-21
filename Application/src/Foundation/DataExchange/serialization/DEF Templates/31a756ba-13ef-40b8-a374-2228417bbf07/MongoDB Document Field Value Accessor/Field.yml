@@ -1,0 +1,14 @@
+﻿---
+ID: "9cd3d9c4-96b4-47d9-90c9-358cda06d267"
+Parent: "a4f0f70b-5bb9-4e6a-ad1f-ed4146e1a42f"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Accessors/MongoDB Document Field Value Accessor/Field
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170427T081915Z

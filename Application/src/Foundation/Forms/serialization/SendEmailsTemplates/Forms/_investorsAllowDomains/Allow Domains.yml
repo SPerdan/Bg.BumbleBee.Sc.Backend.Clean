@@ -1,0 +1,14 @@
+﻿---
+ID: "2a14c891-7121-4a0c-9e6a-c4305debc068"
+Parent: "924f07e8-077b-4687-8b42-e60cc2c9b2ac"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/Forms/_investorsAllowDomains/Allow Domains
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230317T084403Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "53e23959-390e-4aaf-a7d6-f97c5a7eca89"
+Parent: "0538e905-062d-4867-9f58-a39eddf8addb"
+Template: "0437fee2-44c9-46a6-abe9-28858d9fee8c"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T105447Z

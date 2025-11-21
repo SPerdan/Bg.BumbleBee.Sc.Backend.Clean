@@ -1,0 +1,14 @@
+﻿---
+ID: "ea33fef4-8d92-470a-b4ba-1d7f155b749f"
+Parent: "b5f8414d-5aa3-4d32-82c5-c0d7866e914c"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/Forms/Emails/RegisterInterestUserEmailTemplate/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230421T093521Z

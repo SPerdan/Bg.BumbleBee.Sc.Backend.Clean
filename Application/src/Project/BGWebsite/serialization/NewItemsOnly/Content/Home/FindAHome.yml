@@ -1,0 +1,35 @@
+﻿---
+ID: "9861e3fb-f711-41f5-9bc6-a119f67a4c91"
+Parent: "471f7567-62b0-414e-bf98-e3ab009b12ba"
+Template: "07419a67-d189-4180-a119-7750e50cfda4"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/FindAHome
+DB: master
+SharedFields:
+- ID: "55fc026e-8f0c-4974-84ed-125b9faa54cc"
+  Hint: IncludeInSearchResultsAndSitemap
+  Type: Checkbox
+  Value: 0
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Find a Home
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250103T135215Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{1B9DB7AC-698F-45E0-BCC7-EFB19330799D}"
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Find a Home
+    - ID: "c346ef22-3766-4860-9e15-9651bc07b961"
+      Hint: Public
+      Type: Checkbox
+      Value: 1

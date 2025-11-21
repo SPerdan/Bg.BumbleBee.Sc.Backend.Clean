@@ -1,0 +1,27 @@
+﻿---
+ID: "df0a6e0b-0c5c-45e5-97d5-af147f003346"
+Parent: "51a37c32-cdd4-473b-88c4-e3bc17a021f5"
+Template: "51a37c32-cdd4-473b-88c4-e3bc17a021f5"
+Path: /sitecore/templates/Feature/Developments/LocalAreas/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200527T173404Z
+    - ID: "2e68a83c-0002-41f4-9da0-09b3f873dd85"
+      Hint: Scripts
+      Value: |
+        
+        <script  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBOwpJuJ0DZLZz3LkNEtRFe0Hf83pymqTY&amp;callback=initMap&libraries=&v=weekly"defer></script>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

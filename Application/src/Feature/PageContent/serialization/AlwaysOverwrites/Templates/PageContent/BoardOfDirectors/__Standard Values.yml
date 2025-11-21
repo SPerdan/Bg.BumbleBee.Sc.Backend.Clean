@@ -1,0 +1,29 @@
+﻿---
+ID: "f7aad5d1-bad5-470f-9551-daf8f3d542b1"
+Parent: "1a5dd20a-35f4-44c8-afba-7c1376ece66c"
+Template: "1a5dd20a-35f4-44c8-afba-7c1376ece66c"
+Path: /sitecore/templates/Feature/PageContent/BoardOfDirectors/__Standard Values
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: People/32x32/users2.png
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{E8C29FE0-8AE0-491E-B944-8AF0FB26F7A6}"
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200311T131015Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

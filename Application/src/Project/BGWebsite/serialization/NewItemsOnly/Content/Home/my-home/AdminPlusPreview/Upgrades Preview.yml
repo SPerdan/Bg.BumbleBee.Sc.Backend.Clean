@@ -1,0 +1,92 @@
+﻿---
+ID: "e7b9ffb3-860c-4d96-81dd-2603bde08d3b"
+Parent: "5d18b24e-8bfc-4718-a3e8-5dc4f87b0cd2"
+Template: "d0f2912b-31a9-40b8-bdc7-4e3bf09cb493"
+Path: "/sitecore/content/BGTenant/GroupWebsite/Home/my-home/AdminPlusPreview/Upgrades Preview"
+DB: master
+SharedFields:
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{AA26A0D4-CB01-4A6E-97F7-455DD0207A1E}"
+          p:after="p[@uid='{5015ABE2-E920-41C0-89B7-ECAE39C238FD}']"
+          s:id="{1A19D4CC-9D5E-4702-AC94-8F6A7B8B626F}"
+          s:ph="mhpTheme" />
+      </d>
+      <d
+        id="{955187E6-FE7C-48A1-BAAB-C98C4C9AAD80}"
+        p:after="*[1=2]"
+        s:l="{B20890F7-1808-454C-B3F4-C8475814FE9F}">
+        <r
+          uid="{AD9C78C9-817C-4F7F-A6F5-F30A7A8F6F6B}"
+          s:id="{1A19D4CC-9D5E-4702-AC94-8F6A7B8B626F}"
+          s:ph="mhpTheme" />
+        <r
+          uid="{A9825DFD-5AEB-4635-BC01-4C2E4BEC0AF4}"
+          s:id="{F2AF3919-2E5C-4D6D-8CBF-C3CBB4535199}"
+          s:ph="mhpMain" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1f052bf1-fae1-439f-8285-9002040afc23"
+      Hint: Select Options Text
+      Value: Please make your selections
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210721T072201Z
+    - ID: "3d82a4f0-8c4c-4dde-8827-674ae757675c"
+      Hint: Title
+      Value: Upgrades
+    - ID: "4960def8-1910-4b89-85ed-7f579c1be873"
+      Hint: Description
+      Value: |
+        <h3>Thank you for making your selections</h3>
+        <p><strong>Once you have clicked 'Confirm Selections' you will not be able to make any amends.</strong></p>
+        <p>Once we have confirmed your selections a summary will be sent to you by email, and a copy will be saved for reference in your Filing Cabinet.</p>
+        <p>If you wish to discuss your choices after confirmation, please contact your dedicated <a href="{{MeetTheTeam}}" target="_self" class="link--default">Customer Relations</a> representative.</p>
+    - ID: "5201052a-673f-409a-bcfe-fd376792db9f"
+      Hint: Description
+      Value: |
+        <h1>Thank you</h1>
+        <p>Thank you for submitting your Upgrades. Once we have confirmed your selections a summary will be sent to you by email, and a copy will be saved for reference in your <a href="{{MhpPropertyLink}}" title="Property" target="_self" class="link--default">Filing Cabinet</a>.</p>
+        <p>Useful links:</p>
+        <ul>
+            <li>
+            <a href="/my-home/Developments" title="Developments" target="_self" class="link--default">Developments</a>
+            </li>
+            <li>
+            <a href="{{MhpDevelopmentLink}}" title="My development" target="_self" class="link--default">My Development</a>
+            </li>
+            <li>
+            <a href="{{MhpPropertyLink}}" title="Property" target="_self" class="link--default">My Filing Cabinet</a>
+            </li>
+        </ul>
+    - ID: "73968f67-3a26-4801-bcca-7fcbcc425489"
+      Hint: Description
+      Value: <p>We understand that buying a new property is a new and exciting time and we want all of our customers to be involved as much as possible in the process. Berkeley prides itself on the high level of standard specification in all our homes, however you also have the option to request some additional Upgrades.</p>
+    - ID: "d071ca3c-e581-4bd7-b2e1-0aa5290d0af2"
+      Hint: No selection text
+      Value: |
+        <h3>Please select at least one Upgrade</h3>
+        <p>You haven't selected any of the suggested Upgrades or requested any others.</p>
+    - ID: "edc544f4-209a-4074-a83b-d2ffbe2872a4"
+      Hint: Description
+      Value: |
+        <p>Below are the specific Upgrades available to you. If you would like us to provide you with a personalised quotation for one or more of the extras below please select from the items available and select 'Request Upgrades'.</p>
+        <p><strong>Once you have made your submission we will be in touch to discuss pricing and availability and to finalise your Upgrades.</strong></p>
+    - ID: "f05af68f-4a47-483d-b37d-f7d1e29e91a3"
+      Hint: Selected Options Text
+      Value: "You have selected the following Upgrade options listed below:"
+    - ID: "f66fbb87-12cd-4946-a449-1c6e2a2bd3f7"
+      Hint: Title
+      Value: Available Upgrades

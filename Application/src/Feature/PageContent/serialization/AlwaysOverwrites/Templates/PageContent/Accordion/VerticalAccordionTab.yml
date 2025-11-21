@@ -1,0 +1,34 @@
+﻿---
+ID: "dee72573-93ff-4398-a32d-f8f4d6fb077d"
+Parent: "1775471d-e5cd-4c05-be18-dc6b43bb3f2c"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/PageContent/Accordion/VerticalAccordionTab
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Apps/32x32/Shop (1).png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {4DFE10C5-B2DB-4AFC-83D9-1E3B52F53AFD}
+    {24F15075-1DA9-4461-8086-AD820855098E}
+    {DE84048E-5A9E-4261-BFDA-933B847F4BF0}
+    {2F15C8A1-1ADC-4106-B921-4D704D981433}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{347AE917-E78E-48D6-8E06-94D5307DC012}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200602T102455Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

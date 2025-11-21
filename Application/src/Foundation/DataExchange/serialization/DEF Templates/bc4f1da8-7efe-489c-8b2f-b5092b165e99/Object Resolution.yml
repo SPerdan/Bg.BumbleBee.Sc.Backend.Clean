@@ -1,0 +1,18 @@
+﻿---
+ID: "5eb8f270-77b9-460a-976d-a95b32fbedff"
+Parent: "bc4f1da8-7efe-489c-8b2f-b5092b165e99"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Pipeline Steps/Resolve Entity by Id from xConnect Pipeline Step/Object Resolution
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170611T173736Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

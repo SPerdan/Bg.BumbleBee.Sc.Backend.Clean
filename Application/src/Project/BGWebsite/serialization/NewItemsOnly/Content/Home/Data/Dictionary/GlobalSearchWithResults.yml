@@ -1,0 +1,25 @@
+﻿---
+ID: "9eda95a2-35b4-49a7-9117-4f4458ed124f"
+Parent: "f6e7e085-378b-433d-b955-ce4acdbe6bba"
+Template: "cccb5597-28ba-4576-b415-8d50abdec2be"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/GlobalSearchWithResults
+DB: master
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: GlobalSearchWithResults
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 2300
+Languages:
+- Language: en
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "Your search for <span class='font--default--bold'> {0} </span> has returned {1} matches. These are displayed in order of relevancy as shown by the bar on the right."
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200304T122648Z

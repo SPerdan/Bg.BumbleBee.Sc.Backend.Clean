@@ -1,0 +1,27 @@
+﻿---
+ID: "9b08daac-54b0-40e9-b492-cc6cb3aee64f"
+Parent: "7078aed6-af79-40e4-b2ca-2733a5211cac"
+Template: "7078aed6-af79-40e4-b2ca-2733a5211cac"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Pipeline Steps/Read Staging Stored Procedure Data Pipeline Step/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.Sql.ReadData.ReadStagingStoredProcedureDataPipelineStepConverter, Sitecore.DataExchange.Providers.Sql
+- ID: "a371e24d-19a3-4b90-bc4c-b2cec5d80690"
+  Hint: BatchIdObjectLocation
+  Value: 
+- ID: "a83a2eb2-bfa1-4d3f-9f17-0cc6c9a91c42"
+  Hint: ProcessorType
+  Value: Sitecore.DataExchange.Providers.Sql.ReadData.ReadStagingStoredProcedureDataPipelineStepProcessor, Sitecore.DataExchange.Providers.Sql
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171013T115417Z

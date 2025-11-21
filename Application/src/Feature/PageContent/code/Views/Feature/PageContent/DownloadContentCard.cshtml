@@ -1,0 +1,95 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Links
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Items
+
+@model BG.Feature.PageContent.Models.DownloadContentCard
+
+@{
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+}
+
+@if (Model.DownloadCards != null && Model.DownloadCards.Any())
+{
+    foreach (var downloadCard in Model.DownloadCards)
+    {
+        <div sc-test="download-content-card-componet" class="download-wrapper">
+            @Html.Sitecore().BeginField(Templates.DownloadContentCard.Fields.Link.ToString(), downloadCard, new { haschildren = true, @class = "download-item" })
+            @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.Image.ToString(), downloadCard)
+            @Html.Sitecore().EndField()
+            <p>
+                @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.Text.ToString(), downloadCard)
+            </p>
+            @Html.Sitecore().BeginField(Templates.DownloadContentCard.Fields.Link.ToString(), downloadCard, new { haschildren = true, @class = "download" })
+            @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.DownloadIcon.ToString(), downloadCard, new { @class = "icon-download" })
+            @Html.Sitecore().EndField()
+
+            @if (isExperienceEditor)
+            {
+                @Html.Sitecore().BeginField(Templates.DownloadContentCard.Fields.MediaLink.ToString(), Model.CardItem, new { haschildren = true, @class = "download" })
+                @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.MediaLinkIcon.ToString(), Model.CardItem, new { @class = "icon-view" })
+                @Html.Sitecore().EndField()
+            }
+            else
+            {
+                if (Model.interactiveItem != null)
+                {
+                    <a href="@Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value.ToString(), Model.interactiveItem)"
+                       title="@Model.interactiveTitle"
+                       class="download"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       tabindex="0">
+                        @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.MediaLinkIcon.ToString(), Model.CardItem, new { @class = "icon-view" })
+                    </a>
+                }
+            }
+        </div>
+    }
+}
+else
+{
+    if (isExperienceEditor && !string.IsNullOrWhiteSpace(Model.EmptyComponentMessage))
+    {
+        <div>
+            @Model.EmptyComponentMessage
+        </div>
+    }
+
+    <div sc-test="download-content-card-componet" class="download-wrapper">
+        @Html.Sitecore().BeginField(Templates.DownloadContentCard.Fields.Link.ToString(), Model.CardItem, new { haschildren = true, @class = "download-item" })
+        @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.Image.ToString(), Model.CardItem)
+        @Html.Sitecore().EndField()
+        <p>
+            @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.Text.ToString(), Model.CardItem)
+        </p>
+        @Html.Sitecore().BeginField(Templates.DownloadContentCard.Fields.Link.ToString(), Model.CardItem, new { haschildren = true, @class = "download" })
+        @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.DownloadIcon.ToString(), Model.CardItem, new { @class = "icon-download" })
+        @Html.Sitecore().EndField()
+
+        @if (isExperienceEditor)
+        {
+            @Html.Sitecore().BeginField(Templates.DownloadContentCard.Fields.MediaLink.ToString(), Model.CardItem, new { haschildren = true, @class = "download" })
+            @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.MediaLinkIcon.ToString(), Model.CardItem, new { @class = "icon-view" })
+            @Html.Sitecore().EndField()
+        }
+        else
+        {
+            if (Model.interactiveItem != null)
+            {
+                <a href="@Html.Sitecore().Field(BG.Foundation.BumbleBeeScSettings.Templates.SettingItem.Fields.Value.ToString(), Model.interactiveItem)"
+                   title="@Model.interactiveTitle"
+                   class="download"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   tabindex="0">
+                    @Html.Sitecore().Field(Templates.DownloadContentCard.Fields.MediaLinkIcon.ToString(), Model.CardItem, new { @class = "icon-view" })
+                </a>
+            }
+        }
+    </div>
+}

@@ -1,0 +1,42 @@
+﻿@using BG.Feature.Navigation
+@using BG.Foundation.Dictionary.Helpers
+
+@model IEnumerable<BG.Feature.Navigation.Models.BreadcrumbsModel>
+
+@{
+    var pageLevel = Sitecore.Context.Item.Axes.Level;
+    var isExperienceEditor = Sitecore.Context.PageMode.IsExperienceEditor;
+    var pageLevelSetting = Sitecore.Configuration.Settings.GetIntSetting("BreadcrumbLevel", 5);
+
+    bool visible = pageLevel > pageLevelSetting;
+}
+
+
+@if (isExperienceEditor && !visible)
+{
+    <nav aria-label="breadcrumb" class="breadcrumbs-container" sc-test="breadcrumb-component">
+        <h5>
+            @DictionaryHelper.Dictionary("/BreadcrumbExperienceEditorMessage", "Breadcrumb component is added in place, but not visible due to page level settings")
+        </h5>
+    </nav>
+}
+else if (visible)
+{
+    <nav aria-label="breadcrumb" class="breadcrumbs-container" sc-test="breadcrumb-component">
+        <ul class="breadcrumbs">
+            @foreach (var item in Model)
+            {
+                if (item.Active)
+                {
+                    <li aria-current="page">@item.Title</li>
+                }
+                else
+                {
+                    <li>
+                        <a href="@item.Url" title="@item.Title">@item.Title</a>
+                    </li>
+                }
+            }
+        </ul>
+    </nav>
+}

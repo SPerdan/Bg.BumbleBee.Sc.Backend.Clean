@@ -1,0 +1,24 @@
+﻿---
+ID: "a72d3531-9013-4439-81ad-00c449cc7a07"
+Parent: "1b4ee681-e388-49b2-bbab-763280c66599"
+Template: "802cf7fe-ae78-46a0-9905-a7d97ed90eee"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/GlobalSettings/UTMExceptions/TrackingQueryParameterValues
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250213T153508Z
+    - ID: "260ec415-8eb2-4cea-bc10-79f23b60695e"
+      Hint: IgnoreList
+      Value: category|type|development
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "e6a42ebc-0ef9-49dc-ad1f-430dbeea9daa"
+      Hint: TrackingQueryParameterValues
+      Value: _id=tracking&_its=Sitecore%20link%20tracking&gtm_debug=tracking&id=tracking&rev=tracking&userSearchID=tracking

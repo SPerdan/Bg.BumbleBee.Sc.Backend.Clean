@@ -1,0 +1,25 @@
+﻿---
+ID: "92842c3f-4f92-4b57-9879-897cefcea9b7"
+Parent: "cf98e10f-64ef-43bc-abee-7187cd22ac34"
+Template: "5eae8660-5ad7-412d-b9a9-891f074e04ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/NewsAndInsights/AllFilters/AllCategories
+DB: master
+SharedFields:
+- ID: "0b8c9e19-f859-402a-a12c-51264f5ffca0"
+  Hint: Filter Value
+  Value: 2
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200604T113236Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: All Categories

@@ -1,0 +1,18 @@
+﻿---
+ID: "424ebea4-4fd4-4759-9912-0422e9cd2535"
+Parent: "c11af252-8310-4df3-8e03-e770c62a5b4b"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/Shared/GlobalSettings/ComponentControls
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230622T093345Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

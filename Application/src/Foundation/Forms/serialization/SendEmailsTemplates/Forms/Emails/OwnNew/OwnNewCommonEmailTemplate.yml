@@ -1,0 +1,29 @@
+﻿---
+ID: "6d538fa6-f7fd-4135-97d8-683208f31f12"
+Parent: "23cc4aa8-92f1-45d4-896f-bc3f4d8caddc"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/Forms/Emails/OwnNew/OwnNewCommonEmailTemplate
+DB: master
+SharedFields:
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {D8EAF13A-45EF-4ED0-9143-CE0B8CC7FF13}
+    {648A8D65-C810-4D18-8DAF-ED3CB04A96C0}
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{C7863459-765C-4F4B-A2B7-45B1C982144F}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250204T100356Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

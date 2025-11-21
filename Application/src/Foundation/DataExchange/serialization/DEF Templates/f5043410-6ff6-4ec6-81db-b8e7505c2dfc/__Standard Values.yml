@@ -1,0 +1,28 @@
+﻿---
+ID: "e55a3d11-f7dd-4718-b9b3-c2354102c02a"
+Parent: "f5043410-6ff6-4ec6-81db-b8e7505c2dfc"
+Template: "f5043410-6ff6-4ec6-81db-b8e7505c2dfc"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Endpoints/xConnect Marketing Operations Endpoint/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Local.Converters.Endpoints.XConnectMarketingOperationsEndpointConverter, Sitecore.DataExchange.Providers.XConnect.Local
+- ID: "98191705-4b79-4a31-a412-12e2effa358c"
+  Hint: TroubleshooterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Local.Troubleshooters.TestXConnectMarketingOperationsEndpointConnection, Sitecore.DataExchange.Providers.XConnect.Local
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170517T121521Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

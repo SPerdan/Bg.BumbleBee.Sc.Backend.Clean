@@ -1,0 +1,25 @@
+﻿---
+ID: "9d85d3b5-13e8-47d1-95be-453ea0d89dbf"
+Parent: "fb4343ca-54bf-4f07-bf59-8a28715cfd48"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/SavedFavoriteProperties/Developments
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {1A39EA90-2184-4375-A21F-937D26FBA9CA}
+    {CCCB5597-28BA-4576-B415-8D50ABDEC2BE}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200901T080905Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,21 @@
+﻿---
+ID: "dcc6fc8d-8a95-4534-9ca9-ef977ebdae91"
+Parent: "6a7b888c-fe86-4b89-a005-d4e9d63762b6"
+Template: "05fe45d4-b9c7-40de-b767-7c5abe7119f9"
+Path: /sitecore/Forms/Register Interest Form/Page/SectionGrid/SectionLeft/Submit Button/SubmitActions/FormCheckRecomAFriend
+DB: master
+SharedFields:
+- ID: "abc57b6d-5542-4ab9-a889-106225a032e6"
+  Hint: Submit Action
+  Value: "{F00F7C50-73E8-4497-B943-B896C98D438D}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20210719T122140:637622941004317100Z"

@@ -1,0 +1,18 @@
+﻿---
+ID: "7c7bbcec-e2ad-474d-95d7-8b54f5856601"
+Parent: "a2c09f0a-f871-4822-985a-940d35af4255"
+Template: "a2c09f0a-f871-4822-985a-940d35af4255"
+Path: /sitecore/templates/Foundation/Forms/_investorsRestrictedWords/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230317T162646Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

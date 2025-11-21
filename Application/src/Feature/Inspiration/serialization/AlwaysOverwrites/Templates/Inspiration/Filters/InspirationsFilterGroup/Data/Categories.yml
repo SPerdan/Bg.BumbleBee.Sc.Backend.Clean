@@ -1,0 +1,28 @@
+﻿---
+ID: "25de4a7c-8fd9-42a0-803c-e8c8261880e0"
+Parent: "6f6ac620-f19a-4f9a-90a3-eb3d57f3f8e5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Feature/Inspiration/Filters/InspirationsFilterGroup/Data/Categories
+DB: master
+SharedFields:
+- ID: "1eb8ae32-e190-44a6-968d-ed904c794ebf"
+  Hint: Source
+  Value: "query:./ancestor::*[@@templatename='LayoutTheme']/Home/Data/Inspiration/Categories/*[@@templateid='{7621F20D-A816-4657-AF12-B8A5DA9EF49F}']"
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: Multilist
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250113T072548Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

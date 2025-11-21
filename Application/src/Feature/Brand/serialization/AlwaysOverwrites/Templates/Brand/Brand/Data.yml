@@ -1,0 +1,14 @@
+﻿---
+ID: "c5967a72-a9aa-4d73-973d-ed8c7b9172ba"
+Parent: "027ef0b8-4f30-47be-9d82-9ae8de1856e4"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Brand/Brand/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200320T063920Z

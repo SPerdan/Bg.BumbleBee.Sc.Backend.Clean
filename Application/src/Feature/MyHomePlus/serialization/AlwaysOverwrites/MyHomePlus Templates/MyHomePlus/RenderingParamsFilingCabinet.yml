@@ -1,0 +1,28 @@
+﻿---
+ID: "b34725c9-2fea-47cf-a1bd-def988aa862f"
+Parent: "13362903-bbbf-4ea0-9153-fb8b797cfbf2"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/MyHomePlus/RenderingParamsFilingCabinet
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/link.png
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {FCCA91D2-193C-40B3-967D-A3BD3EEF6C27}
+    {B581ECC0-CA70-436D-A46E-4B4163891F09}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{834C40AB-F527-43CF-9472-68AC938DE233}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210721T112139Z

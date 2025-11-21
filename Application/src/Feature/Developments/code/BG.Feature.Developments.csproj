@@ -1,0 +1,580 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{134966D5-2418-473A-97C1-549C6B1A816F}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BG.Feature.Developments</RootNamespace>
+    <AssemblyName>BG.Feature.Developments</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <CodeAnalysisRuleSet>..\..\..\..\.sonarlint\brkdv002csharp.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>..\..\..\..\.sonarlint\brkdv002csharp.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>..\..\..\..\.sonarlint\brkdv002csharp.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="HtmlAgilityPack, Version=1.4.9.5, Culture=neutral, PublicKeyToken=bd319b19eaf3b43a, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\HtmlAgilityPack.1.4.9.5\lib\Net45\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Extensions.DependencyInjection.2.1.1\lib\net461\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.2.1.1\lib\netstandard2.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Owin, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Owin.4.1.0\lib\net45\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Owin.Host.SystemWeb.4.0.0\lib\net451\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Owin.Security.4.0.0\lib\net451\Microsoft.Owin.Security.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\inetpub\wwwroot\dev.Berkeley.local\Bin\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Abstractions, Version=13.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Abstractions.9.2.0\lib\net471\Sitecore.Abstractions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ContentSearch, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ContentSearch.9.2.0\lib\net471\Sitecore.ContentSearch.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ContentSearch.ContentExtraction, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ContentSearch.ContentExtraction.9.2.0\lib\net471\Sitecore.ContentSearch.ContentExtraction.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ContentSearch.Data, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ContentSearch.Data.9.2.0\lib\net471\Sitecore.ContentSearch.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ContentSearch.Linq, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ContentSearch.Linq.9.2.0\lib\net471\Sitecore.ContentSearch.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ExperienceForms, Version=3.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ExperienceForms.9.2.0\lib\net471\Sitecore.ExperienceForms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.ExperienceForms.Mvc, Version=3.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.ExperienceForms.Mvc.9.2.0\lib\net471\Sitecore.ExperienceForms.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Kernel, Version=13.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Kernel.9.2.0\lib\net471\Sitecore.Kernel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sitecore.Mvc, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Sitecore.Mvc.9.2.0\lib\net471\Sitecore.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="sysglobl" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.IO.FileSystem.Primitives" />
+    <Reference Include="System.Runtime.Caching" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <AdditionalFiles Include="..\..\..\..\.sonarlint\brkdv002\CSharp\SonarLint.xml">
+      <Link>SonarLint.xml</Link>
+    </AdditionalFiles>
+    <Content Include="App_Config\Include\Feature\BG.Feature.Developments.config" />
+    <Content Include="App_Config\Include\Feature\BG.Feature.Developments.Serialization.config" />
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\Feature\Developments\LocalAreas.cshtml" />
+    <Content Include="Views\Feature\Developments\AvailableUnits.cshtml" />
+    <Content Include="Views\Feature\Developments\QuickAccessMenu.cshtml" />
+    <Content Include="Views\Feature\Developments\PhasesList.cshtml" />
+    <Content Include="Views\Feature\Developments\Properties.cshtml" />
+    <Content Include="Views\Feature\Developments\DevelopmentsSearchBar.cshtml" />
+    <Content Include="Views\Feature\Developments\DevelopmentLogo.cshtml" />
+    <Content Include="..\..\..\..\.sonarlint\brkdv002csharp.ruleset">
+      <Link>brkdv002csharp.ruleset</Link>
+    </Content>
+    <None Include="Properties\PublishProfiles\Publish local.pubxml" />
+    <Content Include="Views\Feature\Developments\DevelopmentsList.cshtml" />
+    <Content Include="Views\Feature\Developments\DevelopmentDescription.cshtml" />
+    <Content Include="Views\Feature\Developments\RelatedDevelopments.cshtml" />
+    <Content Include="Views\Feature\Developments\CommercialUnitsDescription.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyImageCarousel.cshtml" />
+    <Content Include="Views\Feature\Developments\RecentlyViewedDevelopments.cshtml" />
+    <Content Include="Views\Feature\Developments\CommercialUnitsList.cshtml" />
+    <Content Include="Views\Feature\Developments\DevelopmentsSearchResultsPage.cshtml" />
+    <Content Include="Views\Feature\Developments\RegisterInterestContainer.cshtml" />
+    <Content Include="Views\Feature\Developments\DevelopmentTheme.cshtml" />
+    <Content Include="Views\Feature\Developments\FindCallShare.cshtml" />
+    <Content Include="Views\Feature\Developments\RegisterInterestForm.cshtml" />
+    <Content Include="Views\FormBuilder\FieldTemplates\CheckboxRequestBrochure.cshtml" />
+    <Content Include="Views\FormBuilder\FieldTemplates\CheckboxRequestCallBack.cshtml" />
+    <Content Include="Views\FormBuilder\FieldTemplates\CheckboxRequestViewing.cshtml" />
+    <Content Include="Views\FormBuilder\FieldTemplates\CheckboxListRequestBrochure.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyFloorPlan.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyDescription.cshtml" />
+    <Content Include="Views\Feature\Developments\HighlightsDevelopments.cshtml" />
+    <Content Include="Views\Feature\Developments\SavedFavoriteProperties.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyBrowserTitle.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyTradingStandardsInformation.cshtml" />
+    <Content Include="Views\Feature\Developments\Collection.cshtml" />
+    <Content Include="Views\Feature\Developments\ListOfDevelopments.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyVirtualTourContentCard.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyFeatureArticle.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyVideoHero.cshtml" />
+    <Content Include="Views\Feature\Developments\Video.cshtml" />
+    <Content Include="Views\Feature\Developments\HomeviewsBanner.cshtml" />
+    <Content Include="Views\Feature\Developments\OwnNewForm.cshtml" />
+    <Content Include="Views\Feature\Developments\PropertyLocalArea.cshtml" />
+    <None Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\ServiceConfigurator.cs" />
+    <Compile Include="Constants.cs" />
+    <Compile Include="Controllers\AvailableUnitsController.cs" />
+    <Compile Include="Controllers\CollectionController.cs" />
+    <Compile Include="Controllers\DevelopmentsController.cs" />
+    <Compile Include="Controllers\HomeviewsBannerController.cs" />
+    <Compile Include="Controllers\NotificationEmailController.cs" />
+    <Compile Include="Controllers\OwnNewFormController.cs" />
+    <Compile Include="Controllers\PreloadDevelopmentsController.cs" />
+    <Compile Include="Controllers\DevelopmentsSearchPageController.cs" />
+    <Compile Include="Controllers\FindCallShareController.cs" />
+    <Compile Include="Controllers\HighlightsDevelopmentsController.cs" />
+    <Compile Include="Controllers\PropertyFloorPlanController.cs" />
+    <Compile Include="Controllers\PropertyImageCarouselController.cs" />
+    <Compile Include="Controllers\DevelopmentLogoController.cs" />
+    <Compile Include="Controllers\DevelopmentsSearchController.cs" />
+    <Compile Include="Controllers\LocalAreasController.cs" />
+    <Compile Include="Controllers\PhasesController.cs" />
+    <Compile Include="Controllers\PropertiesController.cs" />
+    <Compile Include="Controllers\PropertyTradingStandardsInformationController.cs" />
+    <Compile Include="Controllers\PropertyVirtualTourContentCardController.cs" />
+    <Compile Include="Controllers\QuickAccessMenuController.cs" />
+    <Compile Include="Controllers\RecentlyViewedDevelopmentsController.cs" />
+    <Compile Include="Controllers\RegisterInterestController.cs" />
+    <Compile Include="Controllers\RelatedDevelopmentsController.cs" />
+    <Compile Include="Controllers\SavedFavoritePropertiesController.cs" />
+    <Compile Include="CustomFields\BaseCheckboxField.cs" />
+    <Compile Include="CustomFields\CheckboxFieldRequestBrochure.cs" />
+    <Compile Include="CustomFields\CheckboxRequestCallBack.cs" />
+    <Compile Include="CustomFields\CheckboxRequestViewing .cs" />
+    <Compile Include="CustomFields\CheckboxListRequestBrochure.cs" />
+    <Compile Include="Extension\DevelopmentItemHelper.cs" />
+    <Compile Include="Infrastructure\Fields\BaseReleasedWithPricePropertiesComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\CityRawComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\CityComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\CountyComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DevelopmentHelpToBuyComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DynamicsPhaseIdComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DevelopmentMinPriceComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DevelopmentMaxPriceComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DevelopmentNameComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DevelopmentPropertyTypesComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\DynamicsDevelopmentIdComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\GroundRentComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\LeaseLengthComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\ParsedDevelopmentNameComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\PropertyECTComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\PropertyPotentialECTComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\PropertyNoOfBedroomsComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\PropertyPriceComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\ServiceChargeRateComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\ServiceChargeTotalAmountComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\ShareBeingSoldComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\StatusComputedField.cs" />
+    <Compile Include="Infrastructure\Fields\PhoneNumberComputedField.cs" />
+    <Compile Include="Infrastructure\Pipelines\IndexingEventHandler.cs" />
+    <Compile Include="Infrastructure\Pipelines\InitializeRoutes.cs" />
+    <Compile Include="Infrastructure\Pipelines\ItemEventHandler.cs" />
+    <Compile Include="Infrastructure\SchedulerJobs\DetectDuplicationsFromDynamicsImport.cs" />
+    <Compile Include="Infrastructure\SchedulerJobs\RunCleanupDevAndPhases.cs" />
+    <Compile Include="Infrastructure\SchedulerJobs\SendNotificationEmail.cs" />
+    <Compile Include="Models\AvailableUnits\AvailableUnitsTableData.cs" />
+    <Compile Include="Models\CollectionMapsSearch\CollectionMapItem.cs" />
+    <Compile Include="Models\CollectionMapsSearch\CollectionMapsQuery.cs" />
+    <Compile Include="Models\CollectionMapsSearch\CollectionMapsSearchResultItem.cs" />
+    <Compile Include="Models\CollectionMapsSearch\ICollectionMapsQuery.cs" />
+    <Compile Include="Models\DevelopmentItemForFeed.cs" />
+    <Compile Include="Models\DevelopmentsListSearch\DevelopmentsListCityItem.cs" />
+    <Compile Include="Models\DevelopmentsListSearch\DevelopmentsListCountyItem.cs" />
+    <Compile Include="Models\DevelopmentsListSearch\DevelopmentsListSearchResultsItem.cs" />
+    <Compile Include="Models\DevelopmentsSearch\DevelopmentNameSuggestions.cs" />
+    <Compile Include="Models\DevelopmentsSearch\DevelopmentNameSuggestionsResult.cs" />
+    <Compile Include="Models\HomeviewsBanner.cs" />
+    <Compile Include="Models\LocalArea\Category.cs" />
+    <Compile Include="Models\AvailableUnits\AvailableUnitsKey.cs" />
+    <Compile Include="Models\CommercialUnitsResult.cs" />
+    <Compile Include="Models\LocalArea\LocalAreaConfiguration.cs" />
+    <Compile Include="Models\LocalArea\PropertyCoordinates.cs" />
+    <Compile Include="Models\MailNotification\ContactInfo.cs" />
+    <Compile Include="Models\MailNotification\CustomBoundary.cs" />
+    <Compile Include="Models\MailNotification\DevelopmentMailNotification.cs" />
+    <Compile Include="Models\OwnNewFormModel.cs" />
+    <Compile Include="Models\PhasesSearch\IPhasesQuery.cs" />
+    <Compile Include="Models\PhasesSearch\PhaseItem.cs" />
+    <Compile Include="Models\PhasesSearch\PhasesSearchResultItem.cs" />
+    <Compile Include="Models\PhasesSearch\PhasesQuery.cs" />
+    <Compile Include="Models\MailNotification\MailNotificationModel.cs" />
+    <Compile Include="Models\PropertiesSearch\IPropertyTradingStandardsQuery.cs" />
+    <Compile Include="Models\PropertiesSearch\MinimumAndMaximumPrice.cs" />
+    <Compile Include="Models\PropertiesSearch\PropertyTradingStandardsQuery.cs" />
+    <Compile Include="Models\PropertiesSearch\PropertyTradingStandardsSearchResult.cs" />
+    <Compile Include="Models\PropertyFeatureArticle.cs" />
+    <Compile Include="Models\PropertyFloorPlan.cs" />
+    <Compile Include="Models\CountyDevelopmentsResult.cs" />
+    <Compile Include="Models\DevelopmentBrand.cs" />
+    <Compile Include="Models\DevelopmentDescription.cs" />
+    <Compile Include="Models\CommercialUnitItem.cs" />
+    <Compile Include="Models\LocalArea\DevelopmentLocalArea.cs" />
+    <Compile Include="Models\DevelopmentsSearchBar.cs" />
+    <Compile Include="Models\DevelopmentLogo.cs" />
+    <Compile Include="Models\CountyDevelopmentsItem.cs" />
+    <Compile Include="Models\DevelopmentItem.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\DevelopmentCoordinates.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\DevelopmentsConfiguration.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\DevelopmentSearchPageResultItem.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\DevelopmentsSearchPageQuery.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\DevelopmentsSearchPageItem.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\DevelopmentsSearchResults.cs" />
+    <Compile Include="Models\DevelopmentsSearchPage\IDevelopmentsSearchPageQuery.cs" />
+    <Compile Include="Models\DevelopmentsSearch\CommercialUnitItem.cs" />
+    <Compile Include="Models\DevelopmentsSearch\CommercialUnitsQuery.cs" />
+    <Compile Include="Models\DevelopmentsSearch\DevelopmentItem.cs" />
+    <Compile Include="Models\DevelopmentsSearch\DevelopmentsQuery.cs" />
+    <Compile Include="Models\DevelopmentsSearch\BaseSearchResultItem.cs" />
+    <Compile Include="Models\DevelopmentsSearch\CommercialUnitsSearchResultItem.cs" />
+    <Compile Include="Models\DevelopmentsSearch\DevelopmentsSearchResultItem.cs" />
+    <Compile Include="Models\DevelopmentsSearch\ICommercialUnitsQuery.cs" />
+    <Compile Include="Models\DevelopmentsSearch\IDevelopmentsQuery.cs" />
+    <Compile Include="Models\DynamicsPhasesSearch\DynamicsPhaseItem.cs" />
+    <Compile Include="Models\DynamicsPhasesSearch\DynamicsPhasesQuery.cs" />
+    <Compile Include="Models\DynamicsPhasesSearch\DynamicsPhasesSearchResultItem.cs" />
+    <Compile Include="Models\DynamicsPhasesSearch\IDynamicsPhasesQuery.cs" />
+    <Compile Include="Models\FindCallShare.cs" />
+    <Compile Include="Models\LocalArea\LocalAreaItem.cs" />
+    <Compile Include="Models\Phase.cs" />
+    <Compile Include="Models\LocalArea\Place.cs" />
+    <Compile Include="Models\PaginationQuery.cs" />
+    <Compile Include="Models\PropertiesSearch\PropertiesSearchResultItem.cs" />
+    <Compile Include="Models\PropertiesSearch\PropertyItem.cs" />
+    <Compile Include="Models\PropertiesSearch\PropertiesQuery.cs" />
+    <Compile Include="Models\PropertiesSearch\IPropertiesQuery.cs" />
+    <Compile Include="Models\PropertyData.cs" />
+    <Compile Include="Models\PropertyDescription.cs" />
+    <Compile Include="Models\PropertyDescriptionConfiguration.cs" />
+    <Compile Include="Models\PropertyEnergyEfficiencyRating.cs" />
+    <Compile Include="Models\PropertyFloorPlanItem.cs" />
+    <Compile Include="Models\PropertyImageCarousel.cs" />
+    <Compile Include="Models\PropertyTradingStandardsDataSections.cs" />
+    <Compile Include="Models\PropertyTradingStandardsInformation.cs" />
+    <Compile Include="Models\RegisterInterest.cs" />
+    <Compile Include="Models\DevelopmentBaseData.cs" />
+    <Compile Include="Models\RelatedDevelopments.cs" />
+    <Compile Include="Models\CallTracking.cs" />
+    <Compile Include="Models\QuickAccessMenu.cs" />
+    <Compile Include="Models\SavedFavoritePropertiesData.cs" />
+    <Compile Include="Models\SitecoreForms\LandingFormModel.cs" />
+    <Compile Include="Models\SitecoreForms\LandingFormValues.cs" />
+    <Compile Include="Models\SitecoreForms\PortfolioRequestFormValues.cs" />
+    <Compile Include="Models\SitecoreForms\PortfolioRequestModel.cs" />
+    <Compile Include="Models\SitecoreForms\RegisterInterestFomValues.cs" />
+    <Compile Include="Models\SitecoreForms\RequestInterestModel.cs" />
+    <Compile Include="Models\LocalArea\SubCategory.cs" />
+    <Compile Include="Models\AvailableUnits\AvailableUnitsType.cs" />
+    <Compile Include="Models\AvailableUnits\AvailableUnitsItem.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repositories\IDevelopmentsRepository.cs" />
+    <Compile Include="Repositories\DevelopmentsRepository.cs" />
+    <Compile Include="Repositories\IPropertyVirtualTourContentCardRepository.cs" />
+    <Compile Include="Repositories\PropertyVirtualTourContentCardRepository.cs" />
+    <Compile Include="Services\AvailableUnitsService.cs" />
+    <Compile Include="Services\CollectionMapsSearchService.cs" />
+    <Compile Include="Services\CommercialUnitsSearchService.cs" />
+    <Compile Include="Services\DevelopmentsNotificationsService.cs" />
+    <Compile Include="Services\DevelopmentsSearchPageService.cs" />
+    <Compile Include="Services\DevelopmentLogoService.cs" />
+    <Compile Include="Services\HomeviewsBannerService.cs" />
+    <Compile Include="Services\IHomeviewsBannerService.cs" />
+    <Compile Include="Services\IOwnNewFormService.cs" />
+    <Compile Include="Services\IPreloadDevelopmentsService.cs" />
+    <Compile Include="Services\ISendNotificationEmailService.cs" />
+    <Compile Include="Services\OwnNewFormService.cs" />
+    <Compile Include="Services\PreloadDevelopmentsService.cs" />
+    <Compile Include="Services\DevelopmentsService.cs" />
+    <Compile Include="Services\DevelopmentsSearchService.cs" />
+    <Compile Include="Services\FindCallShareService.cs" />
+    <Compile Include="Services\HighlightsDevelopmentsService.cs" />
+    <Compile Include="Services\IAvailableUnitsService.cs" />
+    <Compile Include="Services\ICollectionMapsSearchService.cs" />
+    <Compile Include="Services\ICommercialUnitsSearchService.cs" />
+    <Compile Include="Services\IDevelopmentsNotificationsService.cs" />
+    <Compile Include="Services\IDevelopmentsSearchPageService.cs" />
+    <Compile Include="Services\IDevelopmentLogoService.cs" />
+    <Compile Include="Services\IDevelopmentsService.cs" />
+    <Compile Include="Services\IDevelopmentsSearchService.cs" />
+    <Compile Include="Services\IDynamicsPhasesSearchService.cs" />
+    <Compile Include="Services\IFindCallShareService.cs" />
+    <Compile Include="Services\IHighlightsDevelopmentsService.cs" />
+    <Compile Include="Services\ILocalAreasService.cs" />
+    <Compile Include="Services\IPhasesSearchService.cs" />
+    <Compile Include="Services\IPhasesService.cs" />
+    <Compile Include="Services\IPropertiesSearchService.cs" />
+    <Compile Include="Services\IPropertiesService.cs" />
+    <Compile Include="Services\IPropertyFloorPlanService.cs" />
+    <Compile Include="Services\IPropertyVirtualTourContentCardService.cs" />
+    <Compile Include="Services\IRecentlyViewdDevelopmentsService.cs" />
+    <Compile Include="Services\IRegisterInterestService.cs" />
+    <Compile Include="Services\IRelatedDevelopmentsService.cs" />
+    <Compile Include="Services\IQuickAccessMenuService.cs" />
+    <Compile Include="Services\ISavedFavoritePropertiesService.cs" />
+    <Compile Include="Services\LocalAreasService.cs" />
+    <Compile Include="Services\DynamicsPhasesSearchService.cs" />
+    <Compile Include="Services\PhasesSearchService.cs" />
+    <Compile Include="Services\PhasesService.cs" />
+    <Compile Include="Services\PropertiesSearchService.cs" />
+    <Compile Include="Services\PropertiesService.cs" />
+    <Compile Include="Services\PropertyFloorPlanService.cs" />
+    <Compile Include="Services\PropertyVirtualTourContentCardService.cs" />
+    <Compile Include="Services\RecentlyViewedDevelopmentsService.cs" />
+    <Compile Include="Services\RegisterInterestService.cs" />
+    <Compile Include="Services\RelatedDevelopmentsService.cs" />
+    <Compile Include="Services\QuickAccessMenuService.cs" />
+    <Compile Include="Services\SavedFavoritePropertiesService.cs" />
+    <Compile Include="Services\SendNotificationEmailService.cs" />
+    <Compile Include="SitecoreFormsCustomAction\OwnNewCustomSaveAction.cs" />
+    <Compile Include="SitecoreFormsCustomAction\SaveLandingFormIntoDynamics.cs" />
+    <Compile Include="SitecoreFormsCustomAction\SavePortfolioRequestFormIntoDynamics.cs" />
+    <Compile Include="SitecoreFormsCustomAction\ValidateFieldsBaseAction.cs" />
+    <Compile Include="SitecoreFormsCustomAction\ValidateEmailConfirmEmailAction.cs" />
+    <Compile Include="SitecoreFormsCustomAction\SaveFormIntoDynamics.cs" />
+    <Compile Include="SitecoreFormsCustomAction\ValidateRecommendAFriendEmailAction.cs" />
+    <Compile Include="SitecoreFormsValueProviders\CurrentPageUrlProvider.cs" />
+    <Compile Include="SitecoreFormsValueProviders\DevelopmentIDProvider.cs" />
+    <Compile Include="SitecoreFormsValueProviders\DevelopmentMarketingEmailProvider.cs" />
+    <Compile Include="SitecoreItems.cs" />
+    <Compile Include="Templates.cs" />
+    <Compile Include="Utils\DevelopmentStatuses.cs" />
+    <Compile Include="Utils\FormsEmailHelper.cs" />
+    <Compile Include="Utils\Helper.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Foundation\ADB2C\code\BG.Foundation.ADB2C.csproj">
+      <Project>{2435b99b-377b-437d-9d1a-91bf47784404}</Project>
+      <Name>BG.Foundation.ADB2C</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\AzureSearch\code\BG.Foundation.AzureSearch.csproj">
+      <Project>{F356DC20-B91B-47CE-9425-6D12D64BB44F}</Project>
+      <Name>BG.Foundation.AzureSearch</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\BaseTemplates\code\BG.Foundation.BaseTemplates.csproj">
+      <Project>{fb3f8375-f49d-48b3-9eec-23f1123ae00a}</Project>
+      <Name>BG.Foundation.BaseTemplates</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\BumbleBeeScSettings\code\BG.Foundation.BumbleBeeScSettings.csproj">
+      <Project>{b4327fa3-7208-411e-b0f9-caa69e633d59}</Project>
+      <Name>BG.Foundation.BumbleBeeScSettings</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Common\code\BG.Foundation.Common.csproj">
+      <Project>{5245da10-a70b-49ad-90de-7df5a89b93a7}</Project>
+      <Name>BG.Foundation.Common</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\CookieManager\code\BG.Foundation.CookiesManager.csproj">
+      <Project>{D0BC5FEF-6273-4AAA-9C19-29694315F9B0}</Project>
+      <Name>BG.Foundation.CookiesManager</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Dictionary\code\BG.Foundation.Dictionary.csproj">
+      <Project>{f901550c-b882-4f43-8a9f-81024ccdff9c}</Project>
+      <Name>BG.Foundation.Dictionary</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\EntityFramework\code\BG.Foundation.EntityFramework.csproj">
+      <Project>{CE171B00-F9D1-4B13-9985-9F0A96AA15E7}</Project>
+      <Name>BG.Foundation.EntityFramework</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\ExternalWebAPI\code\BG.Foundation.ExternalWebAPI.csproj">
+      <Project>{f31dcc5f-b296-43ac-9f8f-bb187d8a42a0}</Project>
+      <Name>BG.Foundation.ExternalWebAPI</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Forms\code\BG.Foundation.Forms.csproj">
+      <Project>{5c27d4ab-c482-4a0f-9950-d43617c6f2f9}</Project>
+      <Name>BG.Foundation.Forms</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\JsonResult\code\BG.Foundation.JsonResults.csproj">
+      <Project>{10AD6179-1521-43BD-B857-F5426219CC26}</Project>
+      <Name>BG.Foundation.JsonResults</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\MailNotifications\code\BG.Foundation.MailNotifications.csproj">
+      <Project>{4ce8a843-886a-49db-bcf4-c62be61e4d94}</Project>
+      <Name>BG.Foundation.MailNotifications</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Maps\code\BG.Foundation.Maps.csproj">
+      <Project>{f2905812-f128-4c59-8675-7cefd38b0774}</Project>
+      <Name>BG.Foundation.Maps</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\QueryStringsManager\code\BG.Foundation.QueryStringsManager.csproj">
+      <Project>{a8a7c911-a181-4239-8758-36b1fbfb3a33}</Project>
+      <Name>BG.Foundation.QueryStringsManager</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\SessionManager\code\BG.Foundation.SessionManager.csproj">
+      <Project>{FE8EEBD8-6958-450A-9883-560C45A80E21}</Project>
+      <Name>BG.Foundation.SessionManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Foundation\Utilities\code\BG.Foundation.Utilities.csproj">
+      <Project>{fc2501c7-c1cd-4da3-88fc-900dd88b5ec0}</Project>
+      <Name>BG.Foundation.Utilities</Name>
+      <Private>False</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Views\HomeviewsBanner\" />
+    <Folder Include="Views\PropertyLocalArea\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>53924</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:53924/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

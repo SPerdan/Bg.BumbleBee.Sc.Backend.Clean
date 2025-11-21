@@ -1,0 +1,14 @@
+﻿---
+ID: "fc08f4bb-1ee6-41df-8bab-f08eaf934445"
+Parent: "365fc289-c5fd-4e41-ae77-7c274c42a2fb"
+Template: "365fc289-c5fd-4e41-ae77-7c274c42a2fb"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Mappings Applied Action Rules Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170310T183739Z

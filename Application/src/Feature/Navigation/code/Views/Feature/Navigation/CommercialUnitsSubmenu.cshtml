@@ -1,0 +1,83 @@
+﻿@using BG.Feature.Navigation
+@using BG.Feature.Navigation.Extension
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Mvc
+@using Sitecore.Data
+@using Sitecore.Data.Items;
+
+@model BG.Feature.Navigation.Models.CommercialUnitsSubmenuModel
+
+
+<div class="submenu-component themeable" sc-test="commercial-units-submenu">
+    <div class="main-container">
+        <ul class="submenu-list mobile-hidden">
+            @foreach (Item item in Model.SubmenuDataSource.GetChildren())
+            {
+                if (!ID.IsNullOrEmpty(Model.MenuItemList.FirstOrDefault(itemID => itemID.Equals(item.ID))) || item.HasChildren)
+                {
+
+                    if (item.HasChildren)
+                    {
+                        <li class="open">
+                            <a class="open-submenu">@item.Fields[Templates.SimpleMenuItem.Fields.Label].Value</a>
+                            <div class="submenu-wrapper" id="submenuNav" hidden>
+                                <ul class="subnav">
+                                    @foreach (Item child in item.GetChildren())
+                                    {
+                                        var linkChild = child.GetLinkForDevelopmentMenuItems();
+                                        if (!ID.IsNullOrEmpty(Model.MenuItemList.FirstOrDefault(itemID => itemID.Equals(child.ID))))
+                                        {
+                                            <li class="open"><a class="active" href='@linkChild'>@child.Fields[Templates.SimpleMenuItem.Fields.Label].Value</a></li>
+                                        }
+                                    }
+                                </ul>
+                            </div>
+                        </li>
+                    }
+                    else
+                    {
+                        var link = item.GetLinkForDevelopmentMenuItems();
+                        <li>
+                            <a class="active" href='@link'>@item.Fields[Templates.SimpleMenuItem.Fields.Label].Value</a>
+                        </li>
+                    }
+
+                }
+
+            }
+        </ul>
+        <div class="mobile-visible desktop-hidden">
+            <div class="select-wrapper-list ">
+                <a href="#top">
+                    @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.MobileDevelopmentLogo.Fields.MobileDevelopmentLogo.ToString(), Sitecore.Context.Item)
+                </a>
+                @{
+                    var submenuDSChildren = Model.SubmenuDataSource.Axes.GetDescendants();
+                    var visible = submenuDSChildren.Length > 0;
+
+                    if (visible)
+                    {
+                        <select id="dropDown" aria-label="@DictionaryHelper.Dictionary("/JumpTo", "Jump To")">
+
+                            <option value="" hidden>@DictionaryHelper.Dictionary("/JumpTo", "Jump To")</option>
+
+                            @foreach (Item item in submenuDSChildren)
+                            {
+                                if (!item.HasChildren)
+                                {
+                                    if (!ID.IsNullOrEmpty(Model.MenuItemList.FirstOrDefault(itemID => itemID.Equals(item.ID))))
+                                    {
+                                        var link = item.GetLinkForDevelopmentMenuItems();
+                                        <option value='@link'>@item.Fields[Templates.SimpleMenuItem.Fields.Label].Value</option>
+                                    }
+                                }
+                            }
+                        </select>
+
+                    }
+                }
+                <span class="form-carett form-carett--down"></span>
+            </div>
+        </div>
+    </div>
+</div>

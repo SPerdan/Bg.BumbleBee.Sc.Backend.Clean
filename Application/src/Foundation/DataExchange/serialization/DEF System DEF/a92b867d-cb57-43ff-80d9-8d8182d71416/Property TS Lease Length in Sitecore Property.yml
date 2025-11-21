@@ -1,0 +1,18 @@
+﻿---
+ID: "c6edac15-407f-48dc-b414-ac6eba1cb643"
+Parent: "a92b867d-cb57-43ff-80d9-8d8182d71416"
+Template: "6f7375cc-9942-4e30-8c63-95281b69c65f"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Sitecore/Property/Property TS Lease Length in Sitecore Property
+DB: master
+SharedFields:
+- ID: "a011c1d5-1c40-4420-8592-d0ce0306e0dd"
+  Hint: Field
+  Value: "{9A89EE3A-822F-4C63-BAC8-AEF50580AF36}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230224T141236Z

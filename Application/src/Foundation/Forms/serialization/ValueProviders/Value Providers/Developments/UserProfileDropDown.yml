@@ -1,0 +1,22 @@
+﻿---
+ID: "d1844b4a-2fbd-4931-9bd6-b6f636bdedbb"
+Parent: "13d9832e-ae4f-4bbe-ae81-031a021eab63"
+Template: "60706220-93c4-4d8d-9267-06621a1c05f9"
+Path: /sitecore/system/Settings/Forms/Value Providers/Developments/UserProfileDropDown
+DB: master
+SharedFields:
+- ID: "6e0f73b7-a507-4318-8e57-e03b1666e958"
+  Hint: Model Type
+  Value: BG.Foundation.Forms.CustomValueProviderForFields.UserProfileDropDownFieldValueProvider , BG.Foundation.Forms
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201002T074043Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

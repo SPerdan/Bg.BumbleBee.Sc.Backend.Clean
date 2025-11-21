@@ -1,0 +1,14 @@
+﻿---
+ID: "2dae03b8-92e5-49a1-a492-4233de143753"
+Parent: "4cc72f5e-4530-41c7-8e54-09644da70676"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Sitemap/Sitemaps/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200521T060803Z

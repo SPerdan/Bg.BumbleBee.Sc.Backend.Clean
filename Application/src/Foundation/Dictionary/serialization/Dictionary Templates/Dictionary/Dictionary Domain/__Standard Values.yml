@@ -1,0 +1,21 @@
+﻿---
+ID: "12a53f8d-f2bb-41fd-a1ad-de869fbc1620"
+Parent: "ce46d663-4366-421e-972c-54f064b9ba53"
+Template: "ce46d663-4366-421e-972c-54f064b9ba53"
+Path: /sitecore/templates/Foundation/Dictionary/Dictionary Domain/__Standard Values
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {CCCB5597-28BA-4576-B415-8D50ABDEC2BE}
+    {1A39EA90-2184-4375-A21F-937D26FBA9CA}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200917T140244Z

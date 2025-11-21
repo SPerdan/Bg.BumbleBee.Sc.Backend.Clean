@@ -1,0 +1,69 @@
+﻿@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using Sitecore.Data.Fields
+@using Sitecore.Mvc
+@using System.Web.Mvc
+@using BG.Foundation.Utilities.Extensions
+
+@model IEnumerable<Sitecore.Data.Items.Item>
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+<div class="timeline-component" sc-test="timeline-component">
+    @if (Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        if (!Model.Any())
+        {
+            @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+        }
+        else
+        {
+            <div class="timeline">
+                <div class="timeline__wrap">
+                    <div class="timeline__items">
+                        @foreach (var card in Model)
+                        {
+                            <div class="timeline__item">
+                                <div class="timeline__content">
+                                    <span class="timeline-title">@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.Title.ToString(), card)</span>
+                                    @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.SingleImage.ToString(), card)
+                                    <p class="timeline-description">@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.DescriptionText.ToString(), card)</p>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <div class="timeline">
+            <div class="timeline__wrap">
+                <div class="timeline__items">
+                    @{
+
+                        foreach (var card in Model)
+                        {
+                            if (!string.IsNullOrWhiteSpace(card.Fields[BG.Foundation.BaseTemplates.Templates.Base.SingleImage].Value) ||
+                                !string.IsNullOrWhiteSpace(card.Fields[BG.Foundation.BaseTemplates.Templates.Base.Title].Value) ||
+                                !string.IsNullOrWhiteSpace(card.Fields[BG.Foundation.BaseTemplates.Templates.Base.DescriptionText].Value))
+
+                            {
+                                <div class="timeline__item">
+                                    <div class="timeline__content">
+                                        <h2 class="timeline-title">@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.Title.ToString(), card)</h2>
+                                        @Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.SingleImage.ToString(), card)
+                                        <p class="timeline-description">@Html.Sitecore().Field(BG.Foundation.BaseTemplates.Templates.Base.DescriptionText.ToString(), card)</p>
+                                    </div>
+                                </div>
+                            }
+                        }
+
+                    }
+                </div>
+            </div>
+        </div>
+    }
+</div>
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+

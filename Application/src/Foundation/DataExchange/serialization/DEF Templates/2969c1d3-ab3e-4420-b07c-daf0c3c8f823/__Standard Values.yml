@@ -1,0 +1,18 @@
+﻿---
+ID: "e1b80149-57a7-4e08-870f-34f27316ec8b"
+Parent: "2969c1d3-ab3e-4420-b07c-daf0c3c8f823"
+Template: "2969c1d3-ab3e-4420-b07c-daf0c3c8f823"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Verification/JSON Contract Resolvers/Base Templates/Base JSON Contract Resolver/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170904T120922Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

@@ -1,0 +1,37 @@
+﻿---
+ID: "da7e51e3-7c52-43a5-a1b7-d40a853b29a0"
+Parent: "5bd144ee-8d00-45e7-831c-9ef221986ac6"
+Template: "a0c54aed-9948-473d-b665-2491dada89a1"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Developments/Completed
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Type: Layout
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{56A1CE9F-E1C0-47EB-901D-B26F58084D52}"
+              p:after="r[@uid='{1BAEB1CE-1539-498F-B86B-400C65106E10}']"
+              s:ds=""
+              s:id="{5FA652B6-85F3-4220-862A-E897B1381D32}"
+              s:par="Number Of Items Per Page=%7BD6704B64-5E52-4CCE-B9B3-F5975D681DC4%7D&amp;Type Of Items=%7B36ACA3F9-4CC5-47C5-B8E2-61A82F84FD9B%7D&amp;LinkMenuItem"
+              s:ph="phMain" />
+          </d>
+        </r>
+    - ID: "1d143f12-07db-4633-ab06-54207e71d8e7"
+      Hint: Menu Title
+      Value: Completed developments
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200423T110017Z
+    - ID: "99ce1d83-f80d-4a03-9bc4-e9986a9addf0"
+      Hint: Page Title
+      Value: Completed developments

@@ -1,0 +1,21 @@
+﻿---
+ID: "6b55632d-051c-400f-8e3f-f2c15a525892"
+Parent: "6bfef7c1-0259-4c56-8cf9-061aea9b980b"
+Template: "edd548e5-88fa-408c-bccc-8fd7414063f3"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Retrying/Retryers On Exception
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 0
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{22AD8FD5-E0E3-4C2C-973F-02C90A7E56ED}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171010T130222Z

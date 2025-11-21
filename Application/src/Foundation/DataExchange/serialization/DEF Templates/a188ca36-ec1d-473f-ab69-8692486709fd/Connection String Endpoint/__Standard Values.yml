@@ -1,0 +1,14 @@
+﻿---
+ID: "b66b68fb-e783-43d8-a960-ee34408e08d5"
+Parent: "c5cb2a16-5b67-4c90-8d8b-369be52a9db9"
+Template: "c5cb2a16-5b67-4c90-8d8b-369be52a9db9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Endpoints/Base Templates/Connection String Endpoint/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170826T041637Z

@@ -1,0 +1,44 @@
+﻿@using BG.Feature.PageContent
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Links
+@using Sitecore.Mvc
+
+@model Sitecore.Mvc.Presentation.RenderingModel
+
+@{
+    var buttonLvlValue = RenderingParametersHelper.GetValue(Templates.ButtonsSettingsParameterRendering.Fields.ButtonsLevel_FieldName);
+    var buttonClass = !string.IsNullOrWhiteSpace(buttonLvlValue) ? buttonLvlValue : "button--primary";
+
+    MultilistField selectedItems = Model.Item != null ? Model.Item.Fields[Templates.LinkButtonContainer.Fields.SelectLinkItems] : null;
+
+    var allowedItems = selectedItems != null ? selectedItems.GetAllowedItems() : new List<Item>();
+}
+
+@{
+    if (!allowedItems.Any())
+    {
+        if (Sitecore.Context.PageMode.IsExperienceEditor)
+        {
+            <div class="link-button-component--wrap @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")" sc-test="link-button-component">
+                @Html.Partial("~/Views/Foundation/Common/EmptyComponent.cshtml", "emptyComponent")
+            </div>
+        }
+    }
+    else
+    {
+        <div class="link-button-component--wrap @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor,"experience-editor-placeholder-wrapper")" sc-test="link-button-component">
+            @{
+                foreach (var item in allowedItems)
+                {
+                    <a href="@LinkManager.GetItemUrl(item)" class="button @buttonClass button-icon--right" title="@item.Fields[Templates.Page.Fields.PageTitle]">
+                        @item.Fields[Templates.Page.Fields.PageTitle]
+                    </a>
+                }
+            }
+        </div>
+    }
+}

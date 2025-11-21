@@ -1,0 +1,1 @@
+446587 General Link Dialogbox shows selected media item's preview icon in EN language when it's JP version is selected

@@ -1,0 +1,18 @@
+﻿---
+ID: "4d88677b-597d-43f7-91d0-fa097e2a6656"
+Parent: "9e2ad14a-e396-4d17-a088-119815c5762d"
+Template: "c3ca8b02-e8a5-432c-9af6-c5aaf7dcb82e"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Readers/Common/Pipeline Batch Last Started Reader
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200702T110852Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

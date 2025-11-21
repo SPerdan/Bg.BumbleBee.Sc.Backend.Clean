@@ -1,0 +1,23 @@
+﻿---
+ID: "8d597387-5818-44dd-a25b-abfffa541c97"
+Parent: "0ad87da8-63fc-4935-a3e5-96830a11a1fa"
+Template: "0ad87da8-63fc-4935-a3e5-96830a11a1fa"
+Path: /sitecore/templates/Feature/MyHomePlus/MyHomePlusGeneric/__Standard Values
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210216T110507Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

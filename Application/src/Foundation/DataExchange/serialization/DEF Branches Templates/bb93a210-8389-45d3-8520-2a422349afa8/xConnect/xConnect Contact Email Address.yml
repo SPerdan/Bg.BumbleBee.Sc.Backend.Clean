@@ -1,0 +1,14 @@
+﻿---
+ID: "9a3b0ec2-f8b1-481e-a8ff-c2c06fab81d5"
+Parent: "7d409ac7-2358-4d8d-a70b-a81cef866c67"
+Template: "a81f6518-6fef-400a-aa7f-852a1ffd69ef"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Contact Email Address
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170828T214912Z

@@ -1,0 +1,33 @@
+﻿@using BG.Foundation.Utilities.Extensions
+@using BG.Foundation.BumbleBeeScSettings
+@using Sitecore.Configuration
+@using Sitecore.Data.Fields
+@using Sitecore.Data.Items
+@using Sitecore.Mvc
+@using Sitecore.Data
+
+@if (Sitecore.Context.Item.TemplateID == BG.Foundation.BaseTemplates.Templates.MyHomePlusPages.MyHomePlusOptionsAndChoicesPage || 
+     Sitecore.Context.Item.TemplateID == BG.Foundation.BaseTemplates.Templates.MyHomePlusPages.MyHomePlusUpgradesPage)
+{
+    @: <div>
+    }
+    else
+    {
+    @:<div class="main-container">
+        }
+        @if (Sitecore.Context.Item.TemplateID == BG.Foundation.BumbleBeeScSettings.Templates.NewsAndInsights.ID)
+        {
+        @: <div class="news-insights-wrapper">
+            }
+
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+@Html.Sitecore().DynamicPlaceholder("phCentered")
+@SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+
+    @if (Sitecore.Context.Item.TemplateID == BG.Foundation.BumbleBeeScSettings.Templates.NewsAndInsights.ID)
+    {
+    @: </div>
+}
+</div>
+
+

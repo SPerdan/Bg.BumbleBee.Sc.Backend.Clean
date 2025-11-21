@@ -1,0 +1,25 @@
+﻿---
+ID: "4cb7a379-cb2e-4711-84e2-d556af2efe74"
+Parent: "de47726d-a805-4354-b1c4-f2e6693eb1aa"
+Template: "de47726d-a805-4354-b1c4-f2e6693eb1aa"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Dynamics/Filter Expressions/Boolean Condition Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.DynamicsCrm.ReadEntities.BooleanConditionExpressionConverter, Sitecore.DataExchange.Providers.DynamicsCrm
+- ID: "c1e4acf4-e7a3-48c0-9ee8-9436f93f4888"
+  Hint: Is
+  Value: True
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160324T170351Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

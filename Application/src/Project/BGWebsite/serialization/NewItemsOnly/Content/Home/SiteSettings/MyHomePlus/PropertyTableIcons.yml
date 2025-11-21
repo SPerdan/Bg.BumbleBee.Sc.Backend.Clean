@@ -1,0 +1,19 @@
+﻿---
+ID: "ce84695d-8d58-45fb-a02d-bad18a2b35ad"
+Parent: "92498949-b3db-450e-9525-576703e3c3ff"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/MyHomePlus/PropertyTableIcons
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{71AF4C9C-9201-43F2-A0C0-FA96BBCD9E18}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210330T092015Z

@@ -1,0 +1,39 @@
+﻿---
+ID: "2ab53233-4756-4819-b84f-7e0bbdd3d936"
+Parent: "e91971d1-4024-4898-8cda-9b17c71f10e9"
+Template: "76287cb3-4d81-459b-bb50-5a9f722e39e6"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/FindCallShare/FindCallShare
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "01cba0ce-39c7-4151-ade2-d38cc8b30a40"
+      Hint: Image
+      Value: |
+        <image mediaid="{91A804AC-1E1C-4E0B-AB7D-B69751D550A2}" ></image>
+    - ID: "08d601bc-0610-405a-82bf-e529621eadb0"
+      Hint: Name
+      Value: Call
+    - ID: "23be740e-ba3e-48f0-b60d-d4ef766667d2"
+      Hint: Image
+      Value: |
+        <image mediaid="{DEBA228F-BE00-4647-B355-5475AC7BA31C}" ></image>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201002T094851Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "966322a0-cb0f-426f-83c9-7a2046ac246c"
+      Hint: Name
+      Value: Find
+    - ID: "9c5f9f48-55b3-4646-b049-c37b4b1aa89d"
+      Hint: Image
+      Value: |
+        <image mediaid="{1DABB0B0-00EE-4B6E-97AA-761F9347EC24}" ></image>
+    - ID: "ed136244-9040-4813-a738-40170bc3a3e2"
+      Hint: Name
+      Value: Share

@@ -1,0 +1,18 @@
+﻿---
+ID: "c46fbbbc-165a-4e73-a3da-69e13073121e"
+Parent: "2a6c7fe6-ebc6-4adb-b575-08c4cd0c4563"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/Forms/Own Mortgage/Page/SectionGrid/SectionLeft/CheckboxList/Settings/Datasource
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250131T174114Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

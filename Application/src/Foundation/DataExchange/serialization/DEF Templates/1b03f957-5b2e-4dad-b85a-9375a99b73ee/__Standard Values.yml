@@ -1,0 +1,18 @@
+﻿---
+ID: "2c22e7f2-1b70-446d-9188-e4f3e39d0772"
+Parent: "1b03f957-5b2e-4dad-b85a-9375a99b73ee"
+Template: "1b03f957-5b2e-4dad-b85a-9375a99b73ee"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Framework/Data Access/Value Readers/Enum Value Reader/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Converters.DataAccess.Readers.EnumValueReaderConverter, Sitecore.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160720T122936Z

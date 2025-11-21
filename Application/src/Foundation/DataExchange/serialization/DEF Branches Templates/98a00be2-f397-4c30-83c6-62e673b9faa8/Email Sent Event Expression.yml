@@ -1,0 +1,21 @@
+﻿---
+ID: "080ec937-664a-47fc-8c79-dcffacdcd530"
+Parent: "98a00be2-f397-4c30-83c6-62e673b9faa8"
+Template: "0095e139-e4cb-4f18-a07c-ae01c2062996"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/xConnect/Filter Expressions/Event Filter Expressions/Email Sent Event Expression
+DB: master
+SharedFields:
+- ID: "b8ec2248-a775-4834-b63b-7be89927e523"
+  Hint: ConditionOperator
+  Value: "{B0C16D26-6955-4585-8AA6-2CFAE7DC485B}"
+- ID: "bd649078-09bf-4928-9f53-e5506eed6958"
+  Hint: EventType
+  Value: Sitecore.EmailCampaign.Model.XConnect.Events.EmailSentEvent, Sitecore.EmailCampaign.Model
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171123T084418Z

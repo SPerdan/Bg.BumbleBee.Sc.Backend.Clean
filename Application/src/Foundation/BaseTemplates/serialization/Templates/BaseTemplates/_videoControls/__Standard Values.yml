@@ -1,0 +1,63 @@
+﻿---
+ID: "32eb2f51-fb9c-416e-9046-bfd49e489052"
+Parent: "69f9a3e3-c1cb-4b11-956b-0ee2f13e42d9"
+Template: "69f9a3e3-c1cb-4b11-956b-0ee2f13e42d9"
+Path: /sitecore/templates/Foundation/BaseTemplates/_videoControls/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "000f65dc-c6c3-46eb-b481-8dd9f2358695"
+      Hint: disablepictureinpicture
+      Type: Checkbox
+      Value: 0
+    - ID: "1bf19f75-93ec-4ef2-8b04-cd939cd1d183"
+      Hint: VideoNotes
+      Value: |
+        MDN Ref: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video
+        
+        preload=""
+        	none: Indicates that the video should not be preloaded.
+        	metadata: Indicates that only video metadata (e.g. length) is fetched.
+        	auto: Indicates that the whole video file can be downloaded, even if the user is not expected to use it.
+        
+        Note:
+            The preload attribute is ignored if autoplay is present.
+            The autoplay attribute has precedence over preload. If autoplay is specified, the browser would obviously need to start downloading the video for playback.
+            The specification does not force the browser to follow the value of this attribute; it is a mere hint.
+        
+        <video autoplay loop muted playsinline src="..."></video>
+        If you have all four of those attributes, the video will actually autoplay (and loop) on mobile browsers, just like a GIF would, only with far better performance.
+        
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240115T145444Z
+    - ID: "2c6cd0c4-c5b5-4f81-be89-689ec391aa39"
+      Hint: muted
+      Type: Checkbox
+      Value: 0
+    - ID: "3b0f4ab2-4690-4290-ad92-3ac8c9ad86cf"
+      Hint: controls
+      Type: Checkbox
+      Value: 0
+    - ID: "3b85894f-fb29-4db2-9a29-bc93167bbeb7"
+      Hint: autoplay
+      Type: Checkbox
+      Value: 0
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "7a18b099-ddc4-4c2b-833b-9029422fd4d0"
+      Hint: loop
+      Type: Checkbox
+      Value: 0
+    - ID: "ab89edae-5a11-47cc-bbd2-990b62123eea"
+      Hint: crossorigin
+      Value: anonymous
+    - ID: "b74b911e-214a-4780-8d58-83afc955085f"
+      Hint: playsinline
+      Type: Checkbox
+      Value: 0

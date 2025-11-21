@@ -1,0 +1,27 @@
+﻿---
+ID: "c68488b0-0357-4cc7-be0f-8580b4d7e05a"
+Parent: "20d72893-ba2d-4121-98bc-ab61aa64b7da"
+Template: "20d72893-ba2d-4121-98bc-ab61aa64b7da"
+Path: /sitecore/templates/Foundation/CommonTemplates/BingApiDown/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20220817T082635Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "6ccd2245-cd8f-45f3-b996-3144409268b0"
+      Hint: Message
+      Value: |
+        <h3>The map cannot be loaded</h3>
+        <p>Please try again by refreshing the page, or come back later.</p>
+    - ID: "7024acf2-ec62-4f30-b207-8d7bc93ecacd"
+      Hint: Image
+      Value: |
+        <image mediaid="{86C80ED2-A8B5-41C4-8EFB-C23099FCA3B8}" />

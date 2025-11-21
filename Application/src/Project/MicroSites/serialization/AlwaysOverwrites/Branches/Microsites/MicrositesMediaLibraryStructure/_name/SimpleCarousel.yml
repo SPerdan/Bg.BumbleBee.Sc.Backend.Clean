@@ -1,0 +1,18 @@
+﻿---
+ID: "5100939c-740d-421c-ad65-8b99771b57ba"
+Parent: "5120ae57-c79c-4e06-80e0-d17eeb4621a3"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: /sitecore/templates/Branches/Project/Microsites/MicrositesMediaLibraryStructure/$name/SimpleCarousel
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210525T111349Z

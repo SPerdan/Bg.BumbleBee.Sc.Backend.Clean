@@ -1,0 +1,22 @@
+﻿---
+ID: "bb93a210-8389-45d3-8520-2a422349afa8"
+Parent: "0313ed8c-e2e2-4434-9c61-f47f8a3bc1b6"
+Template: "bb7b0fcd-8619-4c50-a012-6be3bb21a749"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers
+DB: master
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{714158F8-3EA5-4AE0-B089-5695E42E486D}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170824T031214Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

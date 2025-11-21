@@ -1,0 +1,18 @@
+﻿---
+ID: "f971a97f-dbb7-44dd-8017-8ade2212a18c"
+Parent: "4a24d24d-3d46-4263-9d32-c9cb46164e01"
+Template: "4a24d24d-3d46-4263-9d32-c9cb46164e01"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Conditions/Contact Identifier Source Value Expression/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.XConnect.Expressions.ContactIdentifierSourceValueExpressionConverter, Sitecore.DataExchange.Providers.XConnect
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171107T134839Z

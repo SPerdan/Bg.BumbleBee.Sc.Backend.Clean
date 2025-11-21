@@ -1,0 +1,35 @@
+﻿---
+ID: "cc10a43f-1f8f-4259-8c22-a7cde91b6b5d"
+Parent: "297f2829-79fa-4e2b-b9a3-fbe5780b2c14"
+Template: "a3d9fc44-5e16-414b-8d7c-90c38e1bcebd"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Properties/DescriptionPatternLabels/Floor
+DB: master
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 75
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0af19aa0-ffc0-47f7-871f-1acf8e02c875"
+      Hint: Has Ordinal Indicator
+      Type: Checkbox
+      Value: 1
+    - ID: "16a3d946-464b-45fb-91bf-7e1ddf0d42f3"
+      Hint: "Label - singular value"
+      Value: "{value} floor"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20201019T125642Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin
+    - ID: "7b058413-6516-4146-94c4-e97c2bbbae0e"
+      Hint: "Label - plural value"
+      Value: "{value} floor"
+    - ID: "88ced321-808d-433a-b389-af140fbbeb4b"
+      Hint: Field Name
+      Value: Property Floor

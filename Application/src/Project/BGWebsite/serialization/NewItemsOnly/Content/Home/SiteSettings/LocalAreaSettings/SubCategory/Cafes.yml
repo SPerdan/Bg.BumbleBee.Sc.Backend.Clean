@@ -1,0 +1,25 @@
+﻿---
+ID: "959ff684-3971-4c60-9bfe-c6f19df7d244"
+Parent: "bb92d6cf-be7b-4cb2-9b5b-e89225446feb"
+Template: "d8e11f94-a14f-44e1-9fd8-eabcd6f29279"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/LocalAreaSettings/SubCategory/Cafes
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200521T155900Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin
+    - ID: "70b45366-eea9-4aeb-b3ab-0bf847897c1f"
+      Hint: Text
+      Value: Cafes
+    - ID: "910f47a8-7fd1-4f48-badd-1508bab84213"
+      Hint: Image
+      Value: |
+        <image mediaid="{3AB0A9D0-D281-4C26-9062-9D8EF2C326F7}" />

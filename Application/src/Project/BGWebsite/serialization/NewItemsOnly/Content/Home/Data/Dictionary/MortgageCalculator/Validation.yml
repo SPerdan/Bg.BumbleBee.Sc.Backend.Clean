@@ -1,0 +1,18 @@
+﻿---
+ID: "44a3e0c0-aa33-4f18-8d99-ab03f6e3ac35"
+Parent: "e17fad94-eee9-41f0-97ad-df56579ec507"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MortgageCalculator/Validation
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210118T121157Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

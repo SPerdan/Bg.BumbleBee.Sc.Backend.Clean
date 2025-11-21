@@ -1,0 +1,18 @@
+﻿---
+ID: "b1205047-bc42-474a-bdf6-d34c4828b163"
+Parent: "cf81ffde-b4aa-42e1-9f06-effc467a2f5c"
+Template: "3a45a723-64ee-4919-9d41-02fd40fd1466"
+Path: /sitecore/layout/Layouts/Project/Microsites/Main
+DB: master
+SharedFields:
+- ID: "a036b2bc-ba04-44f6-a75f-bae6cd242abf"
+  Hint: Path
+  Value: /Views/Project/MicroSites/MicrositesMain.cshtml
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210217T114331Z

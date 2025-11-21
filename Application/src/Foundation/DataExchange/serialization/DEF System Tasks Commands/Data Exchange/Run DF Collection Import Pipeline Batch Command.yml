@@ -1,0 +1,30 @@
+﻿---
+ID: "a2833919-f025-48de-bc91-26b965528b59"
+Parent: "b4f46720-5827-4f28-9a34-4712430754c8"
+Template: "a3aa8f89-9dd1-4643-bb18-62771102f747"
+Path: /sitecore/system/Tasks/Commands/Data Exchange/Run DF Collection Import Pipeline Batch Command
+DB: master
+SharedFields:
+- ID: "747797e0-1988-4b59-a93f-42ca5aa165ae"
+  Hint: PipelineBatches
+  Type: Treelist
+  Value: |
+    {902E5E39-B9EB-4D42-B11B-B69B986E3123}
+    {0B81EA0E-CDC1-450A-B6E1-08AC508BBE28}
+- ID: "752579a7-ef2f-45b7-b9d1-9b682308b7a5"
+  Hint: Type
+  Value: BG.Foundation.DataExchange.Tasks.RunCollectionPipelineBatchesEx, BG.Foundation.DataExchange
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230905T120752Z
+    - ID: "96d27092-3e84-4fa7-84b5-487f33a10d63"
+      Hint: TimeframeStart
+      Value: "06:00"
+    - ID: "d69517eb-1fc7-4ad4-bf8d-8d12469fb436"
+      Hint: TimeframeEnd
+      Value: "19:00"

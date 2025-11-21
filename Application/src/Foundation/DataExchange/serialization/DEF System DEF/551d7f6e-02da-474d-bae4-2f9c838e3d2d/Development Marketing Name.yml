@@ -1,0 +1,22 @@
+﻿---
+ID: "3052120b-1f75-4482-bffa-54909ccb2525"
+Parent: "551d7f6e-02da-474d-bae4-2f9c838e3d2d"
+Template: "13303c94-a0c4-453d-9bb0-695be0ad65b4"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/SQL/Staging/Development Marketing Name
+DB: master
+SharedFields:
+- ID: "82e0bc14-7c91-4486-903a-74c6b449650c"
+  Hint: Column
+  Value: "{D14DBD77-0C36-4C03-A4E5-EDED299A4EAF}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200515T104848Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,18 @@
+﻿---
+ID: "61def10a-587a-4c7c-9003-768db8db78c6"
+Parent: "74aa3659-87ba-411a-9a4a-623fee2c17bc"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/System/Forms/Fields/File Upload/Data
+DB: master
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: 
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210714T123251Z

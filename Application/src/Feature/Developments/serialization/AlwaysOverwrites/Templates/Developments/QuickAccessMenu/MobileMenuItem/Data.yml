@@ -1,0 +1,14 @@
+﻿---
+ID: "adb2bea7-d4f3-4dcc-aa5d-8389f838ad5c"
+Parent: "e524d11f-f575-4b79-b0c0-d85598124425"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/Developments/QuickAccessMenu/MobileMenuItem/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200619T130119Z

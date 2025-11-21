@@ -1,0 +1,102 @@
+﻿---
+ID: "2b57ea8b-2ed1-4926-8a9f-6099fdba290a"
+Parent: "30d69f35-b1a7-4a3f-be60-b3391fb56a52"
+Template: "30d69f35-b1a7-4a3f-be60-b3391fb56a52"
+Path: /sitecore/templates/Project/GroupWebsite/MyHomePlus/MyHomePlusConstructionProgressArticlePage/__Standard Values
+DB: master
+SharedFields:
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{058BE710-43FB-4BD2-BF83-4F2B046D5575}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{B20890F7-1808-454C-B3F4-C8475814FE9F}">
+        <p
+          uid="{4836826A-1075-48CC-8232-791F297EC603}"
+          key="mhpHeader"
+          md="{57A3B47B-0DE4-4887-A207-2781A62ED0B8}" />
+        <p
+          uid="{F09B49E6-F067-444D-8DD7-33E330E7EFDE}"
+          key="mhpFooter"
+          md="{E50CF832-4D20-4722-ACA5-F18DCA3E30ED}" />
+        <p
+          uid="{5BA2C427-7AE8-4F51-A315-2B6EDE309A85}"
+          key="mhpMain"
+          md="{FB39C68E-7B2E-4CAB-855E-022B19ADA75F}" />
+        <p
+          uid="{721E8F1C-5845-4CBD-A7BC-914D3A2F0117}"
+          key="phCentered"
+          md="{584B6492-CC4F-4466-89B9-3D26208A8333}" />
+        <r
+          id="{1A19D4CC-9D5E-4702-AC94-8F6A7B8B626F}"
+          ph="mhpTheme"
+          uid="{7AF035D5-7B4A-40C8-8430-9509DA6F0F91}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{B7F5D61F-016C-44FA-9CEB-BFF7211DE70D}"
+          par=""
+          ph="mhpHeader"
+          uid="{07383411-CEB0-46D2-8E47-108354D6571A}" />
+        <r
+          ds="{00F51FEB-233C-4909-9F12-6739E3895CFE}"
+          id="{D6F44F33-75CF-4740-AD16-E0A2DD6EF934}"
+          par=""
+          ph="/mhpHeader/phLogo"
+          uid="{EF205606-7174-4FC3-971B-E841641F5916}" />
+        <r
+          ds="{157B39D7-CF88-4BB5-A3BA-E1CC4B0B1160}"
+          id="{F8D39080-FBDB-4E2D-B5C9-83618F6F3136}"
+          par=""
+          ph="/mhpHeader/phMyHome"
+          uid="{0913C855-CE44-436B-AF48-2562E314BE42}" />
+        <r
+          ds="{471B80E6-9387-4D30-A3A7-A6A65359ACBC}"
+          id="{BE63AB9B-1AB4-4269-8172-33FAF4084725}"
+          par=""
+          ph="/mhpHeader/phMyHome"
+          uid="{71EAA9DE-E819-492A-B2B7-4FCD077F484D}" />
+        <r
+          ds="{37C0C374-8EA8-4650-9664-9C7235A6E4E6}"
+          id="{4E9E3125-D4FF-4F66-BBDD-003543E9BFCD}"
+          par="Display On Desktop=1"
+          ph="mhpMain"
+          uid="{D3F74B26-81F0-4F8F-B00B-1C2D28A4C929}" />
+        <r
+          id="{5A6C1D49-962E-4BD6-AE5C-324933D3FE73}"
+          ph="mhpMain"
+          uid="{11B8BCB9-8196-4036-8215-A8C95FAF2C8A}" />
+        <r
+          id="{06833951-9DA1-4633-9879-600E028FB220}"
+          ph="mhpMain"
+          uid="{DF3E2A00-D174-498A-9D8B-45DFD1DF2964}" />
+        <r
+          ds="{A3A0264F-5396-4881-A0AD-ABF5ADB883DE}"
+          id="{4D51552D-E9FC-4D3A-8DF3-BCCB5C1E3EBE}"
+          par=""
+          ph="mhpFooter"
+          uid="{30DE87A5-3A7C-47D9-A9C5-6050673A1F42}" />
+        <r
+          ds="{6AF7B091-EC6D-452A-8710-D4F9CD605E9B}"
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          par=""
+          ph="/mhpFooter/phFooterNavigation"
+          uid="{C853D7ED-FCD2-42B7-982D-83D66328EF77}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210405T100221Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

@@ -1,0 +1,17 @@
+﻿---
+ID: "c3894a44-0df7-4cd6-8e02-f617359e1060"
+Parent: "e9a81ad8-2528-4693-9927-31190b5c6e95"
+Template: "c13a8722-a388-4f54-a0b1-b550bf406b8b"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Developments/DevelopmentsSearchBar/Developments Search Bar
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25254b4b-d7ab-4403-82d1-3c79aea0003a"
+      Hint: Search Result Page
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{AB293701-1BE0-4163-AAD8-AB874D571CF1}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Value: "20200731T063616:637317741760119712Z"

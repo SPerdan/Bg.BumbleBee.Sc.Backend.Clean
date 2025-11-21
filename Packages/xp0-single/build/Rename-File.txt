@@ -1,0 +1,54 @@
+﻿# Format of file is <FileSpec> | <FileName>
+#   <FileSpec>   file specification from base folder of .zip file
+#   <FileName>   file name that specifies the new name
+#
+# e.g. Content\Website\App_Config\Include\someconfig.config | someconfig.config.disabled
+#      - takes someconfig.config and disables it by adding .disabled at the end as an extension. Vice-versa is applicable.
+#
+# The following files exist in the package and need to be renamed
+#
+
+#Security hardening: Disable WebDAV [https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/security_hardening/configuring/disable_webdav]
+#Content\Website\App_Config\Sitecore\CMS.Core\Sitecore.WebDAV.config | Sitecore.WebDAV.config.disabled
+
+#Security hardening: Disable administrative tools [https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/security_hardening/configuring/disable_administrative_tools]
+#Content\Website\sitecore\admin\cache.aspx | cache.aspx.disabled
+#Content\Website\sitecore\admin\ConvertContactListSources.aspx | ConvertContactListSources.aspx.disabled
+#Content\Website\sitecore\admin\dbbrowser.aspx | dbbrowser.aspx.disabled
+#Content\Website\sitecore\admin\DBCleanup.aspx | DBCleanup.aspx.disabled
+#Content\Website\sitecore\admin\dispatchsummary.aspx | dispatchsummary.aspx.disabled
+#Content\Website\sitecore\admin\EventQueueStats.aspx | EventQueueStats.aspx.disabled
+#Content\Website\sitecore\admin\InstallLanguage.aspx | InstallLanguage.aspx.disabled
+#Content\Website\sitecore\admin\Jobs.aspx | Jobs.aspx.disabled
+#Content\Website\sitecore\admin\Login.aspx | Login.aspx.disabled
+#Content\Website\sitecore\admin\Logs.aspx | Logs.aspx.disabled
+#Content\Website\sitecore\admin\MediaHash.aspx | MediaHash.aspx.disabled
+#Content\Website\sitecore\admin\MessageStatistics.aspx | MessageStatistics.aspx.disabled
+#Content\Website\sitecore\admin\NonSecurePageDisabled.aspx | NonSecurePageDisabled.aspx.disabled
+#Content\Website\sitecore\admin\PackageItem.aspx | PackageItem.aspx.disabled
+#Content\Website\sitecore\admin\PathAnalyzer.aspx | PathAnalyzer.aspx.disabled
+#Content\Website\sitecore\admin\pipelines.aspx | pipelines.aspx.disabled
+#Content\Website\sitecore\admin\PopulateManagedSchema.aspx | PopulateManagedSchema.aspx.disabled
+#Content\Website\sitecore\admin\PublishQueueStats.aspx | PublishQueueStats.aspx.disabled
+#Content\Website\sitecore\admin\RawSearch.aspx | RawSearch.aspx.disabled
+#Content\Website\sitecore\admin\RebuildReportingDB.aspx | RebuildReportingDB.aspx.disabled
+#Content\Website\sitecore\admin\RemoveBrokenLinks.aspx | RemoveBrokenLinks.aspx.disabled
+#Content\Website\sitecore\admin\restore.aspx | restore.aspx.disabled
+#Content\Website\sitecore\admin\SecurityTools.aspx | SecurityTools.aspx.disabled
+#Content\Website\sitecore\admin\serialization.aspx | serialization.aspx.disabled
+#Content\Website\sitecore\admin\sessionsummary.aspx | sessionsummary.aspx.disabled
+#Content\Website\sitecore\admin\SetSACEndpoint.aspx | SetSACEndpoint.aspx.disabled
+#Content\Website\sitecore\admin\ShowConfig.aspx | ShowConfig.aspx.disabled
+#Content\Website\sitecore\admin\ShowConfigLayers.aspx | ShowConfigLayers.aspx.disabled
+#Content\Website\sitecore\admin\ShowServicesConfig.aspx | ShowServicesConfig.aspx.disabled
+#Content\Website\sitecore\admin\SqlShell.aspx | SqlShell.aspx.disabled
+#Content\Website\sitecore\admin\stats.aspx | stats.aspx.disabled
+#Content\Website\sitecore\admin\unlock_admin.aspx | unlock_admin.aspx.disabled
+#Content\Website\sitecore\admin\UpdateInstallationWizard.aspx | UpdateInstallationWizard.aspx.disabled
+#Content\Website\sitecore\admin\UserInfo.aspx | UserInfo.aspx.disabled
+
+#Disable Identity Server
+#Content\Website\App_Config\Include\Examples\Sitecore.Owin.Authentication.IdentityServer.Disabler.config.example | Sitecore.Owin.Authentication.IdentityServer.Disabler.config
+
+# Sitecore Security Patch - KB1002925
+Content\Website\App_Config\Sitecore\MVC.DeviceSimulator\Sitecore.MVC.DeviceSimulator.config | Sitecore.MVC.DeviceSimulator.config.disabled

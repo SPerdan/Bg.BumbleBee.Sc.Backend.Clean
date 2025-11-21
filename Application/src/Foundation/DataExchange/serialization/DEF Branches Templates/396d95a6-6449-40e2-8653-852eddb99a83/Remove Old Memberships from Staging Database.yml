@@ -1,0 +1,36 @@
+﻿---
+ID: "55b388ac-c7e8-4ec2-ade3-21ae1d992a73"
+Parent: "396d95a6-6449-40e2-8653-852eddb99a83"
+Template: "7078aed6-af79-40e4-b2ca-2733a5211cac"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Pipelines/Dynamics Marketing Lists to xConnect Sync Pipelines/Update Membership on a Single Contact Pipeline/Remove Old Memberships from Staging Database
+DB: master
+SharedFields:
+- ID: "44364cff-9c49-4dd1-833c-b63e575e0a2c"
+  Hint: ResultObjectLocation
+  Value: "{252FC7D6-BF86-445F-A952-7B9268A47FDA}"
+- ID: "5ce88f0f-f19a-4e4c-8dee-47711468980a"
+  Hint: EndpointFrom
+  Value: "{46446607-ED44-44F9-B281-F633527E5B18}"
+- ID: "5f024947-0083-4d95-b718-5de904573a99"
+  Hint: StoredProcedure
+  Value: "{543C7BDB-29B0-4176-9C9A-9220E79B08A2}"
+- ID: "8f1efc22-301b-4044-9857-b106022c0b9d"
+  Hint: BatchIdValueAccessor
+  Value: "{229D1816-9EC1-4A07-8CBA-AF0515729A08}"
+- ID: "a371e24d-19a3-4b90-bc4c-b2cec5d80690"
+  Hint: BatchIdObjectLocation
+  Value: "{9BBBED78-4E89-49B9-B3D9-2205D6C118BE}"
+- ID: "ca973d25-a990-43ca-8c91-fa45ac5e19e1"
+  Hint: EntityIdValueAccessor
+  Value: "{C3E6FAB5-A113-48A5-B2AF-10B2367FB8EE}"
+- ID: "e3e66224-758a-4c73-83f1-17ed58674d86"
+  Hint: EntityObjectLocation
+  Value: "{17DF1143-A38D-4C77-A933-E66B5ED21E9A}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171017T104815Z

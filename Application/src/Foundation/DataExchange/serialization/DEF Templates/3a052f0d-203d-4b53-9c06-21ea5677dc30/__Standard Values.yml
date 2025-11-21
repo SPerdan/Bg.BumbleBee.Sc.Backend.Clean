@@ -1,0 +1,14 @@
+﻿---
+ID: "6cd1c32b-2894-49d5-a2be-3ab11da40481"
+Parent: "3a052f0d-203d-4b53-9c06-21ea5677dc30"
+Template: "3a052f0d-203d-4b53-9c06-21ea5677dc30"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Folders/Sitecore Value Readers Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160809T072509Z

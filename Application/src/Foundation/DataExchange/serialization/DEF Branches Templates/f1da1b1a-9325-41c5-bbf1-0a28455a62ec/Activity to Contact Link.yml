@@ -1,0 +1,30 @@
+﻿---
+ID: "85db1b3f-8491-4c5b-9052-83ff9b0ecd59"
+Parent: "f1da1b1a-9325-41c5-bbf1-0a28455a62ec"
+Template: "1d0be1bd-1ee8-4a3e-bfec-689bfacf2860"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Tenant Settings/Providers/Dynamics/Link Entities/Activities/Activity to Contact Link
+DB: master
+SharedFields:
+- ID: "3d908798-0b3f-4ed8-9dcf-9df00a713ae8"
+  Hint: LinkToAttributeValueAccessor
+  Value: "{6BBDD30E-5945-4CB1-9CA3-F33EAFD1DFEE}"
+- ID: "7f4cf79f-73fd-42e5-9c07-2184193affaf"
+  Hint: LinkFromEntityName
+  Value: activitypointer
+- ID: "a54f7604-52ec-4474-9cb6-f5978cab2888"
+  Hint: JoinOperator
+  Value: Inner
+- ID: "c726e7a4-a377-4a84-ae23-91e2cad7da3d"
+  Hint: LinkToEntityName
+  Value: contact
+- ID: "f9e3d2d8-c4fe-4e83-9633-d74fa825cecc"
+  Hint: LinkFromAttributeValueAccessor
+  Value: "{FCF5037C-7617-4FDF-A0B7-67D7D7069080}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171013T091909Z

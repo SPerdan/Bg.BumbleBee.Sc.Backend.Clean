@@ -1,0 +1,19 @@
+﻿---
+ID: "61b0e8a1-a055-43bd-9f5d-2b0593b96603"
+Parent: "caef26e6-55f5-4e62-a705-af4f22fae762"
+Template: "a1230d32-5b11-495e-bd9f-5469be8b65e0"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Empty Data Exchange Tenant Branch/$name/Data Access/Apply Mapping Rules/Common
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: 
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160508T001748Z

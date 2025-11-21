@@ -1,0 +1,18 @@
+﻿---
+ID: "31ddf6e2-dac0-4c87-a6a0-3a5636881164"
+Parent: "bc2f2f62-ab57-48ad-863b-d7e3a6362dc3"
+Template: "3495b196-1151-4a7e-ba6a-53a94b095ca7"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Framework/Branches/Value Accessors Root/$name
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170307T222723Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

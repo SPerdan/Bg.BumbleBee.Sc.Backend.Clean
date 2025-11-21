@@ -1,0 +1,18 @@
+﻿---
+ID: "d0c2cc88-23cd-407a-8233-dee19943c65e"
+Parent: "34b0484a-f0c3-4e23-99b1-aad90a83a6be"
+Template: "1c1fcc98-b99b-4f74-a014-7df8efef12ad"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Readers/Common/Guid Value Reader
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170830T003820Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

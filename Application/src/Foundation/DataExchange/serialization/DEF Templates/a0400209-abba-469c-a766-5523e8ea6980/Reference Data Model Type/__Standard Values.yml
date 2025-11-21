@@ -1,0 +1,18 @@
+﻿---
+ID: "f25d3a14-ed75-464b-91cb-b53abe1aa21c"
+Parent: "7bd1a550-c777-4efa-b8f3-e3c7829e5965"
+Template: "7bd1a550-c777-4efa-b8f3-e3c7829e5965"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Reference Data/Reference Data Model Type/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170807T165225Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

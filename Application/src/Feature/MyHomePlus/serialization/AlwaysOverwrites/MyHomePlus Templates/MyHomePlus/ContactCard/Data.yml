@@ -1,0 +1,14 @@
+﻿---
+ID: "ab3ec731-6e05-4140-a3f2-6199f5ac1017"
+Parent: "38986930-260c-424f-a5a3-46aa42cb2ece"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/MyHomePlus/ContactCard/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210305T143022Z

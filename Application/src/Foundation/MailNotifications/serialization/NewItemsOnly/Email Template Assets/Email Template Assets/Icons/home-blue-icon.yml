@@ -1,0 +1,50 @@
+﻿---
+ID: "d9ac53ff-1009-476c-a058-77febace3bfc"
+Parent: "01969c78-5699-47fb-8e4a-78118748c53d"
+Template: "daf085e8-602e-43a6-8299-038ff171349f"
+Path: "/sitecore/media library/Email Template Assets/Icons/home-blue-icon"
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/d9ac53ff1009476ca05877febace3bfc.ashx?h=16&thn=1&w=16&extension=webp"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 18
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "15d56723-10fb-47de-b3da-b2c6e693f551"
+  Value: /9j/4AAQSkZJRgABAQAAAQABAAD//gAfQ29tcHJlc3NlZCBieSBqcGVnLXJlY29tcHJlc3P/2wCEAAICAgICAgICAgIDAwMDAwQEBAQEBAcFBQUFBQcKBgcGBgcGCgkLCQgJCwkQDQsLDRATEA8QExcUFBcdGx0lJTIBAgICAgICAgICAgMDAwMDBAQEBAQEBwUFBQUFBwoGBwYGBwYKCQsJCAkLCRANCwsNEBMQDxATFxQUFx0bHSUlMv/CABEIABIAEgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAIBwn/2gAIAQEAAAAAQES0yy2uwBaqRF//xAAXAQADAQAAAAAAAAAAAAAAAAADBQcI/9oACAECEAAAANSjU2f/xAAXAQADAQAAAAAAAAAAAAAAAAADBQcI/9oACAEDEAAAAMmlcRb/xAAsEAABAwMDAgILAAAAAAAAAAACAQMEBQYHAAgREjIJEBMhIjM2QVJhY3Wz/9oACAEBAAE/ANwu9+tXYs20sSOv0mj+009VuyZKT8HzZbX6u/WCd09+4XmNwTfcrduOO8v0yS6qq3yvKnFcXn0ZfbtXUXe9gCTFjSHbolRjdaAyZdgP9bSknKgfQBDyOtrWPbXyfmKi2neMNyXS3oc15xkHjZUyabVR5NpRLW9DA+NMQUexZ9g0R6nOVGZMZkIUx+QJiACQ+/I/LZq22zuijNNAIAAVoREU4ERQS4RNeJH8O4x/Yz/5jqg0GhvUOjPPUaCZnBjkRFHBSIlBFVVVU9a6/8QAJhEAAQIEAwkAAAAAAAAAAAAAAgEEAwUGEQAHEhAiMTQ3dJOy0v/aAAgBAgEBPwBWlESl61y8OTnEJ7DGIsQhRdRWWxEfHVu4XJmlb8y/8o/OJz1fpvtQ9T2f/8QAKBEAAQIDBAsAAAAAAAAAAAAAAgEEAAUGAwcREhAUFyExN1N0k7Lh/9oACAEDAQE/ANbribNHN4YzYQFlaqCAhKmVMUxEQ4Zd8bZqu6bLxfYkfJ+pO8L2DR//2Q==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 775
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/jpeg
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: jpg
+- ID: "cb09946f-3218-4823-87d2-d5007c199a96"
+  Hint: Dimensions
+  Value: 18 x 18
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 18
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230915T160912Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\StephenScott
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: home icon
+- Language: "zh-CN"
+  Versions:
+  - Version: 1

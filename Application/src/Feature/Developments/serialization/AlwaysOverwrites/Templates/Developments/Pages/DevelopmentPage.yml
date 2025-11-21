@@ -1,0 +1,77 @@
+﻿---
+ID: "6c0da616-ae70-4e5b-aeed-77afdcc38728"
+Parent: "4c451140-ded9-4f8a-8bc9-f275f092b0d7"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Feature/Developments/Pages/DevelopmentPage
+DB: master
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Applications/32x32/form_blue_edit.png
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: |
+    {E269FBB5-3750-427A-9149-7AA950B49301}
+    {37469EDA-3FB1-4500-B023-1E809E900E2B}
+    {101D57C0-84C0-415F-88AC-4F94ED33C32E}
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Type: tree list
+  Value: |
+    {828B78E6-BD77-4D63-9D0A-B969A31E6FA7}
+    {0AFCF919-6ACB-4AE5-BFD7-2BE39E87645D}
+    {2206A78B-F9F1-4716-81DB-C983A481BB29}
+    {CCE44482-2583-450B-BFC6-7CFDC3F637B8}
+    {880C89FA-62A1-4149-8A08-42477961A122}
+    {A84490C6-F98F-4AE3-8D32-89B68F14515A}
+    {0EF47AFC-E54F-44C4-A7EB-DF30D3D59125}
+    {F30F10D6-4061-4FFA-AD37-0425B151B236}
+    {A427A9E9-8BE6-4845-A16C-0AC8D4B1C283}
+    {9278FB48-5639-40BD-B854-5B00AF2CD2A6}
+    {707CBADF-1EF1-49CA-B52C-482FAFBBC9ED}
+    {76FA0D8E-5E4B-4E77-B2FB-E134D6D09751}
+    {9F47F623-C9EB-4B02-9818-28607CAD6525}
+    {C6D8158D-9CC3-4D8D-99DE-6B79C5181820}
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 600
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Type: layout
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{BB0305DB-B70E-41DF-AFB5-B7006687FC7C}">
+        <p
+          uid="{BB6D1ACD-7014-46E9-A9F2-A6B2162A499C}"
+          key="phMain"
+          md="{46FD960D-EEAF-45BC-BA4E-10C57DA7ED2B}" />
+        <r
+          ds="{A3A0264F-5396-4881-A0AD-ABF5ADB883DE}"
+          id="{4D51552D-E9FC-4D3A-8DF3-BCCB5C1E3EBE}"
+          par=""
+          ph="phFooter"
+          uid="{CAE8ECDB-CD6F-42AC-BA8D-4A4AADBAF686}" />
+        <r
+          id="{421B03B8-A52D-4D2F-A536-B2E262AD14BC}"
+          ph="phFooterNavigation"
+          uid="{6839BDAE-5DF4-42C0-BE1D-9C3102166A15}" />
+      </d>
+    </r>
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{BE0C7BAC-7F2B-4158-8931-CC7F198E44F9}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200512T144727Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

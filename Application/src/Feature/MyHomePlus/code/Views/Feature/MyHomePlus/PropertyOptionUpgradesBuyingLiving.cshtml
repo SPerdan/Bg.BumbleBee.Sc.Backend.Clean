@@ -1,0 +1,27 @@
+﻿@model BG.Feature.MyHomePlus.Models.Properties.PropertyOptionUpgradesBuyingLivingModel
+
+@if (Model != null && Model.ShowComponent)
+{
+    <div id="propertyoptionupgradesbuyingliving" class="themeable">
+        <div class="container alt-background">
+            @foreach (var boxContent in Model.Boxes)
+            {
+                <div class="card-details">
+                    <h3 class="title">
+                        @boxContent.Title
+                    </h3>
+                    <div class="wrapper-content">
+                        <div class="media-content">
+                            <img src="@boxContent.Image" alt="@boxContent.Title">
+                        </div>
+                        <div class="info-content">
+                            <span>@boxContent.Text</span>
+
+                            <a href="@boxContent.Url" class="cta" target="_self" title="@boxContent.ButtonText">@boxContent.ButtonText</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}

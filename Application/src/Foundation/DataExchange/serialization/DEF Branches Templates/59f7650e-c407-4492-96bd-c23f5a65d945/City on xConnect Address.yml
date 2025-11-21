@@ -1,0 +1,18 @@
+﻿---
+ID: "3f60a290-91f7-4e22-a893-8becbf7b684d"
+Parent: "59f7650e-c407-4492-96bd-c23f5a65d945"
+Template: "41558098-804d-42d6-831c-7308c93eb69d"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Contact Address/City on xConnect Address
+DB: master
+SharedFields:
+- ID: "f4b2d427-d9e0-4066-86f1-5edc9435a26e"
+  Hint: PropertyName
+  Value: City
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171004T181212Z

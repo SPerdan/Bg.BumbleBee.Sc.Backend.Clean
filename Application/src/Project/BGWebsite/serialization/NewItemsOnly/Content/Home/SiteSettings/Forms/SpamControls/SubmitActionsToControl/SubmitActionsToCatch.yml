@@ -1,0 +1,30 @@
+﻿---
+ID: "3bfe664e-5e5f-4e73-9fa6-e76f6dc8d5d2"
+Parent: "6a0d33e5-630d-49b9-b286-610656d14f30"
+Template: "50077a45-0e83-4fbf-aa0c-0dfbcad84422"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/Forms/SpamControls/SubmitActionsToControl/SubmitActionsToCatch
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251016T102202Z
+    - ID: "60035edb-00cc-4d95-ae76-41024edaace3"
+      Hint: C360 Actions To Check For
+      Type: Multilist with Search
+      Value: |
+        {0C61EAB3-A61E-47B8-AE0B-B6EBA0D6EB1B}
+        {B71B35C1-499E-4886-AD71-5AD59D4685DE}
+        {2A5CA610-7762-49B6-9711-71632F0124AE}
+        {99718857-7B80-47C6-BF77-F2484F1D3B48}
+        {0650A77C-05B5-4E7F-9410-C7179A498403}
+    - ID: "b2dc2091-aaba-4ff7-bc3c-61d37465a95c"
+      Hint: Email Actions To Check For
+      Type: Multilist with Search
+      Value: |
+        {9A6B1A43-72B5-4780-AAB0-A404212E9166}
+        {5B37496E-F213-409B-A831-C7506AB8451E}
+        {7B576A74-8FD4-49AB-956A-16AEFB95CC6D}

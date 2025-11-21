@@ -1,0 +1,33 @@
+﻿---
+ID: "5f8f98e4-a1ad-48a2-81ae-4ad3434faac2"
+Parent: "a196e587-cc2c-4cae-a2f8-8fa9e3040347"
+Template: "450c8f38-91c9-4896-957b-6f7daf18ccfc"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Value Mapping Sets/Sitecore to Dynamics Mappings/Sitecore Development to Dynamics Development/Development Marketing Name
+DB: master
+SharedFields:
+- ID: "95184b45-efef-447c-9089-4f2ec5df26c5"
+  Hint: SourceAccessor
+  Type: Treelist
+  Value: "{7A690F61-02AB-44AE-BAA0-7E8B52E27563}"
+- ID: "95885001-6243-4d7a-af10-90ad1326d6e2"
+  Hint: IgnoreNullValues
+  Type: Checkbox
+  Value: 0
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 150
+- ID: "ef84b462-7f4a-4f48-b78e-ade192d55e82"
+  Hint: TargetAccessor
+  Value: "{089E7C35-D4C8-46D8-BCAE-AFB5118A9F51}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200513T125441Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

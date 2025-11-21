@@ -1,0 +1,14 @@
+﻿---
+ID: "181f4bb7-4089-4f49-982d-f7983a864a56"
+Parent: "64af7dc8-2101-4a86-98b7-3415e03498a3"
+Template: "1cdcb31b-877a-466a-bfb9-dec25a52e850"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Mappings Applied Action Rules/Providers/xConnect/Has Facets Rule
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171026T223958Z

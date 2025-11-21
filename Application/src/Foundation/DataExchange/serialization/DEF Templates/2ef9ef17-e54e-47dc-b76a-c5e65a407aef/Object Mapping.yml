@@ -1,0 +1,14 @@
+﻿---
+ID: "82eb729e-6cf0-4795-bf60-5b89ccaa63a0"
+Parent: "2ef9ef17-e54e-47dc-b76a-c5e65a407aef"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Common/Has XObject Mapping/Object Mapping
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170517T141720Z

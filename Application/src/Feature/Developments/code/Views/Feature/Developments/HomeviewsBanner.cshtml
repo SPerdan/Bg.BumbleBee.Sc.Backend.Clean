@@ -1,0 +1,19 @@
+﻿@model BG.Feature.Developments.Models.HomeviewsBanner
+
+<div class="main-container homeviews-widget-component homeviews-register-interest">
+    <div class="grid" sc-test="3-Column-2-8-2">
+        <div class="col col-3 col-lg">
+            <a href="@Model.RedirectUrl" title="@Model.LeftImage.Alt" target="bg_homeviews">
+                <img width="150" alt="@Model.LeftImage.Alt" src="@Model.LeftImage.Path">
+            </a>
+        </div>
+        <div class="col col-6 text-center col-lg">
+            <p class="text-center font--heading-5"><strong><a href="@Model.RedirectUrl" title="@Model.RightImage.Alt" target="bg_homeviews">@Model.BannerText</a></strong></p>
+        </div>
+        <div class="col col-3 col-lg">
+            <a href="@Model.RedirectUrl" title="@Model.RightImage.Alt" target="bg_homeviews">
+                <img width="160" alt="@Model.RightImage.Alt" src="@Model.RightImage.Path">
+            </a>
+        </div>
+    </div>
+</div>

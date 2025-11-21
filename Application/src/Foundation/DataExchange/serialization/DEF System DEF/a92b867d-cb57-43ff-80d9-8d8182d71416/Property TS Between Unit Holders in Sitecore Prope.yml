@@ -1,0 +1,18 @@
+﻿---
+ID: "c4ce23d8-1cfb-452c-b0f7-0cee9a0f5a78"
+Parent: "a92b867d-cb57-43ff-80d9-8d8182d71416"
+Template: "6f7375cc-9942-4e30-8c63-95281b69c65f"
+Path: /sitecore/system/Data Exchange/Data Exchange BGWebsite Tenant Branch/Data Access/Value Accessor Sets/Providers/Sitecore/Property/Property TS Between Unit Holders in Sitecore Property
+DB: master
+SharedFields:
+- ID: "a011c1d5-1c40-4420-8592-d0ce0306e0dd"
+  Hint: Field
+  Value: "{0DB2FA31-0DD3-4509-AFC3-7BFC41DB4EBB}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20230224T142722Z

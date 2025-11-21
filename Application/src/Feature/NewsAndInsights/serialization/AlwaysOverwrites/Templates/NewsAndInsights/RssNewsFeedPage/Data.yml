@@ -1,0 +1,14 @@
+﻿---
+ID: "94d98881-8496-4faa-b6c0-14ea45f88e7c"
+Parent: "9635f877-1d09-4c97-9f33-5f81a3c5a511"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Feature/NewsAndInsights/RssNewsFeedPage/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200427T124457Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "7bb0fc4e-d974-4c0f-ab17-ae31506465d4"
+Parent: "548eb4e1-0ccd-4f07-af01-2dd57999dc12"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Providers/Sitecore/Branches
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20160526T221542Z

@@ -1,0 +1,14 @@
+﻿---
+ID: "db4ef63e-9e09-489e-bceb-c01eaf716a2a"
+Parent: "ba53e604-82f3-4652-9207-a4602d554280"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/xConnect/Filter Expressions/Conditions/Entity Facet Property Value Expression/Settings
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170522T082541Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "9f568e44-ec3d-416f-a848-4deed99a6123"
+Parent: "82341dd7-b713-479a-aa4a-a3d008cb7e9a"
+Template: "729aeffb-b5bd-4cd4-958f-e25b50948ac8"
+Path: /sitecore/templates/Branches/Foundation/DataExchange/Data Exchange/Tools/Connect for Dynamics/Branches/Connect for Dynamics Tenant Branch/$name/Data Access/Value Accessor Sets/Providers/xConnect/xConnect Email Sent Event/Email Address History Entry Id on xConnect Email Sent Event
+DB: master
+SharedFields:
+- ID: "06fd1c3e-a7f7-4cd2-a54e-a995d7a9e4de"
+  Hint: PropertyName
+  Value: EmailAddressHistoryEntryId
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20171124T100510Z

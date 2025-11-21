@@ -1,0 +1,12 @@
+﻿# Format of file is <FileSpec> | <FileName>
+#   <FileSpec>   file specification from base folder of .zip file
+#   <FileName>   file name that specifies the new name
+#
+# e.g. Content\Website\App_Config\Include\someconfig.config | someconfig.config.disabled
+#      - takes someconfig.config and disables it by adding .disabled at the end as an extension. Vice-versa is applicable.
+#
+# The following files exist in the package and need to be renamed
+#
+
+Content\WebSite\App_Config\Modules\PublishingService\Sitecore.Publishing.Service.config.disabled | Sitecore.Publishing.Service.config
+Content\WebSite\App_Config\Modules\PublishingService\Sitecore.Publishing.Service.Delivery.config.disabled | Sitecore.Publishing.Service.Delivery.config

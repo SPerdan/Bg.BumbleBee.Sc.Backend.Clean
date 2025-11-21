@@ -1,0 +1,14 @@
+﻿---
+ID: "07d7776b-ed04-4dcd-823b-d0af4e842e92"
+Parent: "a0ccdbce-612b-468f-8e37-eebac01a43a6"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Project/Microsites/ContentPages/GenericNewsArticle/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210323T105940Z

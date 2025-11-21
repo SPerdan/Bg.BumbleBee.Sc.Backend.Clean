@@ -1,0 +1,14 @@
+﻿---
+ID: "029faec0-9ab7-4496-be13-d3db70411e53"
+Parent: "5fd43a19-8110-441c-8f0f-d24f105b3044"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Foundation/BaseRenderingParametersTemplates/_ButtonsSettings/Data
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200408T085932Z

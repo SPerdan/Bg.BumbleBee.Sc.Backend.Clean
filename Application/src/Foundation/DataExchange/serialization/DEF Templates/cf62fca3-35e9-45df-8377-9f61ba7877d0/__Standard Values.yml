@@ -1,0 +1,18 @@
+﻿---
+ID: "65f9e0ea-1247-49d8-96ae-f8e647b2b21e"
+Parent: "cf62fca3-35e9-45df-8377-9f61ba7877d0"
+Template: "cf62fca3-35e9-45df-8377-9f61ba7877d0"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/SQL/Folders/SQL Value Writers Root/__Standard Values
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170826T211527Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Anonymous

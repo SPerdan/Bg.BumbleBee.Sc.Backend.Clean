@@ -1,0 +1,18 @@
+﻿---
+ID: "05542f50-fd4d-42dc-b392-99dba2371740"
+Parent: "36aee986-3240-48a1-8b13-28c4ba17dee9"
+Template: "36aee986-3240-48a1-8b13-28c4ba17dee9"
+Path: /sitecore/templates/Foundation/DataExchange/Data Exchange/Providers/MongoDB/Data Access/Value Accessors/MongoDB Element Name Value Accessor/__Standard Values
+DB: master
+SharedFields:
+- ID: "3c7f78cc-0c5c-4076-80ef-9a49fda5ff96"
+  Hint: ConverterType
+  Value: Sitecore.DataExchange.Providers.MongoDB.Converters.DataAccess.ValueAccessors.BsonElementNameValueAccessorConverter, Sitecore.DataExchange.Providers.MongoDB
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20170802T132125Z

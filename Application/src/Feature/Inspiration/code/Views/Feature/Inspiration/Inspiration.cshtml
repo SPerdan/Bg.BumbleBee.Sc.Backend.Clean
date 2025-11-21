@@ -1,0 +1,62 @@
+﻿@using BG.Feature.Inspiration
+@using BG.Foundation.BumbleBeeScSettings.Extensions
+@using BG.Foundation.Dictionary.Helpers
+@using BG.Foundation.Utilities.Extensions
+
+@model System.String
+
+@{
+    var noOfItemsPerPage = string.IsNullOrWhiteSpace(RenderingParametersHelper.GetValue(Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName)) 
+        ? Constants.CodeSettings.DefaultNoOfArticlesPerPage 
+        : RenderingParametersHelper.GetValue(Templates.ItemsPerPage.Fields.NoOfItemPerPage_FieldName);
+}
+
+<div sc-test="inspiration-component" class="inspiration-component">
+
+    <div class="simple-callout-component">
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "class", "experience-editor-placeholder-wrapper", false)
+        @Html.Sitecore().Placeholder("phInspirationCentered")
+        @SiteHtmlHelper.RenderHtmlConditional(Sitecore.Context.PageMode.IsExperienceEditor, "div", "", "", true)
+    </div>
+
+    <div class="inspiration-article--filters">
+        <form action="" id="inspiration-filter--form">
+            <div class="grid">
+                <div class="col col-4 col-lg">
+                    <div class="form-group">
+                        <select class="form-field inspiration-article--filter" id="inspiration-filter--developments"></select>
+                        <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="col col-4 col-lg">
+                    <div class="form-group">
+                        <select class="form-field inspiration-article--filter" id="inspiration-filter--categories"></select>
+                        <i class="form-carett form-carett--down" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="col col-4 col-lg">
+                    <div class="form-group form-group-icon--right">
+                        <label for="inspiration-filter--search"></label>
+                        <input type="text" class="form-field" id="inspiration-filter--search" autocomplete="off" placeholder="Search Inspiration">
+                        <i class="icon-search" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="inspiration-article-component extended @SiteHtmlHelper.ConditionalClass(Sitecore.Context.PageMode.IsExperienceEditor, "experience-editor-placeholder-wrapper")" id="list-card-component"></div>
+
+    @if (!Sitecore.Context.PageMode.IsExperienceEditor)
+    {
+        <ul class="pagination--default" id="pagination-wrapper"></ul>
+    }
+
+    <input type="hidden" class="redirect-page" value="@Model">
+    <input type="hidden" class="search-results-no-matches" value="@DictionaryHelper.Dictionary("/Inspiration/InspirationNoMatches", "Sorry, no matching Inspiration articles were found.")">
+    <input type="hidden" class="search-placeholder" value="@DictionaryHelper.Dictionary("/Inspiration/SearchInspiration", "Search Berkeley Inspiration")">
+    <input type="hidden" class="page-number" value=" @noOfItemsPerPage">
+    <input type="hidden" class="rest-message--success" value="@DictionaryHelper.Dictionary("/PleaseWait", "Please wait while we are loading your content.")">
+    <input type="hidden" class="rest-message--fail" value="@DictionaryHelper.Dictionary("/ErrorReceivingJson", "Data could not be loaded. Please refresh your page or try again later.")">
+
+</div>

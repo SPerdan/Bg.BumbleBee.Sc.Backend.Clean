@@ -1,0 +1,30 @@
+﻿---
+ID: "6af7b091-ec6d-452a-8710-d4f9cd605e9b"
+Parent: "1e7c1dcd-411e-4df1-9503-95dea69097b0"
+Template: "5a37f009-8f24-45fc-9bcc-acdc5182b696"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/MainNavigationSettings
+DB: master
+SharedFields:
+- ID: "fd4e2050-186c-4375-8b99-e8a85dd7436e"
+  Hint: __Enable item fallback
+  Type: Checkbox
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200214T094558Z
+    - ID: "d1e6f5f7-c198-411d-a3c5-e1990302e49e"
+      Hint: Navigation Items
+      Type: Multilist
+      Value: |
+        {9861E3FB-F711-41F5-9BC6-A119F67A4C91}
+        {5BD144EE-8D00-45E7-831C-9EF221986AC6}
+        {70275334-2EB1-48F1-A357-D37183BD11D4}
+        {E97877B0-4E09-43B8-B221-38010DFF0C61}
+        {C8620D3D-C527-4370-8F59-837C45C2EC81}
+        {115D7610-F669-4242-A18D-A54E12301EDA}
+        {922B7D1B-9756-4FF7-90FF-B58C2A41170E}

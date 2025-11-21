@@ -1,0 +1,27 @@
+﻿---
+ID: "553b4ddc-99f2-4983-82cd-a414bca73044"
+Parent: "c0904a96-9e84-4a4a-9d84-544d5ac581ba"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: /sitecore/layout/Placeholder Settings/Feature/PageContent/phTitleColumns
+DB: master
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: phTitleColumns
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 450
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Type: TreelistEx
+  Value: |
+    {9A20DED6-789D-4F36-91A5-999FF41166E4}
+    {06B0D7CB-484B-4353-87FB-4FE1E7FB3E8B}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200219T144108Z

@@ -1,0 +1,18 @@
+﻿---
+ID: "68e145c8-a0b9-4d7d-95c9-cfb8ac927723"
+Parent: "1b88b53c-80bc-4128-a0ef-15fe123a10b3"
+Template: "1a39ea90-2184-4375-a21f-937d26fba9ca"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/Data/Dictionary/MhpOptionsAndChoices/Selections
+DB: master
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20210528T084735Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\admin

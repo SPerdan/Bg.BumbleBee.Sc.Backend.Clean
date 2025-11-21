@@ -1,0 +1,324 @@
+parameters:
+  - name: appId
+  - name: certName
+  - name: licenseName
+  - name: environmentServiceConnection
+  - name: useConnectionStringSettings
+    type: boolean
+    default: true
+
+steps:
+  - checkout: none
+  - task: DownloadSecureFile@1
+    displayName: Download Certificate File
+    inputs:
+      secureFile: ${{ parameters.certName }}
+      retryCount: 5
+
+  - task: DownloadSecureFile@1
+    name: LicenseXmlFile
+    displayName: Download License File
+    inputs:
+      secureFile: ${{ parameters.licenseName }}
+      retryCount: 5
+
+  - task: PowerShell@1
+    displayName: SET VSTS Variables - env-app-name, env-app-hostname-staged, env-app-slots, env-app-sku, config-sitecore-default-hostname
+    inputs:
+      scriptType: inlineScript
+      arguments: -Object @(@{'Variable'='env-app-name';'Value'='$(env-app-${{ parameters.appId }}-name)';'IsSecret'='false'},@{'Variable'='env-app-hostname-staged';'Value'='$(env-app-${{ parameters.appId }}-hostname-staged)';'IsSecret'='false'},@{'Variable'='env-app-slots';'Value'='$(env-app-${{ parameters.appId }}-slots)';'IsSecret'='false'},@{'Variable'='env-app-sku';'Value'='$(env-app-${{ parameters.appId }}-sku)';'IsSecret'='false'},@{'Variable'='config-sitecore-default-hostname';'Value'='$(env-app-${{ parameters.appId }}-hostname)';'IsSecret'='false'})
+      inlineScript: |
+        param ([hashtable[]] $Object)
+        foreach ($Obj in $Object) {
+            $Variable, $Value, $IsSecret = $Obj.Variable, $Obj.Value, ([string]($Obj.IsSecret -eq $true)).ToLower()
+            Write-Output ('##vso[task.setvariable variable={0};issecret={2}]{1}' -F $Variable, $Value, $IsSecret)
+        }
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: deploy
+      targetPath: $(Pipeline.Workspace)/deploy
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: Release
+      targetPath: $(Pipeline.Workspace)/Release
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: Release-XConnect
+      targetPath: $(Pipeline.Workspace)/Release-XConnect
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: packages.xpscaled
+      targetPath: $(Pipeline.Workspace)/packages.xpscaled
+
+  - task: DownloadPipelineArtifact@2
+    inputs:
+      artifact: packages.xpsingle
+      targetPath: $(Pipeline.Workspace)/packages.xpsingle
+
+  - task: PowerShell@2
+    displayName: Show Environment Variables
+    continueOnError: true
+    inputs:
+      filePath: $(Pipeline.Workspace)/deploy/scripts/Get-ItemContent.ps1
+      arguments: -Environment
+
+  - ${{ if in(parameters.appId, 'ids') }}:
+      - task: PowerShell@1
+        displayName: "[SIS] SET VSTS Variables  sitecore-package-topology, sitecore-package-type"
+        inputs:
+          scriptType: inlineScript
+          arguments: -Object @(@{'Variable'='sitecore-package-topology';'Value'='${{ parameters.appId }}';'IsSecret'='false'}, @{'Variable'='sitecore-package-type';'Value'='${{ parameters.appId }}';'IsSecret'='false'})
+          inlineScript: |
+            param ([hashtable[]] $Object)
+            foreach ($Obj in $Object) {
+                $Variable, $Value, $IsSecret = $Obj.Variable, $Obj.Value, ([string]($Obj.IsSecret -eq $true)).ToLower()
+                Write-Output ('##vso[task.setvariable variable={0};issecret={2}]{1}' -F $Variable, $Value, $IsSecret)
+            }
+
+  - ${{ if in(parameters.appId, 'single', 'xconnect') }}:
+      - task: PowerShell@1
+        displayName: "SET VSTS Variables  sitecore-package-type"
+        inputs:
+          scriptType: inlineScript
+          arguments: -Object @(@{'Variable'='sitecore-package-type';'Value'='xp0-${{ parameters.appId }}';'IsSecret'='false'})
+          inlineScript: |
+            param ([hashtable[]] $Object)
+            foreach ($Obj in $Object) {
+                $Variable, $Value, $IsSecret = $Obj.Variable, $Obj.Value, ([string]($Obj.IsSecret -eq $true)).ToLower()
+                Write-Output ('##vso[task.setvariable variable={0};issecret={2}]{1}' -F $Variable, $Value, $IsSecret)
+            }
+
+  - ${{ if not(in(parameters.appId, 'ids', 'single', 'xconnect')) }}:
+      - task: PowerShell@1
+        displayName: "SET VSTS Variables  sitecore-package-type"
+        inputs:
+          scriptType: inlineScript
+          arguments: -Object @(@{'Variable'='sitecore-package-type';'Value'='xp1-${{ parameters.appId }}';'IsSecret'='false'})
+          inlineScript: |
+            param ([hashtable[]] $Object)
+            foreach ($Obj in $Object) {
+                $Variable, $Value, $IsSecret = $Obj.Variable, $Obj.Value, ([string]($Obj.IsSecret -eq $true)).ToLower()
+                Write-Output ('##vso[task.setvariable variable={0};issecret={2}]{1}' -F $Variable, $Value, $IsSecret)
+            }
+
+  - ${{ if in(parameters.appId, 'single', 'cdy', 'cmt') }}:
+      - task: PowerShell@2
+        displayName: Create LicenseXml Transform File
+        inputs:
+          filePath: $(Pipeline.Workspace)/deploy/scripts/New-LicenseKeyTransformFile.ps1
+          arguments: -LicenseKeyFile '$(LicenseXmlFile.secureFilePath)' -TransformFile '$(Pipeline.Workspace)/Release/deploy/transforms/SetParameters(LicenseXml).transform.xml'
+          failOnStderr: true
+      - task: PowerShell@2
+        displayName: Update Sitecore Web Deploy Package File
+        inputs:
+          filePath: $(Pipeline.Workspace)/deploy/scripts/packages/Build-CustomPackages.ps1
+          arguments: -PackageFile '$(Pipeline.Workspace)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/Sitecore-custom.scwdp.zip' -Path '$(Pipeline.Workspace)/Release' -DestinationFile '$(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/Sitecore-deploy.scwdp.zip' -Topology '$(sitecore-package-type)' -AddBuildArtifacts -Update
+          failOnStderr: true
+
+
+  - ${{ if notIn(parameters.appId, 'single', 'cdy', 'cmt') }}:
+      - task: DeleteFiles@1
+        displayName: Delete files from '$(Pipeline.Workspace)/Release/wwwroot'
+        inputs:
+          SourceFolder: '$(Pipeline.Workspace)/Release/wwwroot'
+          Contents: "**/*.*"
+
+      - task: CopyFiles@2
+        displayName: "Copy Files to: $(Pipeline.Workspace)/Release-XConnect/deploy"
+        inputs:
+          SourceFolder: $(Pipeline.Workspace)/Release/deploy
+          TargetFolder: $(Pipeline.Workspace)/Release-XConnect/deploy
+
+      - task: PowerShell@2
+        displayName: Create LicenseXml Transform File
+        inputs:
+          filePath: $(Pipeline.Workspace)/deploy/scripts/New-LicenseKeyTransformFile.ps1
+          arguments: -LicenseKeyFile '$(LicenseXmlFile.secureFilePath)' -TransformFile '$(Pipeline.Workspace)/Release-XConnect/deploy/transforms/SetParameters(LicenseXml).transform.xml'
+          failOnStderr: true
+
+      - task: PowerShell@2
+        displayName: Update Sitecore Web Deploy Package File
+        inputs:
+          filePath: $(Pipeline.Workspace)/deploy/scripts/packages/Build-CustomPackages.ps1
+          arguments: -PackageFile '$(Pipeline.Workspace)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/Sitecore-custom.scwdp.zip' -Path '$(Pipeline.Workspace)/Release-XConnect' -DestinationFile '$(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/Sitecore-deploy.scwdp.zip' -Topology '$(sitecore-package-type)' -AddBuildArtifacts -Update
+          failOnStderr: true
+
+  - task: qetza.replacetokens.replacetokens-task.replacetokens@3
+    displayName: Replace tokens in Web Deploy Parameters File
+    inputs:
+      rootDirectory: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)
+      targetFiles: SetParameters.xml
+      escapeType: none
+      actionOnMissing: fail
+      keepToken: true
+
+  - task: qetza.replacetokens.replacetokens-task.replacetokens@3
+    displayName: Replace tokens in Web Deploy Parameters File (passwords)
+    inputs:
+      rootDirectory: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)
+      targetFiles: SetParameters.xml
+      escapeType: none
+      actionOnMissing: fail
+      keepToken: true
+      tokenPrefix: "##"
+      tokenSuffix: "##"
+
+  - task: qetza.replacetokens.replacetokens-task.replacetokens@3
+    displayName: Replace tokens in Web Deploy Parameters File (blank entries)
+    inputs:
+      rootDirectory: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)
+      targetFiles: SetParameters.xml
+      escapeType: none
+      actionOnMissing: fail
+      keepToken: true
+      tokenPrefix: __
+      tokenSuffix: __
+
+  - task: PowerShell@2
+    displayName: Show Web Deploy Parameters File
+    continueOnError: true
+    inputs:
+      filePath: $(Pipeline.Workspace)/deploy/scripts/Get-ItemContent.ps1
+      arguments: -Path '$(Agent.TempDirectory)\packages.$(sitecore-package-topology)\$(sitecore-package-type)\SetParameters.xml'
+      failOnStderr: true
+
+  - ${{ if in(parameters.appId, 'single', 'cdy', 'cmt') }}:
+    - task: AzurePowerShell@5
+      displayName: Copy ApplicationHost.XDT
+      condition: and(succeeded(), eq(variables['deploy-toSlots'],'no'))
+      continueOnError: true
+      inputs:
+        azureSubscription: ${{ parameters.environmentServiceConnection }}
+        ScriptPath: $(Pipeline.Workspace)/deploy/scripts/Copy-FileOverFTP.ps1
+        ScriptArguments: -resourceGroupName $(env-rg-name) -webAppName $(env-app-name) -sourceFile $(Pipeline.Workspace)/deploy/IISConfig/applicationHost.xdt
+        azurePowerShellVersion: LatestVersion
+
+  - ${{ if in(parameters.appId, 'single', 'cdy', 'cmt') }}:
+    - task: AzurePowerShell@5
+      displayName: Copy ApplicationHost.XDT (Staged)
+      condition: and(succeeded(), ne(variables['env-app-slots'], ''), eq(variables['deploy-toSlots'],'yes'))
+      continueOnError: true
+      inputs:
+        azureSubscription: ${{ parameters.environmentServiceConnection }}
+        ScriptPath: $(Pipeline.Workspace)/deploy/scripts/Copy-FileOverFTP.ps1
+        ScriptArguments: -resourceGroupName $(env-rg-name) -webAppName $(env-app-name) -sourceFile $(Pipeline.Workspace)/deploy/IISConfig/applicationHost.xdt -webAppSlot $(env-app-slots)
+        azurePowerShellVersion: LatestVersion
+
+  # App Deployment
+
+  - task: AzureAppServiceManage@0
+    displayName: Stop Azure App Service
+    condition: and(succeeded(),  eq(variables['deploy-toSlots'],'no'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      Action: Stop Azure App Service
+      WebAppName: $(env-app-name)
+
+  - task: AzureRmWebAppDeployment@4
+    displayName: Deploy Sitecore Application With Web Deploy
+    condition: and(succeeded(), eq(variables['deploy-toSlots'],'no'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      WebAppName: $(env-app-name)
+      packageForLinux: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/Sitecore-deploy.scwdp.zip
+      enableCustomDeployment: true
+      SetParametersFile: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/SetParameters.xml
+      RemoveAdditionalFilesFlag: true
+      ExcludeFilesFromAppDataFlag: false
+      AdditionalArguments: '-replace:objectName=filePath,scopeAttributeName=path,match="^Website\\",replace="$(env-app-name)\\" -retryAttempts:20 -verbose -retryInterval:10000'
+      ScriptType: 'Inline Script'
+      InlineScript: |
+        xcopy C:\home\site\wwwroot\App_Data\tools\phantomjs C:\home\phantomjs\ /E /Y 2>&1
+        rmdir C:\home\site\wwwroot\App_Data\tools\phantomjs /S /Q 2>&1
+  
+  - ${{ if eq(parameters.useConnectionStringSettings, true) }}:
+    - task: AzureAppServiceSettings@1
+      displayName: Set Application Insights Connection Strings
+      inputs:
+        azureSubscription: ${{ parameters.environmentServiceConnection }}
+        appName: $(env-app-name)
+        slotName: $(env-app-slots)
+        appSettings: |
+          -key SITECORE_CONNECTIONSTRINGS_appinsights.connectionstring -value '__config-xconnect-appinsights-connectionstring__' -slotSetting true
+          -key SITECORE_APPSETTINGS_AppInsightsConnectionString -value '__config-sitecore-appinsights-connectionstring__' -slotSetting true
+      # condition: and(succeeded(), ne(variables['env-app-slots'], ''))
+      condition: or(succeeded(), failed())
+
+#  - task: AzureAppServiceSettings@1
+#    displayName: Set Application Insights Connection Strings (via Library)
+#    inputs:
+#      azureSubscription: ${{ parameters.environmentServiceConnection }}
+#      appName: $(env-app-name)
+#      slotName: $(env-app-slots)
+#      appSettings: |
+#        -key SITECORE_CONNECTIONSTRINGS_appinsights.connectionstring -value '__config-xconnect-appinsights-connectionstring__' -slotSetting true
+#        -key SITECORE_APPSETTINGS_AppInsightsConnectionString -value '__config-sitecore-appinsights-connectionstring__' -slotSetting true
+#    condition: and(succeeded(), ne(variables['env-app-slots'], ''))
+
+  - task: AzureAppServiceManage@0
+    displayName: Start Azure App Service
+    condition: and(succeeded(),  eq(variables['deploy-toSlots'],'no'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      Action: Start Azure App Service
+      WebAppName: $(env-app-name)
+
+  - task: AzureRmWebAppDeployment@4
+    displayName: Deploy Sitecore Application With Web Deploy (Staged)
+    condition: and(succeeded(), ne(variables['env-app-slots'], ''), eq(variables['deploy-toSlots'],'yes'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      WebAppName: $(env-app-name)
+      deployToSlotOrASE: true
+      ResourceGroupName: $(env-rg-name)
+      SlotName: $(env-app-slots)
+      packageForLinux: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/Sitecore-deploy.scwdp.zip
+      enableCustomDeployment: true
+      SetParametersFile: $(Agent.TempDirectory)/packages.$(sitecore-package-topology)/$(sitecore-package-type)/SetParameters.xml
+      RemoveAdditionalFilesFlag: true
+      ExcludeFilesFromAppDataFlag: false
+      AdditionalArguments: '-replace:objectName=filePath,scopeAttributeName=path,match="^Website\\",replace="$(env-app-name)\\" -retryAttempts:20 -verbose -retryInterval:10000'
+      ScriptType: 'Inline Script'
+      InlineScript: |
+        xcopy C:\home\site\wwwroot\App_Data\tools\phantomjs C:\home\phantomjs\ /E /Y 2>&1
+        rmdir C:\home\site\wwwroot\App_Data\tools\phantomjs /S /Q 2>&1
+
+  - task: AzureAppServiceManage@0
+    displayName: Start Azure App Service Slots (Staged)
+    condition: and(succeeded(), ne(variables['env-app-slots'], ''), eq(variables['deploy-toSlots'],'yes'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      Action: Start Azure App Service
+      WebAppName: $(env-app-name)
+      SpecifySlotOrASE: true
+      ResourceGroupName: $(env-rg-name)
+      Slot: $(env-app-slots)
+
+  - task: AzureAppServiceManage@0
+    displayName: Swap Azure App Service Slots (Staged with Production)
+    condition: and(succeeded(), ne(variables['env-app-slots'], ''), eq(variables['deploy-toSlots'],'yes'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      WebAppName: $(env-app-name)
+      SpecifySlotOrASE: true
+      ResourceGroupName: $(env-rg-name)
+      SourceSlot: $(env-app-slots)
+      PreserveVnet: true
+      Slot: $(env-app-slots)
+
+  - task: AzureAppServiceManage@0
+    displayName: Stop Azure App Service Slots (Staged)
+    condition: and(succeeded(), ne(variables['env-app-slots'], ''), eq(variables['deploy-toSlots'],'yes'))
+    inputs:
+      azureSubscription: ${{ parameters.environmentServiceConnection }}
+      Action: Stop Azure App Service
+      WebAppName: $(env-app-name)
+      SpecifySlotOrASE: true
+      ResourceGroupName: $(env-rg-name)
+      SourceSlot: $(env-app-slots)
+      PreserveVnet: true
+      Slot: $(env-app-slots)

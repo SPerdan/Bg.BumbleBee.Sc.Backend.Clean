@@ -1,0 +1,19 @@
+﻿---
+ID: "0bb5ea9c-249f-4c60-ba66-db1521a37a75"
+Parent: "7d6d2997-45ce-4956-ac91-e589dc95c828"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: /sitecore/content/BGTenant/GroupWebsite/Home/SiteSettings/NavigationSettings/DevelopmentsMenus/PropertyPageMenu
+DB: master
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Type: TreelistEx
+  Value: "{C3B8A5F2-8B6F-4467-9C7B-2BE72ED332A9}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20200716T063256Z
